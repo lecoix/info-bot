@@ -1,7 +1,227 @@
 {
-  "updated_at": "2026-11-28T06:01:15.503830+00:00",
-  "count": 181,
+  "updated_at": "2026-11-29T05:17:27.644948+00:00",
+  "count": 186,
   "items": [
+    {
+      "source": "BBC World News",
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+      "category": "politics",
+      "published_at": "2026-11-29T02:28:05+00:00",
+      "fetched_at": "2026-11-29T05:17:27.496119+00:00",
+      "fingerprint": "8707fbef11199b0b"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+      "category": "politics",
+      "published_at": "2026-11-29T02:17:31+00:00",
+      "fetched_at": "2026-11-29T05:17:27.496114+00:00",
+      "fingerprint": "67d2b7ab9c5749dc"
+    },
+    {
+      "source": "BBC World News",
+      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+      "category": "politics",
+      "published_at": "2026-11-28T23:14:55+00:00",
+      "fetched_at": "2026-11-29T05:17:27.496109+00:00",
+      "fingerprint": "3e3eb4501096b622"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+      "category": "politics",
+      "published_at": "2026-11-29T04:12:53+00:00",
+      "fetched_at": "2026-11-29T05:17:27.496100+00:00",
+      "fingerprint": "b3db4424cbd388a4"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "中國崛起的背後：異議人士稱他們的聲音正被淹沒",
+      "url": "https://www.bbc.com/zhongwen/articles/cqrmgenjvkgxo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out.",
+      "category": "politics",
+      "published_at": "2026-11-28T06:39:08+00:00",
+      "fetched_at": "2026-11-29T05:17:27.341341+00:00",
+      "fingerprint": "61183633c85a6e18"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "台灣「九合一」選舉與核電公投：開票結果實時更新",
+      "url": "https://www.bbc.com/zhongwen/articles/ck0jxz70e4z5o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "台灣「九合一」選舉與核能政策公投投票結束，全台1.8萬餘處投票所隨即即場點票。BBC中文緊貼開票進展。",
+      "category": "politics",
+      "published_at": "2026-11-28T08:31:23+00:00",
+      "fetched_at": "2026-11-29T05:17:27.341336+00:00",
+      "fingerprint": "31f5411c8ce5a64f"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "鞋盒內「一文不值」的中國老銀元 以2.8萬英鎊拍賣成交",
+      "url": "https://www.bbc.com/zhongwen/articles/cqd017e13kp4o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "這12枚在鞋盒中發現的罕見中國銀元，曾被原主人視為「一文不值」。",
+      "category": "politics",
+      "published_at": "2026-11-29T03:22:09+00:00",
+      "fetched_at": "2026-11-29T05:17:27.341325+00:00",
+      "fingerprint": "572755796b75e499"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "英阿福克蘭群島爭議再起 阿根廷叫停石油鑽探遭駁回",
+      "url": "https://www.bbc.com/zhongwen/articles/c933grlrzr26o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "由英國和以色列公司組成的合資企業即將開始勘探石油和天然氣，但阿根廷以維護其主權為由試圖阻止該項目。",
+      "category": "politics",
+      "published_at": "2026-11-29T04:35:13+00:00",
+      "fetched_at": "2026-11-29T05:17:27.341316+00:00",
+      "fingerprint": "1d2764ef40e648d1"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "The importance of understanding what the fuck is going on",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-11-29T05:17:26.914828+00:00",
+      "fingerprint": "495c1e50cf81b3ab"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-11-29T05:17:26.914733+00:00",
+      "fingerprint": "e03d97fc25a0e7e7"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Optimizing Rustc's next trait solver",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-11-29T05:17:26.914634+00:00",
+      "fingerprint": "ff621d05c62cd3fa"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-11-29T05:17:26.914540+00:00",
+      "fingerprint": "76cb8a6d545b0cd1"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-11-29T05:17:26.914418+00:00",
+      "fingerprint": "d170094a463a0b70"
+    },
+    {
+      "source": "The Verge",
+      "title": "People are pissed about Shrek 5’s new look",
+      "url": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+      "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern animation style when a teaser dropped in June. But today's post, showing off an extended cast of characters, has drawn even [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-11-28T20:04:57+00:00",
+      "fetched_at": "2026-11-29T05:17:26.578694+00:00",
+      "fingerprint": "a64ee33b6f6ded28"
+    },
+    {
+      "source": "The Verge",
+      "title": "A tech girlie’s Black Friday guide to fabulous nails",
+      "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+      "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s various Prime [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-11-28T20:15:00+00:00",
+      "fetched_at": "2026-11-29T05:17:26.578689+00:00",
+      "fingerprint": "b5847e0c4c28722a"
+    },
+    {
+      "source": "The Verge",
+      "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+      "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+      "summary": "If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights 2 are currently on sale at Amazon and Govee for $125.99 ($54 off) for Black Friday, matching their lowest price to date. If you need a longer strand, the 100-foot string is down to $179.99 ($100 off) at Amazon, Walmart, and Govee, [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-11-28T21:15:00+00:00",
+      "fetched_at": "2026-11-29T05:17:26.578684+00:00",
+      "fingerprint": "59bb668ce0f0b810"
+    },
+    {
+      "source": "The Verge",
+      "title": "Almost every great Black Friday deal is still available",
+      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning. True, expired deals you had your eye on are likely to return for Cyber Monday, [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-11-29T00:29:18+00:00",
+      "fetched_at": "2026-11-29T05:17:26.578675+00:00",
+      "fingerprint": "53dfa59d77ebe0f6"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "鸿鹄未来能源联合创始人&CEO江澎：AI Infra的Infra——以仿星器，为 AI 与人类供给终局能源 | 36氪 2026WISE商业之王大会",
+      "url": "https://36kr.com/p/4089044870003074?f=rss",
+      "summary": "<p>2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。</p>\n  <p>今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐进同一张桌子，到一人公司站上讲台、10后极客分享黑客松经验——我们希望呈现的不仅是趋势，更是那些在产业一线被反复验证过的答案。</p>\n  <p>当AI从云端走向物理世界，问题也在一路向下延伸：模型之下是算力，算力之下是能源。在这场关于“答案”的讨论里，有人回答AI能做什么，也有人回答AI靠什么运转。鸿鹄未来能源给出的答案，是做“AI Infra的Infra”——以仿星器为AI与人类供给清洁、就近、连续的终局能源，同时用AI加速这条路上的每一次迭代。在设计空间极为复杂的仿星器上，这种加速还被进一步放大，让聚变真正发电不必再等50年。</p>\n  <p>接下来，36氪将以现场忠实的记录者身份，完整刻录这三天台上的声音——每一个被念到的名字，都值得被逐字记下。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_518cc0bc455b4bf29ede427f03586387@6301044_oswg596452oswg1265oswg843_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p><strong>演讲者：鸿鹄未来能源联合创始人&amp;CEO江澎</strong></p>\n  <p>感谢36氪的邀请。大家下午好，我是鸿鹄未来能源联合创始人兼CEO江澎。</p>\n  <p>今天下午我跟大家分享的主题是——AI Infra的Infra：以仿星器，为AI与人类供给终局能源。</p>\n  <p>先看一下鸿鹄未来能源正在做什么。我们打一个比方，鸿鹄在做的事情是——在地球上造一颗会发电的恒星。我们的产品是高温超导仿星器。仿星器顾名思义就是模仿恒星的机器，用磁场做一个笼子，把上亿度高温的燃料稳稳关住，像恒星一样持续发热发电。</p>\n  <p>随着整个AI一步步迈向物理世界，下午嘉宾也分享了智能驾驶、机器人。我跟大家分享一下，我们再往下面走，到最底下能源这一层正在发生什么。</p>\n  <p>如果我们把AI行业做一个简单的分层图，最上面是应用，下面是模型，再往下是传统的AI Infra，算力、芯片、数据中心，最下面这一层是能源、电力，我们称之为AI Infra的Infra。</p>\n  <p>今年政府工作报告首次把算电协同写进其中，国家发展改革委、国家能源局等四部门也印发了《关于促进人工智能与能源双向赋能的行动方案》，强化能源对人工智能发展的基础支撑作用。</p>\n  <p>能源能够支撑AI发展，大家都非常清楚。我今天分享行动方案的另一句话：发挥人工智能对能源转型的叠加倍增作用，也就是用 AI 赋能能源行业的变革和发展。</p>\n  <p>从鸿鹄实际工作来看，目前我们看到AI已经在聚变研发中，尤其是仿星器的设计上起到了明显的加速作用。</p>\n  <p>回到AI，理想的能源应该是什么？我们有三个词作为答案：清洁、就近、连续。</p>\n  <p>清洁，由绿色的电力转化为绿色算力。国家要求枢纽节点新建数据中心的绿电消费比例，在80%的基础上进一步提升。</p>\n  <p>就近，随着AI更加走向物理世界，一部分 AI 应用场景需要更加贴近用户，对时延的要求越来越高。按照国家算力基础设施相关行动计划，城区内重要算力设施之间的时延要求不高于1毫秒，远程医疗、AI推理等业务也需要贴近用户布局。随着算力走向客户，这部分电力供给也需要随之靠近算力。</p>\n  <p>第三个是连续、全���候。根据国际数据中心研究机构Uptime Institute的2026年度停运分析，受访数据中心在2025年经历的最严重停运中，有45%由电力问题引起。AI需要的不仅仅是电力，而是稳态、连续的电力。</p>\n  <p>把三个词结合到一起，我们看看答案是什么。鸿鹄认为，可控核聚变仿星器路线有望成为AI乃至全人类的终局能源解决方案之一。</p>\n  <p>三个方面。</p>\n  <p>第一个清洁。聚变过程不排放二氧化碳，燃料氘可以从海水中提取。</p>\n  <p>第二个就近。因为聚变整个能量密度很高，<strong>1克氘氚聚变燃料释放的能量约相当于8吨石油，十多吨的燃煤</strong>，不受限于物理的运输环境，可以就近部署。同时聚变的反应门槛很高，一旦条件不满足，反应就会自行停止，不会失控，因此具备靠近终端算力部署的潜力。</p>\n  <p>连续和稳态。聚变有很多技术路线，各有所长，其中仿星器的磁场全部由外部线圈产生，不依赖等离子体电流来维持，天然适合长时间稳态运行。</p>\n  <p>目前国外领先的仿星器实验装置，比如德国的W7-X，已经实现了约8分钟的长时间等离子体放电。综合三个方面，清洁、就近、稳态运行，仿星器有望成为终局能源的解决方案之一。</p>\n  <p>仿星器也有自己的难处。整个装置非常复杂，三维高温超导磁体，设计起来是有一定的难度的，仿星器在设计、建造环节确实比其他技术路线更复杂。</p>\n  <p>但好处就是一旦设计建造成功，后续的运行会更加稳定。总结下来是：难在设计建造；稳在长期运行。</p>\n  <p>AI的到来，加速了整个聚变的发展。过去大家经常问一个问题：聚变还要再等50年吗？鸿鹄的答案是不需要50年，这个时间会被大大压缩。一方面，聚变仿星器路线跟AI之间有互相叠加赋能的双螺旋关系，聚变给AI供给终局能源，AI加速每一次的迭代。</p>\n  <p>所以，聚变与AI不是简单相加，而是相乘。过去没有AI的时候，大家说时间很长，其中很重要的原因在于迭代。每一次我们聚变做迭代，光设计花几年时间，投资花几十个亿，速度非常慢。AI的出现改变了这个迭代，加速了迭代的发生。</p>\n  <p>已经有一些事情在发生了。比如DeepMind通过AI控制聚变里面的高温等离子体，上了《自然》(Nature)。今年国家自然科学基金委把“人工智能加速的仿星器优化设计”列为重点支持方向。鸿鹄团队最近发表了一篇利用AI设计仿星器的文章，刚刚拿到上海市科委AI设计仿星器的项目。用我们团队的话来说，过去研究聚变更多像在开车，现在有了AI加持，有点像坐火箭。未来不需要 50 年，我们预计或许 10到 20 年的时间，可控核聚变发电将成为可能。</p>\n  <p>鸿鹄在其中怎么做？鸿鹄希望通过三代机器，最终实现仿星器的发电。我们也不是从零开始，目前我们已经造出全尺寸高温超导仿星器试验磁体，并获得了2026年工博会创新引领奖，等于说我们整个装置，恒星骨架已经有了，第一代装置“鸿鹄致远一号”计划2028年建成运行。</p>\n  <p>高温超导仿星器，要回答一个问题：让恒星亮起来，并且稳稳地亮着。</p>\n  <p>第二代是工程验证装置，目标是让产出的能量超过投入的能量，回答的问题是要把仿星器从能点亮到经济上值得点亮。</p>\n  <p>第三代装置，要解决一个能不能用得上电的问题。第三代是发电示范堆，接入电网示范发电，再走向商业化发电，最终为AI以及全人类供给终局能源。并且每一代装置背后积累的数据都会喂给AI，设计下一代装置。</p>\n  <p>这条路不短，为什么鸿鹄自己能走完这条路？人、快、准。</p>\n  <p>人，鸿鹄是一家成立不久的公司，但我们的团队深耕已久。鸿鹄由国际聚变科学家领衔，他们深耕核聚变领域数十年，在全球包括中国、美国都有深厚的学术和科研积累。</p>\n  <p>我们的团队特别是研发团队，深耕于聚变超过十年的时间。整个团队有四个特点。第一个全链条，我们要把装置做最后的落地，我们已经具备设计、高温超导磁体、工程总装和实验的全链条能力。</p>\n  <p>第二个特点是实战派，我们的成员参与过国内外大型聚变装置的设计、建造与运行，包括国际热核聚变实验堆ITER计划。</p>\n  <p>第三个懂计算。不只有实战经验，同时我们有世界领先的、自主开发的第一性原理模拟程序<strong>GTC</strong>，能够帮助我们低成本模拟整个仿星器里面的物理过程，我们现在开始用AI设计仿星器。</p>\n  <p>第四个产学研打通。我们与上海交通大学未来能源研究院深度合作，共建“上海交通大学-鸿鹄”联合实验室，校企协同攻关\"鸿鹄致远一号\"仿星器的优化和落地。</p>\n  <p>快，为什么说AI能够加速仿星器的研究。</p>\n  <p>举个例子，左边是两个不同的技术路线装置对比。托卡马克，也就是我们现在的主流技术路线，有点像是“甜甜圈”，从中间切开，每一个截面都是一样的，描述位形只需要几个参数就可以。仿星器有点像麻花绕成的圈，从中间切开每一个截面都不一样，意味着它需要有几百、上千个参数才能够去描述，非常复杂。</p>\n  <p>AI在其中帮我们把整个设计最后收敛到最有可能的那个设计，有点像大海捞针。</p>\n  <p>具体来看分为三步。</p>\n  <p>第一步缩小范围，AI把描述位形的七百多个参数降维到三个关键维度，把那些一开始就不合适的参数去掉，加快筛选，把大海缩小为一个池塘。第<strong>二</strong>步快速计算，原本评估一个位形需要大规模GPU计算十几个小时，现在利用我们用1.5万多组GTC全局模拟训练的深度学习代理模型，可以把这个时间从十几个小时压缩到几秒钟。最后一步，对筛选出来的位形逐一检查十多项物理指标，我们也开发了AI的智能体做初筛，由它给出结果去做自动的迭代。</p>\n  <p>目前我们制作整个设计，都有一整套智能体辅助我们的专家去做整体的设计，加速设计的过程。</p>\n  <p>在理论上设计出来的位形跟现实世界中能不能应用，这也是一个问题。我们的原则是：快交给AI，准交给物理。我们设计了两道关。第一道是虚拟世界里去做质检，团队拥有自主开发的GTC程序，是一个可以在虚拟世界中模拟现实世界物理过程的平行装置，我们先通过GTC在其中跑一遍、看一遍，是否能够满足物理参数的要求。</p>\n  <p>这个展示的是其中一个位形，通过GTC来看微观不稳定性的现象。</p>\n  <p>虚拟质检完以后，再回到物理世界造一个真正的模型。我们已经造出1:1高温超导双饼线圈单元，完成了液氮测试和4次冷热循环，此后又完成了全尺寸试验磁体研制。未来会建设“鸿鹄致远一号”高温超导的装置，更好验证我们每一个设计出来的位形。整个过程中的数据，都会回到AI模型，加速整个装置设计的迭代。</p>\n  <p>简单总结一下我们的判断。</p>\n  <p>三个判断。</p>\n  <p>一、AI需要清洁、就近、连续的理想能源。可控核聚变、仿星器有可能成为为AI与人类供给终局能源的解法之一。聚变乘以AI，让这条路不必再等50年。</p>\n  <p>鸿鹄我们的底气，人、快、准，我们相信能够达到最后的目标。</p>\n  <p>最后想邀请各位一起为AI与人准备终局的能源，跟鸿鹄一起来合作，定义每兆瓦的有效智能，开放部分的设计基准与数据、算力与数据的合作，培养物理乘以AI的交叉性人才。</p>\n  <p>鸿鹄的使命，为中国乃至全世界提供既清洁零碳、又能全天候稳定供应的能源，重塑人类获取能源的范式。</p>\n  <p>最后我们希望和全产业链伙伴一起，在国家政策的引导下，以AI 和技术创新为驱动，为一个更清洁、更充沛的未来贡献力量。谢谢大家！</p>",
+      "category": "tech",
+      "published_at": "2026-11-28T06:31:49+00:00",
+      "fetched_at": "2026-11-29T05:17:26.369015+00:00",
+      "fingerprint": "83ccbfc9373daa54"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "把增长做实：餐饮商家的经营链路正在被重写",
+      "url": "https://36kr.com/p/4089146976909959?f=rss",
+      "summary": "<p>餐饮增长的确定性，来自商家把每次成交留下的经验，变成下一次上新、开店和吸引顾客的能力。&nbsp;</p>\n  <p>餐饮商家熟悉的生意，正在增加新的做法。</p>\n  <p>顾客可以先在手机上认识一道菜，再决定去哪家店；门店也可以在开业前，通过预售了解周边需求。原本要等到顾客进门才能得到的部分反馈，如今来得更早了。</p>\n  <p>经营的主动权，开始体现在这些日常判断里。商家能够更早地决定向谁介绍新品、什么时候加大推广，也能把实际消费的反馈，用回下一次经营。</p>\n  <p>在2026抖音生活服务餐饮生态大会上，这种变化有了具体的样子。从连锁品牌到地方餐饮，商家正在把线上获得的关注用到产品、门店与日常经营中，让一次热卖的价值延续得更久。</p>\n  <h2>需求更多元，每一次都是可以把握的商机</h2>\n  <p>餐饮消费的多样性，正在抖音上长出新的生意。</p>\n  <p>吃一顿饭，正在从单纯的果腹刚需，转向情绪满足、社交聚会、全时段需求叠加的复合消费。地方菜可以被更多外地食客认识，一杯饮品可以成为分享心情的方式，一顿火锅也能让相聚有个由头。</p>\n  <p>抖音生活服务提供的数据显示，2026年，从地方菜、火锅等正餐，到饮品、小吃等日常消费，多个餐饮品类的支付GMV同比增幅普遍落在50%～90%区间，增长全面开花。借助内容与新的营销方式，从正餐到日常小吃，各类商家都找到了发挥特色的空间。</p>\n  <p>这些新的营销方式，也在潜移默化地改变人们寻找美食的方式。需求驱动搜索之外，越来越多的消费由内容激发，用户被一条视频种草之后，更愿意直接下单。消费的版图也在扩展，一二线城市之外，三到五线城市的餐饮消费贡献了更高的客单价，越来越多商家在下沉市场找到了生意增量。不同人群也各有侧重，年轻家庭下单更频繁，成熟人群的单次消费更高。</p>\n  <p>需求越多元，消费决策越快，生意越要落到经营的细节里。抖音生活服务副总裁王雪芹在大会上提到，2027年抖音生活服务聚焦经营本身：助力商家稳住价格体系、搭好货盘，用好内容让门店被更多人看见，再把线上流量承接到门店客流上。</p>\n  <p>围绕这一方向，大会提出了“两好三新”，即好商品、好内容，以及新工具、新营销和新流量。好商品和好内容，是商家需要持续打磨的经营基本功；新工具、新营销和新��量，则让商家的线上流量更好也更可持续。平台的各类营销IP、丰富的达人生态，以及直播间和AI视频等新的内容形式，帮助商家持续做大线上流量；本地推、出单宝等工具，则让门店把这些流量更高效地承接为到店消费，线上线下相辅相成。</p>\n  <p>对商家而言，比起单纯获取流量，如何经营流量变得更重要。同样一笔预算，投给达人还是投给直播间，放在大促还是放在平日，每个品牌的答案都不一样。平台提供舞台和工具，决策权依旧在商家自己手里。</p>\n  <p>抖音生活服务餐饮行业运营负责人陈杞飞分享的方法，正是从这些问题出发：先定好全年规划，包括定节奏、定目标、定执行、定预算；再用健康的商品结构打底，用流量运营把好商品放大。大促和平销依托不同的流量基本盘，通过价格体系和货盘，让商家整体的生意节奏更优，利润也更健康；打新品、推新店、做扩张三套方法论，则为商家在不同的经营诉求上提供了更明确的增量指引。</p>\n  <p>落到具体品牌身上，这套方法长出了不同的重点。达美乐擅长结合平台IP安排上新和促销节奏，让每一个营销档期都成为生意增长的里程碑；古茗的新品营销灵感常常来自用户，再借助抖音的内容生态快速打爆；花宝街擅长总部与区域门店之间的配合，线上用内容放大产品和品牌故事赢得食客，再反哺线下门店获客，也让加盟商更有信心开出第二家店；一点不吹牛则借创始人的个人IP，放大品牌真实和接地气的特点，同时赢得食客和加盟商。</p>\n  <p>提前��排推广，用产品吸引顾客，由门店兑现体验，再让口碑和消费反馈支持下一轮上新与开店。首尾相接，构成了一个生意闭环。抖音生活服务提供生态和工具的支撑，商家在每个环节上扎实经营，增长才能从单点爆发，走向持续发生。</p>\n  <h2>营销有节奏，内容有热度：把增长写进全年经营日历</h2>\n  <p>对成熟的连锁餐饮品牌而言，稳定增长的核心始终是一个朴素的问题：如何保证门店生意的持续性，让增长更具确定性？</p>\n  <p>在抖音生活服务上的消费节奏有自己的特点，大小节点密集出现，从春节到国庆，再加上各种平台活动，一年里几乎每个月都有可以发力的时间点。</p>\n  <p>具体打法是一套组合拳：货盘结构优化+短视频种草蓄水+精准投流+大促错峰直播。先用货盘搭好结构，再用内容蓄水，用投流放大，用直播在错峰时段收割——把一次节点，拆成一条可管理的链路。</p>\n  <p>达美乐也是这样实践的，只不过它把这条链路拉得更长：不只管一次节点，而是把IP营销、节点转化、平销期精耕和门店复购串起来，形成一个周期化经营闭环。</p>\n  <p>首先，在IP营销上，近期达美乐与《我的世界》联名推出系列方块比萨，并通过游戏达人和美食达人在抖音直播间“发福利”的方式，激发大小“村民”朋友的下单热情。这样的内容传播，让吃比萨在填饱肚子之外，多了情绪消费和社交分享的价值，消费者能同时感受到好吃和好玩。随后，从内容种草、搜索转化到到店打卡，持续传递“吃比萨+玩游戏”的心智，并在直播间、线下门店与社交场域长效发酵。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_d316de57c2eb4b8a806b82a1db35d703@5679941_oswg186254oswg1080oswg736_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p>但营销周期吸引来的规模化用户如何留住、消费需求如何持续激活呢？在日常平销期，达美乐搭建会员计划，并在抖音生活服务通过常态化直播、团购和视频种草，持续对用户进行精耕。</p>\n  <p>平销之外，五一这类全民性消费节点是集中爆发的时机。达美乐通过抖音生活服务瞄准都市青年、结伴好友与亲子家庭客群，同时覆盖本地消费与异地出游场景，打磨适配假日需求的套餐产品，搭建“节前种草、假日到店核销”路径，并优化囤券核销体验，实现供需精准匹配。在执行上，采用“平台超级IP+品牌爆款货盘+直播矩阵+线下门店联动”的协同闭环，在营销周期内集中释放爆发力。</p>\n  <p>品牌抖音相关负责人表示，抖音生活服务的内容与曝光属性更重。达美乐也摸到了在内容平台上做生意的诀窍：新品的首发预售能在抖音生活服务上更快完成冷启动，和消费者的对话也更高效。首发预售和内容场，都不只是单纯做交易，而是更强调与用户的双向沟通。品牌能更直接地了解用户的需求和想法，再反哺到营销动作和基础运营中进行调优，使优化更直接有效。</p>\n  <p>对连锁餐饮而言，持续的增长来自“大促冲量、平销养客、门店承接转化”的循环。品牌先有经营日历，再接入合适的营销资源，活动的热度才能服务全年生意。</p>\n  <h2>从“推新品”到“共创新品”：把爆品基因写进经营链路</h2>\n  <p>上新能吸引新顾客，也能给老顾客一个再来的理由。产品怎样被理解、被分享，决定了这份吸引力能走多远。</p>\n  <p>古茗有一款新品“苦尽柑来”拿铁。借助抖音足够大的流量池，古茗先以小额投入，充分测试内容卖点，在多条内容的赛马中观察用户自发的分享，最终捕捉到用户情绪上的交集：“苦尽柑来”与“苦尽甘来”的谐音，接上了人们对生活的期待。消费者在分享饮品时，也写下自己的心情，一杯咖啡因此多了一层口味之外的表达。这份期待，后来也成了古茗围绕这款产品持续做内容的主线。</p>\n  <p>团队把与当下心情有关的文案、背景音乐和产品画面结合起来，形成可以反复使用的内容方式。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_78888413b9e4467daa2ac7fc9e6c589e@5679941_oswg140740oswg1080oswg999_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p>整体而言，古茗更看重品效合一。相关负责人表示，依托原生内容的优势，今年古茗还第一次用推广工具来放大UGC种子视频。品牌熟悉原料和配方，顾客则补充了产品怎样进入生活的答案；找到有共鸣的表达，再看实际购买，才更容易把新品推向合适的人。</p>\n  <p>产品积累的认知，还能被用到新店。古茗每月把当月新开的门店组织起来，开展“百店齐开”活动，用核心产品的买一送一吸引顾客，再配合达人短视频和本地推。消费者熟悉的产品，为陌生的新店提供了一个更容易被接受的到店理由。</p>\n  <p>抖音生活服务提供的数据显示，2026年平台月均诞生3600多个千万级GMV的爆品。新品的机会很多，真正考验商家的，是让一时的热度沉淀为长期的生意。</p>\n  <p>这也回到了陈杞飞强调的健康商品结构。好的商品结构不仅能满足用户不同的消费需求，对商家经营健康度的提升也很明显。招牌产品支撑日常交易的基本盘，新品和场景品吸引新的消费，直播专享品则促成更即时的下单。商家从用户反馈里发现产品价值，再用实际购买验证，让适合的商品承担不同任务，爆品的价值才有机会延续下去。爆品因此更像一种可以重复的经营能力，每一次上新，都在为下一次积累判断。</p>\n  <h2>从“流量=爆店”到“门店可复制”：连锁扩张的经营检验</h2>\n  <p>连锁扩张阶段，短视频、直播间会带来很大的流量。这既考验门店能否接住突然到来的客流，也是对门店经营实力的一次检验。</p>\n  <p>抖音生活服务既提供对“品”的洞察，也提供对“店”的洞察。</p>\n  <p>2022年，花宝街鸡公煲开始在直营店尝试达人探店。如今，品牌全国门店约2700家，抖音占到品牌营业额的45%左右。</p>\n  <p>花宝街的做法，是把门店的线上经营收归总部，再把新店起量做成一套可以复制的流程。支撑这套流程的，是总部做大流量、区域做好承接的运营模式，总部线上运营团队，覆盖内容制作、达人合作、直播和本地推投放。花宝街相关负责人对36氪表示，部分加盟商在营销运营上需要支持，于是由总部负责把流量做大，区域门店专心做好承接，加盟商也能更专注于出餐和服务。</p>\n  <p>新店经营从开业前就开始。花宝街通常先做7至10天预售，借此预估开业后的客流，也检验新店的冷启动效率；开业后同步试营业，磨合出餐和服务。随后安排约10天的达人探店，带来第二轮关注；新店期结束后，再转入全国统一的套餐安排，由总部直播间持续支持。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_59757a8b6dff44c984ba0d509cdb4de6@5679941_oswg201960oswg1080oswg1054_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p>花宝街的视频里经常出现石锅沸腾的画面，先用视觉激发食欲，再用多人套餐的性价比，把消费者引向聚餐这样具体的消费场景。</p>\n  <p>进入日常经营，官方号、区域号与达人号共同承担推广。每天合计约有100个直播间开播，配合本地推扩大传播。线上套餐和投放预算，也会根据实际经营效果持续调整。</p>\n  <p>据其介绍，新店期抖音生活服务带来的营业额占比可达60%至70%，新店由此顺利启动，成为品牌稳定的增量。</p>\n  <p>连锁扩张考验的是把一家店的成功复制到下一家店的能力。加盟商不必人人都懂内容和投放，也能用上总部同一套方法。</p>\n  <h2>特色做IP，信任做杠杆：多维经营释放细分赛道势能</h2>\n  <p>餐饮行业里，细分赛道总能崛起特色美食。人们对特色美食有着天然的记忆、文化和身份共鸣，基于自身特色形成的IP，更容易建立用户信任，带动连锁品牌的加盟扩张。</p>\n  <p>细分赛道里也有不少增量空间，各品类的人群渗透率在城市、细分人群维度上都还有提升余地。挖掘品类特点，用特色内容带动区域品牌打出影响力，再通过精准获客推动加盟扩张，路径也随之清晰。</p>\n  <p>“一点不吹牛”是这一路径的典型样本，它用老板IP放大了品牌的真实和接地气。云南小黄牛鲜切牛肉，当天现熬锅底，配上丘北糊辣子，是昆明人日常吃的地摊牛肉火锅。创始人帆姐坚持“降价不降品”，在她看来，“不吹牛”的意思就是真材实料。一点不吹牛的做法，是把信任同时做给两类人：来吃饭的顾客，和想开店的加盟商。</p>\n  <p>对顾客，信任来自线上线下的一致。一点不吹牛总部有一支15人左右的线上团队，统一运营所有账号，每天开播4场，主播使用统一的话术和流程；线上线下都是套餐制，内容完全同步。“我们所有的东西跟线下门店都是统一的，都是真实的。”帆姐表示。据其介绍，顾客的复购率在60%以上，平台订单核销率约65%。</p>\n  <p>对加盟商，信任来自门店的真实客流。想加盟的人大多会先到店考察，团购带来的红火生意，就是极其直观的说服力。创始人帆姐的个人账号“小帆姐餐饮记”分享餐饮经营心得，也为品牌带来更多关注。从去年10月到现在的13个月里，一点不吹牛已落地门店102家。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_c5c4b157a47f4282919553a042a97136@5679941_oswg234428oswg1080oswg1105_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p>作为一个传统的线下区域品牌，一点不吹牛在线上通过老板号做内容表达，再用广告投放放大商品曝光，获得了新的生意增量。线上投入有合适的规划，门店的收益更好，也更长期，这又吸引了更多加盟商加入。</p>\n  <p>食客在一餐饭里判断产品，加盟商在一家店里判断生意。个人IP带来关注，门店经营赢得信任，两条线相互支持，也为扩张提供依据。</p>\n  <p>管中窥豹，可见一斑。这几家品牌的做法说明，餐饮行业的竞争正在从单一产品与价格，转向经营体系与连锁标准化复制能力。节奏、产品、门店与信任接成闭环，一次上新的反馈、一家店的经验，都能沉淀为下一轮经营的依据。</p>\n  <p>抖音生活服务的价值，也在这里变得更加清晰：消费者的需求能被更早看见，商家的判断有了真实的经营反馈作依据，好产品和好门店也更容易被更多人找到。平台持续聚焦经营，商家把规划、商品、内容和门店运营一环环做扎实，这便是“务实经营，做实增长”在餐饮生意里的具体样子。</p>\n  <p>对餐饮商家来说，确定性终归来自经营本身。让顾客愿意走进来，再有理由走回来，仍是餐饮向上生长尤为扎实的基础。</p>",
+      "category": "tech",
+      "published_at": "2026-11-28T08:20:07+00:00",
+      "fetched_at": "2026-11-29T05:17:26.369011+00:00",
+      "fingerprint": "cbbe800fff6d671b"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "融资数百万美金，未来序列想让人人拥有自己的AI互动游戏",
+      "url": "https://36kr.com/p/4089194455513731?f=rss",
+      "summary": "<p><strong>文｜赵芮</strong></p>\n  <p><strong>编辑｜张雨忻</strong></p>\n  <p>9月，抖音游戏平台上一款关于“大女主逆袭”的互动影游《遥知春雪》，在两周内吸引了120多万名玩家体验。</p>\n  <p>游戏出自一名刚毕业的女生。她没有游戏开发背景，平时喜欢写小说。借助未来序列的AI互动内容创作工具NEX，她把自己写的小说变成了一部可以玩的互动影游。在游戏中，玩家能在故事的关键节点做出选择，不同选择背后是人物不同的命运走向。</p>\n  <p>《遥知春雪》游戏试玩版</p>\n  <p>过去，做这样一款互动影游需要游戏策划、美术、开发等十多个专业岗位协作，开发周期往往以年计算。每增加一条剧情分支，也意味着数十万制作成本。</p>\n  <p>生成式AI正在改善这一局面。但AI降低了游戏制作门槛，却不代表能做出好玩的游戏。</p>\n  <p>除了生成角色和场景，一款游戏要吸引玩家持续投入，还需要专业的玩法设计、操作反馈和合理的难度相配合。对于互动影游来说，还要在此基础上兼顾故事吸引力与游戏的可玩性。玩家的每一次选择，如何合理牵动剧情走向？其中出现的战斗、解谜等玩法如何与故事自然结合？</p>\n  <p>2025年10月，秦凯创立未来序列，开发了AI互动内容创作工具NEX。团队从互动影游做起，将专业游戏团队在剧情分支、玩法设计和视听制作等方面的经验，转化为AI能够调用的专家模型和创作流程，帮助普通创作者把故事做成可玩的作品。</p>\n  <p>秦凯研究生毕业于北京大学计算机系。早期做过VR和面向普通用户的视频创作工具。任迷你世界内容生态GM期间，他负责创作引擎、创作者运营和内容分发。任职期间，平台创作者月活从2万增至120万，游戏日活从400多万增至2200万。此后，他在腾讯AI Lab担任GiiNEX引擎产品负责人，推动AI创作工具和Agent进入实际制作流程。如今做NEX，他希望先把一个互动影游的创作流程做通，再把工具交给更多创作者。</p>\n  <p>目前，未来序列获数百万美金种子轮融资，L2F光源创业者基金领投。团队近20人，包括前《隐形守护者》《盛世天下》等游戏的编剧、主策划，以及来自腾讯AI、迷你世界等团队的成员。公司计划先通过NEX吸引创作者、积累互动作品，再逐步搭建连接创作者和用户的海外移动端互动娱乐平台。</p>\n  <p>&nbsp;</p>\n  <h2><strong>从互动影游切入，搭建AI全动态互动内容平台</strong></h2>\n  <p>未来序列目前主要聚焦AI互动影游。这是一种介于影视剧和游戏之间的内容形态：玩家既可以像看电影一样体验故事，也能够通过剧情选择、战斗、解谜等操作，影响故事结局。</p>\n  <p>这类作品尤其考验多分支剧情设计，以及如何将战斗、解谜等玩法融入故事，辅助故事推进和加深沉浸感。受众也不局限于传统游戏玩家，还可以覆盖喜欢短剧、小说和休闲小游戏的人群。</p>\n  <p>围绕这一方向，NEX面向小说作者、漫画作者、编剧及普通创作爱好者，将过去需要专业人员协作完成的制作流程，整合为一套AI工具。秦凯把它形容成一个“虚拟游戏研发团队”。</p>\n  <p>用户将故事交给NEX后，AI会先把单线发展的故事改编成有多条分支、不同结局和人物关系变化的互动剧本，再根据互动剧本设计战斗、解谜、养成等玩法，让玩家的操作也能推动故事。然后生成对应的分镜、角色、场景和视频，最后将这些内容整合进游戏系统，创作者可以通过Agent配置与剧情节奏匹配的付费节点，完成测试、一键打包，支持多平台发布。</p>\n  <p>不同环节由创作、分支设计、美术、导演和游戏开发等Agent协作完成。创作者可以在过程中提出修改要求，调整剧情、画面和玩法。</p>\n  <p>分支写作agent工作过程实机演示</p>\n  <p>秦凯表示，截至2026年10月底，合作的专业创作者已经用NEX制作了十多款游戏，以及两款官方制作的IP改编作品，覆盖古风、悬疑、奇幻、恋爱等不同题材。</p>\n  <p>公司还尝试将不同题材与游戏玩法结合。例如，由海外知名漫画IP改编的《Rebirth：Monarch of the Dead》（中文名：归来！重生最强亡者之王），采用暗黑奇幻题材，结合多线剧情与战斗QTE。据公司介绍，游戏设计包含33个主线场次、34个互动节点和102种剧情结果。</p>\n  <p>对于未来序列而言，这些作品要验证两件事：用户会不会为了探索另一种故事走向继续玩，创作者能不能用同一套工具持续做出不同题材的作品。据秦凯介绍，除《遥知春雪》外，已有五六款作品获得抖音平台反馈，开始沟通首发事宜。</p>\n  <p>按照秦凯的规划，未来序列首先通过官方和专业创作者制作的作品，在抖音小游戏、Steam等现有平台上验证市场需求，重点面向海外和移动端市场。</p>\n  <p>在产品逐步完善后，公司计划向更多普通创作者开放NEX，让小说、漫画等内容创作者能够独立制作、发布互动作品，并通过内容付费、内购和广告等方式获得收入。更长期的目标，是从创作工具发展为集内容生产、分发、消费和交易于一体的互动娱乐平台。</p>\n  <p>&nbsp;</p>\n  <h2><strong>从生成游戏到做出好游戏</strong></h2>\n  <p>目前，AI游戏的探索有的侧重生成场景和玩法，有的侧重把小说、剧本改编成可交互的故事。还有一种方向是利用世界模型，在玩家游玩过程中实时生成和改变游戏环境。这类技术目前仍处于研究和早期应用阶段，在生成成本、长时间一致性和复杂交互方面存在挑战。</p>\n  <p>对互动影游来说，即使能生成画面，也还要兼顾故事的吸引力与游戏的可玩性。比如，一部小说可以很容易地让AI改写成多条剧情分支，但玩家做出选择后，如果故事很快又回到同一条主线，或者只是换了几句台词，并不会产生真正的参与感。</p>\n  <p>要让选择有意义，需要专业编剧和游戏策划提前考虑：人物为什么做出这样的决定？不同选择会如何改变人物关系？此前埋下的伏笔，怎样影响后续情节？这些变化又如何吸引玩家继续探索？</p>\n  <p>游戏玩法也是如此。给一段视频加上几个操作按钮，并不意味着它就变成了好玩的游戏。战斗、解谜、卡牌等玩法需要服务于故事，根据人物设定、世界观和剧情发展进行设计，而不是在故事中生硬地插入一个小游戏。</p>\n  <p>例如，将小说改编成互动影游，首先要梳理剧本的题材、世界观、主控核心动线和主线剧情脉络，再将线性故事改写成具有不同分支的剧情树。玩家在关键节点做出的选择，都会影响人物关系、能力值、主控性格倾向等游戏变量，并在后续剧情中产生影响。哪些选择符合人物性格、哪些分支值得继续展开，都需要专业编剧和策划参与设计。</p>\n  <p>为此，未来序列组建了一支兼具互动内容制作、AI研发和IP运营经验的团队。据秦凯介绍，团队中有人曾任《王者荣耀世界》系统叙事主编，也有参与过《隐形守护者》《盛世天下》的编剧和策划。算法合伙人曾在腾讯从事多模态模型研究，具备模型后训练和游戏资产生成经验。另一位合伙人有十多年IP运营和动画制作经验。在NEX的开发过程中，编剧和策划把制作中的专业判断整理成数据，算法团队据此调优专家模型和Agent。</p>\n  <p>同时，团队也在把UE等专业物理引擎带来的游戏体验转化为AI能力。</p>\n  <p>当玩家操纵角色挥拳击中敌人时，好的游戏会让敌人短暂僵直，配合动作停顿、音效、特效和震动，让玩家感受到拳头击中身体的力量。传统游戏可以通过3D模型和物理引擎实现这些反馈。但AI互动影游通常调用提前生成的视频片段，怎样避免动作生硬、镜头跳切，同时保留打击感，就成了新的制作难题。</p>\n  <p>为了积累这些能力，未来序列一边开发NEX，一边用它制作作品，并邀请专业创作者试用。团队收集专业编剧、策划的制作经验，以及创作者修改和纠正AI生成结果的记录，脱敏总结成知识体系进一步用于模型训练。</p>\n  <p>用NEX做出的游戏《归来！重生之最强亡者》的实机视频演示</p>\n  <p>秦凯认为，在互动影游这样高度细分的领域，能回答具体制作问题的高质量数据，比单纯扩大数据规模更重要。除了剧情和玩法，未来序列还尝试将发布和商业化所需的组件整合进NEX，让创作者有机会把作品带到用户面前，并从中获得收入。</p>\n  <p>&nbsp;</p>\n  <h2><strong>从体验故事到改写故事</strong></h2>\n  <p>“未来序列”寄托了秦凯的一种理想：在看似既定的人生结局里，人可以通过自己的选择，争取另一种可能。</p>\n  <p>他给公司取名为“未来序列”的灵感，来自学生时代喜欢的一部动漫作品——《命运石之门》。故事里，命运看似已经注定，主人公一次次穿越时间却都走向了相似的结局，但最后，他凭借意志，付出巨大代价，终于找到一条通往理想结局的时间线。</p>\n  <p>在秦凯看来，现实并非这样理想。“受各种条件限制，人很难完全遵从内心做出决定。”</p>\n  <p>而故事和游戏的魅力，在于它能够让人暂时走出自己的人生，体验另一种处境和命运。互动游戏还提供了另外一种体验：能亲自做出选择，决定后续的经历。秦凯从互动影游做起，想验证的是，<strong>如果一次选择真的能改变命运，人会不会为了另一种人生，再玩一次？</strong></p>\n  <p>过去，即使一部互动影游设计了几十种结局，玩家也只能沿着制作团队提前安排好的路线前进。随着模型能力提升，秦凯想让故事记住用户做过的事、和谁建立过关系，以及在关键时刻做过什么决定，让这些经历改变接下来发生的事。</p>\n  <p><strong>进入同样的故事，有的人会经历冒险，有人选择退让，有人牺牲自己帮助他人，有人更在意保护自己，每个人都会得到专属于自己的结局。</strong></p>\n  <p>更进一步，一个人的选择还可能影响另一个人的故事。</p>\n  <p>据秦凯介绍，团队也正在尝试一款双人互动游戏，玩家A的决定可能改变玩家B接下来能够采取的行动。他希望未来这种联系可以扩展到更多人：玩家在各自的故事里做出的选择，可能会让彼此在某个时刻相遇，并改变对方的经历。不同玩家的经历会相互交织，形成一个不断变化的故事世界。“就像《头号玩家》里的‘绿洲’”。</p>\n  <p>在此基础上，秦凯希望未来序列能建立一个不同于传统短视频和游戏的AI全动态互动娱乐平台。</p>\n  <p>NEX已帮助没有游戏开发背景的创作者把故事做成可玩的作品。接下来，未来序列计划通过平台帮助创作者发行作品、找到受众，并探索买断、内购和广告等收入模式。让创作者有机会从作品中获得收入。</p>\n  <p>更多创作者带来不同题材和玩法的作品，也可能吸引原本喜欢小说、漫画、短剧，却很少接触传统游戏的人群。当创作者能够获得收入，用户也愿意持续为优质内容付费，平台才有机会形成稳定的内容供给与消费循环。</p>\n  <p>今天的短视频平台根据观看和点赞记录，推荐用户可能喜欢的下一条内容。秦凯想探索的是，互动内容能否记住一个人在不同处境下反复做出的选择，以及他由此建立的关系，让这些经历影响他日后会遇见谁、被谁信任，又会被卷入怎样的故事。</p>\n  <p>在这样的世界里，人们不再只是观看别人的故事，更多是走进故事、改变故事，并与他人共创新的故事。</p>\n  <p class=\"editor-note\">本文来自微信公众号<a href=\"https://mp.weixin.qq.com/s/QnQ9Q4-znGusrKzyp_rrRw\" rel=\"noopener noreferrer\" target=\"_blank\">“智能涌现”</a>，作者：赵芮，36氪经授权发布。</p>",
+      "category": "tech",
+      "published_at": "2026-11-28T09:05:32+00:00",
+      "fetched_at": "2026-11-29T05:17:26.369006+00:00",
+      "fingerprint": "c7af4570f9e1fcee"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "融资数千万元，律动造物想让材料AI从实验室走进工厂",
+      "url": "https://36kr.com/p/4089197345421957?f=rss",
+      "summary": "<p>&nbsp;</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_c5d1adcf6562412e8c694c99ea442fa1@6425360_oswg47064oswg1080oswg720_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">律动造物创始人谢童</p>\n  <p><strong>文｜赵芮</strong></p>\n  <p><strong>编辑｜张雨忻</strong></p>\n  <p>近年来，AI正在从帮科学家查找资料、处理数据，走向直接参与科研，甚至尝试自主设计和执行实验。这一方向也被称为AI for Science（AI4S）。</p>\n  <p>材料科学是AI4S发展较快的方向之一。过去，科学家要从大量材料组合中反复试验，寻找符合要求的新材料；如今，AI已经能够帮助预测材料性能、筛选配方、设计实验，缩短早期研发过程。</p>\n  <p>但目前，材料学AI4S正在面临的一道难题是：如何从实验室走向工业生产。</p>\n  <p>实验室里的材料进入工厂后，生产规模可能从几克变成几吨。原本的温度、原料配比等实验条件未必能直接复制。即使能够生产出来，也还要考虑成本、产品质量是否稳定，以及能否通过下游客户的验证。</p>\n  <p>AI能够帮助科学家更快找到有潜力的新材料，但如何让这些成果进入真实工业生产，仍存在很高的门槛。</p>\n  <p>律动造物，是一家试图缩短这一距离的AI for Science公司。</p>\n  <p>公司于今年6月在上海注册。创始人谢童在AI材料研发方向有近六年的研究积累。2020年，谢童在澳大利亚新南威尔士大学攻读博士，开始研究如何利用自然语言处理技术加速纳米材料的发现与合成。此后，他的研究沿着两条路线展开。</p>\n  <p>一条是科学模型研发。2021年起，他与学术团队开始整理材料科研数据，用于AI训练；2023年主导发布科学语言模型DARWIN，利用AI加速新材料的发现与设计。2025年，他主导化学推理模型Chemist的研发，其间还参与了美国能源部科学大模型研究及欧洲化学大模型训练项目。</p>\n  <p>另一条是实验自动化。同样从2021年起，他参与建设钙钛矿纳米材料自动化实验室，逐步用机器替代人工开展实验，提高实验效率，并积累真实的材料实验数据。</p>\n  <p>这些研究也构成了律动造物的科研与技术转化基础。如今，公司以自进化的材料研发软件ByteScience为核心，配套建设自主化实验室ByteFactory和底层技术系统Byte Infra，希望让AI不仅能够设计材料，还能参与真实实验，并根据实验反馈改进后续研发方案。</p>\n  <p>目前，律动造物已完成两轮数千万元融资，投资方包括线性资本、英诺基金、源启翌才、新南威尔士大学（无锡）产业创新中心等。</p>\n  <p>&nbsp;</p>\n  <h3><strong>从AI辅助研发到自动化实验</strong></h3>\n  <p>2019年，还在读本科的谢童正在研究一种用于太阳能电池的钙钛矿材料。</p>\n  <p>为了让材料性能更加稳定，他需要不断调整原料配比、制备样品，再通过实验验证效果。他回忆，每天早上七八点进入实验室，花一上午准备试剂，下午再清理仪器，最终能采集到数据的时间只有几分钟。</p>\n  <p>这也是材料研发长期面临的难题，一种新材料的发现，需要研究人员反复实验试错，时间成本以数月起步。</p>\n  <p>AI出现后，可以通过分析已有数据预测不同材料配方的性能，帮助研究人员筛选出更有希望的方案，减少盲目试错。美国Citrine Informatics、中国深势科技等企业，都在沿着这一方向探索，研究如何利用AI提高材料研发效率。</p>\n  <p>但AI能够快速设计配方，不代表这些材料就一定能做出来。即使实验室成功制备了样品，也需要反复测试性能；到了工厂，还要考虑成本、质量稳定性和量产条件。</p>\n  <p>新的问题也推动一批AI for Science公司将目光从材料设计转向真实实验。</p>\n  <p>美国Lila Sciences、Periodic Labs，以及国内的格物智研，都在探索将AI模型与自动化实验室结合，让AI不仅能够设计实验，还能调用设备执行实验，并根据结果调整下一轮方案。这些公司的目标，是让AI从辅助科学家分析问题的工具，逐渐变成能够参与整个实验过程的科研系统。</p>\n  <p>律动造物选择的，是将材料AI设计与自动化实验两条路线结合。他们认为，模型负责想，自动化实验室负责做，但光有这两样还不够。实验的结果通常速度慢、价格高且夹杂噪声，比较稀缺的是一套能把试验结果转成模型学习信号的系统，让AI越做实验越聪明。</p>\n  <p>目前，律动造物开发了一套由科学模型、自动化实验室和底层infra组成的材料研发系统。</p>\n  <p>据其介绍，核心产品ByteScience是一套AI材料研发工具，也是能进行自我进化的“AI科学家”。由科学大模型和Agent Harness组成，可以根据客户对材料性能、成本等方面的要求，筛选配方、设计实验方案，并从每一轮实验结果中形成下一个科学想法。</p>\n  <p>软件之外，公司还搭建了ByteFactory自动化实验室，通过机械臂及材料合成、检测设备，将AI设计的配方制备成真实样品，验证其性能。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_5167d91a0b794b0da39a6610b6152e0f@6425360_oswg904992oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">律动造物自动化实验室</p>\n  <p>连接两者的，是整套系统的底座Byte Infra。它负责调度模型与实验设备，并把陆续返回的实验结果转化为模型可以学习的信号，用每次的实验反馈改进模型。</p>\n  <p>从材料研发软件到自动化实验室，也对应着材料AI行业的两种商业化路径：一种是向企业出售研发工具，帮助客户提高效率；另一种则深入材料研发过程，与客户联合开发出制备新材料的管线，并分享后续商业收益。</p>\n  <p>律动造物目前也正同时探索这两种模式。</p>\n  <p>对于已有成熟生产线的材料企业，公司主要提供ByteScience软件系统，帮助其加快现有产品的配方迭代；对于需要开发新材料、进入新市场的客户，公司则利用ByteScience和ByteFactory完成材料的小试合成与检测，再由客户推进中试、量产和下游验证。双方共同承担部分研发投入，律动造物将从后续材料销售订单中获得分成。</p>\n  <p>据谢童介绍，律动造物已在拥有万吨级产线的客户中完成千万元级商业订单，并帮助合作企业推动多款材料在新的应用场景中实现量产。</p>\n  <p>通过这套系统，律动造物希望改变材料设计的速度和研发方式。从AI给出配方，科学家实验调整，到AI自己提出方案、完成实验，并根据真实结果不断改进。</p>\n  <p>&nbsp;</p>\n  <h3><strong>从实验室到工厂，AI还需要学习什么？</strong></h3>\n  <p>对于材料AI公司而言，设计出一种性能优异的材料只是第一步，材料是否符合真实工业生产环境、能否走向量产是另一道难题。</p>\n  <p>这也是律动造物希望与AI材料模型做出差异的地方。</p>\n  <p>谢童认为，科研论文和理论计算能够帮助AI了解材料的性质，却未必能告诉它，一种材料在工厂里究竟应该怎样制造。</p>\n  <p>例如，一种材料在实验室里能够合成，但放到生产线上，可能就会受到设备温度、生产规模、成本和环保要求等因素的限制。这些具体条件，往往需要进入真实产业场景才能了解。</p>\n  <p>为此，律动造物在过去的研究中，逐步积累了三类数据。</p>\n  <p>第一类来自公开的科研资料。自2021年起，谢童与学术团队开始整理材料论文、专利、实验图表等信息，将其转化为AI能够学习的数据，用于理解材料的组成、性能及制备方法。</p>\n  <p>第二类来自真实实验。团队早年参与建设纳米薄膜材料的自动化实验室，逐步用机器替代人工操作，并记录大量实验成功和失败的结果。这些数据能够帮助模型了解，哪些材料方案不仅在理论上可行，也有可能在实验中被制备出来。</p>\n  <p>第三类则来自工业客户。与科研实验相比，工厂对材料有更多实际要求。除了性能，企业还需要考虑现有设备能否生产、原材料成本是否可接受、产品质量能否保持稳定，以及能否通过下游客户的检测。</p>\n  <p>谢童介绍，律动造物会通过与材料企业及其上下游合作，了解这些实际限制，并向设备工程师和行业专家收集经验。客户能够提供材料是否能够使用的标准，也能帮助AI在设计阶段就排除一些不符合生产要求的方案。</p>\n  <p>为了让能力泛化到不同的材料和客户，律动造物围绕材料的工艺体系、而不是某一种具体材料来开发模型和实验设备。目前，谢童称已与数家国际化工龙头建立战略合作，首批合作进入商业化验收阶段，已有近10款AI原生开发的材料实现量产。</p>\n  <p>律动造物下一步希望实现的，是将这样的经验积累进一步系统化。</p>\n  <p>公司正在探索让ByteScience与ByteFactory更紧密地协同：AI提出材料方案，自动化实验室进行制备和测试，再将实验结果反馈给AI，帮助它调整下一轮方案。底层的Byte Infra则负责连接这些环节，并探索如何让模型在实验反馈中不断进化。</p>\n  <p>按照谢童的设想，未来每完成一轮材料研发，AI不仅能够找到一种更好的配方，也能从中积累经验，为下一次研发提供帮助。</p>\n  <p>这也是律动造物试图建立的竞争力：不只是拥有一个会设计材料的AI工具，而是通过长期实验和工业合作，在业界真实材料研发过程中，让AI逐渐掌握从材料设计到实际制造的经验。</p>\n  <p>&nbsp;</p>\n  <h3><strong>AI for Science需要自己的Infra</strong></h3>\n  <p>2025年初，谢童和团队在训练大模型Chemist时，发现模型经常训练到一半就崩溃。</p>\n  <p>起初，团队反复调整参数、重新训练。有时尝试十几二十次，才能摸索出一套相对可行的训练参数。后来他们逐渐发现，问题不仅出在模型本身，还与此前使用的Infra（底层系统）有关。</p>\n  <p>目前大模型训练系统主要围绕编程、数学等任务设计。这些任务的特性是，AI可以很快得到反馈。一段代码，运行一下就知道有没有错误；一道数学题，也能较快检查答案。</p>\n  <p>但如果AI设计的是一种新材料，情况就完全不同。材料要通过真实实验才能知道结果。而材料不同，需要的实验时间也各不相同。有的几分钟完成，有的需要几个小时。</p>\n  <p><strong>这意味着，AI设计材料的速度，远远快于实验室验证材料的速度。</strong></p>\n  <p>这种差异给模型训练带来了一个两难问题：如果等所有实验结束后，再统一利用结果训练模型，就可能出现大量等待，拖慢训练进度；但如果让实验结果陆续返回、参与训练，模型可能已经更新，早先的反馈与当前模型存在差异，又会进一步造成训练不稳定甚至崩溃。</p>\n  <p>因此，要让AI真正从材料实验中不断学习，就不能简单照搬过去的训练方式，还需要改造底层系统，让模型能够高效、稳定地利用这些陆续返回的实验结果。</p>\n  <p>2026年3月，谢童和团队决定在原有infra上进行针对性改造，后来还专门成立了Infra团队。</p>\n  <p>他们一方面重新调整任务安排和计算资源分配，尽量减少不必要的等待和任务之间的资源冲突；另一方面，通过筛除异常的训练信号、控制每轮参数调整的幅度，降低模型训练过程中出现剧烈波动的风险。</p>\n  <p>团队不断在显卡上开展测试，寻找更稳定的训练方法。据谢童估计，目前相关训练的稳定性已比半年前提高约10倍。这项工程也逐渐成为律动造物的技术底座：Byte Infra。</p>\n  <p>谢童认为，随着AI开始进入真实实验室，过去主要为数字世界设计的训练系统，不能直接满足科学研究的需要。在他看来，科学AI接下来需要解决的，不只是如何让模型提出更多实验方案，而是如何以更低的成本获得可靠的实验反馈，并让模型真正从中学习。</p>\n  <p>这也意味着，建一座自动化实验室，并不等于完成了AI研发的闭环。</p>\n  <p>如果机器只是按照AI的要求做实验，再把结果保存，那么提高的主要是实验效率。谢童希望更进一步，让实验结果真正参与下一轮模型训练，使AI不仅知道这次方案哪里出了问题，还能在今后遇到类似任务时做出更好的判断。</p>\n  <p>目前，律动造物已实现的部分改进主要集中在软件层面，完整的实验与模型训练闭环仍在建设中。最近，团队还联合全球数十家顶尖AI4S实验室，发布的针对大模型训练的反馈体系，AISLE(AI Scientists' Last Exam)</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_736c7b97e58440d6b5311aa07f4d2360@6425360_oswg60197oswg1080oswg575_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">Aisle覆盖全球的自动化实验室网络</p>\n  <p>通用大模型训练系统是为编程、数学这类能快速得到虚拟反馈的数字世界任务设计的，该闭环是律动造物针对材料AI需要依托物理世界真实实验获取慢反馈的特性，自研的适配AI for Science的专属迭代体系。</p>\n  <p>这不是仅让机器按AI要求完成实验、保存结果来提升实验效率，而是让真实实验的结果直接参与下一轮模型训练，让AI能明确知晓本次方案的问题，在后续同类任务中做出更优判断。</p>\n  <p>在谢童看来，随着通用大模型不断进步，未来让AI提出一个科学假设可能会越来越容易。真正困难的，是如何在现实世界中验证它，并让每一次验证都成为AI继续进步的经验。</p>\n  <p>这也是他判断AI for Science未来可能需要一套独立基础设施的原因。对于律动造物而言，Byte Infra既是研发实践中的经验，也是公司希望长期投入的方向。</p>\n  <p><strong>图片来源｜企业供图</strong></p>\n  <p>本文来自微信公众号<a href=\"https://mp.weixin.qq.com/s/Qlf0aUu_jXFEuP8DKhY82w\" rel=\"noopener noreferrer\" target=\"_blank\">“智能涌现”</a>，作者：赵芮，36氪经授权发布。</p>",
+      "category": "tech",
+      "published_at": "2026-11-28T09:10:20+00:00",
+      "fetched_at": "2026-11-29T05:17:26.368999+00:00",
+      "fingerprint": "518082452e177c16"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "52款产品入选，WISE2026年度「焦点」产品重磅发布",
+      "url": "https://36kr.com/p/4089391855991424?f=rss",
+      "summary": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_54f365f2162a4d75813cc96a2b03e682@5679941_oswg4145843oswg903oswg9243_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p>【广汽领程T9体验测评】</p>\n  <p class=\"loading-entity\">&amp;amp;nbsp;</p>\n  <p>【BMC瑞迈特E6系列睡眠呼吸机体验测评】</p>\n  <p class=\"loading-entity\">&amp;amp;nbsp;</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_fe7414c25b9241a6b188f0cd6692b8fb@5679941_oswg1957488oswg903oswg15825_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_560182f65ddc421891213d2eeadd66dd@5679941_oswg1618017oswg903oswg12949_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_2471bdbb29a046e9b77564b42114ac1f@5679941_oswg1844778oswg903oswg15287_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_e518918fd99b42f88573bfd1b6593c91@5679941_oswg1967705oswg903oswg16037_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_c7a86ae747fd48348d0af66a35ed819c@5679941_oswg783709oswg903oswg6602_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_fcef1259594c4026af610b04d35bb1ae@5679941_oswg4950oswg1080oswg72_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_808e2bb2a16b41aeb647d5966d5aa3c8@5679941_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_38082d4c064c45d3a133901e8cb2cc34@5679941_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261128/v2_397f9f3d326a45a4bf584a8b8ae7e26e@5679941_oswg10530oswg1080oswg156_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"editor-note\">本文来自微信公众号<a href=\"https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&amp;tempkey=MTQwMl84NkVzY3VLaHJXQTNvTVZCRGhJTmJ4dzFoSmdiN3hDWmliVVBhSmhiZW5PWDFOeGZwNEZLODlvaW4zM2NqeFVkOVF0RnYtYnp1VmNkalVtblNTZmFMSHY4ZWxvUGgyUkxBVndVTUpQdEE1SVZuY3hVRUROenlBRUtNZEtobGQ3VVRYUUFVTmZHWnRsMTdZSjdtZlM2QjI5UjJFcllPSV9PSHAxNWtnfn4%3D&amp;chksm=68c355fa242d09782591f90aa9d4384cc7be3bca40754dce1de0510b69aade0c274726872d74&amp;mpshare=1&amp;scene=1&amp;srcid=1128vpjMhBIJkfg53Qmqldh5&amp;sharer_shareinfo=6180d5fbf8487870f2685c242e87d996&amp;sharer_shareinfo_first=6180d5fbf8487870f2685c242e87d996&amp;from=singlemessage&amp;isappinstalled=0&amp;clicktime=1795868619&amp;enterid=1795868619#wechat_redirect\" rel=\"noopener noreferrer\" target=\"_blank\">“36氪”</a>，36氪经授权发布。</p>",
+      "category": "tech",
+      "published_at": "2026-11-28T14:01:15+00:00",
+      "fetched_at": "2026-11-29T05:17:26.368986+00:00",
+      "fingerprint": "512dddf2c2f2768f"
+    },
     {
       "source": "BBC World News",
       "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
@@ -1641,176 +1861,6 @@
       "published_at": "2026-11-22T23:34:27+00:00",
       "fetched_at": "2026-11-23T05:27:07.120840+00:00",
       "fingerprint": "abf11297727e342e"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Mexican drug lord on FBI's 10 most wanted list arrested in shoot-out",
-      "url": "https://www.bbc.co.uk/news/articles/ckz749ey0r75o?at_medium=RSS&at_campaign=rss",
-      "summary": "Fausto Isidro \"Chapo Idisro\" Meza Flores, who is accused of drug trafficking and torture, is detained after gun fight with authorities.",
-      "category": "politics",
-      "published_at": "2026-11-22T01:25:03+00:00",
-      "fetched_at": "2026-11-22T04:48:04.858301+00:00",
-      "fingerprint": "d53e011b61eef9a5"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Fight over fossil fuels leaves COP31 climate talks in deadlock",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly5w40eg07o?at_medium=RSS&at_campaign=rss",
-      "summary": "Countries from nearly 200 countries are in a deadlock to try and get a new global climate agreement.",
-      "category": "politics",
-      "published_at": "2026-11-21T22:19:43+00:00",
-      "fetched_at": "2026-11-22T04:48:04.858296+00:00",
-      "fingerprint": "e54ec07f73645f1c"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Russia-bound ship attacked in Gulf of Finland",
-      "url": "https://www.bbc.co.uk/news/articles/cj752ddve27ko?at_medium=RSS&at_campaign=rss",
-      "summary": "Finnish defence forces say that Ukraine was likely behind the drone attack on the vessel.",
-      "category": "politics",
-      "published_at": "2026-11-21T19:20:22+00:00",
-      "fetched_at": "2026-11-22T04:48:04.858291+00:00",
-      "fingerprint": "a9bb7c6e29da205c"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Zelensky says Crimean Bridge strikes 'fair response' as he meets UK's Streeting",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy0qj7w5zqo?at_medium=RSS&at_campaign=rss",
-      "summary": "Ukraine's president says Kyiv acted after 109 separate Russian aerial attacks on bridges in Ukraine.",
-      "category": "politics",
-      "published_at": "2026-11-21T13:17:38+00:00",
-      "fetched_at": "2026-11-22T04:48:04.858283+00:00",
-      "fingerprint": "714dcc77cc1a9fcd"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "地球迎來新的「迷你月亮」——它並不孤單",
-      "url": "https://www.bbc.com/zhongwen/articles/cqy7rg0yyxxko/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "地球迎來新迷你衛星，體積極小且僅短暫繞行。同時存在準衛星與幽靈衛星等暫時天體，但皆遠不及月球，也無危險。",
-      "category": "politics",
-      "published_at": "2026-11-22T01:30:51+00:00",
-      "fetched_at": "2026-11-22T04:48:04.774488+00:00",
-      "fingerprint": "b0b8e06e974d4435"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "分析：APEC上與習近平、特朗普歷史性會晤，對普京是一場重大勝利",
-      "url": "https://www.bbc.com/zhongwen/articles/cq702kdw845ro/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "週四美國、中國和俄羅斯領導人的會晤將為普京（普丁）提供一個重要的舞台——但這並不會讓他離贏得烏克蘭戰爭更近一步。",
-      "category": "politics",
-      "published_at": "2026-11-22T03:46:29+00:00",
-      "fetched_at": "2026-11-22T04:48:04.774474+00:00",
-      "fingerprint": "12120a5a45a8490e"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Sandwich Simulator",
-      "url": "https://stulle.app/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-11-22T04:48:04.293372+00:00",
-      "fingerprint": "e87c04860704351e"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Inkling-2-Mini in 5.4 GB Memory",
-      "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-11-22T04:48:04.293292+00:00",
-      "fingerprint": "6c69e97c5257c80c"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Lean verification of the Riemann Hypothesis",
-      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-11-22T04:48:04.293199+00:00",
-      "fingerprint": "bf485886c9d7da81"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'",
-      "url": "https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-11-22T04:48:04.293110+00:00",
-      "fingerprint": "312324520679159f"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Toyota, Nissan, and Honda to Standardize Parts to Lower Costs",
-      "url": "https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-11-22T04:48:04.293004+00:00",
-      "fingerprint": "e2495912c5fa2d7d"
-    },
-    {
-      "source": "The Verge",
-      "title": "John Roberts, the voice of Linda Belcher, is just happy to finish a thing",
-      "url": "https://www.theverge.com/report/1038463/john-roberts-linda-belcher-bobs-burgers-interview",
-      "summary": "You probably know John Roberts best as the voice of Linda Belcher on Bob's Burgers. The show just wrapped up its 16th season and shows no signs of slowing down anytime soon. The show remains a reliable source of laughs, top-notch puns, and frankly wholesome fun. Comedy is just part of Roberts' life, however. In [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-11-21T16:00:00+00:00",
-      "fetched_at": "2026-11-22T04:48:04.124780+00:00",
-      "fingerprint": "e9b596cd9deb4e8a"
-    },
-    {
-      "source": "The Verge",
-      "title": "The FBI and USDA were reportedly hacked",
-      "url": "https://www.theverge.com/tech/1039543/fbi-usda-hacked",
-      "summary": "Friday, it was reported that both the US Department of Agriculture (USDA) and the FBI were hacked. In reporting on the FBI hack, CNN noted that this is the second such attack on the agency in the last few months, this time targeting the National Crime Information Center (NCIC), which federal, state, and local law [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-11-21T17:42:27+00:00",
-      "fetched_at": "2026-11-22T04:48:04.124775+00:00",
-      "fingerprint": "f057758653af9e08"
-    },
-    {
-      "source": "The Verge",
-      "title": "The UN fails to agree on rules regulating ‘killer robots’",
-      "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-      "summary": "One of the items on the agenda for UN diplomats meeting in Geneva this week was working towards rules regarding the use of autonomous weapons, or so-called \"killer robots.\" Eventually, representatives left the meetings agreeing to \"start discussing options\" after a largely fruitless week of negotiations. According to NPR: Before the negotiations got underway, the [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-11-21T20:03:37+00:00",
-      "fetched_at": "2026-11-22T04:48:04.124771+00:00",
-      "fingerprint": "ec8e761e0eb8542f"
-    },
-    {
-      "source": "The Verge",
-      "title": "Amazon is complaining about NYC Council on shipping labels, too",
-      "url": "https://www.theverge.com/tech/1039564/amazon-nyc-council-packages-shipping-label",
-      "summary": "Amazon is leaving no venue unexplored in its fight against the New York City Council and the Delivery Protection Act. The company is now putting labels on shipments claiming that the Council could add up to $5 to any Amazon order. The Delivery Protection Act would effectively ban the sort of third-party arrangements Amazon currently [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-11-21T21:59:31+00:00",
-      "fetched_at": "2026-11-22T04:48:04.124761+00:00",
-      "fingerprint": "69dbf907dcbbc0b6"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "WISE2026「年度人物·产业攻坚者」名册正式发布丨他们，向产业深处走去",
-      "url": "https://36kr.com/p/4079476599772038?f=rss",
-      "summary": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261121/v2_d3d2a6d006524a1eafcadc15e4cccbe0@5889148_oswg246709oswg900oswg480_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">&nbsp;</p>\n  <p>“在行动和言说中，人们表明了他们是谁。”</p>\n  <p>汉娜·阿伦特在《人的境况》中讨论人的独特性，而商业世界习惯以浪潮辨认一代人。人工智能、具身智能、硬科技，几个词便能勾勒当下创业的轮廓。</p>\n  <p><strong>2026年，这些词正在落到具体的人身上。</strong>创业者带着各自的技术积累走到台前，在算力、芯片、机器人乃至更长周期的科研方向上寻找机会。商业版图沿着技术的边界重新划分，判断一家公司的潜力，也越来越需要理解创业者究竟选中了什么问题。</p>\n  <p>但趋势解释不了全部。同一个时代提供相似的机会，人们带着不同的知识与经验进入其中，选中的问题，也逐渐成为各自生命的一部分。</p>\n  <p>今年，WISE年度名册新设“年度人物·产业攻坚者”，寻找在产业深水区攻克关键环节、完成产业化关键一跃的实干型创业者。参评者选择的，大多是产业里最难的那部分问题，这些问题很少有可以直接借用的答案。创业者必须在答案尚不完整时作出决定。<strong>攻坚，就是在这样的时刻，用行动去作答。</strong></p>\n  <p>一个回答往往要经过多次修正，有时要推翻此前的判断，有时要换一种方法重新开始。而这样的回答也很少只属于一个人。毕竟，一家公司给出的回答，常常成为另一家公司继续行进的前提。评价一位攻坚者，既要看他回答了什么，也要看这个回答为其他人创造了怎样的条件。</p>\n  <p>“回答”，是理解这份名册的一条线索。沿着它看下去，能看到这些人从哪里出发，又在哪些方向上给出了各自的回答。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261121/v2_803a0d908b534662b925ebf0dba1545d@5889148_oswg6453oswg1080oswg144_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">&nbsp;</p>\n  <h3><strong>胜负手在模型之下</strong></h3>\n  <p>AI的密集出现，容易制造一种整齐的错觉。深入其中，有人试图让机器理解世界，有人先去解决机器学习所需的经验从何而来。算力调度、存算一体、具身数据与机器人本体，各自对应着不同的技术门槛和客户需求。<strong>一些人追求通用能力，一些人把主要精力放在一个环节的成本或效率上。</strong>最热闹的方向，容纳着越来越细的分工。</p>\n  <p>分工的底层，是一场关于成本的攻坚。国家数据局披露，今年3月，我国日均词元调用量已突破140万亿，两年增长超过千倍。每一次调用，最终都要落到芯片、电力与散热上；2025年，国产AI加速卡的国内市场份额首次突破四成。</p>\n  <p>名册中，算力调度、存算一体芯片与大模型记忆的创业者，都在模型之下的那一层寻找降低智能成本的办法：有的团队把来自不同厂商的芯片纳入同一套调度体系，新芯片的适配缩短到两个工作日；有的让计算直接发生在数据存放的地方；还有人把为卫星做热控的经验，带进了数据中心的液冷系统。</p>\n  <p>出海营销、创新教育等领域，同样置身于这场变化之中。有人把十余年服务出海企业的经验写进营销智能体，也有人把大模型带进课堂。新技术进入既有的生意，经验的价值需要重新辨认。内容生成得更快，仍需理解不同市场中的人；知识变得更易获取，学习也依然包含理解与判断的过程。</p>\n  <p>分工越细，对协作的要求也越高。一家企业的进步，可能受制于另一家企业尚未解决的难题。<strong>让算力更便于调用，让关键部件能够稳定供应，让经验在新工具里重新被运用，这些工作未必站在聚光灯下，却关系着整个产业的推进。</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261121/v2_95823bfc30554f8dae556b0d784bb133@5889148_oswg10273oswg1080oswg144_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">&nbsp;</p>\n  <h3><strong>步入真实世界的门槛</strong></h3>\n  <p><strong>具身智能是名册中人数最多的方向，近一半入围者在这里。</strong>这一年，人形机器人开始规模化出货。IDC统计，2026年上半年全球人形机器人出货约2.5万台，中国市场出货量占全球的77.9%；同期国内具身智能赛道融资935亿元，超过2025年全年。</p>\n  <p>出货量增长之后，机器人能否在不同环境中稳定完成任务，仍待验证。应对真实世界的复杂变化，需要足够的训练数据。行业普遍认为，通用的具身大模型至少需要千万小时级的高质量真实交互数据，这类数据大多沉淀在企业各自的场景里。</p>\n  <p>数据采集、合成数据、端侧算力、跨本体大模型与世界模型的创业者，分别从不同环节尝试作答。有的团队启动了百万小时真实数据计划，有的让机器人先在仿真中学会动作，再走进电池工厂全天候作业。另一些人从场景出发，先回答机器人究竟去哪里干活。城市环卫、充电服务、酒店清洁与家庭服务，是他们选中的起点。</p>\n  <p><strong>这群人的来处，本身说明了问题的难度。</strong>华为与腾讯的机器人实验室，清华、北大与浙大的课题组，自动驾驶公司的工程团队……不同角色，均有人下场。他们在原来的领域已经站上高处，转身之后面对的，是一道需要从头求解的题。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261121/v2_67711d05d13d4547ae2832a6b3b1583a@5889148_oswg10802oswg1080oswg144_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">&nbsp;</p>\n  <h3><strong>耐心本身就是壁垒</strong></h3>\n  <p>商业航天、量子计算等领域，则把时间拉长。名册中，低轨卫星星座、卫星通信与航天热控的创业者都在这一列；还有创业者带领团队逐步实现量子模拟整机交付，同时继续研发通用量子计算机，攻关连续运行等工程难题。</p>\n  <p>不同方向有各自的节奏。有的已经开始回应具体订单，有的仍在验证基础能力。今年前三季度，我国实施火箭发射70次，创历史同期新高。热度之下，缺口同样醒目，三大低轨星座规划的卫星总数超过3.7万颗，其中两大星座截至去年底累计组网的仅200余颗，“星等箭，箭等厂”仍是行业常态。</p>\n  <p>市场按年度讲述增长，技术自有它的成熟周期。用同一张增长报表衡量这些探索，容易忽略它们各自面对的问题。<strong>对这些创业者而言，耐心包含反复修正判断的能力。投入得久，并不天然意味着正确；继续走下去，需要有比最初的热情更充分的理由。</strong></p>\n  <p>能源与交通的攻坚同样漫长。钙钛矿光伏从实验室走到百兆瓦级产线，无人驾驶集卡开进港口堆场，都用了比预想更久的时间。这些方向离聚光灯最远，一旦走通，改写的往往是一整条产业链的成本曲线。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261121/v2_bd13903d228b4f2c91279b6c3ee60520@5889148_oswg8047oswg1080oswg144_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">&nbsp;</p>\n  <h3><strong>攻坚，终究是人的选择</strong></h3>\n  <p>年龄也难以为创业者划出整齐的边界。名册之中，不乏95后乃至00后的身影。有人在大学宿舍里用自己组装的3D打印机起步，拥抱4D世界模型；有人选择博士休学，已经实现双臂机器人的商业应用。</p>\n  <p>从这些探索中，我们也能看见技术创业更深的一层处境：<strong>越是试图改变世界，越要进入具体的人与事。</strong>一个人的知识和意志，会逐渐成为一群人的工作，影响合作伙伴的投入，也改变使用者的生活。</p>\n  <p>技术由此获得了社会的分量，个人也被置于更广泛的关系之中。商业故事可以由一个人开始，往后的每一步，都有他人的参与。</p>\n  <p>我们可以看到，这份名册里的入围者们，已经在路上。从算力的成本，到机器人能否离开演示视频走进工厂，再到卫星和量子这类需要十年验证的方向，每一处都卡着整个产业向前的速度。这些问题难在技术，也难在时间，回报常常出现在很远的地方。</p>\n  <p><strong>“请以我的名字呼唤我。”今年WISE以此为题，尝试把赛道标签背后的个人重新带回视野。</strong>我们记录他们的技术与生意，也记录一种无法由趋势代劳的责任：在众多可能之中，选择一条路，并承担它的后果。在世界尚未完成的地方，在关键产业的深水区，人们通过行动留下各自的回答。一个人的名字，由此有了属于他自己的分量。</p>\n  <p><strong>值此时刻，36氪WISE2026 商业之王 年度人物·产业攻坚者名册正式发布。</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261121/v2_2d8b43e6dd7646729da497ad1c47c0a4@5889148_oswg714173oswg1080oswg9162_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">&nbsp;</p>\n  <p>本文来自微信公众号<a href=\"https://mp.weixin.qq.com/s/R2irEPFalZA_VHqbMDkKNQ\" rel=\"noopener noreferrer\" target=\"_blank\">“36氪”</a>，36氪经授权发布。</p>",
-      "category": "tech",
-      "published_at": "2026-11-21T12:44:52+00:00",
-      "fetched_at": "2026-11-22T04:48:04.007829+00:00",
-      "fingerprint": "3761ed48a16d6a4d"
-    },
-    {
-      "source": "少数派",
-      "title": "从深圳到上海，少数派的共创故事还在继续",
-      "url": "https://sspai.com/post/119318",
-      "summary": "11月20日，2026虹桥国际科技周在上海举行。作为聚焦科技创新、产业协作与未来趋势的交流平台，本届科技周汇聚了来自不同领域的创新者、创业者与行业观察者。少数派也在现场带来了主题论坛分享，与参与者一起 ...<a href=\"https://sspai.com/post/119318\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-11-22T01:05:44+00:00",
-      "fetched_at": "2026-11-22T04:48:01.614302+00:00",
-      "fingerprint": "072ec36586bf3d08"
     }
   ]
 }
