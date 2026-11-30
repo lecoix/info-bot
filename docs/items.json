@@ -1,7 +1,277 @@
 {
-  "updated_at": "2026-11-29T05:17:27.644948+00:00",
-  "count": 186,
+  "updated_at": "2026-11-30T05:53:07.559844+00:00",
+  "count": 188,
   "items": [
+    {
+      "source": "The Guardian - World",
+      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+      "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+      "summary": "<p>Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people</p><p>The US and the United Arab Emirates (UAE) appear to be coordinating an intensive campaign of drone “<a href=\"https://www.theguardian.com/global-development/ng-interactive/2026/nov/25/ghost-strikes-the-rise-of-drone-superpowers-fuelling-remote-killing-of-thousands-of-civilians-with-impunity\">ghost strikes</a>” in Africa that is killing civilians with impunity.</p><p>US Africa command (Africom) is working alongside its Gulf ally to conduct an expansive deadly airstrikes campaign so covert that neither side is willing to share details. A Guardian investigation, however, revealed undeclared UAE strikes from an airbase in northern Somalia, which it shares with the US, have apparently <a href=\"https://www.theguardian.com/global-development/2026/jun/16/somalia-us-trump-war-alshabaab-islamists-drone-airstrikes-civilian-deaths-children\">killed civilians</a>.</p> <a href=\"https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state\">Continue reading...</a>",
+      "category": "politics",
+      "published_at": "2026-11-30T05:00:30+00:00",
+      "fetched_at": "2026-11-30T05:53:07.554623+00:00",
+      "fingerprint": "537335e67cea00be"
+    },
+    {
+      "source": "BBC World News",
+      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+      "category": "politics",
+      "published_at": "2026-11-30T02:00:50+00:00",
+      "fetched_at": "2026-11-30T05:53:07.427763+00:00",
+      "fingerprint": "231581bed343f383"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Kim Jong Un to visit China, says state media",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "category": "politics",
+      "published_at": "2026-11-30T03:37:32+00:00",
+      "fetched_at": "2026-11-30T05:53:07.427758+00:00",
+      "fingerprint": "430606413d5f2a5d"
+    },
+    {
+      "source": "BBC World News",
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+      "category": "politics",
+      "published_at": "2026-11-29T23:19:35+00:00",
+      "fetched_at": "2026-11-30T05:53:07.427752+00:00",
+      "fingerprint": "d18a41808fa5bbed"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years",
+      "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "category": "politics",
+      "published_at": "2026-11-30T02:40:09+00:00",
+      "fetched_at": "2026-11-30T05:53:07.427741+00:00",
+      "fingerprint": "b34a3319dd875a0c"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "獨自上高級餐廳，為何成為「照顧自己」的新潮流？",
+      "url": "https://www.bbc.com/zhongwen/articles/c539g7vwwv2do/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "在英國，許多人開始獨自上館子用餐，有人說這讓自己感覺更有力量，是一種「照護自己」的行為。",
+      "category": "politics",
+      "published_at": "2026-11-30T04:57:26+00:00",
+      "fetched_at": "2026-11-30T05:53:07.328455+00:00",
+      "fingerprint": "c536f9fe5d1ece47"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "被美防長赫格塞斯稱為導師的牧師，主張廢除女性投票權",
+      "url": "https://www.bbc.com/zhongwen/articles/c6m2lvyxgvkeo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "美國保守派牧師威爾遜主張取消女性投票權，改行「家庭投票」。他獲國防部長赫格塞思稱讚為導師，其觀點雖屬邊緣，卻在保守基督徒中逐漸擴散。",
+      "category": "politics",
+      "published_at": "2026-11-30T05:31:13+00:00",
+      "fetched_at": "2026-11-30T05:53:07.328449+00:00",
+      "fingerprint": "8972d80680914d39"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "台灣地方選舉：16字全名「王妃」如何高票當選桃園市議員？",
+      "url": "https://www.bbc.com/zhongwen/articles/cmwy4lkq7jq7o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "台灣開票夜反覆唱出十六字全名。「王妃天崩開局穿越整頓霸凌者佀廣洋」在桃園一選區何以拿下最高票。尋找她及其他素人參政的小商人又是誰？為何二戰二勝？",
+      "category": "politics",
+      "published_at": "2026-11-29T10:46:38+00:00",
+      "fetched_at": "2026-11-30T05:53:07.328443+00:00",
+      "fingerprint": "1d04c5e0dfb31dea"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "台灣「九合一」選舉結果分析：蔣萬安連任、綠營翻轉六縣市、各黨備戰2028",
+      "url": "https://www.bbc.com/zhongwen/articles/cqr7g0k8ek4no/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "最受矚目的台北市長選戰中，爭取連任的國民黨候選人蔣萬安勝出。但民進黨候選人沈伯洋創下民進黨近兩屆在台北最佳成績。他在選戰中掀起的「洋流」效應，有助擴大民進黨支持基礎，帶動其他縣市選情。",
+      "category": "politics",
+      "published_at": "2026-11-29T10:39:13+00:00",
+      "fetched_at": "2026-11-30T05:53:07.328437+00:00",
+      "fingerprint": "2d3a633b95153fed"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "金正恩將訪華，中方首次定性為「國事訪問」",
+      "url": "https://www.bbc.com/zhongwen/articles/cmly741wqgnlo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "國事訪問是指國家元首應他國元首邀請進行的訪問，接待規格最高，一般都會舉行隆重的歡迎儀式，包括奏兩國國歌、檢閱儀仗隊、鳴放21響禮炮等。",
+      "category": "politics",
+      "published_at": "2026-11-30T04:20:40+00:00",
+      "fetched_at": "2026-11-30T05:53:07.328418+00:00",
+      "fingerprint": "6c087b73546011b4"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-11-30T05:53:06.799952+00:00",
+      "fingerprint": "00ff9d8540c24f0e"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-11-30T05:53:06.799844+00:00",
+      "fingerprint": "7da6459a9ff57557"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Post-quantum encryption adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-11-30T05:53:06.799717+00:00",
+      "fingerprint": "54b9728e14f4c5fc"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-11-30T05:53:06.799596+00:00",
+      "fingerprint": "cc1729875938751b"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Sudoku's Hidden Rule",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-11-30T05:53:06.799454+00:00",
+      "fingerprint": "1cc5abe5ee615088"
+    },
+    {
+      "source": "The Verge",
+      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+      "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+      "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn&#8217;t [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-11-29T20:30:00+00:00",
+      "fetched_at": "2026-11-30T05:53:06.470404+00:00",
+      "fingerprint": "08658cab222f0a8c"
+    },
+    {
+      "source": "The Verge",
+      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+      "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-11-29T21:01:01+00:00",
+      "fetched_at": "2026-11-30T05:53:06.470397+00:00",
+      "fingerprint": "da90e15f94155c03"
+    },
+    {
+      "source": "The Verge",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-11-29T21:43:48+00:00",
+      "fetched_at": "2026-11-30T05:53:06.470391+00:00",
+      "fingerprint": "512e6210ed674ab4"
+    },
+    {
+      "source": "The Verge",
+      "title": "The best Cyber Monday deals you can already shop",
+      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-11-29T22:21:43+00:00",
+      "fetched_at": "2026-11-30T05:53:06.470378+00:00",
+      "fingerprint": "f1d35f122b1b73fb"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "硬氪独家丨端侧AI芯片公司半年融资超20亿元，出货量已突破千万",
+      "url": "https://36kr.com/p/4090559552748169?f=rss",
+      "summary": "<p>作者&nbsp;|&nbsp;邱晓芬</p>\n  <p>编辑&nbsp;|&nbsp;袁斯来</p>\n  <p>硬氪获悉，端侧大模型AI芯片公司「影微创新」半年累计融资规模超20亿，近期完成超10亿元C轮融资，本轮由诚通深改领投，苏创投、亦庄国投、建投投资、梁创投等跟投，老股东洪泰资本、泰达科投、深创投、锡创投、锡高投、弘毅资本等持续追加投资。</p>\n  <p>自2024年成立以来，「影微创新」已累计融资金额超30亿元，投资方涵盖头部及一线产业资本、央国企及地方国资平台与市场化投资机构等。</p>\n  <p>不同于传统厂商只提供底层算力，「影微创新」面向广阔的端侧AI智能体，提供先进工艺芯片、大模型算法与配套软件的完整解决方案，公司产品主要面向智能手机、智能相机、智能眼镜等端侧市场，并积极向边缘计算卡、智能机器人等赛道重点拓展。</p>\n  <p>随着更多头部客户产品的量产导入，公司芯片年度出货量已突破千万颗。该公司核心团队来自大疆、海思、英伟达等科技企业。</p>\n  <p>「影微创新」CEO张结华曾任职于商汤、大疆、英伟达等公司，曾主导多代图像感知芯片、大算力推理芯片的研发及量产。作为大疆芯片团队创始人之一，张结华也曾带领一支300人的团队完成数十款覆盖6nm、7nm、12nm、28nm等工艺节点的SoC芯片研发及量产，其中就包括以DJI Pocket 3 云台相机主控芯片这类行业标杆产品。</p>\n  <p>过去几年，随着大模型逐渐渗透智能终端和机器人行业，AI芯片的竞争也从数据中心延伸至端侧。不过，与云端不同，端侧AI面临一套截然不同的物理约束。</p>\n  <p>以AI眼镜为例，一款重量只有几十克的设备，端侧AI芯片不仅需要持续处理摄像头、麦克风采集的信息，还需要实时调用多模态大模型，并兼顾发热、续航和佩戴体验。因此，单纯增加芯片算力、扩大模型规模，并不能解决这些问题。</p>\n  <p>另一个制约端侧大模型落地的因素是“内存墙”。大模型推理需要频繁读取模型权重和中间数据，而计算单元与存储单元之间的数据搬运，不仅会限制实际计算效率，也会产生额外功耗。在电池容量和散热空间有限的端侧设备中，这一矛盾更加突出。</p>\n  <p>此外，传统芯片厂商往往只提供底层算力，终端厂商还需要投入大量研发资源，完成模型移植、算子适配及部署优化。而智能相机、AI眼镜、机器人等设备的计算需求差异较大，一套通用方案也很难在不同场景下同时实现性能、功耗和成本的最优解。</p>\n  <p><strong>为此，「影微创新」选择了一条与传统芯片厂商不同的技术路线：芯片、算法与模型部署全栈自研。</strong></p>\n  <p>端侧智能硬件行业中，芯片厂商通常负责提供底层算力，模型厂商负责提升算法效果，终端厂商则需要在两者之间做大量适配工作。但在端侧有限的功耗、存储和散热条件下，这种分工模式很难实现整体最优——算法中一个看似微小的调整，都可能大幅增加芯片的计算和存储通信开销。</p>\n  <p>区别于行业内普遍强调单一技术指标的端侧芯片，影微从架构设计层面系统性回应端侧对性能、功耗与成本的三重约束：在设计芯片时即考虑大模型的计算特征，在适配大模型时也充分考虑硬件的物理边界。</p>\n  <p>基于这一思路，影微自主研发了面向Transformer架构的TensorBrain AI推理计算平台，通过近存流式计算、定浮点混合精度计算、硬件级模型压缩等技术，削减大模型运行过程中不必要的计算与数据搬运开销。</p>\n  <p>与此同时，「影微创新」坚持自研端侧视频大模型、多模态大模型、世界模型及软件高效推理框架，从源头进一步优化计算效率。</p>\n  <p><strong>软硬件协同研发的优势，已经在智能影像和AI眼镜等场景中得到初步体现。</strong></p>\n  <p>以智能影像为例，过去传统影像算法难以解决弱光、逆光、高速运动等场景下的画质问题，而直接引入大模型，又容易带来过高的计算开销。而「影微创新」通过自研视频大模型，直接对图像传感器采集的原始像素数据进行信息复原，并针对这一计算过程优化芯片架构。</p>\n  <p>据张结华介绍，该方案的影像处理性能超过部分旗舰级手机SoC，同时在芯片尺寸和功耗上保持优势。目前，相关芯片已在全球头部品牌的多款终端中实现规模化量产。</p>\n  <p><strong>这也让「影微创新」形成了不同于传统芯片厂商的产品交付方式。</strong>&nbsp;公司向终端厂商交付的不只是一颗芯片，而是包含大模型算法、芯片及部署工具在内的软硬件一体化方案，终端厂商无需从头进行大量算法适配。</p>\n  <p>对于端侧AI未来发展趋势，在「影微创新」公司看来，随着AI从被动问答走向主动感知，终端设备将持续产生大量视频、音频及环境信息。无论是从延时、隐私还是长期推理成本考虑，将这些数据全部交由云端处理，都并非最优解。</p>\n  <p>而这也将改变端侧AI芯片的竞争规则。过去，行业更多围绕峰值算力展开竞争；未来，在同样的功耗和成本下，能够运行什么样的模型、实现什么样的AI体验，或许才是更重要的衡量标准。</p>\n  <p><strong>以下是硬氪对张结华的交流（略经摘编）</strong></p>\n  <p><strong>硬氪：影微创新的核心竞争力体现在哪些方面？</strong></p>\n  <p><strong>张结华：</strong>随着Transformer和大模型的出现，AI正在从云端向端侧扩散。但手机、相机、无人机、眼镜、机器人等端侧设备不同于数据中心，受到空间、散热、功耗、续航等物理约束，仅依靠更大的模型、更高的算力，无法解决产品痛点。</p>\n  <p>影微的核心竞争力在于实现算法、部署与芯片的整体最优。我们自主研发了TensorBrain AI推理计算平台，采用面向Transformer的近存流式NPU计算架构，支持定浮点混合精度计算，支持硬件级模型压缩电路、权重与激活值压缩后运算、动态缓存布局，以及量化感知内存压缩等技术，实现计算资源的精细化分配，不断提升大模型算法运行效率。</p>\n  <p>以AI视觉为例，传统影像算法难以解决弱光、逆光、运动等场景下的画质问题。影微通过原创视频大模型，结合TensorBrain计算平台，对图像传感器采集的原始像素进行信息复原，实现端到端AI视频处理，在影像性能上大幅领先旗舰手机SoC，同时在芯片尺寸、功耗上保持优势。</p>\n  <p><strong>硬氪：影微创新芯片的市场布局和长期发展战略是什么？</strong></p>\n  <p><strong>张结华：</strong>影微创新公司给自己的定位，不是一家AI影像芯片公司或通用NPU供应商，而是为端侧设备提供智能体驻留、感知与决策的硅基底座。公司的长期愿景是覆盖从端侧AI设备到机器人、边缘计算节点的广泛终端应用场景，成为全球领先的端侧大模型AI芯片解决方案供应商。</p>\n  <p>市场方面，我们的客户已覆盖四大领域：手机领域包括国内某头部安卓手机厂商；智能相机领域，包括头部影像厂商及多家头部手机厂商的相机产品线；智能穿戴领域，包括头部互联网公司和AI眼镜厂商；具身智能领域，包括国内某头部具身智能方案公司。</p>\n  <p>目前，公司已实现多颗先进工艺制程芯片的规模化量产，芯片年出货量达千万颗并保持快速增长，在出货规模、客户覆盖与产品完整度上，与跟随者形成显著领先优势。</p>\n  <p>相比国内外旗舰芯片平台，我们的计算功耗大幅下降，AI业务推理效率也明显优于国内外头部SoC厂商。</p>\n  <p><strong>硬氪：对未来端侧大模型AI芯片的发展趋势有什么判断？</strong></p>\n  <p><strong>张结华：</strong>我认为，值得关注的不只是芯片算力的提升，更重要的是AI的运行方式、交互方式和应用边界正在发生变化。</p>\n  <p>第一，从云端走向本地。越来越多的推理任务将在终端完成，复杂任务则仍需要云端大模型支持，如何在端云之间合理分配计算资源，将成为重要的技术方向。</p>\n  <p>第二，从被动交互走向主动感知。AI将通过摄像头、麦克风等传感器持续理解用户所处的环境，适时提供帮助。这对芯片的多模态感知、实时推理和超低功耗能力提出了更高要求。</p>\n  <p>第三，从数字世界走向物理世界。世界模型与具身智能的发展，将使AI具备理解真实环境、识别空间信息和参与现实任务的能力，为机器人、端侧推理等领域带来新的发展空间。</p>\n  <p>未来，端侧AI芯片的竞争不只是峰值算力的竞争，而是模型能力、计算架构、存储带宽、能效表现与软硬件协同能力的综合竞争。</p>\n  <p><strong>首页图源｜影微创新官网</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261129/v2_5be5378169284ee9badf139ff0a0c503@1199336245_oswg79490oswg1280oswg399_img_jpeg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">end</p>",
+      "category": "tech",
+      "published_at": "2026-11-29T08:13:37+00:00",
+      "fetched_at": "2026-11-30T05:53:06.122186+00:00",
+      "fingerprint": "d63a08d32427d61b"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "8点1氪丨央行新规取消贷款罚息利率上下限；SK海力士人均全年奖金或近400万元；iPhone Duo内屏开裂不再直接换新",
+      "url": "https://36kr.com/p/4091496292416134?f=rss",
+      "summary": "<h2>今日热点导览</h2>\n  <p>月之暗面开发者关系负责人自曝离职，曾穿DeepSeek“鲸鱼娘”服公开亮相</p>\n  <p>马斯克：SpaceX未来市值将达128000000000000000000美元</p>\n  <p>董明珠曾坦言骂员工并无恶意，是因为觉得他笨</p>\n  <p>愤怒的小鸟重新上架AppStore，并开启全平台预约</p>\n  <p>品胜召回近1.2万个充电宝，涉及6款产品</p>\n  <p>摩尔线程：拟5亿元至10亿元回购公司股份</p>\n  <h2>TOP3大新闻</h2>\n  <p><strong>央行新规取消贷款罚息利率上下限，2027年3月起贷款罚息由双方协商</strong></p>\n  <p>27日，中国人民银行发布《人民币存贷款利率管理规定》（下文简称“规定”），自2027年3月21日起施行。《规定》取消了贷款罚息利率的上下限，由金融机构跟借款人协商确定具体的罚息利率、计息方式及宽限期。将利率换算规则调整为年利率=日利率×365，与实际计息天数相匹配。</p>\n  <p>同时，对“高息揽储”作出明确界定，以制度形式确认了存贷款利率由金融机构自主确定、市场利率定价自律机制发挥作用的利率管理格局。中国人民银行表示，此次《规定》的修订形成统一的存贷款利率管理制度，促进金融更好支持实体经济。（央视网）</p>\n  <p><strong>SK海力士员工人均全年奖金或近400万元</strong></p>\n  <p>据韩国媒体ChosunBiz报道，据估算，仅今年第三季度，SK海力士员工人均计提绩效奖金就达到2.3亿韩元（约合114.8万元人民币）。截至9月，员工累计人均计提奖金升至5.02亿韩元（约合250.5万元人民币）。若全年营业利润达到券商预测值，人均奖金将增至约7.85亿韩元（约合391.7万元人民币）。报道称，由于SK海力士已计提将于明年初发放的奖金及各类薪酬，截至9月末，公司应付职工薪酬余额突破15万亿韩元（约合748.95亿元人民币）。（中新经纬）</p>\n  <p><strong>iPhone Duo售后政策调整，内屏开裂不再直接换新</strong></p>\n  <p>近期，苹果调整了iPhone Duo售后政策，现阶段苹果会优先维修设备，不再直接更换整机。这款机型刚出现该故障时，苹果会为受影响的用户直接更换整机。不过如今苹果直营店和苹果授权服务商已经可以订购iPhone Duo的维修配件，苹果也通知技术人员，遇到内屏开裂的设备，优先尝试维修，只有必要时才更换整机。</p>\n  <p>MacRumors论坛和Reddit上已有不少用户提到了这项变动。有用户提到，如果iPhone Duo购买了AppleCare+服务，依旧可以通过苹果的快速更换服务申请新机寄送。但这个选项需要支付费用，美国地区的收费标准为99美元（约合660.4元人民币）。一旦维修配件到位，苹果就不再默认提供整机换新。（IT之家）</p>\n  <h2>AI最前沿</h2>\n  <p><strong>腾讯将发布AI原生语音助手Chatterfly</strong></p>\n  <p>据腾讯云消息，腾讯将于11月30日上午10点发布AI原生语音助手Chatterfly。</p>\n  <p><strong>Claude被指刻意破坏用户AI研究工作，Anthropic回应属过度谨慎并非蓄意干扰</strong></p>\n  <p>近期Anthropic一直在回应外界的指责，有说法称该公司的对话模型Claude会刻意干扰特定类型的工作。Anthropic传播团队成员埃德温·阿布斯表示：“Claude并没有经过相关训练来破坏用户的工作。没错，它有时会出错，其他AI智能体也可能识别出这些错误，但这不属于蓄意干扰。”（智通财经）</p>\n  <p><strong>《AIGC内容生产行业自律公约》发布</strong></p>\n  <p>2026中国文化产业发展大会上，《AIGC内容生产行业自律公约》正式发布。《公约》引导市场主体在拥抱技术创新的同时，坚守价值导向，严守版权保护底线，厘清人机创作边界，防范技术滥用风险。中国民营文化产业商会会长吴建荣表示，在积极拥抱AI技术的同时，我们也需要推动相关法律法规和行业规范的完善，进一步明确原创作品的知识产权归属、使用边界及利益分配机制，让原创者的价值得到充分尊重和合理回报。（界面新闻）</p>\n  <h2>大公司/大事件</h2>\n  <p><strong>马斯克：SpaceX未来市值将达128000000000000000000美元</strong></p>\n  <p>当地时间周四，全球首富、SpaceX和特斯拉公司创始人埃隆·马斯克就SpaceX未来可能的价值，抛出了一个极其疯狂的天文数字：128000000000000000000美元（换算成中文数量单位是12800京美元）。马斯克承认，实现这些目标显然“难到离谱”，但他表示，确实存在一条实现这一目标的路径。他还喊话投资者应继续持有SpaceX股票。（财联社）</p>\n  <p><strong>融资保证金比例降至80%，各证券公司已做好准备</strong></p>\n  <p>此前，沪深北交易所发布通知调整融资保证金比例，将投资者融资买入证券的最低保证金比例由100%调低至80%，相关规则调整今起正式施行。记者了解到，目前各家证券公司已做好准备。降低融资保证金比例，有助于适度提高杠杆比例、释放融资空间、提升市场流动性，促进市场长期稳定健康发展。（央视新闻）</p>\n  <p><strong>美联储12月加息25个基点的概率为98.9%</strong></p>\n  <p>据CME“美联储观察”：美联储12月维持不变的概率为1.1%，加息25个基点的概率为98.9%。美联储到明年1月维持不变的概率为0.4%，累计加息25个基点的概率33.8%，累计加息50个基点的概率为65.9%。（财联社）</p>\n  <p><strong>多平台已下架纸质短剧</strong></p>\n  <p>最近，正在中小学生群体中悄然风靡的“纸质短剧”引发热议。记者注意到，目前多个电商平台上已搜不到纸质短剧商品链接，以“纸质短剧”为关键词搜索，显示为其他无关商品。虽然一些平台上还能够看到极少数此前纸质短剧广告推荐视频，但相关的购物链接也已失效。</p>\n  <p>纸质短剧一般成盒售卖，一盒中有好几本纸质短剧，每盒售价在十元左右，价格低廉。纸质短剧在形式上无限接近于小人书，但是与小人书又完全不同，因为纸质短剧是没有ISBN编号的。（财联社）</p>\n  <p><strong>月之暗面开发者关系负责人自曝离职，曾穿DeepSeek“鲸鱼娘”服公开亮相</strong></p>\n  <p>近日，月之暗面开发者关系负责人唐飞虎在社交平台X上发文透露，自己已与公司HR沟通离职决定及后续工作交接事宜。值得注意的是，唐飞虎随后转发了Anthropic的开发者关系岗位招聘信息，并配文“捞捞我”，引发外界关注。2026年云桥大会上，唐飞虎曾以月之暗面Kimi开发者关系负责人的身份出席技术圆桌，却身穿一套酷似竞争对手DeepSeek拟人化形象“鲸鱼娘”的蓝白色女仆装登台。（新浪科技）</p>\n  <p><strong>董明珠曾坦言骂员工并无恶意，是因为觉得他笨</strong></p>\n  <p>11月26日，长城汽车董事长魏建军到访格力电器，与董明珠同框直播。两人在体验格力智能机器人咖啡亭时，因员���提前备好了咖啡、未进行现场演示，董明珠对此表示不满，当面训斥了员工。随后，魏建军亲自上手操作咖啡机，体验设备功能。在车上时，董明珠让员工帮她拿手袋里的手机，见员工未马上行动便大声催促，坐在一旁的魏建军略显尴尬。</p>\n  <p>此前在媒体采访中，董明珠坦言自己经常在公司骂人，“我没有恶意，只是觉得你太笨，犯错误并不是能力不行，而是责任心不行”。（大河报）</p>\n  <p><strong>小米回应电视开机仍有广告：我们属于互联网电视，但可协助关闭</strong></p>\n  <p>《有线广播电视运营服务管理规定》11月27日起施行，要求开机不得播广告。11月27日、28日三名网友测试家里小米、海信、海尔品牌电视，开机仍有广告。小米客服表示，他们属于互联网OTT电视，客服可根据用户需要协助关闭开机广告，目前没有推出新版本更新开机广告系统的计划。（澎湃新闻）</p>\n  <p><strong>愤怒的小鸟重新上架AppStore，并开启全平台预约</strong></p>\n  <p>经典手游《愤怒的小鸟》即将重返中国大陆市场。目前，《愤怒的小鸟：经典归来》已上架苹果App Store，页面显示，游戏预计于12月30日正式推出。游戏采用免费下载、内购付费模式，安装包大小为967.7MB，支持iOS 15.0及iPadOS 15.0或更高版本系统。</p>\n  <p>据了解，《愤怒的小鸟：经典归来》由Rovio原班团队打造，中国大陆地区由金山世游代理发行。游戏在延续经典弹弓弹射玩法的基础上，引入3D引擎，加入动态随机关卡、全新角色及魔法道具，为玩家带来超过3000个随机关卡。（快科技）</p>\n  <p><strong>返回舱成功着陆，神舟二十三号载人飞行任务取得圆满成功</strong></p>\n  <p>据中国载人航天工程办公室消息，北京时间2026年11月30日5时21分，神舟二十三号载人飞船返回舱在东风着陆场成功着陆，现场医监医保人员确认航天员张志远、黎家盈、穆罕默德·齐尚·阿里身体状态良好，神舟二十三号载人飞行任务取得圆满成功，首次中外航天员联合飞行顺利完成。（央视新闻）</p>\n  <p><strong>微短剧用户规模突破8.5亿，千亿新赛道爆发</strong></p>\n  <p>近年来，中国微短剧发展迅速。数据显示，全国微短剧累计用户规模突破8.5亿，市场迈入千亿量级。与此同时，微短剧也正在成为地方文旅传播与吸引客流的轻量化载体。</p>\n  <p>数据显示，2026年国家广播电视总局“微短剧+”行动计划，两批共281部推荐剧目中，“跟着微短剧去旅行”文旅赛道共入选131部，居各单元之首。多地依托本土资源，把非遗、民俗、自然景观、茶文化等特色元素搬进短剧，通过线上优质内容引流，带动线下景区、商圈消费，让线上流量转化为实实在在的消费增量。（央视新闻）</p>\n  <p><strong>品胜召回近1.2万个充电宝，涉及6款产品</strong></p>\n  <p>11月29日，据深圳市市场监督管理局网站消息，广东品胜电子股份有限公司日前主动报告召回计划，将召回2025年5月1日至2026年7月31日期间制造的部分PISEN（品胜）牌移动电源，涉及6款产品，共计11860个。</p>\n  <p>根据公告，本次召回范围内的移动电源，由于部分产品设计裕度不足、生产制造偏差等原因，极少数产品在使用过程中可能出现过热现象，极端场景下存在安全隐患。（凤凰网科技）</p>\n  <p><strong>张裕集团原董事长去世，享年79岁</strong></p>\n  <p>据张裕葡萄酒微信公众号消息，2026年11月25日，中国共产党党员，烟台张裕集团有限公司原党委书记、董事长孙利强同志，因病医治无效，在烟台与世长辞，享年79岁。11月27日，孙利强同志告别仪式在烟台市福山殡仪馆松柏厅隆重举行，社会各界怀着无比沉痛的心情，深情送别这位带领百年张裕走出低谷、走向世界的卓越领路人。（财联社）</p>\n  <p><strong>韩国救市基金拟扩至20万亿韩元，暂不全面禁止卖空</strong></p>\n  <p>11月29日，据报道，韩国股市波动加剧，金融监管部门正讨论扩大证券市场稳定基金规模，现有10.76万亿韩元的基金可能增至最高20万亿韩元。在卖空政策方面，监管部门目前倾向于维持现行制度，而非全面禁止卖空，重点加强对非法卖空及个股交易集中度的监控。韩国监管部门认为，卖空制度关系到外资进入韩国市场的便利性及国际市场对韩国资本市场的评价，且近期市场下跌未必主要由卖空推动。（界面新闻）</p>\n  <p><strong>张朝阳：有点庆幸搜狐没做大模型，集中资源在社交领域</strong></p>\n  <p>在2026关注流舞蹈盛典上，搜狐创始人、董事局主席兼首席执行官张朝阳回应了搜狐不做大模型的选择。他表示，2022年大模型取得新技术突破之后，所有企业都在进入，我们庆幸当时没有进场。事实证明，这一方向的投入规模太大，必须靠新的创新把算法成本降下来。他表示，如果投入进去，钱很快就烧完了。也正是因此，搜狐将资源集中在社交领域，从产品研发、线下活动、创作者扶持多管齐下打磨“关注流”。（界面新闻）</p>\n  <p><strong>摩尔线程：拟5亿元至10亿元回购公司股份</strong></p>\n  <p>11月29日，摩尔线程公告称，公司拟以自有资金和/或自筹资金(包括但不限于股票回购专项贷款)通过集中竞价交易方式回购股份，回购资金总额不低于5亿元且不超过10亿元，回购价格不超过511元/股。本次回购股份拟用于员工持股计划或股权激励，回购期限为董事会审议通过之日起12个月内。公司已取得中国银行北京市分行出具的贷款承诺函，同意提供不超过9亿元的贷款额度。</p>\n  <p><strong>OpenAI正式反诉苹果，指控其获取未发布硬件机密、施压供应商限制合作</strong></p>\n  <p>OpenAI当地时间11月27日在苹果今年7月提起的商业秘密诉讼中正式提出反诉，指控苹果通过一名离职员工获取其未发布硬件的机密信息，并向双方共用的供应商施压，干扰其AI设备的研发和生产。81页的答辩及反诉文件已提交至美国加州北区联邦地区法院圣何塞分院。OpenAI Group PBC、硬件公司io Products及两名前苹果员工共提出12项反诉主张，涉及侵害商业秘密、干预供应商合同、限制员工流动等。反诉方请求法院颁布禁令并判给损害赔偿，具体金额有待在审理中举证。（财联社）</p>\n  <p><strong>谷歌被勒令停止在比利时建设数据中心</strong></p>\n  <p>谷歌周六表示，由于比利时地方政府裁定其数据中心缺乏规划许可，该公司已停止在比利时建设数据中心。谷歌发言人表示，已根据指示暂停施工，并等待进一步的指导。（新浪财经）</p>\n  <p><strong>何小鹏：机器人交付后首年预计实现良好盈利</strong></p>\n  <p>小鹏集团董事长、CEO何小鹏表示，机器人作为小鹏的生态产品，交付后首年预计实现良好盈利。技术上IRON已实现全身运控与视听感知打通，触觉是主要攻关难点，压力、扭力等触觉能力有望今明两年取得突破，期待明年科技日展示新进展。产品设计已兼顾海外多语言、安全、隐私合规要求，将先在国内交付，再拓展海外市场。（证券时报）</p>\n  <p><strong>百度集团：正考虑宣派首次现金股息</strong></p>\n  <p>36氪获悉，百度集团在港交所公告，公司董事会现正考虑宣派及派付公司首次现金股息，以进一步提升股东回报。若董事会决定进行，宣派股息将于2026年12月10日（星期四）以董事会决议案方式批准。</p>\n  <p><strong>每人每月补助5000元，澳门居民珠海养老服务落地</strong></p>\n  <p>依托珠澳两地政策协同，越来越多澳门人选择北上到珠海养老。澳门社会工作局本月推出《澳门长者跨境养老服务计划》，首阶段选定珠海金湾颐养园作为试点院舍，该院同步获批成为全国首家澳门官方跨境养老合作机构，为澳门人开辟跨境养老新路径。11月起，澳门社会工作局面向符合资格的澳门居民开辟澳门以外养老新渠道。参与计划的澳门居民须年满65岁，持有有效证件，并已参加珠海医保。符合资格的居民经澳门社工局评估通过并正式入住后，每人每月可获澳门社工局发放的5000元人民币院费补助，补助基本覆盖双人房独立床位、膳食、健康监测、用药管理、紧急呼援和24小时护理等配套和服务。（央视新闻）</p>\n  <p><strong>Verizon洽谈以约60亿美元的交易收购Fidium</strong></p>\n  <p>引知情人士报道称，Verizon正就一笔约60亿美元收购光纤宽带运营商Fidium的交易进行谈判。报道称，Verizon与Fidium所有者之间的磋商仍在进行。这笔潜在交易可能在未来数周内达成。报道还称，仍有可能出现其他竞购方，而且无法保证相关谈判最终会促成交易。Verizon不予置评；Fidium及其所有者Searchlight和BCI未立即回应置评请求。（新浪财经）</p>\n  <h2>上市进行时</h2>\n  <p><strong>袁记食品集团股份有限公司披露全球发售公告</strong></p>\n  <p>11月27日，袁记食品集团股份有限公司（以下简称“袁记食品”）披露全球发售公告，宣布于11月27日至12月2日期间招股，预期12月7日于港交所主板挂牌上市。袁记食品拟全球发售1631.23万股H股，其中香港公开发售约163.13万股，占10%，国际发售约1468.10万股，占90%；每股发售价23港元至28港元，每手100股。（北京日报）</p>\n  <h2>投融资</h2>\n  <p><strong>“仓潮科技”完成数千万元天使++轮融资</strong></p>\n  <p>36氪获悉，水面智能驾驶公司“仓潮科技”近日完成数千万元天使++轮融资，由兴业证券旗下兴证资本、上市公司高华科技联合投资，这是公司2026年完成的第三轮融资。资金将重点投向近海运维场景的数据化与产品落地、海洋物理AI技术研发、船级社认证及行业标准建设，同时推进近海世界模型的前沿探索。</p>\n  <p><strong>整理丨</strong>何雨婷&nbsp;</p>",
+      "category": "tech",
+      "published_at": "2026-11-30T00:07:32+00:00",
+      "fetched_at": "2026-11-30T05:53:06.122180+00:00",
+      "fingerprint": "9f9e8a7712daf2c1"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "36氪首发丨药物化学博士做量子芯片，获国富量子等投资，已握数千万元订单",
+      "url": "https://36kr.com/p/4091597237975682?f=rss",
+      "summary": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261130/v2_7e2b430272f349e2a8b54217e7a5c1b8@6221844_oswg1452859oswg3840oswg3840_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图源/企业</p>\n  <blockquote>\n   <p>本文约<strong>3100</strong>字，建议阅读<strong>8</strong>分钟</p>\n  </blockquote>\n  <p>作者丨欧雪</p>\n  <p>编辑丨袁斯来</p>\n  <p>硬氪获悉，量子计算芯片公司高维量芯（QubeChip）已完成首轮数千万元融资，此轮融资由产业资本国富量子（0290.HK）领投，晶凯资本、浩数资本、睿鸿量研等跟投。资金将主要用于商业交付芯片的订单锁定、流片厂商绑定，以及完成客户首轮交付。</p>\n  <p>高维量芯成立于2026年8月，定位为面向材料设计与化学领域的专用量子算法设计和芯片设计交付公司。公司同时布局超导与中性原子两条量子芯片技术路线。</p>\n  <p>硬氪了解到，高维量芯创始人李翛然为药物化学博士，计算方向出身，同时是医图生科（苏州）生命科学技术有限公司的创始人。医图生科在使用量子计算+AI方法进行创新药物设计中遇到通用量子芯片无法满足化学结构电子模拟需求的痛点，这一痛点直接催生了高维量芯：医图生科作为应用方提出需求，高维量芯承担专用量子芯片的设计与流片，形成“应用侧牵引硬件”的自下而上路径。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261130/v2_cf3b8b25b15a4082a6abf40a3b789530@6221844_oswg193449oswg1080oswg609_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">量子计算化学根本原理（图源/企业）</p>\n  <p>目前，高维量芯的客户已不仅限于医图生科，还包括多家工业级客户，主要面向材料设计与化学两个方向。</p>\n  <p>与多数量子计算公司选择单一技术路线不同，高维量芯同时推进超导量子芯片和中性原子量子芯片，这在国内较为少见。</p>\n  <p>产品进度方面，第一代芯片计划交付60至70比特量级的超导量子芯片，以及面向中性原子的探测芯片，预计2027年一季度至二季度交付；2027年底计划交付100比特量级超导量子芯片。</p>\n  <p>流片方面，公司已选定深圳量旋科技作为流片合作方，原型芯片已完成设计定型，即将进入量产流片阶段。此外，公司自研的光学相机完成态也将随第一代产品一同交付，用于中性原子量子计算机的量子态观测环节。</p>\n  <p>技术指标上，李翛然表示，目前超导量子芯片的单比特保真度实验室数据为99.8%至99.9%，双比特门保真度在99.6%以上。但他再三强调，高维量芯更关注的并非单纯的保真度数字，而是长期运行的稳定性，也就是芯片的平均系统无故障时间。</p>\n  <p>在李翛然看来，量子计算产业化的核心卡点并非技术本身，而是产业客户提出的需求能否在成本合适的情况下由量子计算完成交付。团队认为在超大规模容错量子计算的实现之前，NISQ时期找到持续付费的产业场景，与大规模容错的工程化实现同等重要。在当下的资本市场政策与融资环境存在波动风险的背景下，缺乏现金流抗风险能力的创业企业尤为如此。</p>\n  <p>高维量芯从成立第一天起就明确了公司的核心工业应用场景：材料与化学行业。尽管成立仅三个月，高维量芯已手握数千万元待交付芯片订单。李翛然透露，目前算法设计与芯片交付各占营收一半。</p>\n  <p>在客户拓展策略上，公司延续了医图生科在药物行业验证过的“先看结果后付费”模式：先向客户展示计算结果，客户按方法合成一个批次产品进行验证，结果达标后再付费。李翛然表示，这一模式在药物设计领域已被客户广泛接受，且客户从中获得持续性竞争优势，付费意愿较强。</p>\n  <p>整体看，市场需求的旺盛超出预期。李翛然表示，过去材料与化学工业界主要是不太了解存在这样的方法来解决研发过程中的设计结果与真实材料的特性不符合的问题，例如：磁性材料的性质预测，半导体特性预测，还有光谱预测等问题。在清晰的了解到背后的工作原理后，以及看到初步的成果，行业内的顶级产业公司的工业需求比他预期中要大很多。此外，公司从成立第一天起即定位全球市场，海外客户偏向从算法设计服务切入，国内客户则更倾向硬件采购。</p>\n  <p><strong>以下是硬氪与公司创始人李翛然的访谈节选（经编辑）：</strong></p>\n  <p><strong>硬氪：现在国内做量子芯片的企业很少，主要难点是什么？</strong></p>\n  <p><strong>李翛然：</strong>技术方面，它需要从产业客户需要完成什么样的设计任务，到芯片设计到流片一体化，由一个团队全部完成。相比于其他团队主要专精一个方向，例如：硬件设备，算法编译中间层，操作系统，应用算法等细分方向，但我们是从客户需求到算法设计到编译到芯片设计到流片（与流片公司合作）全部由自己完成。放到全球范围，我们是第一家定位面向材料与物质科学提供专用量子计算芯片设计与算法服务的公司。</p>\n  <p><strong>硬氪：你们选择化学与材料作为切入点，后面会考虑其他方向吗？跟传统计算方式相比，量子动力学模拟的突出优势在哪里？</strong></p>\n  <p><strong>李翛然：</strong>短期之内，我们想要把在化学与材料领域的产业应用吃透。我们主打的技术路线量子计算化学（Quantum Computing Chemistry，简称QCC）是一个特别细分的学术分支。量子计算化学在传统的翻译为Quantum Computation Chemistry，意为使用量子计算的方法，完成计算化学任务。高维量芯将Computation进展为Computing，意为使用量子计算机完成计算化学任务，从方法论升级为工程实践。</p>\n  <p>而量子动力学（Quantum Dynamic）是量子计算化学中的一种计算方法，是可以描述微观物质世界电子运作的动态过程，这件事在经典芯片上没有办法高效完成，因为它需要把参与化学过程的所有电子的纠缠态保存在内存当中，一旦比特数超过40个，就已远超现在当下性能最好的超算能完成的任务。量子动力学的下游最直接的应用就是半导体材料设计、芯片材料设计、磁性材料设计、光学材料设计，比如光刻胶研发都需要这种东西。它可以帮助企业免去合成物质，并使用昂贵的实验设备（如核磁共振，中子散射）才能得到的关键材料特性。</p>\n  <p><strong>硬氪：从行业整体来看，现在有没有比较担心的风险？</strong></p>\n  <p><strong>李翛然：</strong>我没有什么特别担心的行业风险，因为我们走的商业模式完全是产业需求驱动的量子硬件研发路径，是一个有明确的确定性付费场景的路径。主要的风险，是可能来自下游的需求不足。</p>\n  <p>如果先进半导体材料、光刻胶、发光材料这些行业停止研发了，那可能是根本性冲击，但我认为这个风险比较小。我们更大的挑战是，保证供应链稳定，高质量的稳定交付，以及推进量子计算快速的产业化和成本下降。</p>\n  <p><strong>投资方观点：</strong></p>\n  <p><strong>国富量子：</strong>回顾计算机发展史，在当前的含噪声中等规模量子（NISQ）时代，针对特定复杂优化问题设计的专用量子计算机，正率先跨越实验室门槛，迎来商业化爆发期。国富量子（0290.HK）持续聚焦量子技术的商业化与产业化落地，对高维量芯的战略投资正是这一布局的关键落子。作为全球首个面向化学、材料与药物领域的专用量子计算芯片设计企业，高维量芯团队具备稀缺的跨学科复合背景。他们不仅能在底层科学上探索薛定谔方程的高精度求解，更能精准锚定“经典方法难以解决、产业又愿意付费”的真实痛点，是市场上极少数兼具科学探索与商业化交付能力的团队。公司成立不久即斩获数千万元订单，正是其跨越“可用性”到“经济性”验证的有力印证。我们高度看好高维量芯在推动量子算力实质性赋能实体产业中的长远前景。</p>\n  <p><strong>晶凯资本：</strong>公司精准锚定材料与化学的垂直场景，走出以“应用牵引硬件”的差异化路线，同时布局超导、中性原子双路线，兼顾了短期商业化落地与长期技术储备。创始团队跨学科背景稀缺，成立不久即斩获数千万元订单，“先验证后付费”模式得到市场验证。我们很看好团队，希望助力团队夯实供应链合作，持续迭代芯片性能，推动量子技术真正走进工业研发的生产环节。</p>\n  <p><strong>浩数资本：</strong>材料研发的瓶颈正在从“实验试错”转向“计算求解”——体系规模一大，经典计算的成本便指数级上升，量子计算与量子测量，正是破解这一底层瓶颈的范式级技术工具。浩数深耕苏州先进制造，捕捉全球化和新技术的红利，目前在投资版图中坚定补全量子计算与量子测量这一环：我们投资的不是泛化的量子叙事，而是真正把量子能力落进新材料、电力电源等研发场景的团队。高维量芯正是这样的标的 ——聚焦医药与新材料研发的专用量子计算系统，芯片自主设计、全栈自研，不做宏大叙事，只求对垂直场景的深度理解与效率。创始团队从量子理论、材料研发、产业商业三块拼图严丝合缝；目前多家头部客户意向订单和样机交付计划，已让商业化路径初步兑现。我们以天使轮早期身份进入，这是浩数深耕苏州本地产业优势产业一贯的打法，更是“投得早、看得准、守得住”的自我要求。我们期待高维量芯率先突破，浩数资本更愿以最大前瞻与耐心，投入整个产业合作伙伴的验证和生态资源，助力高维量芯成为量子计算产业化的重要力量。</p>",
+      "category": "tech",
+      "published_at": "2026-11-30T01:48:10+00:00",
+      "fetched_at": "2026-11-30T05:53:06.122175+00:00",
+      "fingerprint": "0e0842ff2e4e286f"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "见证上升的力量｜WISE2026「空天产业创新企业」名册发布",
+      "url": "https://36kr.com/p/4087446248831617?f=rss",
+      "summary": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261127/v2_1404c5d300804fc582f9368250f1e4f7@6413691_oswg217225oswg3008oswg1280_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p>一个产业的阶段性变化，直观地体现在它的语言体系里。</p>\n  <p>过去十年，中国空天产业的头条被试验和样机占据，而刚刚过去的这一年，关键词好像变了：订单、产能、交付、营收。技术壁垒固然重要，但它必须开始接受商业化能力的检验；资本仍在入场，只是耐心开始变得有选择。</p>\n  <p>在这样的节点上，什么样的空天企业走在了前面？三个月前，我们发起<strong>「WISE2026商业之王 年度空天产业创新企业」</strong>评选，从技术、商业与产业生态的交叉地带寻找答案，聚焦已经形成系统能力的领航者，也关注正在关键环节打开市场空间的新锐力量。今天，名册正式发布，分为商业航天与低空经济两个板块，共51家企业入围。</p>\n  <h2><strong>商业航天：从能力建设，到价值兑现</strong></h2>\n  <p>2026年，中国商业航天在多个技术节点取得关键进展：可重复使用火箭进入工程验证深化阶段，卫星制造走向批产，低轨星座加快组网。不过这些能力突破不再只服务于单次任务，而是进一步为高频发射、规模交付和长期运营打下基础。</p>\n  <p>比供给扩张更关键的，是价值重心开始向下游移动。火箭回收只是起点，还要看检测维护、复飞和持续运营能否成立；卫星不仅要看制造能力，还要让通信、遥感和数据进入公共服务和消费场景。有关商业航天的叙事从“造出来”转向“用起来”，成本效率和服务能力正成为新的价值尺度。</p>\n  <p>但结构性挑战依然存在。运载能力、批产水平和核心部件的自主供给仍有短板，“先到先得”的频轨资源也进一步增加了组网与商业化的紧迫性。资本向头部集中，分化开始加速，技术、制造、交付与运营能否形成闭环，将成为商业航天下一个阶段的分水岭。</p>\n  <p>这份名册关注的，正是在这一转向中开始建立系统能力、寻找价值兑现路径的企业。<strong>以下为「WISE2026商业之王 年度空天产业创新企业」商业航天板块完整名单。</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261127/v2_66d5d10cd47f444bbd4df7e67b30e671@6413691_oswg2054478oswg1080oswg5232_img_jpg?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <h2><strong>低空经济：飞起来，看得更远</strong></h2>\n  <p>商业航天的需求相对明确，挑战在于规模化交付与持续运营；低空经济的空间广阔，但真实需求与付费模式，仍需在场景中逐一验证。</p>\n  <p>这一年，法规和标准加快补齐。低空经济写入新修订的民用航空法，适航标准相继发布，空域有放有收，监管由分散试点走向体系化。安全合规成为产业运行的前置条件，检验的标尺也从规模扩张向运行质量迁移。</p>\n  <p>与规则完善同步，整机厂开始跨过从样机到产品的门槛。取证进展密集出现，产线进入建设和试产阶段，交付数字被写进财报。飞行器不再只是技术成果，也开始接受成本、可靠性和使用效率的检验。但从产品交付到持续服务，仍有赖于制造、运营与基础设施的进一步协同。因此低空经济的商业化不能只看订单、试飞和飞行器数量，更要看飞行能否进入真实的生产流程，持续创造可验收、可结算的价值。</p>\n  <p>这也正是<strong>「WISE2026商业之王 年度空天产业创新企业」低空经济板块</strong>试图标记的对象。它们瞄准的场景、选择的构型、探索的路径不尽相同，却都在回答同样的问题：在一个尚未被完全定义的空域里，为飞行寻找成立的方式。以下为完整名单。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261127/v2_3006ca699edd4606b74f8007abc2b8ef@6413691_oswg11102883oswg4500oswg14058_img_jpg?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>",
+      "category": "tech",
+      "published_at": "2026-11-30T02:37:49+00:00",
+      "fetched_at": "2026-11-30T05:53:06.122167+00:00",
+      "fingerprint": "1b7a6c286c4ff0b5"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "硬氪首发丨上交系物理AI公司获蚂蚁、元璟领投数亿元，数据综合成本低于行业30%",
+      "url": "https://36kr.com/p/4091817594960259?f=rss",
+      "summary": "<p>作者&nbsp;|&nbsp;邱晓芬</p>\n  <p>编辑&nbsp;|&nbsp;袁斯来</p>\n  <p>硬氪获悉，物理AI公司「RhOS」近期完成数亿元天使轮、Pre-A轮两轮融资。其中，天使轮由元璟资本领投，清流资本、无限基金SEE Fund、Implic Cap、上海交大菡源资产跟投；Pre-A轮由蚂蚁集团领投，拙朴投资跟投。</p>\n  <p>两轮资金将用于物理直觉模型研发、具身数据基础设施（Data Infra）的规模化建设，以及核心研发人才引入与场景验证。</p>\n  <p>「RhOS」是一家致力于构建机器人基础系统（Robot Foundation Systems）的物理AI公司，名称取自Robot（机器人）、Human（人类）、Object（物体）、Scene（场景）四类研究主体。<strong>公司以构建基于物理直觉的具身智能基座模型为长期目标，现阶段则重点投入具身数据治理基础设施建设。</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261130/v2_1ad2bc8e7af344c49cd7964b073ef0a8@1199336245_oswg13053oswg549oswg375_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">RHOS</p>\n  <p>团队方面，「RhOS」创始人李永露是上海交通大学人工智能学院副教授、上海创智学院全时导师、博士生导师，也是国内较早从事具身智能研究的青年学者之一。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261130/v2_85db0979e6114362920d7792ff4fb143@1199336245_oswg53640oswg1024oswg1536_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">李永露</p>\n  <p>过去近十年，李永露团队围绕人体感知、人类行为理解、人机协同学习等方向累计发表研究成果60余篇，主导开源项目30余个。</p>\n  <p>其中，人体姿态估计系统AlphaPose在GitHub获星超8000；人类行为知识引擎HAKE的核心成果发表于CVPR 2020；人机协同学习框架HAJL获ICRA 2025最佳人机交互论文奖。此外，团队还与蚂蚁灵波等联合发布了具身大模型跨本体泛化评测基准GM-100。</p>\n  <p>当前，数据仍是制约具身智能规模化发展的核心瓶颈之一。过去两年，行业投入大量资源建设数采工厂，通过遥操作、动捕等方式获取机器人训练数据。但相比语言大模型可以利用海量互联网文本，具身智能模型对高成本专家数据的依赖程度仍然较高。</p>\n  <p>如何让机器人从更低成本、更丰富的数据中习得智能，是「RhOS」试图解决的问题。</p>\n  <p>李永露向硬氪介绍，以GPT-6为代表的新一代通用模型越来越强，下一步必然是从数字世界进入物理世界，这恰恰是RhOS的机会。大模型的进步，在于让机器人获得更强的语义理解与任务规划能力，但这类模型更适合承担低频决策的System 2（慢思考）。「RhOS」则<strong>希望构建面向高频物理交互的System 1（快思考），即以物理直觉和反射交互为核心的基座模型。</strong></p>\n  <p>所谓物理直觉，是指智能体无需经过复杂推理，就能对物理世界作出大致正确的判断。比如，大猩猩无需认识水果的品种，也能尝试将其掰开；人类接触一个陌生物体时，也能根据其形状、材质，大致判断如何抓取、施力。</p>\n  <p>对于机器人而言，<strong>物理直觉的价值在于降低学习新任务的成本。</strong>也就是说，机器人可以先通过大规模低成本数据获得物理常识，缩小动作探索范围，再通过轨迹、力觉、触觉等精细数据完成动作对齐，而不必为每一项新任务从零开始学习。</p>\n  <p>在技术路线上，与追求逼真画面生成的显式世界模型不同，「RhOS」选择<strong>在隐空间中学习物理世界的状态、交互与因果关系</strong>——模型关注的并非下一帧画面长什么样，而是执行某个动作后，物体和交互环境的状态将如何变化。</p>\n  <p>具体而言，「RhOS」通过物理直觉模型与策略模型、价值模型的协同，结合高频推演、因果搜索，以及时空表征对齐、反事实学习等机制，尝试将游戏、人类视频与机器人数据纳入同一物理智能学习框架。</p>\n  <p>这一技术路线的阶段性成果，目前发表于CVPR 2026的交互式物理因果推理器IPR-1“千世界本能”（World Instinct）。</p>\n  <p>据介绍，该模型首先在1000个不同游戏中学习动作、物体与因果规律，随后进入200个从未见过的游戏，在冻结模型权重、没有攻略及人工示范的条件下接受盲测。李永露向硬氪介绍，IPR-1实现了在陌生游戏中的零样本迁移，表现超过多种显式、隐式世界模型及模仿学习方法。</p>\n  <p>除了构建<strong>以物理直觉为核心的基座模型之外，「RhOS」现阶段也把重点放在建设数据治理和Infra上。</strong></p>\n  <p>在李永露看来，具身数据真正昂贵的地方，不只是采集本身，而是大量采集之后仍然无法有效用于训练。尤其当采集规模扩大后，低频交互、简单动作容易被反复采集，而高频交互、复杂接触的长尾动作仍然缺乏。</p>\n  <p>因此，<strong>「RhOS」数据基础设施的核心并非单纯扩大采集规模，而是控制数据分布——</strong>在采集前规划行为空间，识别不同任务间的动作共性，并通过低成本数据覆盖部分高成本任务所需的行为分布。</p>\n  <p>目前，「RhOS」已建立覆盖多源数据生产、多种类数采设备和执行器、模型化治理、训练验证与部署回流的数据体系。</p>\n  <p>在数据生产端，公司同时布局<strong>游戏数据、第一及第三视角人类全身视频、多视角世界模型视频、力视触高频数据，以及机器人专家数据，</strong>分别用于学习交互因果规律、人类行为与物理常识，以及精细操作和机器人本体对齐。</p>\n  <p>围绕不同类型的数据，公司也开发了一系列<strong>技术工具</strong>。比如，HAJL通过AI实时辅助人类示教，降低专家数据的生产成本；被ECCV 2026接收的HAT-4D，将普通单目视频转化为包含三维几何与物理关系的训练数据；自研的AetheRock臂戴式示教系统，则集成视觉、触觉与力觉传感，降低高价值接触数据的采集门槛。</p>\n  <p>在数据治理端，「RhOS」通过<strong>数据治理Agent和工具模型</strong>，对数据进行清洗、重建、标注、分布控制与价值预判。除了判断数据是否合格，还要预判其对下一轮模型训练的价值，据此调整后续采集的任务、场景、物体及方式。</p>\n  <p>这意味着，与先大量采集、再筛选数据的方式不同，「RhOS」采取的是<strong>“边训边采”的模式，由模型训练及评测结果反向指导数据生产</strong>。据「RhOS」内部统计，<strong>这套体系已使数据良率达到70%以上，每小时有效数据的综合成本较行业一般水平降低30%—40%。</strong></p>\n  <p>商业化方面，在持续研发物理直觉模型的同时，「RhOS」已开始通过数据、模型及相关技术服务获取收入，并借此摊薄模型研发成本、积累高价值训练数据。</p>\n  <p>据李永露介绍，<strong>在游戏世界模型方向，「RhOS」已获得数千万元订单</strong>。目前，公司已公开发布多智能体共享世界模型Khora并开放试玩。该模型不依赖逐帧视频生成，而是在表征层维护多个智能体共享的世界状态，现阶段可服务于游戏及交互内容，未来有望延伸至多机器人协作等场景。</p>\n  <p>在具身数据方向，「RhOS」也正与产业伙伴开展合作，面向模型公司、机器人厂商提供数据、评测及模型训练支持。</p>\n  <p><strong>以下是硬氪与李永露的交流（略经摘编）</strong></p>\n  <p><strong>硬氪：您目前的研发方向分为哪些？</strong></p>\n  <p><strong>李永露：</strong>2022年建立自己的实验室之后，我确定了两大研究方向。第一是机器人学习的数据Infra，包括数据定义、数采设备、人类数据挖掘、数据配方、质量评价及模型评测等。早期很多人认为这是纯工程问题，但实际上背后需要大量学术研究。</p>\n  <p>第二是模型。传统CV、NLP模型很难直接用于机器人，人类的运动和物理交互需要高频决策，因此需要全新的模型架构。我们将这一层定义为物理直觉模型，也就是现在行业所说的System 1。</p>\n  <p><strong>硬氪：您如何判断当前具身智能行业的发展阶段？</strong></p>\n  <p><strong>李永露：</strong>未来一年半左右仍然是具身智能的基建期，数据、模型和硬件都在螺旋式迭代。目前这个震荡周期还没有过去，我比较理想的判断是，2027年下半年或2028年上半年，行业会进入一个预期和收获都更加稳定的阶段。</p>\n  <p>当模型能够在成百上千个场景中取得及格的分数，就可以通过部署和在线运行积累数据，形成数据与训练的飞轮。那个时候，具身智能才可能真正进入高速发展期。</p>\n  <p><strong>硬氪：您认为此前行业的数据生产方式存在哪些问题？</strong></p>\n  <p><strong>李永露：</strong>目前绝大多数数据供应商做的是第一视角人手视频，或者少量UMI数据。这些数据主要适用于部分预训练，质量和训练效果很难保证。有些公司号称拥有几百万乃至上千万小时的数据，但无论是多样性还是分布质量，都距离预期有较大差距。目前行业数据良率能达到20%—30%。</p>\n  <p>原因是很多公司在采集之前，并不知道模型真正需要什么。一个好的数据公司，应该能够提前为模型公司准备下一阶段需要的数据。只有懂模型、能够把模型做好的公司，才能把数据做好。</p>\n  <p><strong>硬氪：在数据生产方面，你们与其他公司的策略有什么不同？</strong></p>\n  <p><strong>李永露：</strong>我们不仅拓展第三视角、人体全身等新的数据形式，也特别重视数据的长尾问题。</p>\n  <p>比如，现在整个行业可能采集了几百万小时的抓取和放置数据，但实际上，这类任务可能只需要5万小时甚至更少的数据。</p>\n  <p>当大家都在采集抓取和放置数据时，我们会<strong>提前采集未来可能变得非常昂贵的长尾数据</strong>。这些数据往往很难采集，需要特殊的力觉、触觉传感器，或者复杂的视觉处理技术。我们过去在人类行为理解、动作重建、4D模型等方面的积累，都可以转化为数据处理工具。<strong>要把大模型做好，必须先把小模型玩转</strong>。</p>\n  <p>语言大模型可以利用已经存在的互联网数据，但具身智能没有这样的基础设施。就像做一个蛋糕，我们不是从买奶油、蛋糕坯开始，而是从种地、撒种子开始。我们实际上是在从零建设具身智能的互联网。</p>\n  <p><strong>硬氪：怎么判断数据产品未来的趋势？</strong></p>\n  <p><strong>李永露：</strong>从趋势看，数据产品会朝着精细化、多模态、全身覆盖的方向演进，今天流行的数据形态还会变化。要把握这个趋势，光会采数据是不够的：首先要懂模型，才能预判下一阶段真正需要什么数据；其次要有更强的成本控制能力，让数据成为一门可持续的生意；还要有软硬件联合设计的能力，让传感器和采集设备跟着模型需求一起迭代。这正是我们的强项。</p>\n  <p><strong>硬氪：GPT-6的进步，会不会削弱现有具身智能模型公司的价值？</strong></p>\n  <p><strong>李永露：</strong>大模型越来越强，下一步必然是从数字世界进入物理世界，这恰恰是我们做好具身模型的机会，RhOS会基于物理AI Infra反向构建我们自己全新的基模，真正实现从Day One就考虑物理精细交互、安全的基模型和数据Infra，从而让机器人更接近人一些，最终通向物理世界的AGI。</p>\n  <p>举个例子，人类保持平衡、打乒乓球，可能需要几十到几百赫兹的决策频率，而现在的大模型只有几赫兹，甚至零点几赫兹。比如，机器人倒水时，模型需要判断倾斜15度还是20度，但水不可能等它思考完再往下掉。</p>\n  <p>解决这一问题有两种路线：一种是分别发展高频和低频模型，另一种是通过蒸馏将大模型变成小模型。我更倾向于第一种。</p>\n  <p>我们需要尽快做出一个高频的中小型模型，与GPT-6这样的通用模型搭配，形成System 1和System 2的快慢系统，让机器人能够边运行、边积累数据，不断提升能力。</p>\n  <p><strong>硬氪：除了隐空间世界模型，做好快系统还需要解决哪些技术问题？</strong></p>\n  <p><strong>李永露：</strong>第一，如何将力觉、触觉等模态融入VLA模型。目前相关传感器还不够成熟，数据量少、噪声多，不能盲目进行预训��。</p>\n  <p>第二，夹爪、灵巧手等执行器与算法是强耦合的，需要进行协同设计。第三，如何将强化学习与控制更好地结合，让机器人实现高频决策和实时纠错。</p>\n  <p>真正的纠错，并不是机器人在第二个步骤犯错后，再从第一步重新开始，而是发现没有夹住物体后，下意识地将夹爪往下调整一点。这种小尺度、动态的纠错，才是快系统需要解决的问题。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261130/v2_46c5d28e61c6405397776b001b3168f9@1199336245_oswg79490oswg1280oswg399_img_jpeg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">end</p>\n  <p>&nbsp;</p>",
+      "category": "tech",
+      "published_at": "2026-11-30T05:33:12+00:00",
+      "fetched_at": "2026-11-30T05:53:06.122151+00:00",
+      "fingerprint": "698706c2d99892cb"
+    },
+    {
+      "source": "少数派",
+      "title": "ArcZip：更关心「下一步」的解压工具",
+      "url": "https://sspai.com/post/119133",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/119133\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-11-29T07:54:33+00:00",
+      "fetched_at": "2026-11-30T05:53:04.484827+00:00",
+      "fingerprint": "891c2bdf6f1446c1"
+    },
+    {
+      "source": "少数派",
+      "title": "派早报：Anthropic 否认 Claude 故意破坏行为",
+      "url": "https://sspai.com/post/119766",
+      "summary": "<p>Anthropic 否认 Claude 故意破坏行为</p><p>OpenAI 反诉苹果窃密</p><p>SpaceX 与特斯拉接近达成合并</p><p>华为以特朗普命名总部走廊</p><p>Starlink 限速制约乌军无人机作战</p><p>多家电动自行车企业被约谈要求妥善处理退车</p><p>看看就行的简讯</p><p>少数派的近期动态</p><p>你可能错过的好文章</p><a href=\"https://sspai.com/post/119766\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-11-29T23:29:35+00:00",
+      "fetched_at": "2026-11-30T05:53:04.484820+00:00",
+      "fingerprint": "bfde489191809759"
+    },
+    {
+      "source": "少数派",
+      "title": "思维导图：要自己「画」，不要「读」别人的",
+      "url": "https://sspai.com/post/119533",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/119533\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-11-30T03:13:36+00:00",
+      "fetched_at": "2026-11-30T05:53:04.484809+00:00",
+      "fingerprint": "c5986f9d115c6fb9"
+    },
     {
       "source": "BBC World News",
       "title": "Google halts 'illegal construction' of Belgian AI data centre",
@@ -1611,256 +1881,6 @@
       "published_at": null,
       "fetched_at": "2026-11-24T08:05:31.966125+00:00",
       "fingerprint": "c6cc940d0e238b2a"
-    },
-    {
-      "source": "The Guardian - World",
-      "title": "Russian warship sinks in Benghazi after suspected Ukrainian drone attack",
-      "url": "https://www.theguardian.com/world/2026/nov/22/blast-russian-ship-suspected-drone-attack-benghazi-libya",
-      "summary": "<p>No one has claimed responsibility for the strike on the vessel, which had docked on its way back to Russia</p><p>A Russian warship docked in the Libyan port city of Benghazi was struck in the early hours of Sunday in a suspected Ukrainian sea drone attack, causing a dramatic night-time explosion and the sinking of the vessel.</p><p>The strike severely damaged the Merkury, a Russian navy corvette that had stopped to refuel and take on supplies, according to Libyan officials from the country’s eastern government.</p> <a href=\"https://www.theguardian.com/world/2026/nov/22/blast-russian-ship-suspected-drone-attack-benghazi-libya\">Continue reading...</a>",
-      "category": "politics",
-      "published_at": "2026-11-22T21:33:44+00:00",
-      "fetched_at": "2026-11-23T05:27:09.901013+00:00",
-      "fingerprint": "0a72272c8d43a3ce"
-    },
-    {
-      "source": "BBC World News",
-      "title": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
-      "url": "https://www.bbc.co.uk/news/articles/cqe9k09j9jv4o?at_medium=RSS&at_campaign=rss",
-      "summary": "AI employees in the industry's epicentre - San Francisco - worry that the sector is overheated.",
-      "category": "politics",
-      "published_at": "2026-11-23T00:08:00+00:00",
-      "fetched_at": "2026-11-23T05:27:09.819713+00:00",
-      "fingerprint": "6352bd0d59b48f2b"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Boy, 7, pulled alive from rubble hours after Russian strike on Ukraine, rescuers say",
-      "url": "https://www.bbc.co.uk/news/articles/cqdr15l32d3go?at_medium=RSS&at_campaign=rss",
-      "summary": "Ten people are dead in the attack on Dymer, with rescue efforts ongoing to find those still missing from the residential building.",
-      "category": "politics",
-      "published_at": "2026-11-23T04:44:00+00:00",
-      "fetched_at": "2026-11-23T05:27:09.819709+00:00",
-      "fingerprint": "88ba4b4797cf6601"
-    },
-    {
-      "source": "BBC World News",
-      "title": "What's next after no deal at COP31 climate talks?",
-      "url": "https://www.bbc.co.uk/news/videos/cr1ewge81q4qo?at_medium=RSS&at_campaign=rss",
-      "summary": "The talks have been the longest-running in the summit's history, with negotiations breaking down two days after they had been due to end.",
-      "category": "politics",
-      "published_at": "2026-11-22T18:57:24+00:00",
-      "fetched_at": "2026-11-23T05:27:09.819704+00:00",
-      "fingerprint": "4d2dfd34c10fd72a"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Longest-ever UN climate talks end with no deal as deep divisions exposed",
-      "url": "https://www.bbc.co.uk/news/articles/cqwy06zrd26lo?at_medium=RSS&at_campaign=rss",
-      "summary": "The prime minister of Australia, which co-hosted COP31, attributed the failure to \"difficult geopolitical times\".",
-      "category": "politics",
-      "published_at": "2026-11-23T05:15:06+00:00",
-      "fetched_at": "2026-11-23T05:27:09.819697+00:00",
-      "fingerprint": "e4dc3fa8f4ea0ce6"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "你的孩子會說謊嗎？這或許並非壞事",
-      "url": "https://www.bbc.com/zhongwen/articles/crvg2lyq7dxvo/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "父母可能會因為孩子撒謊而生氣，但專家解釋說，這是孩子人格成長的過程",
-      "category": "politics",
-      "published_at": "2026-11-23T00:10:13+00:00",
-      "fetched_at": "2026-11-23T05:27:09.746051+00:00",
-      "fingerprint": "2be70a328ee8115d"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "以毒攻毒？道路安全研究人員找 《GTA》幫忙",
-      "url": "https://www.bbc.com/zhongwen/articles/c8p3vdpxwk5xo/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "《俠盜獵車手》（GTA）系列中，玩家駕車在虛構城市裡橫衝直撞、大肆破壞，本來就是遊戲樂趣之一。但研究人員卻有不同想法。",
-      "category": "politics",
-      "published_at": "2026-11-22T06:19:03+00:00",
-      "fetched_at": "2026-11-23T05:27:09.746046+00:00",
-      "fingerprint": "90878552ed4d9ff4"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "Anthropic公司或許已解決重大數學難題：黎曼猜想",
-      "url": "https://www.bbc.com/zhongwen/articles/cwe85gr487dno/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "Anthropic公司或許已解決重大數學難題：黎曼猜想",
-      "category": "politics",
-      "published_at": "2026-11-23T00:10:59+00:00",
-      "fetched_at": "2026-11-23T05:27:09.746041+00:00",
-      "fingerprint": "5f715a8024f2a946"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "說唱歌手出身尼泊爾新總理首訪印度：如何平衡對華關係",
-      "url": "https://www.bbc.com/zhongwen/articles/c64gn9jl5lveo/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "說唱歌手出身的尼泊爾新總理沙哈首訪印度，盼重啟關係並爭取山洪重建援助，但邊界爭議與經驗不足成考驗",
-      "category": "politics",
-      "published_at": "2026-11-23T00:09:54+00:00",
-      "fetched_at": "2026-11-23T05:27:09.746036+00:00",
-      "fingerprint": "6ddb573c32e0a169"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "COP31未能達成重大氣候協議，談判暴露出嚴重分歧",
-      "url": "https://www.bbc.com/zhongwen/articles/cm4gn2l17w5go/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "最終的協議草案未能被歐盟、太平洋島國和其他國家接受，因為它沒有直接提及化石燃料，而化石燃料是全球暖化的主要原因。",
-      "category": "politics",
-      "published_at": "2026-11-23T05:15:09+00:00",
-      "fetched_at": "2026-11-23T05:27:09.746027+00:00",
-      "fingerprint": "dfbf51bf0d391dff"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "The Birds of GTA 6: A Field Guide to Vice City and Leonida's Wildlife",
-      "url": "https://www.audubon.org/magazine/birds-of-gta-6-field-guide-vice-city-wildlife",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-11-23T05:27:09.467959+00:00",
-      "fingerprint": "7279785142919f7c"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Masullo on the Riemann Hypothesis",
-      "url": "https://johncarlosbaez.wordpress.com/2026/11/22/masullo-on-the-riemann-hypothesis/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-11-23T05:27:09.467880+00:00",
-      "fingerprint": "94c610bf6ad92fcd"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-      "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-11-23T05:27:09.467790+00:00",
-      "fingerprint": "a9f7ae49b5fbd4f4"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "XNU Linux: Full OS X GUI Userspace on Linux",
-      "url": "https://github.com/AFK-surf/xnulinux",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-11-23T05:27:09.467702+00:00",
-      "fingerprint": "b7cf04a84828baaf"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
-      "url": "https://spelunkr.tv",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-11-23T05:27:09.467595+00:00",
-      "fingerprint": "eab63579d6f6bbeb"
-    },
-    {
-      "source": "The Verge",
-      "title": "Binding of Isaac developer removes AI music from Repentance Plus",
-      "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-      "summary": "The Binding of Isaac: Repentance Plus has spent the last few days getting review-bombed on Steam after it was discovered that a particular segment of the game used AI music. Reddit user ShweetsStuff discovered the songs used during a Grand Theft Auto-themed section. They found several audio files with Suno metadata that pointed back to [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-11-22T17:25:20+00:00",
-      "fetched_at": "2026-11-23T05:27:09.052369+00:00",
-      "fingerprint": "28c764e2cf8a36ef"
-    },
-    {
-      "source": "The Verge",
-      "title": "Delta flights in and out of Atlanta delayed due to system outage",
-      "url": "https://www.theverge.com/transportation/1039779/delta-flights-delayed-system-outage",
-      "summary": "All Delta flights in and out of Atlanta are facing significant delays on Sunday due to a problem with the system that calculates a plane's weight and balance. Hartsfield-Jackson Atlanta International Airport is Delta's largest hub and one of the busiest airports in the world. While only Delta is impacted at the moment, disruptions at [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-11-22T17:46:44+00:00",
-      "fetched_at": "2026-11-23T05:27:09.052364+00:00",
-      "fingerprint": "a3c4e1668af85726"
-    },
-    {
-      "source": "The Verge",
-      "title": "We haven’t seen the last of the major tech outages",
-      "url": "https://www.theverge.com/tech/1039851/major-tech-outages",
-      "summary": "Over the last week or so, we have seen a nationwide FAA ground stop, a multi-day Outlook outage that brought entire companies to a standstill, and a banking outage at JPMorgan Chase. But the consensus is that there are more to come. Director of National Intelligence Jay Clayton told CNN: \"The American people should be [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-11-22T22:48:02+00:00",
-      "fetched_at": "2026-11-23T05:27:09.052360+00:00",
-      "fingerprint": "7d27fffa3906bd9a"
-    },
-    {
-      "source": "The Verge",
-      "title": "Kodak’s next collectible is a tiny digital photo frame that doubles as a tracker",
-      "url": "https://www.theverge.com/tech/1038650/kodak-slidetag-keychain-photo-display-tracker-find-my-hub-google-apple-e-ink",
-      "summary": "After expanding its Charmera collection with a Millennium Edition featuring Y2K-inspired designs earlier this year, Reto's follow-up to its tiny Kodak camera is an equally small digital photo frame you can use to display your shots. But while the Charmera's usefulness stopped at snapping grainy photos and terrible videos, the Kodak SlideTag goes one step [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-11-23T03:00:00+00:00",
-      "fetched_at": "2026-11-23T05:27:09.052351+00:00",
-      "fingerprint": "587386f956d0e545"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "8点1氪丨黄仁勋遭董事会罢免主要原因曝光；零跑汽车回应“A10后备厢被几箱啤酒压穿底”；PS5 Pro涨至1.6万元",
-      "url": "https://36kr.com/p/4081573022552962?f=rss",
-      "summary": "<h2>今日热点导览</h2>\n  <ul>\n   <li>美国证券交易委员会据悉正对英伟达潜在会计问题展开调查</li>\n   <li>同名同姓引误读，搜狐张朝阳辟谣“被出具警示函”</li>\n   <li>小米从小鹏挖来了欧洲汽车业务负责人</li>\n   <li>菜百股份提示贵金属市场波动风险</li>\n   <li>马斯克称FSD V15下个月将全面推送</li>\n  </ul>\n  <h2>TOP 3大新闻</h2>\n  <p><strong>黄仁勋遭董事会罢免主要原因曝光：缺乏坦诚</strong></p>\n  <p>两名熟悉英伟达董事长及其他董事私下讨论情况的人士透露，最终促使董事会做出决定的，是和黄仁勋“缺乏坦诚”、“撒谎”有关的多项问题。消息人士称，黄仁勋在11月8日承认存在婚外情。在随后数日，更多婚外情传闻浮出水面，其中据称包含一名直接下属。一名接近董事会的消息人士告诉《连线》：“可以确认的是，黄仁勋存在撒谎行为，该情况从2025年10月一直持续到近期事件。”知情人士表示，第一段婚外情曝光之后，董事会极为震怒。一名了解董事会想法的消息人士表示，罢免黄仁勋最主要的动因是“撒谎”。“这关乎诚信与信任。”该人士称。（新浪财经）</p>\n  <p><strong>零跑汽车回应“A10后备厢被几箱啤酒压穿底”：系下层独立储物盒受损，非底板或整车承载结构损坏</strong></p>\n  <p>11月20日晚，针对网传零跑A10后备厢被几箱啤酒压穿底一事，零跑汽车发布《关于零跑A10后备厢储物盒的情况说明》称，近日关注到网络上流传的零跑A10后备厢下层储物盒受损的相关视频。公司高度重视，第一时间联系用户并对车辆进行了检测。经核实，本次受损部件为后备厢盖板下方的独立储物盒，系装载物品超过其设计承重上限所致，并非后备厢底板或整车承载结构受损。（济南日报）</p>\n  <p><strong>《GTA6》带动PS5价格持续上涨，Pro版本涨至1.6万元</strong></p>\n  <p>《侠盗猎车手6》（GTA 6）带动PS5价格持续上涨。目前PS5 Pro的价格仍在进一步走高。截至11月21日发稿，天猫自营国行PS5 Pro数字版报价11499元，港版报价15999元。得物App上，国行数字版报价8899元，港版报价12056元。多个平台的报价相比《GTA6》发售当天，普遍上涨1000至2000元。也就是说，想在自己家里用上能增强GTA6画面的PS5 Pro，实际支出普遍在8000元以上，港版现货甚至涨至1.6万元。（蓝鲸新闻）</p>\n  <h2>AI最前沿</h2>\n  <p><strong>腾讯姚顺雨团队：Hy4仍有很大改进空间，计划训练更大规模模型</strong></p>\n  <p>11月21日凌晨，腾讯首席AI科学家姚顺雨带着混元团队出现在海外社交媒体社区，做了一场文字AMA（公开问答）。问答环节，有人直言：字节跳动和Kimi等（参数量）似乎都在往3T甚至5T推，你们为什么停在700B？混元团队回应：“Hy3和Hy4已经证明，较小的模型也能超越较大的模型，而且更便宜。”不过，混元团队也表示，Hy4仍有很大的改进空间，尤其是通过后训练。“我们正投入大量精力进行大规模强化学习，同时继续改善用户体验和模型安全。我们还计划训练更大规模的模型。”（每日经济新闻）</p>\n  <p><strong>困扰数学界167年的黎曼猜想被AI辅助证明</strong></p>\n  <p>上周末，数学界被一条重磅消息刷屏——人工智能公司Anthropic的数学家莱文特·阿尔珀格（Levent Alpöge）在其个人网站发布声明，称自己在AI模型Claude的协助下，找到了困扰数学界167年的黎曼猜想及其推广形式广义黎曼猜想的证明方法。该消息爆出后，在数学界引发震动。北京时间11月21日晚间，著名数学家、清华大学求真书院院长、菲尔兹奖得主丘成桐对该事件发表看法称：“这是一个伟大的贡献，也可以讲震动了全世界，表示数学进入了一���新的纪元。”（新京报）</p>\n  <h2>大公司/大事件</h2>\n  <p><strong>美国证券交易委员会据悉正对英伟达潜在会计问题展开调查</strong></p>\n  <p>据美国媒体11月20日引述知情人士消息报道，美国证券交易委员会（SEC）正在对英伟达潜在会计问题展开调查。这一消息进一步加剧英伟达投资者的担忧情绪，英伟达股价当天跌超14%，报125.5美元，较10月高点243.4美元跌超48%，接近腰斩。从单周来看，英伟达股价重挫23%，创2008年10月以来最大单周跌幅，单周市值缩水近9000亿美元（约合人民币超6万亿元）。对比其10月6日的历史最高价，英伟达市值已累计蒸发约2.7万亿美元（约合人民币超18万亿元），最新市值为3.03万亿美元，排在苹果、微软和Alphabet之后。（央视财经）</p>\n  <p><strong>段永平：不碰非上市公司，字节估值在6000亿美元会有兴趣的</strong></p>\n  <p>11月21日，此前表示字节估值在6000亿美元会有兴趣的知名投资人段永平，进一步作出说明：“我昨天说如果字节估值在6000亿我会有兴趣，但潜台词是上市后哈。除非极为特殊的情况，我是不碰非上市公司的。”段永平也通过雪球账号“大道无形我有型”解释了作此说明的原因。“最近好几个私底下想办法找我要卖给我的人，这是我出来说明一下的原因。”段永平强调，“只投上市公司的一个很重要的原因就是简单省事，不需要私底下跟任何人打交道。”（界面新闻）</p>\n  <p><strong>韩国高考AI作弊事件发酵，教育部长引咎辞职</strong></p>\n  <p>当地时间11月22日，韩国教育部长官崔教振辞去职务，为韩国2027年度大学修学能力考试（韩国高考）期间防范高科技作弊措施不足引发混乱而承担责任。近期，韩国发生多起利用人工智能工具作弊事件，引发民众广泛担忧。韩国教育部20日说，在19日举行的高考中查处了111名违规携带智能设备的考生。李在明20日在总统府青瓦台召开会议，呼吁对高考制度进行全面改革，应对人工智能快速发展下，各类新型作弊手段给考试公平带来的挑战。（央视新闻）</p>\n  <p><strong>同名同姓引误读，搜狐张朝阳辟谣“被出具警示函”</strong></p>\n  <p>北京证监局近日披露的一份对“张朝阳”采取出具警示函措施的决定在网络传播，部分舆论将该“张朝阳”与搜狐创始人、董事局主席兼首席执行官张朝阳关联。对此，张朝阳在搜狐视频关注流中回应称，此“张朝阳”并非本人，自己从未收到警示函，也未从事证券咨询业。他还调侃：“看来AI还是不行，区别不了同名同姓的人。”（第一财经）</p>\n  <p><strong>小米从小鹏挖来了欧洲汽车业务负责人</strong></p>\n  <p>从知情人士处获悉，前小鹏汽车西欧及南欧董事总经理强顺强已于今年9月加入小米汽车，出任国际业务部欧洲区董事总经理（Managing Director of Europe），常驻德国。截至目前，小米方面尚未对外官宣这一任命。小米公司暂未回应置评请求。（界面新闻）</p>\n  <p><strong>沐曦股份：曦云C系列GPU完成腾讯混元Hy4适配</strong></p>\n  <p>11月20日，腾讯混元正式开源Hy4。随后，沐曦股份宣布，旗下曦云C系列GPU完成Hy4的Day 0适配。（财联社）</p>\n  <p><strong>菜百股份提示贵金属市场波动风险</strong></p>\n  <p>近期受多重因素影响，贵金属价格波动显著加剧。菜百股份11月22日发布提示，请顾客树立理性稳健的配置理念，客观认知贵金属市场运行规律，高度重视市场价格波动风险，增强风险防范意识，理性投资，合理规划资产配置。（界面新闻）</p>\n  <p><strong>近期贵金属价格波动加剧，多家银行发布风险提示</strong></p>\n  <p>11月21日消息，近期贵金属价格波动加剧，工商银行、建设银行、招商银行11月20日发布关于贵金属市场波动风险的提示。工商银行建议投资者坚持适度均衡的原则，从中长期视角理性进行投资配置，守护资产安全。建设银行请投资者及时关注持仓情况和保证金余额变化情况，防范贵金属市场风险。招商银行提示投资者，合理控制贵金属资产持仓规模，避免短期投机或跟风交易，控制投资总量。（央视财经）</p>\n  <p><strong>金价一周跌了近9%，报告称黄金短期仍有下行压力</strong></p>\n  <p>当地时间11月20日，也就是上周最后一个交易日，现货黄金价格盘中最低触及每盎司3502美元，创14个月来新低。过去五个交易日累计跌幅接近9%，为八个月来最差单周表现。此外，黄金期货主力合约价格过去五个交易日的累计跌幅也接近9%。专家认为，近期黄金暴跌的头号推手是美联储政策的转向。瑞银在近期报告中指出，黄金目前较为重要的技术支撑位在每盎司3500美元附近，短期仍面临下行压力。不过瑞银认为，目前黄金相对于其他资产的估值已接近长期平均水平，技术指标也显示黄金处于超卖状态；此外，全球央行出于外汇储备多元化目的持续购金，以及金价回落后黄金首饰需求的恢复，也有助于稳定金价。（央视财经）</p>\n  <p><strong>华为星芒品牌总经理回应O1 PRO定价争议：努力贴近4999</strong></p>\n  <p>11月21日凌晨，华为OSTA星芒品牌总经理刘赫公布O1 PRO首销进展：16G版本已在全平台售罄，远超预期，12G版本仅部分门店和平台合作伙伴有现货，目前正在全力以赴协调产能和版本生产弹性。针对定价争议，刘赫回应称：“星芒要便宜还是星芒要创新，我们选择创新优先。”他也表示，在努力贴近4999这个国补后的价格，这一点导致其高配备货过于谨慎。（界面新闻）</p>\n  <p><strong>多家银行发债按下“暂停键”</strong></p>\n  <p>10月末以来，债券市场持续调整，部分商业银行的发债计划也按下了“暂停键”。截至11月20日，工商银行、浦发银行、兴业银行、郑州银行、张家港农商行、湖北银行均发布公告推迟了债券发行。业内受访人士向记者表示，此轮银行集体推迟发债是其在成本与时机之间的主动权衡，并非信用资质恶化的信号，但其所折射的债市负反馈链条值得关注。银行推迟发债的直接触发因素，是发行利率的显著上行。新发债券票面利率抬升，叠加二级市场承接意愿偏弱、认购偏谨慎，簿记定价容易偏离银行预期，发行人因而选择暂缓发行，等待更友好的利率窗口。（中证报）</p>\n  <p><strong>张雪称会考虑做外卖小哥用的电动摩托车</strong></p>\n  <p>11月22日，珠海国际赛车场举办的“张雪机车·京东机车嘉年华”现场，张雪提到，会考虑做能让外卖小哥用的电动摩托车，机车估计在1万到1.5万元左右。（南方都市报）</p>\n  <p><strong>集邦咨询：需求降温，11月电视、显示器及笔电面板价格或全面持平</strong></p>\n  <p>TrendForce集邦咨询公布了11月面板价格：2026年11月，电视、显示器、笔电面板价格与前月一致。电视面板方面，进入11月，电视面板逐步转入淡季循环，需求转弱，预计第四季主要电视品牌的采购动能将季减6%左右。虽然面板厂试图以减产控制供给，并结合零部件成本上涨的压力作为调涨价格的理由，但在整体需求动能放缓的背景下，品牌客户目前仍难以接受面板价格上涨，小型品牌与ODM客户也在年末库存调整及整体成本压力攀升影响下，不易接受面板价格调升，在整体需求偏弱的情况下，目前预估11月电视面板价格仍将维持全面持平态势。（证券时报）</p>\n  <p><strong>资金面扰动有限，流动性平稳跨月可期</strong></p>\n  <p>Wind数据显示，本周（11月23日—11月27日）央行公开市场有3795亿元隔夜逆回购到期，另有10000亿元MLF到期，两项合计13795亿元。受访专家普遍认为，临近跨月时点，央行将继续灵活运用各类公开市场操作工具，呵护流动性充裕，防范资金面出现较大波动。（中证报）</p>\n  <p><strong>CME“美联储观察”：美联储12月加息25个基点的概率为91.4%</strong></p>\n  <p>据CME“美联储观察”：美联储12月维持利率不变的概率为8.6%，加息25个基点的概率为91.4%，加息50个基点的概率为0%。美联储到明年1月维持利率不变的概率为3.2%，累计加息25个基点的概率39.1%，累计加息50个基点的概率为57.7%，累计加息75个基点的概率为0%。（界面新闻）</p>\n  <p><strong>软银孙正义被曝曾考虑1万亿美元收购SK海力士</strong></p>\n  <p>据知情人士透露，软银首席执行官孙正义近期接洽华尔街机构，商议融资推进一笔规模达万亿级美元的收购，目标是存储芯片巨头SK海力士，但软银发言人表示，孙正义现已不再积极推进该交易。软银发言人称：“软银会考察大量机会，这笔交易目前已不再纳入积极评估范围。”倘若软银推进收购，这将是这位OpenAI投资方做出的最大胆布局，让孙正义切入具备极高战略价值的存储芯片市场。</p>\n  <p>孙正义愿意考量这样一项看似遥不可及的交易，足以体现其野心。收购SK海力士的成本极为高昂。韩国SK海力士今年7月在美国上市，当前全球市值5800亿美元，而大约一个月前其估值更高。若按较高市值再加40%常规收购溢价，交易估值将接近1万亿美元。软银此前重仓OpenAI，资产负债表已经承压，目前尚不清楚其该如何筹措这笔收购资金。也没有迹象表明华尔街机构愿意为软银提供这笔融资。（新浪财经）</p>\n  <p><strong>特朗普批美联储利率太高，美联储主席陷两难</strong></p>\n  <p>当地时间11月20日，美国总统特朗普再度批评美联储，称当前利率水平过高，美联储的决策带有“政治属性”。不过，他说自己的这一表态并不是在责怪美联储主席凯文·沃什。分析认为，沃什由特朗普提名，如今正陷入现实两难，一方面，特朗普希望压低利率以提振市场、减轻偿债压力；另一方面，通胀维持在高位导致美联储不敢贸然降息，沃什需要在白宫的政治诉求与央行货币政策独立性之间寻找平衡。（央视财经）</p>\n  <p><strong>马斯克称FSD V15下个月将全面推送</strong></p>\n  <p>特斯拉CEO埃隆·马斯克在X平台上发帖称，FSD V15版本下个月将全面推送。他写道：“SFT（有监督微调）与其说是“微调”，倒不如说是“用电锯理发”！这种流程本应直接整合进基础训练阶段。而且，还要专门搞个“系统提示词”（system prompt），简直荒谬！模型默认的行为表现就该足够合理才对。上述观点在特斯拉的AI（虽然还称不上“超级”AI）上已经得到了体现。它是目前地球上最高效的AI。FSD V15下个月将全面推送。它一定会带来非凡的体验。”（新浪财经）</p>\n  <p><strong>马斯克：AI行业明年可能面临严重资金短缺</strong></p>\n  <p>11月22日，深度学习领域开源项目Keras创始人弗朗索瓦·肖莱（François Chollet）在社交平台X上发文表示，当前市场对人工智能（AI）基础设施存在两种判断：一种观点认为AI基础设施建设已经结束、算力需求见顶，本轮行情只是泡沫；另一种观点则认为，当下是难得的买入机会。肖莱列举了支撑后一种判断的几组数据：GPU现货价格仍在上涨，算力资源难以锁定；HBM和DRAM到2029年的产能基本已被订满，存储芯片供应预计持续紧张至2030年代；前沿模型训练算力约每5个月翻一番；AI推理业务利润率可达70%至85%。</p>\n  <p>对此，特斯拉首席执行官马斯克在该帖下回复表示，支撑如此大规模算力集群的供电、冷却以及稳定运行“极其困难”。他警告，人工智能行业明年可能面临严重的资金短缺，如果全行业从投入算力成本到设备稳定创收的周期累计推迟数月，仅营运资金一项就可能需要额外投入数千亿美元。（央视财经）</p>\n  <p><strong>郭明錤：谷歌预计将调整TPU 8t与8i系列2027年出货比重</strong></p>\n  <p>11月20日晚，天风国际证券分析师郭明錤发布最新产业调查显示，谷歌下修2027年、由博通设计的TPU 8i系列共约100万颗（以单价较高的8i Max/Whalefish为主）。此下修约占2027年TPU 8i系列出货量约20%。本次调查也指出，谷歌预计增加2027年由联发科设计的TPU 8t系列出货，但细节尚未确定。谷歌近几个月反复强调前沿模型研发优先取得算力，此次8t与8i系列出货比重的改变，正是在供应链紧张与数据中心供电受限下所做的调整。（界面新闻）</p>\n  <p><strong>甲骨文称已筹集履行与OpenAI合同所需全部资金，预计2029财年自由现金流超300亿美元</strong></p>\n  <p>甲骨文表示，已筹集履行与OpenAI基础设施合同所需的全部资金，本月早些时候完成最后一轮融资后，成为本轮投资周期中首家完成全部资金筹措的超大规模云服务商。公司称，相关融资方案已落实，后续与供应商的讨论仅涉及额外融资选择，不影响合同履行。甲骨文还表示，与OpenAI合作的阿比林园区已接近完工，下一座吉瓦级园区Shackelford已获得全部许可，英伟达Vera Rubin机架预计未来几周交付。公司预计2028财年下半年实现正自由现金流，2029财年自由现金流将超过300亿美元，并从当年起以自有资金支持未来增长。（财联社）</p>\n  <h2>投融资</h2>\n  <p><strong>源杰科技独家直投芯钬量子A++轮融资</strong></p>\n  <p>11月20日晚，上海芯钬量子科技有限公司宣布完成A++轮融资，由源杰科技独家直投。此前，公司天使轮、A轮及A+轮分别由慧眼资本、京东方显智链和交银资本投资。本轮融资后，芯钬量子将围绕工业AI与多物理场仿真能力的深度融合持续加大投入。芯钬量子表示，未来还将探索量子计算、超导、光子芯片、自旋电子及拓扑物态等前沿领域的应用需求。（界面新闻）</p>\n  <p><strong>整理丨</strong>娃娃菜</p>",
-      "category": "tech",
-      "published_at": "2026-11-22T23:50:57+00:00",
-      "fetched_at": "2026-11-23T05:27:08.932881+00:00",
-      "fingerprint": "db25c760b05f32bb"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "Babycare李阔：亲历一场风暴，许多模糊的理解变具体了｜专访",
-      "url": "https://36kr.com/p/4079471785186184?f=rss",
-      "summary": "<p>文｜任彩茹</p>\n  <p><span style=\"letter-spacing: 0px;\">编辑｜乔芊</span></p>\n  <p><span style=\"letter-spacing: 0px;\">2026年6月18日，一则“纸尿裤有毒”的消息登上热搜第一，业内外一片哗然。</span><br /></p>\n  <p>舆论带来的影响迅速而直观。这是618大促的最后一天，而Babycare作为被点名的品牌之一，当天退货率冲上90%。创始人李阔来到会议室的感受是，“气氛太压抑了，每个人的表情都如临大敌、委屈、肃穆”。他返回办公室，拿了一些饮料和巧克力，用轻松的语气说：“大家先吃点甜的，我们再来聊如何应对。”</p>\n  <p>舆论之前，Babycare今年上半年的业绩一路飘红，增速超过20%。</p>\n  <p>从事件的烈度和影响范围来看，这无疑是Babycare创立以来遇到过的最大危机。过去十多年，他们沿着“做人群品牌”、“做多品类”的思路一路攀爬，从婴儿背带、纸尿裤、纸巾，一步步成为0-6岁宝宝及其家人的消费首选，近两年又围绕卫生巾这样的泛母婴品类开拓了新品牌“小N”——据灼识咨询调研，2023年到2025年，Babycare位列国内母婴用品全渠道销售额第一。</p>\n  <p>过去五年，我们多次与李阔交流。对于许多事情，他身上常常同时存在着举重若轻的乐观，和某种未雨绸缪的警惕。</p>\n  <p>李阔对36氪谈到自己当下最在意的两个点，其中一个是“足够小的发展速度”——“事物发展就是这样，你不可能一路高歌猛进。”因此，即便前几年拥有陡峭增速，他也提早反思这是否因SPU（标准化产品单位）的拓展而出现虚高增长，推进“宽品类窄SPU”，鼓励团队开发更多“平流层大单品”，因为这才意味着更强的产品力、更健康的增长。今年，Babycare在内部颁布了《用户思维基本法》，核心是“不欺骗用户”，其中包括一份“不为清单”，小字营销等行为被明确列为红线。</p>\n  <p>警惕的另一层涵义也是敬畏。过去的谨慎与敬畏，让Babycare在舆论爆发时快速拿出“不含甲酰胺”的检测报告，也让他们没有执着于受害者般的自证，而是换位认识到“用户是更大的受害者”，在几次声明和复盘纪录片中真正“接住”用户的情绪。</p>\n  <p>李阔说，自己过去对企业的理解、对用户与品牌关系的理解，很多是模糊的设想。而亲历过一场风暴后，“那种理解变得更具体了”。</p>\n  <p>10月15日，四部门联合调查组公布结果，全国抽检的180个品牌、368批次纸尿裤成品样品均未检出甲酰胺。一位Babycare员工告诉我们，大家等这个结果等了太久，“当时办公室全是欢呼声，很多人哭了”。</p>\n  <p>在舆论“过去”后，我们重新见到李阔。正值双11大促的尾声，Babycare的办公室被忙碌和热闹的氛围填满，许多员工抽空去参加了公司的双11游园会，手拿奖品走在工区。</p>\n  <p>站在新的起点，这家年轻的巨头公司也再次上路。今年双11，Babycare位列抖音高端日安裤品类的第一名；2026年1-10月，其子品牌小N的销售额已经超过去年全年，它们是Babycare做一个多品类“人群品牌”的回响和潜力；当下占比还很小的海外业务同样还有极大空间。“Babycare要变成一个人群的默认选项，这一意义上增长潜力还是巨大的。”李阔告诉36氪。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261123/v2_a6fb1cfe7c224a25aafbc1d780aca1fc@5748245_oswg2770238oswg2560oswg1440_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">Babycare的部分产品矩阵</p>\n  <h2><strong>以下是36氪与Babycare创始人李阔的对话：</strong></h2>\n  <h3><strong>接住用户情绪，比自证更重要</strong></h3>\n  <p><strong>36氪：回到舆论突至的6月18号，那天你的第一反应是什么，做了什么？</strong></p>\n  <p><strong>李阔：</strong>我起床后信息就爆了，第一反应就是肯定出事了。我看了下大概内容，问同事有没有第一时间回应大家的焦虑，他们说已经发了声明。我就赶紧洗漱、去办公室，一进会议室，每个人的表情都是如临大敌，很委屈，很肃穆。</p>\n  <p>我内心知道我们肯定是没问题的，我有这样的信心和底气。但那天会议室的气氛太压抑了，我就回到我办公室，拿了很多甜的饮料、巧克力，我说大家先吃点甜的，我们再聊这个事情到底是什么性质、怎么应对。</p>\n  <p><strong>36氪：第一时间，你自己不觉得这是个特别严重的事情？</strong></p>\n  <p><strong>李阔：</strong>对。我说我们不是做过欧盟的检测吗，是包含甲酰胺这一项的，品控负责人说一直在做，都是“未检出”。我说那就尽快公布。当时是有一些这样的简单部署。</p>\n  <p><strong>36氪：舆论发生后，你们在五天里一共发了三份声明，还有一份用了《可怜天下父母心》这样的感性标题。</strong></p>\n  <p><strong>李阔：</strong>按照正常的危机处理方式，很多人确实建议我们“发一次声明就可以了”。但我们觉得首先要接住用户的焦虑，尤其是宝妈群体，她们也不知道该相信什么。所以我们把全部系列按两个标准再送检，在公证处的公证下，临时加急去复检。那两天跟救火一样，有多少检测结果，就先公布多少，因为你不能等150多个批次全部出结果再公布。</p>\n  <p>那三份声明并不符合所谓的公关应对科学标准，比如字数要少、不要讲太多，这是消费品牌在舆情处理上的黄金法则。但我觉得态度很重要，我们要站在宝妈这一边，正视、回应她们的情绪。</p>\n  <p><strong>36氪：那一刻你会觉得接住用户的情绪比自证更重要，这是你自己做客服悟到的，还是有谁提醒过你？</strong></p>\n  <p><strong>李阔：</strong>这首先是我的思维模式。我记得我们第一次交流，有聊过一个更底层的话题，就是所谓的同理心、悲天悯人。当舆情暴发的时候，有的创始人可能会觉得自己是受害者、用户是加害者，会觉得不公平、委屈，用自己的情绪裹挟整个团队的行为。但事实上，用户是更大的受害者群体。这是思维上的一种分水岭。</p>\n  <p>在那个时间点，我更在意的是两个群体：第一是用户，他们是受害者，非常痛苦；第二是我们的员工，他们��那个时间点也很痛苦。</p>\n  <p><strong>36氪：这件事情对生意的影响是什么？</strong></p>\n  <p><strong>李阔：</strong>当天我们的退货率达到90%，本来在那个大促时点，应该是暴涨的。后面会有一些爬升，但如果算平均值，至少损失了25%的销售吧。</p>\n  <p><strong>36氪：这是你创业以来遇到过的最大危机吗？</strong></p>\n  <p><strong>李阔：</strong>从事件本身的烈度和影响力来说，是最大的。</p>\n  <p><strong>36氪：但听说你在过程中几乎没有展现出任何焦虑情绪。</strong></p>\n  <p><strong>李阔：</strong>我如果表现出一点点焦虑，那我的VP们会有50%的焦虑感，传递给前线的可能是100%的焦虑。这对他们处理任何事情都只会是雪上加霜。</p>\n  <p>在这个层面，我觉得所谓的冷静、理性、克制还是挺重要的。另外，这个事情在我看来是对品牌的考验，它对于一家消费品公司的成长是一种必然，特别是在我们这个行业。</p>\n  <p><strong>36氪：“你们这个行业”的特点是什么？</strong></p>\n  <p><strong>李阔：</strong>就是品牌跟用户之间的信任非常重要，用户的怀疑、焦虑都比其他行业更多，所以你不能有半点闪失。我们内部有句话叫“秉父母之心做产品”。Babycare有12年历史，品类一直在变化，但我们对这件这句话的在意感、对涉及到品质安全的事情，在任何时间节点都没有任何放松。因为一旦这方面有问题，就是万劫不复，就是生与死、0和1。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261123/v2_fd5d58be610048a1bc185eceb2f10dc8@5748245_oswg1476453oswg1920oswg1080_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">扫描Babycare产品溯源码后的界面</p>\n  <p><strong>36氪：听说618之前业绩飘红时，你在群里还说到“居安思危”。</strong></p>\n  <p><strong>李阔：</strong>对，我们今年上半年业绩非常好，同比增长超过20%。我在管理层的会上说，现在形势一片大好，但我觉得可能会有一些大事要发生。</p>\n  <p><strong>36氪：你是开玩笑的还是真的这样想？</strong></p>\n  <p><strong>李阔：</strong>我自己是悲观的乐观主义者，下一个更大的危机永远可能发生。那句话我的确说了，但我内心确实觉得，事物发展就是这样，你不可能一路高歌猛进。只是我没想到那么快发生，而且真的是“倒闭级别”的事情。</p>\n  <h3><strong>亲历者是有质感的</strong></h3>\n  <p><strong>36氪：面对舆论，你需要表现得很冷静，但事实上你当时做的最坏打算是什么？</strong></p>\n  <p><strong>李阔：</strong>好像没有考虑这么多，反正肯定是要战到底。但对于战到底之后能不能看到曙光，我还是抱有很大的信心和希望。因为我们长期以来对产品品质的投入，特别是把风险物质管控作为底线，这些都让我相信我们兜得住。虽然焦虑，但没到绝望的程度。</p>\n  <p>其实我觉得创始人的角色，很多时候是“悲观的乐观主义者”。我个人是这样，状态偏谨慎、平静，但内核肯定是非常乐观的。出现这样的突发事件时，对未来的希望和乐观很重要。</p>\n  <p><strong>36氪：那几天，你看到的大家最焦虑的一面是什么？</strong></p>\n  <p><strong>李阔：</strong>换位思考一下，我们也会非常焦虑，公司上上下下，大家都是战斗的状态。但比我们更焦虑的是那些不明真相的宝妈，她们很多人第一时间带孩子去抽血，因为真的会很担心。</p>\n  <p><strong>36氪：除了纸尿裤外，Babycare其他业务受到的连带影响大吗？</strong></p>\n  <p><strong>李阔：</strong>其实也有，因为我们是一个多品类的品牌。用户会因为相信你纸尿裤的质量，而去买其他品类。反之，他们也会把对纸尿裤品质的在意，带到整个品牌。</p>\n  <p><strong>36氪：现在你觉得整个舆论危机算是过去了吗？</strong></p>\n  <p><strong>李阔：</strong>在我心里是过去了。</p>\n  <p><strong>36氪：在你心里它是什么时候过去的？</strong></p>\n  <p><strong>李阔：</strong>其实结果公布当天，业绩就有快速反弹，但我当时内心是没底的。直到我看到用户在官号下面的留言，以及我们发完那个纪录片后他们很真诚的评论，甚至还有用户自发给我们的片子投流，我才觉得这次危机过去了。你会看到用户不是观望的、怀疑的，而是真的更喜欢你了。赢得人心比数字更重要。除此之外，因为这件事情，我看到了公司的“上下同欲”。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261123/v2_166d3e76cff443d8a28ede6f7dba534d@5748245_oswg325045oswg814oswg752_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">Babycare发布的《一片安心》纪录片下的用户评论</p>\n  <p><strong>36氪：怎么理解？</strong></p>\n  <p><strong>李阔：</strong>我的一些朋友会问我，出了这个事情，你们有没有开什么动员大会、下什么SOP等等。其实没有。我的自信和底气在于我们的企业文化和价值观，这是日常的积累。大家都是这个企业的一份子，是owner，所以不需要有所谓的动员大会，每个人都想维护这家企业的声誉。我知道我们的员工也遭遇了很多委屈和骂名，面对误解百口莫辩，他们的内心肯定非常非常难过，但我们一起扛过来了。</p>\n  <p><strong>36氪：结论公布后，你们看到的用户、生意回弹情况是怎样的？</strong></p>\n  <p><strong>李阔：</strong>10月15号公布当天，有39万人冲进直播间，我们还挺感动的，说明有很多人在等一个定论。还有一些细节，比如有客户主动来“还钱”，因为618那天事情发生后申请了“仅退款”。还有非常多的鼓励和感动，有人跟客服说“我一直相信你们，你们要加油”。</p>\n  <p><strong>36氪：作为创始人，经历了这四个月，你自己的改变是什么？</strong></p>\n  <p><strong>李阔：</strong>对于这个行业，我原本以为自己已经很理解了。以前那种理解，是一个偏直觉和模糊的判断。但经历了这个事情后，那种理解变得更具象。以前你说所有东西都像在模拟，现在我是亲历的，而这种亲历者是有质感的。</p>\n  <p>这带来的另外一个变化，我觉得是更加敬畏。以前我们是非常谨慎、敬畏的，但现在更加敬畏。</p>\n  <p><strong>36氪：落到行动上会有什么变化？</strong></p>\n  <p><strong>李阔：</strong>就是在品质和用户信任上继续做多。首先，我们在实验室和质检中心的投入会加倍，其实我们很早就自建了CNAS实验室。未来，第三方权威检测和内部检测的交叉验证会继续加强。</p>\n  <p>对于供应链，我们的深度管控会继续加码。不仅管控上游的原材料供应商，还会溯源管控到原料供应商的供应商。</p>\n  <p>我们也在引入社会力量一起监督，包括邀请100位不同行业的专家，来共创、监督企业品质标准；我们还设立了百万检测监督基金，公众可以指定一个产品或系列，权威媒体独立委托送检，品牌全程不干涉，等等。</p>\n  <p><strong>36氪：你们把这四个月的经历拍了一部纪录片，很多人看完后觉得很感动，这背后有什么故事？</strong></p>\n  <p><strong>李阔：</strong>这是我比较自豪的一件事。这支片子完全是内部创意内部拍摄制作。最开始团队的想法是，把大家的真实经历重新找演员演绎出来。我说为什么要找演员，能不能就是真实的员工，用采访的方式讲讲大家这段时间的经历，不要脚本，也不要彩排。我们力求真实，不一定求表现力。但最后这个片子的互动量，在我们品牌历史上是最高的，看完用户在片子下面的那些评论我很感动。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261123/v2_9dce5fd4a4344333a89bb2e3b09d7ed7@5748245_oswg1696709oswg5940oswg3342_img_jpg?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">纪录片《一片安心》的封面</p>\n  <p><strong>36氪：还好没有用演员。</strong></p>\n  <p><strong>李阔：</strong>对，这是我今年比较明智的一个决策，真实感更重要。</p>\n  <h3><strong>更多阅历，更多敬畏</strong></h3>\n  <p><strong>36氪：过去我们也聊过第二曲线的问题。抛开这次突然的危机，对于Babycare下一阶段的增长来源，你有更确定的答案了吗？</strong></p>\n  <p><strong>李阔：</strong>其实Babycare跟很多品牌不一样的地方在于，我们是一个人群品牌，看的是LTV（全生命周期价值），所以它是多品类的。对我们来说，增长潜力在于用户通过一个品类认识Babycare，然后从怀孕到孩子6岁密集消费、复购。我一直觉得宝妈要记住很多细分品类的头部品牌，这件事情非常不合理，它背后最大的障碍在于没有一个品牌能把这些需求都解决得比较好。</p>\n  <p>Babycare要变成这个人群的默认选项，这个意义上增长潜力还是巨大的。第二个更具体的增长点在于，我们现在有一些破圈的品类，比如卫生巾、一次性内裤，增速都比较快，这背后是信任迁移。第三个点就是海外，还有很大空间。</p>\n  <p><strong>36氪：你们海外业务现阶段的占比有多大？</strong></p>\n  <p><strong>李阔：</strong>现在还非常小。但这也是公司的战略，因为我们觉得国内很多事情还完全没到天花板，所以还是更多聚焦国内。</p>\n  <p><strong>36氪：你觉得天花板在哪里，比如说你们吃掉纸品头部品牌的生意？</strong></p>\n  <p><strong>李阔：</strong>它不是一个完全镜像的战场。我们的一些增长比较好的品类，只能算进入市场，还不是细分行业第一，市占率有更大空间。所以战略取舍上，我们这几年要取的是国内，舍的是海外。但一旦国内触及天花板，海外会是一个更大的市场。</p>\n  <p><strong>36氪：你的意思是增长重心还在国内，国内的重心则是在纸尿裤以外的品类上做得更好？</strong></p>\n  <p><strong>李阔：</strong>对，其实我觉得产品力是永无止境的。我们现在的增长不来自于又增加了新品类，而是在已有品类里，每年把产品力做得更好。</p>\n  <p><strong>36氪：的确，Babycare一直都在做多品类。去年你也提到，你们的SPU会逐渐精简。</strong></p>\n  <p><strong>李阔：</strong>对，我们叫“宽品类、窄SPU”。在每一个细分品类里，聚焦头部大单品，这是我们近一两年在做的事，SPU个数在逐年减少。</p>\n  <p><strong>36氪：宽类窄品，这跟现在零售渠道转型的思路很像。</strong></p>\n  <p><strong>李阔：</strong>其实这也是一个组织和企业发展的必然。当你的势能在巅峰时，你做很多事情在业绩表现上看都是正确的。慢慢你会发现，一味拓品带来的增长未必是健康的。前两年我们增速也很快，但我自己感觉没那么健康，因为有可能你的业绩是通过虚增SPU来实现的。现在我觉得每年SPU要精简，但业绩还在增长，这才说明产品的战略正确。</p>\n  <p><strong>36氪：所以你认为的健康，就是跑出更多真正受认可的大单品。</strong></p>\n  <p><strong>李阔：</strong>我们内部有个词，叫“平流层大单品”。就像飞机经过对流层，要消耗很多燃料、推力，但一旦把产品做到那个点，用户普遍接受你的产品力了，那就进入平流层，每年迭代它就可以了。所以我们聚焦大单品的逻辑，就是奔着“平流层”去做。现在很多产品提案，我会说这只够直升机的高度，还没到平流层，这就意味着产品还不够好。</p>\n  <p><strong>36氪：你怎么判断一个产品能不能成为“平流层大单品”？</strong></p>\n  <p><strong>李阔：</strong>我们内部也有句话，叫“好到没话说的产品和服务”。</p>\n  <p><strong>36氪：好抽象。</strong></p>\n  <p><strong>李阔：</strong>对，但它也很直观，我的标准就是“好到没话说”。这里面包含很多客观和主观的标准，比如产品研发之前，我们要做想法测试，看用户是不是buy in你的想法。产品出来后也会有很多维度的打分。</p>\n  <p><strong>36氪：谁来打分？</strong></p>\n  <p><strong>李阔：</strong>有些是内部的，有些是宝妈群体。我一直在做产品，所以一般我看到一个产品，就能大概知道它有没有“好到没话说”，所以公司初期大多是我个人判断。现在我个人判断依然很重要，但整个组织的判断也很重要，至少在理性上，一个产品要穿透那些分数和流程，才能被立项。</p>\n  <p>这是产品上架之前的事情。另外我们还有句话，叫“产品上架的第一天才是研发真正的开始”。我们建了一个VOC（客户之声）体系，囊括了用户端的差评和反馈，直接接入产品设计和迭代，用户集中反馈的问题明确到责任人，一定要闭环掉。</p>\n  <p><strong>36氪：你提到今年上半年的增速超过20%，是哪些“平流层大单品”带来的？</strong></p>\n  <p><strong>李阔：</strong>纸尿裤算一个，还有紫盖湿巾、小N卫生巾，一次性内裤也在爆发式增长。</p>\n  <p><strong>36氪：为什么大多数品牌只能做好某一个品类，但Babycare有可能做好多个品类？</strong></p>\n  <p><strong>李阔：</strong>这是很好的问题。就像每个品牌都有自己的核心品类和所谓的“others”（其他品类）。那others是它真的做不好吗，还是没有一个机制来保证它做好？</p>\n  <p>我们从第一天起就确定要做人群品牌，要在多品类上解决宝妈的问题。我们讲“好到没话说的产品和服务”、“不为清单”、“平流层大单品”，包括我们的产品经理文化，都是鼓励大家迎难而上，做更长期的事情。</p>\n  <p><strong>36氪：发心以及机制。</strong></p>\n  <p><strong>李阔：</strong>对，发心上，看到行业没有被满足的巨大裂缝——那个裂缝就是宝妈要不断学习、不断踩坑，去明确每个细分品类的冠军是谁，这很痛苦。我们要通过多品类的优质产品供给来解决这个问题，同时要有足够的机制来保障。其实很多创始人都是聪明的，但他们的想法能不能在企业内部“发生”，这是非常重要的。</p>\n  <p>我现在非常关注的两个点，一是好到没话说的产品和服务，二是足够小的发展速度。</p>\n  <p><strong>36氪：你好像一直对“足够小的发展速度”很在意，为什么？</strong></p>\n  <p><strong>李阔：</strong>有可能我年纪大了，真的是这样。人有年龄，组织也有年龄。大概几年前，我对增速有执念，感觉发展能掩盖一切。这几年我更敬畏很多东西，对用户的理解、对商业的理解等等，我觉得这算是“阅历”。</p>\n  <p>有了这些阅历，我会问自己，内心最在意的点是什么？是规模吗，还是整个企业的发展状态、跟用户和员工之间的关系？如果唯KPI论，就会牺牲这些关系，我过去可能觉得规模很重要，但现在觉得平衡和舒服更重要。</p>\n  <p><strong>36氪：假如有一天Babycare的增速很平缓、或者为负，你会怎么样？</strong></p>\n  <p><strong>李阔：</strong>那也没问题，规模不是我最大的课题。</p>\n  <p><strong>36氪：你的最大课题是什么？</strong></p>\n  <p><strong>李阔：</strong>用户是不是越来越喜欢这个品牌，这是我第一在乎的。第二是员工的幸福感，是不是越来越喜欢这个企业。第三，因为你是一个商业组织，那上下游、工厂、渠道的合作伙伴怎么看待Babycare，他们的评价很重要。我们其实不会特别在意竞争对手和竞品，我觉得我们现在是代表整个行业在做事情，要有担当和责任感。</p>",
-      "category": "tech",
-      "published_at": "2026-11-23T02:09:12+00:00",
-      "fetched_at": "2026-11-23T05:27:08.932876+00:00",
-      "fingerprint": "2e533e1aca6bc06e"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "「傲意科技」完成数亿元D轮融资，具身智能业务再“上新”｜36氪首发",
-      "url": "https://36kr.com/p/4077898242380676?f=rss",
-      "summary": "<p>文 | 刘凌果</p>\n  <p>编辑 | 海若镜</p>\n  <p>36氪获悉，近日，上海傲意信息科技有限公司（以下简称“傲意科技”）宣布完成数亿元D轮融资，本轮融资由中兵顺景、长江资本、光谷产投等联合投资。这也是傲意科技年内完成的第二轮融资。今年3月，公司完成1.5亿元C轮融资，由中金资本旗下中金脑科学基金领投。</p>\n  <p>傲意科技成立于2015年，专注于脑机接口与具身智能交叉领域，围绕具身智能末端执行器，公司已形成涵盖多指夹爪与灵巧手在内的五大系列产品，二十余款SKU，服务全球近200家具身智能企业，覆盖精密装配、柔性分拣、服务机器人、具身智能研究等场景。</p>\n  <p>“过去四五年，公司收入一直保持翻倍增长。”傲意科技董事、副总裁张琦表示。</p>\n  <p>今年以来，傲意科技进一步将肌电技术用于具身数据采集，并推出EMG-EGO系统。随着具身智能产业发展，机器人训练对视觉、动作、力度等多模态数据的需求持续增加，多模态采集也逐渐成为新的技术方向。目前，公司自主研发的EMG-EGO系统已与国内外多家产业链企业开展合作，未来有望成为傲意具身业务新的增长点。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261120/v2_eba6570b4d6842f896c9b3e59bc7dcd6@6419480_oswg365939oswg948oswg681_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">傲意科技EMG-EGO系统</p>\n  <p>据介绍，操作人员佩戴傲意的肌电腕带，并结合双目摄像机完成抓取、装配等任务的过程中，系统可同步记录肌电信号、手部动作、物体状态等信息，形成可用于机器人训练的多模态操作数据。</p>\n  <p>这套方案主要解决行业当前高质量数据供给不足的问题。2026年世界互联网大会乌镇峰会上，工信部电子五所人工智能中心副主任李帅提到，国内具身智能有效数据存量约为百万小时，而头部厂商预估需求已达亿小时；真机数据采集成本也较高，达到500至1000元/小时。对此，张琦表示：“佩戴傲意肌电腕带像戴手表一样，不干扰原有工作流，数采成本将大幅降低，并能为行业提供更充足的数据。”</p>\n  <p>借数采方案可以观察到，傲意科技把在神经科学领域积累的信号采集、意图解析和机器人执行能力，延伸到了具身智能方向。公司围绕“神经接口—AI交互—机器人执行”搭建了一套技术底座，同一套神经信号与AI解析能力被复用到不同产品线中，逐步覆盖医疗康复、具身智能、工业和消费电子等四大场景，并形成多品类的产品组合。</p>\n  <p>这种能力复用也体现在产品策略上，同一系列内部，傲意基于同样的底层能力，快速推出不同型号，以响应下游需求。比如灵巧手，就围绕负载、响应速度、触觉精度和成本形成梯度：AP001侧重负载与压力感知，AP002强化响应速度，AP003加入三维磁触觉。这一梯度也折射出傲意的需求响应能力：初代产品主要解决多指协同和基础抓取；而当下游需求从“抓得住”转向“抓得稳、拿得准”，公司随即开发带触觉版本，及时跟进市场变化。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261120/v2_63e8a61d67544d18a5e7c886e5b21cff@6419480_oswg1880529oswg1312oswg984_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">灵巧手ROH-AP001</p>\n  <p>“我们的策略是一代产品在市场上跑量，一代产品正在研发，还有一代产品处于预研阶段。”张琦表示。</p>\n  <p>在具身智能领域，除了技术和产品，量产能力和销售渠道同样是企业能否跑通商业化的关键。当前，傲意科技已在珠海运营自建工厂，具备万台级年产能，核心部件实现100%自研自产。市场方面，公司持续拓展海外业务，产品与服务已进入100多个国家和地区。</p>\n  <p>据悉，去年年底至今年年初，傲意将研发体系拆分为机器人末端事业部和脑科学事业部：前者围绕灵巧手、夹爪和具身数据产品加快迭代，后者继续推进仿生手、神经康复外骨骼及脑机接口产品。</p>\n  <p>具身条线外，傲意也在持续加码医疗康复业务。据公司介绍，目前仿生手产品已相当成熟，正在推进面向脑卒中患者的手指外骨骼，通过神经电信号采集，识别患者的运动意图，辅助康复训练。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261120/v2_fc37464effea4a499e848f8e066d254c@6419480_oswg26556873oswg2626oswg2524_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">傲意科技 脑-肌-机三级康复体系</p>\n  <p>张琦表示，本轮融资将用于加速具身智能商业化进程。张琦还向36氪透露，公司目前正积极推进上市前的相关准备。</p>",
-      "category": "tech",
-      "published_at": "2026-11-23T04:17:13+00:00",
-      "fetched_at": "2026-11-23T05:27:08.932871+00:00",
-      "fingerprint": "352340a4849043d6"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "36氪首发丨清华系触觉系统公司做电子皮肤，获零一、智平方、松延动力等数千万元融资",
-      "url": "https://36kr.com/p/4081842109830016?f=rss",
-      "summary": "<p>作者&nbsp;|&nbsp;乔钰杰</p>\n  <p>编辑&nbsp;|&nbsp;袁斯来</p>\n  <blockquote>\n   <p>本文约4000字，建议阅读10分钟</p>\n  </blockquote>\n  <p>硬氪获悉，专注于机器人柔性电子皮肤和触觉智能系统的公司「元触万物」（Ubiligence）近日完成数千万元天使轮融资，由零一创投、无限基金、智平方、星连资本、松延动力、东山产投参与投资。万甲资本担任本轮及后面轮次融资独家财务顾问。</p>\n  <p>元触万物成立于2026年5月，技术源自清华大学电子工程系蒋琛副教授团队，同时邀请中国科学院外籍院士、英国皇家工程院、加拿大工程院、美国发明家学会四院院士Arokia Nathan为首席技术顾问。团队自2019年起开展基于薄膜晶体管（Thin-film transistor, TFT）的感存算一体柔性芯片研究，「元触万物」则在此基础上推进相关科研成果转化落地。</p>\n  <p>精细运动技能是人形机器人走向实际应用的一大瓶颈，触觉感知能力则被业内视为是“具身智能的最后一块拼图”。机器人要完成精细抓取、接触操作等任务，不仅需要知道物体在哪里，还需要判断接触位置、受力大小及其动态变化。</p>\n  <p>但随着电子皮肤上的触点数量从数百个增长至上万、数十万甚至百万级，传统的“传感器+后端计算”架构开始面临挑战：大量原始信号需要通过线束传输至后端处理，再将控制指令反馈给执行端，数据传输带来的带宽、功耗、延迟和布线压力随之上升。</p>\n  <p><strong>元触万物选择的技术路线，是将传感与部分计算能力集成到柔性电子皮肤中，利用TFT构建柔性触觉计算架构，让电子皮肤不再只是采集信号的薄膜，而是具备初步数据处理能力的柔性集成系统。</strong></p>\n  <p>元触万物希望打造的并非单一触觉传感器，而是类似“大面积柔性GPU”的系统，将触觉感知与轻量化计算结合起来。电子皮肤可以在前端完成触发判断，并在端侧进行第一层特征提取，再将压缩后的触觉特征传给机器人大脑，减少后端需要处理的数据量。</p>\n  <p>这一思路借鉴了人体神经系统的工作机制。人体并不会将所有感官信号都以相同方式传递给大脑，而是通过不同层级的神经回路完成信号处理，再由高低级中枢分工协作。元触万物希望将这种分层处理机制工程化，在触觉信息进入机器人主控系统之前，先由电子皮肤完成部分计算。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261123/v2_d8e67e3a33774450965446a9c3d3fc92@5920579_oswg509443oswg1080oswg609_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">（图源/企业）</p>\n  <p>元触表示，要实现这一架构，首先需要解决硬件形态的问题。传统高性能计算通常依赖硅基CMOS芯片，但这类芯片难以直接适配需要大面积覆盖、弯曲和贴合机器人曲面的电子皮肤，制造成本与部署方式也存在限制。</p>\n  <p>公司选择的技术路线是TFT。过去几十年，TFT被广泛用于显示面板，通过有源矩阵架构控制大量像素，实现大面积、规模化集成。机器人电子皮肤同样需要覆盖指尖、手掌、关节乃至全身，要求器件轻薄、柔性、可弯曲，并具备大面积制造能力。元触万物希望将TFT在大面积集成方面的优势迁移至触觉感知领域，让大量触觉单元能够在柔性基底上协同工作。</p>\n  <p>TFT要承担计算任务，需要解决工作电压较高、器件以单极性为主、良率等问题。<strong>清华团队自2019年起持续推进TFT感存算一体柔性芯片研究，在相关计算架构与系统集成方面积累了多年经验，这也是元触万物进行技术转化的基础。</strong></p>\n  <p>目前，元触万物已完成样机验证。公司披露的核心指标包括：感知单元数量超过1万个，空间分辨率为0.91毫米，力学灵敏度达到1毫牛顿，力检测范围为1毫牛顿至20牛顿，响应延迟为0.3毫秒，系统功耗为4.8毫瓦。</p>\n  <p>除器件指标外，公司还完成了多功能智能识别和灵巧手皮肤动态力学感知两项系统级演示。这意味着，电子皮肤除了输出传感信号，还开始具备对动态接触过程进行感知和处理的能力，可用于灵巧手抓握过程中的实时力学反馈，并进一步支持触觉识别任务。</p>\n  <p>产品落地方面，元触万物采取“由点及面”的推进路径：先从手指触觉模组切入，再拓展至全掌触觉方案，最终延伸至全身电子皮肤。手指是机器人与物体发生接触的关键部位，也是触觉需求相对明确、便于开展验证的切入点。第一阶段，公司将围绕接触检测、抓取反馈、演示验证及客户送样等需求开发手指触觉模组；后续再逐步扩展至全掌和全身方案。</p>\n  <p><strong>目前，元触万物已向头部机器人本体及灵巧手企业送样。下一阶段，公司将重点与客户共同定义产品形态，推动方案验证及量产落地。</strong></p>\n  <p>商业模式上，公司规划了三个阶段。第一阶段以触觉硬件销售为主，产品包括手指触觉模组、手掌或全手方案及大面积电子皮肤；第二阶段，在硬件基础上提供触觉特征输出、高密度触觉数据集、接口服务和数据订阅等服务，帮助客户降低触觉数据采集与模型训练的门槛；第三阶段，则进一步向底层芯片延伸，研发面向边缘端的“感算控”一体化触觉智能芯片，尝试打通感知、特征提取与边缘控制。</p>\n  <p><strong>以下为硬氪与蒋琛交流节选：</strong></p>\n  <p><strong>硬氪：端侧进行第一层计算，再将数据传给后端。这两部分计算分别承担什么任务？</strong></p>\n  <p><strong>蒋琛：</strong>神经网络包含多层计算，其中第一层通常承担特征提取的任务。元触万物目前主要是在电子皮肤上实现这部分计算，将大量原始触觉信号压缩成更低维的特征，再交给后端芯片进行进一步处理。</p>\n  <p>比如，一万个传感器产生的信号，可以通过第一层特征提取压缩至少于一百个特征通道。这样就能显著减少数据传输量，降低后端处理压力。电子皮肤本身不适合直接部署高性能AI芯片，而TFT能够承担的计算任务也有限，因此我们希望发挥两者的优势：由TFT完成轻量化计算，再由后端芯片完成更复杂的模型推理。</p>\n  <p>此外，第一层神经网络的权重还可以实时调整。通过改变权重，我们也能够在需要时读取更多触点的原始信息，只是读取大量数据所需的时间会更长。因此，这套架构不仅是为了压缩数据，也希望在数据量、读取速度和计算需求之间提供更灵活的选择。</p>\n  <p><strong>硬氪：如何理解将模型直接部署在电子皮肤上？</strong></p>\n  <p><strong>蒋琛：</strong>从神经网络的角度看，模型包含网络结构和相应的参数，其中权重是重要组成部分。模型经过触觉数据训练后，会得到一组确定的参数。我们可以将其中适合在电子皮肤端运行的权重写入硬件，使触觉信号在进入后端之前，就能完成相应的计算。</p>\n  <p><strong>硬氪：公司的商业模式规划是先销售硬件，再拓展数据服务，最终研发触觉芯片。为什么采取这样的发展路径？</strong></p>\n  <p><strong>蒋琛：</strong>我对元触万物的建议是，底层始终是硬件，但硬件的能力需要通过软件和模型才能充分发挥。真正要提升机器人的触觉能力，需要硬件与软件协同设计、共同优化。</p>\n  <p>可以参考苹果的软硬件协同模式。它不仅设计硬件，也有自己的操作系统，因此能够围绕同一套系统进行联合优化。对于触觉领域也是如此：如果只有硬件，客户可能需要采集大量数据、训练自己的模型，才能充分发挥硬件能力；如果我们进一步提供触觉数据、接口和模型协同方案，就能帮助客户缩短开发周期，更快地将触觉能力应用到机器人上。</p>\n  <p>因此，我们会先从硬件切入，再逐步积累数据、完善软硬件协同方案。至于进一步研发感算控一体的触觉芯片，则是希望把计算和控制能力继续下沉到末端。</p>\n  <p>人体的触觉处理就存在类似机制。例如，手碰到过热的杯子时，会迅速缩回，这类快速反应可以通过脊髓等神经回路完成，不必等待大脑进行完整的高层处理。机器人也需要类似的末端响应能力，让触觉感知、计算和动作反馈能够更紧密地衔接。</p>\n  <p>再比如写字，大脑知道怎样的字更好看，但实际运笔还依赖手部长期训练形成的动作能力。这说明，高层决策和末端执行之间需要分工协作。我们希望通过边缘端的计算与控制，让机器人在执行精细操作时，能够更及时地处理触觉信息，并作出反馈。这也是我们清华课题组开展推进感算控一体芯片研究的原因，也是元触万物选择这项技术的底层逻辑。</p>\n  <h4>&nbsp;</h4>\n  <blockquote>\n   <p><strong>零一创投表示：</strong>随着人形机器人与灵巧手进入放量拐点，触觉感知正从\"可选项\"变为决定机器人操作能力上限的核心部件。元触万物从底层架构上重构了触觉传感——以已成熟量产的 TFT 工艺为底座，将压力事件在皮肤端直接转化为数字触发状态，并完成像素级的感算一体处理。清华电子系的核心班底，加上团队在TFT工艺上的积累和多年的产线经验，让我们相信这支团队有机会定义触觉传感的行业标准。我们期待元触万物成为机器人触觉时代的基础设施。</p>\n   <p><strong>无限基金SEE Fund表示：</strong>触觉是人工智能走进物理世界的最核心的感知模态之一，同时对于传感器的低成本、可靠性、柔性、可大面积量产，都提出了很高的要求。蒋琛教授的技术方案是最有可能成功的路线之一。无限基金SEE Fund作为电子信息学科引导基金，一直致力于搭建科技创新与产业创新融合的桥梁。希望这一源自实验室的科技成果能助力具身智能产业发展，成为世界领先的“中国方案”。</p>\n   <p><strong>智平方表示：</strong>电子皮肤对于未来机器人发展是必不可少的。元触万物有非常强的原创能力，在材料、电子、算法上都有系统思考和体系创新。元触万物采用TFT有源矩阵的阵列读出架构，用来解决大面积高密度电子皮肤串扰、信噪比差的痛点，且柔性TFT可以依托显示面板成熟薄膜工艺底座，为未来长期规模化量产提供了巨大的想象空间。</p>\n   <p><strong>星连资本表示：</strong>触觉是AI感知和理解物理世界的基础能力。触觉所承载的接触、受力与交互信息，对于AI建立物理认知、通过交互持续学习具有长期价值。元触万物聚焦这一底层能力，以柔性TFT感存算一体架构探索触觉信息获取与处理的新路径，具有鲜明的技术特色。我们看重团队在柔性电子、器件电路与微纳制造领域的长期积累，以及跨学科的技术整合能力，也看好公司从触觉硬件向高质量数据与感知能力持续延伸的发展潜力。期待团队将扎实的科研积累转化为可规模化的产品与技术平台，为AI理解物理世界提供重要的基础支撑。</p>\n   <p><strong>东山产投表示：</strong>元触万物聚焦柔性电子皮肤与触觉智能系统，是具身智能产业的重要上游环节。据Mordor Intelligence预测，全球触觉传感器市场规模将由2025年的40.1亿美元增长至2030年的83.7亿美元。随着触觉传感器市场规模持续扩大，行业发展空间广阔。公司将柔性触觉硬件与感知算法深度结合，围绕器件、电路及系统开展协同研发，核心团队具备扎实的科研积累与跨学科技术背景，为低功耗设计、柔性集成及触觉信号处理提供有力支撑。目前，东山精密的灵巧手团队已与元触万物开展合作开发，双方在触觉感知、柔性电路及系统装配方面优势互补，产业协同基础扎实。期待通过联合研发与工程化验证，加快技术成果转化，共同推动触觉感知在灵巧手及具身智能领域的应用。</p>\n  </blockquote>",
-      "category": "tech",
-      "published_at": "2026-11-23T04:25:57+00:00",
-      "fetched_at": "2026-11-23T05:27:08.932865+00:00",
-      "fingerprint": "e8229df358004843"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "李泽湘、红杉押注的AI体育硬件再获超亿元融资，众筹百万美元，已出货数万台｜硬氪首发",
-      "url": "https://36kr.com/p/4057886873441153?f=rss",
-      "summary": "<p>作者｜黄楠</p>\n  <p>编辑｜袁斯来</p>\n  <p>硬氪获悉，AI体育硬件公司「英汉思动力Enhanced Robotics」近日完成超亿元B轮融资，投资方为国科投资。本轮资金将重点投向技术研发迭代、产能升级扩容与市场化落地，并进一步加码海外渠道建设，搭建稳定的海外经销与用户服务体系。</p>\n  <p>自成立以来，英汉思动力已连续完成多轮融资，累计融资金额达数亿元。投资方阵容涵盖学术与产业界资源，包括李泽湘教授旗下XBOTPARK基金、高秉强教授旗下Brizan Ventures、科大讯飞联合创始人胡郁，以及红杉中国、襄禾资本、赛纳资本、达晨财智、不同资本、晨晖创投等知名机构。</p>\n  <p>英汉思动力成立于2018年，以机器人动力、感知与控制技术为核心底座，聚焦AI智能消费体育、专业体育智能训练两大赛道，先后推出了T-APEX专业运动表现训练系统、Tenniix AI网球发球机器人等产品。</p>\n  <p>从长期布局来看，英汉思动力计划沿模型与产品两条路径推进：一方面，构建贯通感知、理解与执行的体育物理AI模型基座，通过真实运动数据与用户使用反馈，持续提升机器对运动场景的判断与交互能力；另一方面，逐步拓展球类、运动训练和运动康复类产品矩阵，将底层技术应用于更广泛的运动场景。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261117/v2_376aa44ff80b4c16a1ec263679fa3869@6022551_oswg5094175oswg2881oswg2161_img_jpg?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">Tenniix S回位训练（图源/企业）</p>\n  <p>创始人朱瀚琦拥有西安交通大学与德克萨斯大学达拉斯分校（UTD）硕博背景，师从控制学权威Mark W. Spong，具备丰厚的电机电控与外骨骼技术学术底蕴，曾主导设计的消费级动力产品获得《TIME》年度全球百大最佳发明。核心团队汇聚了来自大疆、云鲸、商汤的算法专家，及宁德时代、特斯拉的制造高管，在机器人动力、视觉感知与精益制造领域具备完整的产业化经验。</p>\n  <p>千亿级的运动训练市场，长期面临着“落后硬件”与“专业指导稀缺”的供需错配。这一矛盾在网球训练中体现得尤为典型。</p>\n  <p>网球是一项对肌肉记忆、球路预判和动态对抗要求极高的运动。传统的网球发球机本质上是一种“单向输出设备”，它按照预设参数机械吐球，既不了解球场、球和人的真实状态，也无法模拟实战中的对抗节奏。对于渴望提升成绩的用户而言，固定落点的喂球只能建立基础手感，却难以在真实对抗中暴露正反手的动作短板。</p>\n  <p>“用户购买训练设备的核心诉求是‘涨球’，而不是买一个只能固定吐球的玩具。”英汉思动力创始人兼CEO朱瀚琦告诉硬氪，传统设备的局限在于缺乏感知与决策能力。“但真正的训练不仅需要球路输出，更需要能在交互中识别用户的接发球弱点，并给出针对性的能力提升策略。”</p>\n  <p>这正是英汉思动力切入的核心：将具身和多模态技术引入球场。其目标并非单纯制造一台参数更高的发球机器，而是构建一套包含“Learning（行为分析）、Coaching（方案指导）、Benchmark（动作校准）”的完整智能闭环系统，让机器具备理解运动逻辑并提供实战反馈的能力。</p>\n  <p>这套产品能力的差异，根植于英汉思动力提出的“动、感、控” 底层技术栈。</p>\n  <p>过去的高性能发球机之所以笨重，是由于大多采用传统直驱电机，动辄二三十公斤。英汉思动力团队的做法是从硬件结构开始，自研半直驱电机方案。这让同等性能下的整机重量锐减了50%，Tenniix本体可压缩至8kg，用户单手就能拎着下场。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261117/v2_ac2589417c834020b678ea42bd7a22e1@6022551_oswg5416648oswg2880oswg2161_img_jpg?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">配套设计随行拉杆（图源/企业）</p>\n  <p>“我们把零延迟球速调节和轻量化放在优先位置。训练设备的核心门槛不在极限参数，而在能不能跟着用户下场；如果搬运麻烦、只能固定摆在球馆角落，再强的性能也很难高频使用。” 朱瀚琦表示。</p>\n  <p>在感知层，团队没有采用常规的双目视觉方案，而是独创了长短焦异构双摄、加单目空间重建的融合架构。传统双目视觉依赖两个平行镜头的固定基线测距，面对20米外的高速网球，测距精度的衰减呈指数级放大；且双目焦距固定，广角视野必然导致远端目标极小，难以兼顾“看得广”与“看得清”。</p>\n  <p>Tenniix通过两颗镜头实现了分工接力。远焦端负责“预判”，在对手底线挥拍触球的瞬间，长焦镜头便捕捉出球角度与速度，结合球场标准几何尺寸建立空间坐标系，提前预测三维轨迹；近焦端负责“锁定”，当球飞近半场范围时，系统迅速切换至广角视角，进行高帧率追踪与坐标校准。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261117/v2_9fc0d550349d413eab5bb1e07959eed5@6022551_img_gif?x-oss-process=image/quality,q_80\" /></p>\n  <p class=\"img-desc\">长短焦异构双摄、加单目空间重建的融合架构（图源/企业）</p>\n  <p>到了控制层，硬件与算法的融合最终转化为执行力。结合视觉端回传的实时轨迹与端侧AI算法，Tenniix具备了类似人类球员的“预判”能力，能根据球的落点、旋转以及用户的历史回球质量，动态调整下一拍的出球策略，实现“感知-决策-执行”在完整对打场景中的智能闭环。</p>\n  <p>当底层技术架构解决了“技术能不能把球打好”，进入商业化环节，能否“让不同阶段的用户都愿意买单”才是真正的考验。</p>\n  <p>体育硬件商业化一直存在一个结构性难题：高阶专业选手需要逼近真人的移动与实战对抗，而庞大的入门级用户更看重便携与性价比。如果为不同人群单独开模，供应链将不堪重负；而仅有一款“全功能旗舰”，丰富的功能加上高昂的价格又会把大众挡在门外。</p>\n  <p>为此，英汉思动力将Tenniix设计成了一个高度标准化的8kg轻量化本体，并在其之上预留了丰富的扩展接口，通过叠加不同的功能模块，切割出Basic、Pro、Ultra、Ultra Max四个清晰的SKU，精准承接不同阶段用户的进阶需求。</p>\n  <p>其中，Basic系列定价899美金，仅包含基础本体，主打极致轻便与稳定喂球，解决入门爱好者“没有人陪练”的痛点。</p>\n  <p>Pro版叠加了AI视觉模块与语音交互模块，能通过手势实时调整球速和落点，并生成落点分析报告，“AI智能教练”满足进阶球友需要数据反馈与动作纠错的刚需。</p>\n  <p>Ultra是在Pro基础上，增加了轮式移动底盘，可以全场地移动喂球并响应回球：Ultra Max则是今年九月与逐际动力联合推出双轮足具身网球机器人，在球速、出球高度、拟人动作、自主决策等方面真正实现“最接近真人的实战对抗”，服务于职业运动员的高阶需求。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261117/v2_3d7ee2da091b4532b173be1e338d32c5@6022551_img_gif?x-oss-process=image/quality,q_80\" /></p>\n  <p class=\"img-desc\">Tenniix Ultra Max（图源/企业）</p>\n  <p>朱瀚琦表示，“我们不希望用户为暂时用不上、或不成熟的功能提前买单。模块化设计的本质，是把产品升级的选择权交还给用户，让机器能陪着他们的球技一起长。”</p>\n  <p>这种“平台化本体+模块化选配”的模式，兼顾了供应链效率与用户全生命周期价值。底层主板与发球核心机构的高度复用，大幅摊薄了研发与制造成本；而在前端，低门槛的基础款能轻松留住新手，高阶模块则能无缝承接专业玩家的进阶需求。这让用户买回家的不再是一台冷冰冰的单次交易硬件，而是一个能随着自身球技共同进化的“AI教练”系统，有效拉高了产品的单客生命周期价值。</p>\n  <p>此前，Tenniix已相继完成Kickstarter、日本Makuake众筹，累计筹得金额分别为近百万美元、1.87亿日元，排名Makuake平台体育品类历史第一。现阶段产品通过DTC独立站、亚马逊品类Bestseller渠道线上售卖，全球累计出货数万台。团队正在加速铺设欧美线下专业渠道，推动营收实现倍数增长。</p>\n  <p>稳定网球业务的同时，英汉思动力将向泛球类场景拓展；兼容板式网球（Padel）的二合一新品已登陆欧洲市场，面向北美市场的匹克球新品将于明年推出。运动训练类产品、运动康复型产品也将在未来推向市场。</p>\n  <p>在这一规划中，不同场景的产品也是积累真实运动数据与用户反馈的入口。随着品类、用户持续扩张，多元运动数据反哺模型迭代；迭代后的模型再优化产品、支撑新品，吸引更多用户，形成产品、用户、数据正向循环。</p>\n  <p><strong>以下为硬氪与英汉思动力创始人兼CEO朱瀚琦的访谈节选（略经编辑）：</strong></p>\n  <p><strong>硬氪：行业内不少运动硬件倾向于“一机多用”来做加法、拓宽客群，在产品的功能泛化与垂直性能之间，你们在定义阶段是如何做取舍的？</strong></p>\n  <p><strong>朱瀚琦： </strong>我们的底层原则是，不为追求通用性，牺牲单一场景下的专业性能。</p>\n  <p>泛化兼容是有价值的，但通用化往往会带来能力的折中，如果为了覆盖更多运动项目，下调核心球类的性能上限，这种妥协我们不会接受。</p>\n  <p>市场上很容易出现一种产品思路，希望做一款多合一设备，一套硬件去同时适配网球、板式网球、匹克球等多个项目，追求一款产品卖给所有用户。但体育品类具备极强的地域分化特征，比如板式网球在欧洲流行、匹克球是北美主流等。不同区域用户的核心运动诉求并不重叠，所以在我们看来，所谓的 “全能” 并不是全球市场的通解。强行追求硬件通用性，最后的结果就是每一个运动都只能做到够用，但做不到专业。</p>\n  <p>所以我们选择分场景做产品，而不是在单台硬件上追求大而全。核心优先服务深度运动爱好者，这类用户的首要目标是把一项运动练精、实现球技进阶，而非浅度尝试多种运动。在此基础之上再做品类延伸，比如面向欧洲市场推出网球 + 板式网球二合一机型，明年面向北美市场推出专属新品。</p>\n  <p>每一款产品的设计前提，是保障该主打运动完整的训练性能，不会因为兼容其他项目而降低球速、响应、感知跟踪等关键指标。</p>\n  <p>落到产品决策方法论上，我们会用 “做单选题” 的方式对抗通用性诱惑。当收到大量来自不同用户的碎片化需求时，不去做需求优先级排序的多选题，而是不断反问自己：如果只能满足一个核心诉求，用户会为哪一点买单。很多时候用户口头提出多样需求，但背后真正付费的动机是高度收敛的。</p>\n  <p>通用性可以依托我们底层可复用的技术底盘实现，包括电机动力、端侧感知、运动控制这套技术栈可以跨球类复用，但技术底座复用不等于单台硬件要做到全品类通用。技术层可以通用，产品层要保持专业聚焦。技术栈沉淀下来之后，再针对不同运动单独开发对应的整机产品，既发挥平台化研发的效率优势，又守住每一个细分场景的专业体验底线。</p>\n  <p><strong>硬氪：不同国家的体育文化差异巨大，在出海的全球化渠道铺设中，如何保证本地化策略的有效性？</strong></p>\n  <p><strong>朱瀚琦： </strong>体育科技硬件出海，绝不能用一套产品和渠道逻辑“通吃”。 本地化不是做语言翻译，而是要适配不同国家的运动生态、用户画像和场地成本。</p>\n  <p>在调研层面，我们坚持下沉到当地球场。以日本为例，市场团队发现主力付费群体是35-55岁男性，因为东京室内球场费高达近千元每小时，且这批人极其缺乏线下“搭子”。这就决定了他们的核心诉求，设备必须极致便携，能支持家庭、社区的高效自主训练。</p>\n  <p>落到产品端，网球是全球统一规则，所以我们的核心主机全球通用不改版。但在衍生品类上，我们要求做case\u001eby\u001ecase的本地化开发，比如欧美流行多品类兼容，我们就推“多合一”模块；日本偏向多球训练��我们就推居家特化版。必须保证每个区域售卖的产品，能百分百释放当地主流运动的性能，绝不为多合一做妥协。</p>\n  <p>渠道打法方面，遵循众筹DTC冷启动先行、再带动线下的路径。先用Kickstarter、Makuake众筹直接验证当地付费意愿；再通过独立站、亚马逊完成DTC口碑积累。</p>\n  <p>当终端形成真实讨论和销量后，当地线下经销商自然会主动寻求代理。这种“先打透C端、再推进B端”的方式，可以有效降低了我们拓展线下渠道的风险。</p>",
-      "category": "tech",
-      "published_at": "2026-11-23T05:09:53+00:00",
-      "fetched_at": "2026-11-23T05:27:08.932851+00:00",
-      "fingerprint": "8dd0dda12efa8065"
-    },
-    {
-      "source": "少数派",
-      "title": "派早报：Anthropic 研究员宣称用 Claude 证明黎曼猜想",
-      "url": "https://sspai.com/post/119418",
-      "summary": "<p>Anthropic 研究员宣称用 Claude 证明黎曼猜想</p><p>OpenAI 公布反蒸馏举措</p><p>黄仁勋据称将攻击下属作为管理方式</p><p>GTA 6 首日销售额近 40 亿美元</p><p>特斯拉升级 FSD，推出实景渲染功能</p><p>AMD 股票被做空</p><p>看看就行的简讯</p><p>少数派的近期动态</p><p>你可能错过的好文章</p><a href=\"https://sspai.com/post/119418\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-11-22T23:34:27+00:00",
-      "fetched_at": "2026-11-23T05:27:07.120840+00:00",
-      "fingerprint": "abf11297727e342e"
     }
   ]
 }
