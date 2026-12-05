@@ -43,6 +43,7 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run bot
+        id: bot
         env:
           WXPUSHER_APP_TOKEN: ${{ secrets.WXPUSHER_APP_TOKEN }}
           WXPUSHER_UIDS: ${{ secrets.WXPUSHER_UIDS }}
@@ -50,7 +51,14 @@ jobs:
           LLM_BASE_URL: ${{ vars.LLM_BASE_URL || 'https://api.deepseek.com/v1' }}
           LLM_MODEL: ${{ vars.LLM_MODEL || 'deepseek-chat' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || 'false' }}
-        run: python -m src.main
+        run: |
+          status=0
+          python -m src.main || status=$?
+          if [ "$status" -eq 2 ]; then
+            echo "delivery_failed=true" >> "$GITHUB_OUTPUT"
+          else
+            exit "$status"
+          fi
 
       - name: Verify dashboard files were written
         run: |
@@ -81,3 +89,9 @@ jobs:
           fi
           git commit -m "chore: update state & dashboard [skip ci]"
           git push
+
+      - name: Report incomplete push
+        if: ${{ !cancelled() && steps.bot.outputs.delivery_failed == 'true' }}
+        run: |
+          echo "::error::WxPusher did not accept all items. See Run bot for details."
+          exit 1

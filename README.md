@@ -32,7 +32,7 @@ pip install -r requirements.txt
 cp .env.example .env
 # 编辑 .env 填入 WXPUSHER_APP_TOKEN 和 WXPUSHER_UIDS
 
-# 干跑模式（不真实推送，只打印）
+# 干跑模式（仍采集并更新 Dashboard，不推送或写入去重状态）
 DRY_RUN=true python -m src.main
 
 # 真实推送
@@ -161,6 +161,13 @@ info-bot/
 | 状态文件越积越大 | 已自动按 first_seen 截断到最近 5000 条，可改 [src/dedup.py](src/dedup.py) 里的 `MAX_ENTRIES` |
 | Dashboard 想保留更长历史 | 改 [src/dashboard.py](src/dashboard.py) 里的 `HISTORY_DAYS`（默认 7 天）和 `MAX_ITEMS`（默认 300） |
 | Dashboard 想调整外观/排版 | 改 [src/templates/dashboard.html](src/templates/dashboard.html)（含 CSS + JS，单文件） |
+
+## 推送异常与离线测试
+
+- 按完整 HTML 卡片分批，分别限制字符数和 UTF-8 字节数，不切断 HTML。极长摘要会从单张卡片降级省略，Dashboard 原文不受影响。
+- 仅记录 WxPusher 为所有配置接收人受理的批次，不等同于客户端送达。个别接收人未受理时，该批次不写入全局去重状态；条目若再次出现在信息源，先前受理的接收人可能收到重复推送。
+- 推送失败或部分失败时，Actions 先提交 Dashboard 与已受理状态，再将本次运行标成失败。普通重跑只读当前信息源，不会自动补发历史归档。
+- 离线回归：`python -m unittest discover -s tests -v`。完整 Git 历史下，设置 `INFOBOT_REPLAY_DEC2=1` 额外复跑 2026-12-02 的真实归档；测试不会联系 WxPusher。
 
 ## 注意事项
 

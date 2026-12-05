@@ -16,6 +16,9 @@ from .summarizer import summarize_all
 
 log = logging.getLogger("info-bot")
 
+# 已生成 Dashboard、可能有部分推送成功；Actions 应先提交再报错。
+DELIVERY_FAILED = 2
+
 
 def setup_logging() -> None:
     logging.basicConfig(
@@ -80,14 +83,17 @@ def main() -> int:
         return 0
 
     summarize_all(config, new_items)
-    sent = push(config, new_items)
-    log.info("pushed %d items", sent)
+    accepted = push(config, new_items)
+    if config.dry_run:
+        return 0
 
-    if sent > 0:
-        store.mark_seen(new_items)
+    log.info("WxPusher accepted %d/%d items", len(accepted), len(new_items))
+    if accepted:
+        store.mark_seen(accepted)
         store.save()
-    else:
-        log.warning("nothing successfully pushed, state not updated")
+    if len(accepted) != len(new_items):
+        log.error("push incomplete: %d item(s) not accepted", len(new_items) - len(accepted))
+        return DELIVERY_FAILED
 
     return 0
 

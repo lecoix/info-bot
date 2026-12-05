@@ -4,7 +4,7 @@ API 文档: https://wxpusher.zjiecode.com/docs/
 
 策略:
 - 把多条 Item 按 category 分组聚合成一条 HTML 「晨报」消息推送
-- 单条消息过大时（item 太多）才会分批
+- 根据完整 HTML 的字符数和 UTF-8 字节数分批
 - 失败重试 2 次
 """
 from __future__ import annotations
@@ -13,8 +13,8 @@ import html
 import logging
 import time
 from collections import OrderedDict
+from dataclasses import replace
 from datetime import datetime, timedelta, timezone
-from typing import Iterable
 
 import httpx
 
@@ -24,11 +24,10 @@ from .models import Item
 log = logging.getLogger(__name__)
 
 API_URL = "https://wxpusher.zjiecode.com/api/send/message"
-# WxPusher 单条标题上限 100，正文 40000。我们留余量。
+# 官方限制为 40,000 字符及 65,535 UTF-8 字节；为服务端 HTML 转换预留空间。
 TITLE_MAX = 80
-BODY_MAX = 30000
-# 单条消息最多带几条 Item（超过会分批推送，正常一天的量不会触发）
-ITEMS_PER_MESSAGE = 40
+BODY_MAX_CHARS = 38_000
+BODY_MAX_BYTES = 60_000
 
 # 分类元数据：显示名、emoji、推送排序权重
 CATEGORY_META: "OrderedDict[str, dict]" = OrderedDict(
@@ -116,43 +115,72 @@ def _render_html(grouped: "OrderedDict[str, list[Item]]", max_summary: int) -> s
     return "".join(parts)
 
 
-def _chunk(items: list[Item], size: int) -> Iterable[list[Item]]:
-    for i in range(0, len(items), size):
-        yield items[i : i + size]
+def _fits(body: str) -> bool:
+    return len(body) <= BODY_MAX_CHARS and len(body.encode("utf-8")) <= BODY_MAX_BYTES
 
 
-def push(config: AppConfig, items: list[Item]) -> int:
+def _batches(items: list[Item], max_summary: int) -> list[tuple[list[Item], str]]:
+    batches: list[tuple[list[Item], str]] = []
+    pending: list[Item] = []
+    body = ""
+    for item in items:
+        candidate = [*pending, item]
+        rendered = _render_html(_group_by_category(candidate), max_summary)
+        if _fits(rendered):
+            pending, body = candidate, rendered
+            continue
+
+        if pending:
+            batches.append((pending, body))
+            pending, body = [], ""
+            rendered = _render_html(_group_by_category([item]), max_summary)
+
+        if not _fits(rendered):
+            # 不截断 HTML：保留标题和原链接，只省略这张卡片的摘要。
+            compact = replace(
+                item,
+                title=_truncate(item.title, 300),
+                source=_truncate(item.source, 120),
+                summary="",
+            )
+            rendered = _render_html(_group_by_category([compact]), max_summary)
+            if not _fits(rendered):
+                log.error("card exceeds WxPusher limit even without summary: %s", item.fingerprint)
+                continue
+            log.warning("omitted oversized push summary: %s", item.fingerprint)
+        pending, body = [item], rendered
+    if pending:
+        batches.append((pending, body))
+    return batches
+
+
+def push(config: AppConfig, items: list[Item]) -> list[Item]:
+    """返回 WxPusher 受理的条目（不代表客户端送达）；预览不返回已受理条目。"""
     if not items:
-        log.info("no new items, skip push")
-        return 0
+        return []
 
     if config.dry_run:
         log.warning("DRY_RUN=true，跳过真实推送，将打印内容到日志")
-        grouped = _group_by_category(items)
-        for cat, batch in grouped.items():
+        for cat, batch in _group_by_category(items).items():
             meta = CATEGORY_META[cat]
             log.info("--- %s %s (%d) ---", meta["icon"], meta["label"], len(batch))
             for it in batch:
                 log.info("[DRY] %s | %s", it.source, it.title)
-        return len(items)
+        return []
 
     if not config.wxpusher_token or not config.wxpusher_uids:
         log.error("WXPUSHER_APP_TOKEN 或 WXPUSHER_UIDS 未配置，无法推送")
-        return 0
+        return []
 
-    sent = 0
-    batches = list(_chunk(items, ITEMS_PER_MESSAGE))
+    accepted: list[Item] = []
+    batches = _batches(items, config.settings.max_content_length)
     total_batch = len(batches)
-    for idx, batch in enumerate(batches, 1):
-        grouped = _group_by_category(batch)
+    for idx, (batch, body) in enumerate(batches, 1):
         suffix = f"（{idx}/{total_batch}）" if total_batch > 1 else ""
         title = _truncate(
             f"{config.settings.title_prefix} 晨报 {_bj_today()} · "
             f"{len(batch)} 条{suffix}",
             TITLE_MAX,
-        )
-        body = _truncate(
-            _render_html(grouped, config.settings.max_content_length), BODY_MAX
         )
         payload = {
             "appToken": config.wxpusher_token,
@@ -161,10 +189,13 @@ def push(config: AppConfig, items: list[Item]) -> int:
             "contentType": 2,  # 2 = HTML
             "uids": config.wxpusher_uids,
         }
+        log.info("push batch %d/%d: %d items, %d UTF-8 bytes",
+                 idx, total_batch, len(batch), len(body.encode("utf-8")))
         if _post_with_retry(payload):
-            sent += len(batch)
-        time.sleep(0.5)
-    return sent
+            accepted.extend(batch)
+        if idx < total_batch:
+            time.sleep(0.5)
+    return accepted
 
 
 def _post_with_retry(payload: dict, attempts: int = 3) -> bool:
@@ -174,11 +205,26 @@ def _post_with_retry(payload: dict, attempts: int = 3) -> bool:
             resp = httpx.post(API_URL, json=payload, timeout=20.0)
             resp.raise_for_status()
             data = resp.json()
-            if data.get("code") == 1000:
-                log.info("push ok: %s", data.get("msg"))
-                return True
-            log.warning("push rejected: %s", data)
-            return False
+            if data.get("code") != 1000:
+                log.warning("push rejected (%s): %s", data.get("code"), data.get("msg"))
+                return False
+            results = data.get("data")
+            expected = set(payload["uids"])
+            accepted = set()
+            rejected = set()
+            if isinstance(results, list):
+                for result in results:
+                    if not isinstance(result, dict) or not isinstance(result.get("uid"), str):
+                        continue
+                    uid = result["uid"]
+                    if uid in expected:
+                        (accepted if result.get("code") == 1000 else rejected).add(uid)
+            if accepted != expected or rejected:
+                log.warning("push incomplete: %d/%d target(s) accepted",
+                            len(accepted - rejected), len(expected))
+                return False
+            log.info("push ok: %d target(s) accepted", len(expected))
+            return True
         except Exception as e:
             last_err = e
             log.warning("push attempt %d failed: %s", i + 1, e)
