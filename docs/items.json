@@ -1,7 +1,177 @@
 {
-  "updated_at": "2026-12-04T12:41:37.781489+00:00",
-  "count": 187,
+  "updated_at": "2026-12-05T05:47:52.736848+00:00",
+  "count": 204,
   "items": [
+    {
+      "source": "BBC World News",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "category": "politics",
+      "published_at": "2026-12-05T03:48:08+00:00",
+      "fetched_at": "2026-12-05T05:47:52.560977+00:00",
+      "fingerprint": "766a1e9ebccb6c7d"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "category": "politics",
+      "published_at": "2026-12-05T03:57:42+00:00",
+      "fetched_at": "2026-12-05T05:47:52.560971+00:00",
+      "fingerprint": "796a49dbbd704344"
+    },
+    {
+      "source": "BBC World News",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "category": "politics",
+      "published_at": "2026-12-05T02:08:26+00:00",
+      "fetched_at": "2026-12-05T05:47:52.560965+00:00",
+      "fingerprint": "482ba59738530064"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "category": "politics",
+      "published_at": "2026-12-05T03:44:06+00:00",
+      "fetched_at": "2026-12-05T05:47:52.560955+00:00",
+      "fingerprint": "bfdb02c04794e9c2"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "調查：越來越多非洲年輕人欲赴中國留學就業",
+      "url": "https://www.bbc.com/zhongwen/articles/cmy86yzz68jyo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "作為加強與非洲關係的一環，北京投入大量資源，推動教育交流和職業培訓，並為非洲學生提供獎學金。然而，中國處理對非洲關係的方式也受到批評。",
+      "category": "politics",
+      "published_at": "2026-12-05T00:14:03+00:00",
+      "fetched_at": "2026-12-05T05:47:52.523731+00:00",
+      "fingerprint": "d1fb8309ea9a66de"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-05T05:47:52.241436+00:00",
+      "fingerprint": "82e48de6d5fb94d1"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-05T05:47:52.241308+00:00",
+      "fingerprint": "98356b0beb3c783e"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-05T05:47:52.241170+00:00",
+      "fingerprint": "bd3b9d155bc14b20"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-05T05:47:52.241034+00:00",
+      "fingerprint": "3b443485d171c2b9"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-05T05:47:52.240878+00:00",
+      "fingerprint": "4454479886117956"
+    },
+    {
+      "source": "The Verge",
+      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+      "summary": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-04T21:42:36+00:00",
+      "fetched_at": "2026-12-05T05:47:52.013791+00:00",
+      "fingerprint": "b0bcdf9d8c3045b2"
+    },
+    {
+      "source": "The Verge",
+      "title": "Drugs aren’t good for everyone",
+      "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+      "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs. [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-04T22:57:14+00:00",
+      "fetched_at": "2026-12-05T05:47:52.013786+00:00",
+      "fingerprint": "ee843bdf93a5e4a7"
+    },
+    {
+      "source": "The Verge",
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix. The [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-04T22:57:28+00:00",
+      "fetched_at": "2026-12-05T05:47:52.013779+00:00",
+      "fingerprint": "17eb56105b51698a"
+    },
+    {
+      "source": "The Verge",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-04T23:32:35+00:00",
+      "fetched_at": "2026-12-05T05:47:52.013769+00:00",
+      "fingerprint": "c8b185903fcb4319"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售",
+      "url": "https://36kr.com/p/4098629352489990?f=rss",
+      "summary": "<h2><strong>今日热点导览</strong></h2>\n  <p>国内金饰克价涨至1123元</p>\n  <p>Qwen4-35B开源，平头哥真武芯片提供大规模推理服务</p>\n  <p>微信读书回应大量账号被封</p>\n  <p>Anthropic将于12月21日纳入纳斯达克100指数</p>\n  <p>马斯克：人形机器人预计2027年Q4实现规模化生��</p>\n  <h2><strong>TOP3大新闻</strong></h2>\n  <p><strong>小林制药毒保健品已致数百人死亡</strong></p>\n  <p>日本小林制药含红曲成分保健品风波后续研究公布：涉事产品因红曲原料被青霉菌污染，产生软毛青霉酸，造成使用者肾小管损伤。初诊一年半之后，七成受害者肾功能难恢复；截至2026年11月29日，小林制药问题保健品致3400余人就医。据悉，这起风波最早在2024年3月曝光。据日本官方公布数据显示，截至2024年9月9日，服用该问题保健品的消费者中，已有391人死亡。此外，据报道，涉事产品未在中国大陆上市销售。通过跨境平台或代购渠道购买的消费者，不在小林制药认定的约520人赔偿对象名单之内。(封面新闻)</p>\n  <p><strong>英伟达向部分员工发放一次性股票奖励，归属期缩短至两年</strong></p>\n  <p>12月4日，据报道，英伟达正向部分员工发放一次性限制性股票奖励，员工满足相关条件后可获得公司股票，归属期为两年，明显短于科技行业常见的四年。此举旨在股价大幅下跌后稳定员工队伍，降低人才流失风险。此外，英伟达此前已承诺提前发放另一项员工股权奖励，将原定于2027年3月发放的奖励提前至今年12月。（界面新闻）</p>\n  <p><strong>一汽-大众宝来车型目前已停产停售，多数经销商门店无库存</strong></p>\n  <p>12月3日，据报道，知情人士透露，一汽-大众宝来车型目前已停产停售，多数经销商门店无库存。这款国产25年、累计销量超过370万辆，已成为一代明星车型，并一度与速腾并称为“家轿双雄”的车型退出中国市场。截至12月4日发稿，一汽大众相关负责人未回应停产原因及后续规划。（界面新闻）</p>\n  <h2><strong>AI最前沿</strong></h2>\n  <p><strong>Qwen4-35B开源，平头哥真武芯片提供大规模推理服务</strong></p>\n  <p>36氪获悉，12月4日，阿里开源Qwen4系列首款中小尺寸模型Qwen4-35B-A3B，该模型原生支持多模态理解与百万上下文，智能水平和推理速度均显著提升。目前Qwen4-35B-A3B基于平头哥真武芯片算力对外提供稳定、快速的大规模推理服务。据了解，基于真武芯片的超节点已适配Qwen、Kimi、GLM、MiniMax等国产模型，是国内首个成功运行超2万亿参数模型的超节点算力。</p>\n  <p><strong>腾讯云Agentic SOC开放体验</strong></p>\n  <p>36氪获悉，据腾讯安全消息，腾讯云安全推出AI工作台-Agentic SOC（AI原生安全运营中心），由AI Agent接手看告警、查事件，7×24运行并给出失陷、可疑、正常三级结论和可复核报告。</p>\n  <p><strong>阿里巴巴向全球科学家开放科研大模型服务</strong></p>\n  <p>36氪获悉，阿里巴巴12月4日宣布，开放其研发的“百慕大”科研大模型系统，为全球科学家提供服务，推动跨学科知识融合，加速科学发现与创新进程。</p>\n  <p><strong>MiniMax发布原生多模态模型M4</strong></p>\n  <p>36氪获悉，MiniMax宣布正式发布MiniMax M4。据介绍，这是一个拥有2.74万亿参数、单Token激活660亿参数、支持百万Token上下文的原生多模态模型。国内API定价为每百万Token输入5元、输出20元、缓存读取0.3元；海外API定价为每百万Token输入0.8美元、输出3.1美元、缓存读取0.05美元。</p>\n  <h2><strong>大公司/大事件</strong></h2>\n  <p><strong>证监会：规范“利用未公开信息交易”的处罚，划分从轻、一般、从重三个裁量阶次</strong></p>\n  <p>36氪获悉，证监会就《利用未公开信息交易案件行政处罚实施规则（征求意见稿）》公开征求意见。其中提出，规范“利用未公开信息交易”的处罚。按照《中国证监会行政处罚裁量基本规则》的规定，在法定罚款幅度内按照“最低罚款金额——最高罚款金额的20%——最高罚款金额的50%——最高罚款金额”划分从轻、一般、从重三个裁量阶次，根据趋同交易的成交金额、持续时间和证券数量等情节确定案件属于哪个裁量阶次，再根据《中国证监会行政处罚裁量基本规则》规定的其他情节调节罚款金额，确定最终量罚。同时，《规则》还对并罚、调整适用和市场禁入等作提示性规定。</p>\n  <p><strong>中国稀土：子公司收到《不起诉决定书》</strong></p>\n  <p>36氪获悉，中国稀土公告，公司控股子公司湖南稀土收到湖南省江华瑶族自治县人民检察院《不起诉决定书》，决定对湖南稀土不起诉。此前，湖南稀土因非法采矿案被移送审查起诉。</p>\n  <p><strong>国内金饰克价涨至1123元</strong></p>\n  <p>国内多家品牌金饰克价大幅上涨，冲破1100元关口。其中，老凤祥足金饰品克价报1122元，单日大涨29元；周生生足金饰品克价报1123元，单日大涨30元；周大福足金饰品克价报1123元，单日涨28元；老庙黄金足金饰品克价报1121元，单日涨28元。（财联社）</p>\n  <p><strong>央行12月4日开展2230亿元隔夜逆回购操作</strong></p>\n  <p>36氪获悉，2026年12月4日中国人民银行以固定利率、数量招标方式开展了2230亿元隔夜逆回购操作，全额满足了一级交易商需求。操作利率为1.25%。</p>\n  <p><strong>九阳股份：不存在所述的相关收购事项</strong></p>\n  <p>36氪获悉，有投资者问，近期公司股价持续上涨，市场传言公司计划发起并购，收购腾讯控股、阿里巴巴集团，开展互联网产业布局整合。请问本次股价上涨是否和该传闻有关？公司及控股股东是否已经对上述标的开展尽调、收购磋商？该传闻是否属于市场不实炒作？九阳股份在互动平台表示，公司不存在所述的相关收购事项。公司将继续聚焦小家电主营业务，敬请广大投资者理性辨别市场传闻，注意投资风险。</p>\n  <p><strong>微信读书回应大量账号被封</strong></p>\n  <p>12月4日，微信读书发布《关于第三方阅读插件及账号封禁的声明》，回应近期部分用户账号被封禁一事。微信读书表示，近期监测到部分账号通过私自安装第三方阅读插件、违规爬取内容并借此牟利，私自安装使用第三方插件属于违规行为。</p>\n  <p>为遏制风险蔓延、保护用户信息安全，微信读书采取紧急封号措施，并对由此给部分用户带来的不便表示歉意。微信读书表示，通过正规渠道安装的官方安卓App不受影响，Kindle用户也可继续通过浏览器访问微信读书网页版，正常登录和阅读。（界面新闻）</p>\n  <p><strong>茅台大单品上线以来首度降价，茅台：此次调价是按照“随行就市”的市场化价格机制</strong></p>\n  <p>近日，53度500ml茅台王子酒（酱香经典2026版）在i茅台的零售价降至218元/瓶，下调40元，是该产品上线i茅台以来首次下调官方零售价。目前，已有商家收到调价通知，产品销售合同价同步调整，并取消渠道补贴，执行新的正向动销激励政策。今年4月15日，茅台王子酒（酱香经典2026版）改款焕新、上架i茅台时的零售价为258元/瓶。对此，茅台表示：“茅台王子酒（酱香经典）此次调价，应是按照“随行就市”的市场化价格机制，促进“供需适配、量价平衡”的良性格局。”（新浪财经）</p>\n  <p><strong>个人在二手交易平台折价转让闲置物品无需缴纳个税</strong></p>\n  <p>税务部门发布12366热点问答，对通过二手物品销售平台折价出售个人闲置物品是否需要缴纳个税的问题进行解答。虽然按照个人所得税法规定，纳税人通过二手交易平台转让自己使用过的闲置物品，应当按照“财产转让所得”缴纳个人所得税，以转让财产的收入额减除财产原值和相关合理费用后的余额为应纳税所得额，适用相应的税率，但是由于绝大部分二手物品的转让收入低于原始购买价，因此个人折价出售闲置物品无需缴纳个税。少数情况下，转让收入高于原始购买价的，则需要依法按照“财产转让所得”自行申报纳税。（21财经）</p>\n  <p><strong>Anthropic将于12月21日纳入纳斯达克100指数</strong></p>\n  <p>当地时间12月3日，纳斯达克宣布，人工智能公司Anthropic将成为纳斯达克100指数成分股，纳入安排将与指数年度12月调整同步进行，并于12月21日开盘前生效。此次纳入依据纳斯达克100指数编制规则中的快速纳入机制，适用于符合相关资格要求的新上市公司。年度调整的完整结果，包括其他成分股的新增与剔除名单，将于12月11日收盘后公布。（界面新闻）</p>\n  <p><strong>消息称台积电将首次公开其1.4nm工艺的核心技术</strong></p>\n  <p>业内人士透露，台积电将在本月于旧金山举行的IEEE国际电子器件会议(IEDM) 2026上首次亮相其A14 CMOS NanoFlex Pro平台。1.4nm工艺的量产计划于2028年进行，台积电此次公布详细技术规格的时间比预期要早。据悉，此次发布的核心内容是面积缩小和效率提升。台积电称，其A14工艺将SRAM位单元面积缩小至0.017平方微米(μm²)以下，实现了全球最小的SRAM尺寸。与N2相比，A14工艺的速度提升了10%至15%，功耗降低了25%至30%，芯片密度提升了约20%。（新浪财经）</p>\n  <p><strong>特斯拉FSD或将落地中国市场，定位L2级辅助驾驶</strong></p>\n  <p>12月4日，记者了解到，特斯拉中国官网已无法购买EAP辅助驾驶功能，仅保留6.4万元“特斯拉辅助驾驶套件”。这意味着特斯拉FSD辅助驾驶有望尽快落地中国市场。</p>\n  <p>特斯拉中国官网宣布，版本号为2026.26.300.12及2026.14.300.5的更新已开始分批次推送，核心升级为“特斯拉辅助驾驶”。特斯拉特别提醒：由于FSD为L2级组合驾驶辅助，使用过程中可能出现包括但不限于如碰撞风险、不能准确识别交通信号灯或道路标识等情况，需要用户时刻保持警惕，随时准备干预。（红星新闻）</p>\n  <p><strong>马斯克为比特币站台，其旗下公司持有约3万枚比特币</strong></p>\n  <p>美东时间周四，比特币遭遇大幅抛售，单日暴跌14%，市场担忧量子计算未来可能攻破比特币底层加密机制，引发资金出逃。在市场恐慌情绪蔓延之际，特斯拉、SpaceX首席执行官埃隆·马斯克先后在社交平台X和特斯拉股东大会发声，为比特币站台。在德克萨斯州奥斯汀举办的特斯拉2026年度股东大会上，当现场提问问及是否会在比特币下跌时买入，马斯克回应称，他不便轻率给出投资建议，但他看好比特币长期前景。“我想我应该谨慎提供投资建议。但我认为比特币的长期前景良好。”马斯克表示，“这是一个绝妙的设计，人为制造稀缺，比特币就是人为稀缺非常好的例子。”</p>\n  <p>当天稍早些时候，马斯克还在X平台上转发旗下xAI聊天机器人Grok的结论，并发文称“你的比特币（目前）是安全的”，并配上笑脸表情。他转发的Grok表示，如今的计算机（甚至先进的人工智能）都无法破解比特币。唯一能破解它的，是尚未存在的未来超级量子计算机。这条帖子浏览量已超过1300万次。不过，值得玩味的是，马斯克的“目前”一词，可能也暗含其对未来量子计算风险的保留态度。</p>\n  <p>与此同时，行业其他关键人物也出面缓解恐慌。Coinbase(COIN.US) 首席执行官布莱恩·阿姆斯特朗公开声明，目前并无即时威胁，Coinbase及整个加密货币行业均处于安全状态，但他同时宣布进入'红色警戒状态'，以加速推出后量子加密保护措施。(财联社、智通财经)</p>\n  <p><strong>马斯克：人形机器人预计2027年Q4实现规模化生产</strong></p>\n  <p>在特斯拉股东大会上，马斯克预计，人形机器人将于2027年四季度前后实现规模化生产，并表示目前几乎所有制造设备均由特斯拉自主生产。特斯拉人形机器人已在弗里蒙特工厂的大规模生产线上投产，目标年产能达到100万台。AI 5芯片预计将于明年第二季度实现量产，为人形机器人的智能化水平进一步提升提供支持。此外，特斯拉正在大力拓展太阳能领域的业务，目标是在美国每年建设100吉瓦的太阳能产能。最新发布的Powercore产品计划于2027年投入运行。特斯拉得州储能超级工厂已正式投产，并启动Megapack 3生产。（财联社）</p>\n  <p><strong>Meta称与苹果关系逐渐缓和，认为苹果AI布局落后为双方合作创造机会</strong></p>\n  <p>当地时间12月3日，Meta首席技术官安德鲁·博斯沃思（Andrew Bosworth）表示，Meta与苹果之间长期紧张的关系正“逐日缓和”。他认为，苹果在人工智能领域面临的挑战，使其对外部合作更加开放，也让部分苹果员工开始考虑新的职业机会。博斯沃思称，苹果此前处于行业领先地位，缺乏与其他公司合作的动力，但其当前AI战略已使其在数据、算力、人才和模型等方面落后于行业同行。他表示，Meta希望与苹果在多个领域开展合作，同时也会继续竞争。（界面新闻）</p>\n  <p><strong>OpenAI第四季度营收增长不及内部目标，GPT-6.2发布表现平淡拖累销售</strong></p>\n  <p>据报道，OpenAI第四季度营收增长未达内部设定目标，公司在潜在上市前面临改善财务表现的压力。自第三季度末以来，ChatGPT开发商OpenAI的销售增长乏力，主要原因之一是最新模型GPT-6.2发布后的市场表现不及预期。截至11月底，OpenAI的营收年化运行率约为500亿美元，与两个月前基本持平。（界面新闻）</p>\n  <p><strong>美股三大指数集体收跌，英伟达大跌近8%</strong></p>\n  <p>36氪获悉，美股12月4日收盘，美股三大指数集体下跌，纳指跌2.37%，标普500指数跌1.47%，道指跌0.77%。大型科技股普跌，英伟达大跌近8%，创11月20日以来最大跌幅；SpaceX跌超4%，特斯拉、微软跌超3%，谷歌跌超2%，亚马逊跌超1%，Anthropic涨超4%。热门中概股集体走弱，爱奇艺跌超6%，百度跌超4%，蔚来跌4%，阿里巴巴、哔哩哔哩、理想汽车、小鹏集团跌超2%，拼多多跌超1%。</p>\n  <p><strong>崔东树：世界新能源车渗透率总体呈现快速提升趋势</strong></p>\n  <p>36氪获悉，乘联分会崔东树称，2026年1-10月世界新能源乘用车达到2134万台，同比增17%，其中10月新能源车销量270.3万台，同比增20%，环比9月下降1%，增速回到历史正常水平。2026年1-10月的新能源车份额达到26.3%，其中纯电动车的占比达到18.6%，插电混动达到7.7%的汽车比例，混合动力达到8%的表现优秀。世界新能源车渗透率总体呈现快速提升趋势，2022年已经达到13.1%水平，2023年达到15.9%，2024年达到19.5%，2025年渗透率达到23.6%，2026年世界新能源车渗透率26.2%。</p>\n  <p><strong>天顺风能：实控人兼董事长严俊旭被实施留置</strong></p>\n  <p>36氪获悉，天顺风能公告，公司收到实控人、董事长兼总经理严俊旭家属通知，严俊旭被相关监察委员会实施留置措施。公司已妥善安排相关工作，其他董事及高管正常履职，控制权未发生变化，该事项不会对日常生产经营产生重大影响。</p>\n  <p><strong>特斯拉与英特尔据报洽谈AI芯片制造合作，Terafab还曾接触台积电和ASML</strong></p>\n  <p>据报道，特斯拉近期与英特尔就利用其晶圆代工业务生产特斯拉AI芯片进行接洽。特斯拉Terafab团队已开始获取英特尔最新一代14A制程技术资料，英特尔员工还协助评估Terafab的设备选型，并共同探索重新设计芯片制造流程的方案。不过，由于Terafab厂房尚未准备就绪，一项关键制造设备的交付已被推迟。此外，Terafab团队曾与台积电讨论授权其制造工艺的合作，但达成协议的可能性较低。今年夏季，团队还与ASML会面，提出2027年至2030年可能需要采购约100台芯片制造设备的设想，单台设备价格最高可达4亿美元。据悉，ASML尚未将Terafab的潜在需求纳入未来设备产量预测，部分内部人士认为马斯克的相关计划过于激进。（界面新闻）</p>\n  <p><strong>韩国交易所启动Sidecar机制，暂停KOSDAQ程序化卖盘</strong></p>\n  <p>36氪获悉，韩国交易所启动Sidecar机制，暂停KOSDAQ程序化卖盘。</p>\n  <h2><strong>上市进行时</strong></h2>\n  <p><strong>AlphaSense筹备2027年IPO，敲定7亿美元信贷额度</strong></p>\n  <p>AI初创公司AlphaSense宣布，已获得由摩根大通、高盛、摩根士丹利牵头安排的7亿美元信贷额度，为明年上市做准备。AlphaSense披露，截至12月3日，其年度经常性收入超7亿美元，同比增长40%；净收入留存率达到125%，意味着存量客户群体贡献的收入较去年提升25%。（新浪财经）</p>\n  <p><strong>上交所终止上海超硅科创板发行上市审核</strong></p>\n  <p>36氪获悉，据上交所消息，因上海超硅半导体股份有限公司及其保荐人长江证券承销保荐有限公司撤回发行上市申请，根据《上海证券交易所股票发行上市审核规则》第六十三条有关规定，上交所终止其科创板发行上市审核。</p>\n  <p><strong>四方精创：终止发行H股股票并在香港联交所上市</strong></p>\n  <p>36氪获悉，四方精创公告，公司董事会审议通过议案，基于市场环境与公司自身发展情况及战略规划的综合考量，决定终止发行H股股票并于香港联交所主板上市的相关事项。</p>\n  <h2><strong>大公司财报</strong></h2>\n  <p><strong>鹏鼎控股：11月合并营收45.36亿元，同比增长18.75%</strong></p>\n  <p>36氪获悉，鹏鼎控股公告，公司2026年11月合并营业收入为人民币45.36亿元，较去年同期的合并营业收入增加18.75%。本简报为初步核算数据，未经会计师事务所审计或审阅，最终数据以公司定期报告为准。</p>\n  <h2><strong>投融资</strong></h2>\n  <p><strong>“丛容地”完成数千万元种子轮融资</strong></p>\n  <p>36氪获悉，“丛容地”完成数千万元人民币种子轮融资，投资方为钟鼎资本和金沙江创投。本轮融资将主要用于首款AI饮食项链及配套App的研发，以及推进产品商业化。</p>\n  <p><strong>“维泛智能”完成数亿元天使轮融资</strong></p>\n  <p>36氪获悉，“维泛智能”近日完成数亿元天使轮融资。本轮融资主要投资方包括老股东燕创集团（连续三轮投资）、乐聚系投资人，以及新股东同新汇金、中关村科学城、海棠基金、正轩资本、清流资本等。</p>\n  <p><strong>“格式塔科技”完成超3亿元Pre-A轮融资</strong></p>\n  <p>36氪获悉，“格式塔科技”宣布完成超3亿元人民币Pre-A轮融资。本轮由鸿瑞达投资领投，京东关联基金、顺禧基金、松青资本等机构参与，老股东典实资本持续加码。华兴资本担任独家财务顾问。</p>\n  <p><strong>整理丨宋清瑜</strong></p>",
+      "category": "tech",
+      "published_at": "2026-12-05T01:09:51+00:00",
+      "fetched_at": "2026-12-05T05:47:51.896373+00:00",
+      "fingerprint": "ec769851669d543e"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "硬氪首发丨浙大量子安全团队重构密码体系，获超亿融资，已接入国家电网",
+      "url": "https://36kr.com/p/4098771042878469?f=rss",
+      "summary": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261205/v2_f604501187f248bebbf135738a89f44e@6221844_oswg84005oswg338oswg282_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图源/企业</p>\n  <blockquote>\n   <p>本文约<strong>4600</strong>字，建议阅读<strong>11</strong>分钟</p>\n  </blockquote>\n  <p>作者丨欧雪</p>\n  <p>编辑丨袁斯来</p>\n  <p>硬氪获悉，抗量子计算密码（PQC）技术公司——杭州量安科技有限公司（下称“杭州量安”）近期已完成超亿元B轮及B+轮融资。本轮投资方包括隧道股份建元基金、中国电气装备科创基金、财通资本、三花弘道、本坚基金、台州科创、洪山资本、上城资本及杭州金投。本轮融资将重点用于抗量子计算密码核心技术研发（包括高性能密码产品、抗量子计算密码芯片、密码安全大模型等）、行业解决方案完善及市场拓展。</p>\n  <p>杭州量安成立于2022年，定位为抗量子计算密码（PQC）领域的基础设施服务商，核心能力覆盖从抗量子计算密码算法、密码引擎到服务平台的全栈国产化体系，已在电网、发电、能源、政务等场景构建商业化闭环，是国内少数具备行业级大规模落地能力的PQC企业。</p>\n  <p>团队方面，杭州量安由浙江大学与之江实验室联合孵化，核心团队成员包括中国工程院院士、国家级人才、国家重点研发计划首席科学家等。公司创始人刘哲是浙江大学教授、量子安全团队负责人，曾获阿里巴巴达摩院青橙奖。另一位创始人兼董事长方黎明为国家重点研发计划首席科学家。</p>\n  <p>今天被截获的加密数据，未来可能被量子计算机解密的攻击模式已成为现实威胁。“先收集、后解密”正迫使政府、金融机构与关键基础设施运营方重新审视长期数据安全。</p>\n  <p>近期，以Claude为代表的大模型在密码学领域引发了震动，Anthropic公司的未公开模型针对结构化格密码（NIST标准ML-KEM/ML-DSA的数学底座）提出了速度更快的量子攻击算法，尽管该算法因常数项极大且依赖尚不存在的强大量子计算机而暂无现实威胁，但它首次动摇了学界对特定PQC路线长期安全裕度的绝对信心。</p>\n  <p>这一事件加速了PQC领域的策略转向：未来发展方向将更强调“密码敏捷性”与“混合部署”，即在继续推进ML-KEM等标准化迁移的同时，优先采用结合多种数学难题的混合方案，并紧急扶持非结构化格等替代路线以分散风险，确保一旦某类格问题被AI或量子计算进一步突破，系统能快速切换算法而不中断安全防护。</p>\n  <p>政策与标准层面，全球量子安全正进入“攻防双线”阶段。美国通过量子行政令将技术提升至国家战略层面，要求联邦机构加速向抗量子计算密码迁移并防范“先收集、后解密”风险；谷歌亦提出2029年PQC迁移时间表，安卓与浏览器已启动升级。</p>\n  <p>中国方面，量子科技被纳入“十五五”规划核心篇章，列为未来十年新经济增长点；2025年初商用密码标准研究院启动新一代商用密码算法全球征集，标志着中国PQC标准制定正式开启。</p>\n  <p>对能源电力、金融及通信等关键基础设施而言，如何在保障业务连续性与系统可靠性的同时实现密码体系平滑升级，已成为产业化核心课题。</p>\n  <p>但密码升级并非简单替换算法。金融交易不能因密码切换中断，电力调度不能因安全改造影响稳定运行。性能开销、软硬件适配、存量兼容与持续运维，都是必须跨越的门槛。</p>\n  <p>传统密码算法主要基于RSA或椭圆曲线，在量子计算机面前不再安全。杭州量安要做的是在量子计算机真正形成破解能力之前，将密码体系升级为能够抵抗量子攻击的形态。</p>\n  <p>在抗量子攻击的技术路线上，行业存在QKD（量子密钥分发）与PQC（抗量子计算密码）两条路径。其中，QKD基于量子物理原理，需要使用专用设备且成本较高，主要解决主干网络的通信安全问题；而PQC基于数学难题，以软件实现为主，部署简便且兼容现有密码体系相对容易，适用于大规模复杂网络环境。</p>\n  <p>杭州量安选择了后者——PQC（抗量子计算密码）路线。这也与Gartner将抗量子计算密码列为2025年十大战略技术趋势之一的判断相呼应。</p>\n  <p>围绕抗量子计算密码、高性能国密及智能安全形成持续研发体系。公司以自主研发的“天权”抗量子计算密码平台为核心，将底层算法、密码库、协议适配、软硬件加速与密码设备及管理平台相结合，形成从底层技术到行业交付的完整产品链路。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261205/v2_3ff79063fe8b42faa380470800ad4d36@6221844_oswg492678oswg881oswg300_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">杭州量安服务器密码机（图源/企业）</p>\n  <p>区别于仅提供单一算法或标准化设备的解决方案，杭州量安强调传统密码与抗量子计算密码的协同兼容：既支持现有国密体系，也适配ML-KEM、ML-DSA等国际抗量子计算密码标准算法及国产候选算法路线，通过混合密码机制与渐进式改造方案，帮助客户在保障业务连续性的前提下逐步建立抗量子安全能力。</p>\n  <p>围绕高并发、低时延及资源受限设备的部署需求，杭州量安持续推进算法优化和软硬件协同加速，产品形态涵盖抗量子计算密码库、抗量子计算服务器密码机、抗量子计算签名验签服务器、抗量子计算VPN安全网关及密码服务平台。与此同时，团队面向未来业务场景，开展了抗量子计算密码芯片、密码安全大模型的相关软硬件技术储备。</p>\n  <p>与此同时，公司持续参与自主密码算法研究与标准化进程。由其团队联合参与设计的ZEN抗量子密钥封装机制、Cuishen密码杂凑算法已进入我国新一代商用密码算法征集的首轮评估环节。</p>\n  <p>杭州量安以能源电力为核心切入点，在电网与发电领域推进高性能国密改造及抗量子安全应用，形成覆盖密码设备、通信链路与安全管理平台的综合解决方案。此外，目前杭州量安正从生产控制侧向用电侧、新能源接入及金融、政务、城市大脑等场景延伸。</p>\n  <p>商业化方面，方黎明透露，公司近几年营收实现连续成倍增长，今年已实现盈利。电力领域已覆盖“五大四小”发电集团及国家电网体系，并在石油石化、轨道交通、航空航天、机器人及政务领域落地。</p>\n  <p>方黎明将工控场景的竞争力归结为“密码系统工程”能力：单设备需做到CPU占用少、内存低、延时毫秒级以下、抗侧信道攻击，多设备联网还需保证高并发。这种从软件到硬件、从单设备到全站系统的低延时高性能能力，构成了公司的工程壁垒。</p>\n  <p><strong>以下为硬氪与创始人方黎明的对话节选（经编辑）：</strong></p>\n  <p><strong>硬氪：你提到抗量子计算密码的普及不能等，但现实是目前国内连上一代国密改造的普及率都还很低。这中间的节奏怎么平衡？</strong></p>\n  <p><strong>方黎明：</strong>央国企目前遵循的主要还是国密标准，但密码安全性评估这一块，上一代密码的普及率其实还非常低。我们希望的是把国密以及下一代的抗量子同时去做，去弥补这个差距，而不是说今天先把所有的这一代国密改造做完，然后再去做抗量子升级——那带来的时间周期就太长了。所以我们希望有相应的一些政策，能把这一代国密和下一代抗量子防护同时推进，实现跨越式发展。</p>\n  <p><strong>硬氪：抗量子安全目前有QKD（量子密钥分发）和PQC（抗量子计算密码）两条路线，杭州量安为什么坚定选择PQC？</strong></p>\n  <p><strong>方黎明：</strong>QKD是物理形态来做防御，需要光纤和专用设备，迁移成本较高，适合用于保障主干网络的通信安全。PQC不一样，以软件实现为主，部署简便且兼容现有密码体系相对容易。按照密码安全性评估，未来国密的抗量子计算密码标准完全可以通过国密的标准，所以应用性很强。</p>\n  <p><strong>硬氪：在不同行业的落地中，比如电力工控和政务城市大脑，客户最关注的痛点差异在哪？怎么解决？</strong></p>\n  <p><strong>方黎明：</strong>工控系统最核心的是延时，我们希望做到一毫秒以下，零点几毫秒，要求很高。另外CPU占用、内存占用要尽量少，密码算法不能把资源都占满，否则别的应用系统就用不了了。但政务城市大脑是平台型的问题，最大的难点是几百个业务系统同时过密评，并发量非常大。</p>\n  <p>所以我们不是卖一套标准产品，而是根据客户的应用系统来：底层物联网设备尽量用软件植入，平台型大并发场景用密码卡、密码机等硬件做加速，同时软件库还能增加可靠性。本质上还是把国密和抗量子算法，以最优的软硬件形态适配到不同场景里。</p>\n  <p><strong>投资方观点：</strong></p>\n  <p><strong>隧道股份建元基金：</strong>随着量子和AI技术的快速发展，传统密码体系正面临严峻挑战。我们选择投资杭州量安，正是看好团队在抗量子计算密码领域的全栈技术能力，以及在电网、电力、石化等关键基础设施场景落地大量项目沉淀下来的工程化交付、适配与运维能力。依托隧道股份建元基金在城市建设运营领域的场景优势，我们期待与杭州量安携手，助力城市关键信息基础设施完成量子安全升级，持续筑牢数字底座，支撑城市安全、稳定、可持续运营。</p>\n  <p><strong>中国电气装备科创基金：</strong>AI及量子计算的发展对网络安全行业将产生深远影响。纵观全球，世界主要经济体均在向抗量子计算密码体系过度，国内也在加速制定相关标准，当前市场大概率低估了网络安全的整体市场规模。杭州量安是抗量子计算密码赛道的先行者，着眼于此刻的国密改造需求和抗量子计算密码升级，并且在电力能源等场景已经实现商业化。中国电气装备科创基金本次投资杭州量安，是践行国家能源电力安全保供物理基础和第一道防线的体现，希望后续通过产业协同为构建新型电力系统抗量子加密网络提供核心技术支撑。</p>\n  <p><strong>财通资本表示：</strong>抗量子安全是具备重要战略意义的关键赛道，杭州量安在底层密码底座、工程化落地与关键基础设施场景上已形成扎实积累，期待公司持续推进技术迭代与产业渗透。财通资本也将持续深耕前沿硬科技赛道，布局量子安全产业，以资本赋能科技创新、服务新质生产力培育。</p>\n  <p><strong>三花弘道执行事务合伙人张少波：</strong>抗量子计算密码与高性能国密改造是数字基础设施安全的底层刚需。近日，Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle八家公司联合发声，支持美国政府指引，推动加密体系尽快切换至抗量子新算法。这也印证，面对AI与量子计算叠加带来的新型攻击风险，能源、金融、制造、政务、通信等多个关键行业的抗量子防护需求将迎来加速落地窗口。杭州量安团队兼具顶尖科研底蕴与产业落地能力，从电力能源等核心场景起步，持续向多关键行业延伸，把前沿密码技术转化为可规模化交付的安全方案。我们看好公司持续筑牢国产密码底座，在数据安全长期趋势中释放价值，有望成长为国内抗量子防护领域的龙头企业。</p>\n  <p><strong>本坚基金表示：</strong>后量子密码从技术验证走向规模化应用，难点不只在于算法设计，更在于存量系统的迁移成本与性能开销。关键行业客户通常要求在业务连续运行的前提下完成密码体系升级，这对厂商的工程化能力和行业理解提出了很高要求。量安科技的产品体系覆盖底层算法、密码平台、密码卡与密码机，支持国密与后量子密码并行运行，能够降低存量系统的改造复杂度；相关产品已在电力、金融等对稳定性要求严格的行业开展应用。团队长期从事密码算法与工程实现研究，具备将研究成果转化为产品的经验。本坚基金长期聚焦底层技术与关键环节的自主可控，我们看好量安团队把技术转化为可交付产品的能力，将持续支持公司在关键基础设施领域的规模化应用。”</p>\n  <p><strong>台州科�� ：</strong>杭州量安深耕抗量子计算密码、高性能国密与数据安全前沿赛道，产品已在能源、金融等关键基础设施场景落地验证，兼具战略价值、技术稀缺性与商业化落地能力，赛道空间广阔，成长性突出，是国内抗量子计算密码领域极具标杆性的优质项目。</p>\n  <p><strong>上城资本：</strong>随着通用算力、量子原型机持续迭代，传统公钥密码体系的安全假设正在被持续侵蚀，抗量子计算密码已经从远期技术预案，转变为关键信息基础设施必须前置布局的底层安全基础设施。杭州量安团队立足前沿密码理论研究，打通了算法验证、高性能密码实现、合规国密适配与行业场景交付的全链路闭环，跳出纯算法研究的范式，聚焦可工程化、可规模化部署的抗量子计算密码体系建设，契合国内密码自主可控的长期战略诉求。我们高度认可公司的技术理念与团队能力，并将坚定支持企业后续发展。</p>\n  <p><strong>金投资本董事长吴秀丽：</strong>随着量子计算与AI的加速演进，传统公钥密码体系正面临量子威胁与AI辅助密码分析的双重挑战，关键基础设施的系统性安全迁移需求日益迫切。我们坚定看好杭州量安在PQC安全底座构建、工程化交付及密码敏捷性迭代上的核心价值与长期潜力。依托金投集团在金融服务、数据要素、人工智能与算力运营战略布局，期待双方深度战略协同，共同夯实杭州数字安全、金融安全生态底座，为关键基础设施抗量子迁移提供可复制的“杭州样板”。</p>",
+      "category": "tech",
+      "published_at": "2026-12-05T03:25:47+00:00",
+      "fetched_at": "2026-12-05T05:47:51.896357+00:00",
+      "fingerprint": "3378f7402a36a8ad"
+    },
+    {
+      "source": "澳元兑人民币 (AUD/CNY)",
+      "title": "1 AUD = 4.3815 CNY ↓-0.55%",
+      "url": "https://www.frankfurter.app/2026-12-04?from=AUD&to=CNY",
+      "summary": "<div>参考日期: <b>2026-12-04</b></div><div style=\"font-size:24px;margin:6px 0;\"><b>1 AUD = 4.3815 CNY</b> <span style=\"color:#5cb85c;font-size:14px;\">↓ -0.0244 (-0.55%) 贬值</span></div><div style=\"color:#888;font-size:12px;\">数据源: 欧洲央行 (frankfurter.app)</div>",
+      "category": "rate",
+      "published_at": null,
+      "fetched_at": "2026-12-05T05:47:48.228777+00:00",
+      "fingerprint": "fb90825bd97bde31"
+    },
     {
       "source": "The Guardian - World",
       "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
