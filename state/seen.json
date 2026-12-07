@@ -384,11 +384,6 @@
     "source": "Hacker News Front Page",
     "title": "Altoids Project"
   },
-  "04107987b00a2aa5": {
-    "first_seen": "2026-05-19T02:50:14.467125+00:00",
-    "source": "The Guardian - World",
-    "title": "Belgian ex-diplomat dies before standing trial over 1961 murder of Congolese leader"
-  },
   "0422ba2235dbf878": {
     "first_seen": "2026-09-08T02:47:30.005368+00:00",
     "source": "少数派",
@@ -568,6 +563,11 @@
     "first_seen": "2026-07-04T02:30:47.617729+00:00",
     "source": "Hacker News Front Page",
     "title": "MSI Center – How to gain SYSTEM privileges in seconds"
+  },
+  "05dfc9c5994350df": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "BBC World News",
+    "title": "One year on from Bondi Beach shooting, Australia remembers"
   },
   "05e31abb81030e94": {
     "first_seen": "2026-11-10T05:45:03.193170+00:00",
@@ -1714,11 +1714,6 @@
     "source": "36氪 - 最新文章",
     "title": "36氪首发 | 前华尔街投资人下场造“手”，以“自研视触觉+软硬闭环”破解行业数据难题"
   },
-  "10d33c1430e45398": {
-    "first_seen": "2026-05-19T02:50:14.467125+00:00",
-    "source": "少数派",
-    "title": "四天三夜，用小长假的时间体验青海湖小环线"
-  },
   "10d5fc7d173cd424": {
     "first_seen": "2026-07-31T02:24:11.822164+00:00",
     "source": "BBC 中文 - 头条",
@@ -2119,6 +2114,11 @@
     "source": "The Verge",
     "title": "The White House says Truth Social is the ‘most powerful and popular social media platform in the world’"
   },
+  "148c1717f2220259": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "BBC 中文 - 头条",
+    "title": "伊朗宣布女性可騎摩托車，但須戴頭巾"
+  },
   "1498d90ff67c0073": {
     "first_seen": "2026-06-20T02:55:02.407824+00:00",
     "source": "BBC 中文 - 头条",
@@ -2198,6 +2198,11 @@
     "first_seen": "2026-11-17T06:14:51.793238+00:00",
     "source": "BBC World News",
     "title": "Ukraine accuses Russia of targeting rescue operation after 'double-tap' strike kills 72"
+  },
+  "15836b6a47a7b08c": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "Hacker News Front Page",
+    "title": "Making open-source models reliable research assistants for mathematicians"
   },
   "15969c90ab8fc1c8": {
     "first_seen": "2026-11-20T05:29:32.318326+00:00",
@@ -2434,6 +2439,11 @@
     "source": "The Verge",
     "title": "Ladybird, the first new browser engine in years, is now available to test"
   },
+  "17ab762aa846b0c7": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "Hacker News Front Page",
+    "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus"
+  },
   "17bc3a646cbd7b05": {
     "first_seen": "2026-06-04T03:36:15.119539+00:00",
     "source": "BBC 中文 - 头条",
@@ -2588,11 +2598,6 @@
     "first_seen": "2026-07-03T02:33:04.327945+00:00",
     "source": "BBC World News",
     "title": "Vatican excommunicates followers of global Catholic sect"
-  },
-  "193a70bc81ef24ba": {
-    "first_seen": "2026-05-19T02:50:14.467125+00:00",
-    "source": "BBC World News",
-    "title": "Selling children to survive: Afghan fathers forced to make impossible choices"
   },
   "193cb428810d668b": {
     "first_seen": "2026-06-02T03:33:40.756504+00:00",
@@ -3219,6 +3224,11 @@
     "source": "The Guardian - World",
     "title": "DRC politician beaten to death after radio appearance about Ebola outbreak"
   },
+  "20b50d15a0df05f7": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "36氪 - 最新文章",
+    "title": "一群“精神病”的狼人杀，你能坚持到第几关？| 玩点好的"
+  },
   "20cc60a67b9fede2": {
     "first_seen": "2026-07-31T02:24:11.822164+00:00",
     "source": "The Guardian - World",
@@ -3263,11 +3273,6 @@
     "first_seen": "2026-09-19T02:52:25.910147+00:00",
     "source": "36氪 - 最新文章",
     "title": "关于产业未来，听听躬身入局的人怎么说｜2026产业未来大会精彩观点回顾"
-  },
-  "21822bb3948b8b53": {
-    "first_seen": "2026-05-19T02:50:14.467125+00:00",
-    "source": "少数派",
-    "title": "派早报：红魔发布红魔 11S Pro 系列手机等"
   },
   "2182be1a33b64978": {
     "first_seen": "2026-08-19T00:58:13.380741+00:00",
@@ -4379,6 +4384,11 @@
     "source": "BBC 中文 - 头条",
     "title": "習近平訪美：白宮國宴誰出席、誰缺席？意味了什麼？"
   },
+  "2d5f451276cd678e": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "The Verge",
+    "title": "Apple could build an App Store for AI agents"
+  },
   "2d625475d7ee0e30": {
     "first_seen": "2026-06-10T02:57:15.711678+00:00",
     "source": "The Verge",
@@ -4613,11 +4623,6 @@
     "first_seen": "2026-06-17T03:38:43.036540+00:00",
     "source": "BBC 中文 - 头条",
     "title": "中國一知名地下教會遭警方突襲，兩名領袖被拘"
-  },
-  "2f999c11ad2e25f0": {
-    "first_seen": "2026-05-19T02:50:14.467125+00:00",
-    "source": "The Verge",
-    "title": "Volvo teases a new affordable EV to replace discontinued EX30"
   },
   "2faa1054f933f302": {
     "first_seen": "2026-07-24T02:13:23.046475+00:00",
@@ -4989,11 +4994,6 @@
     "source": "36氪 - 最新文章",
     "title": "爱丽家居涨停背后，36氪企业全情报提前发现了什么？"
   },
-  "33df5b01b3a83877": {
-    "first_seen": "2026-05-19T02:50:14.467125+00:00",
-    "source": "BBC 中文 - 头条",
-    "title": "秘密警察與政治宣傳：在美國監視僑民的中國特工"
-  },
   "34019ead970e1dee": {
     "first_seen": "2026-06-06T02:45:16.695266+00:00",
     "source": "少数派",
@@ -5304,11 +5304,6 @@
     "source": "Hacker News Front Page",
     "title": "Qwen 3.6 27B is the sweet spot for local development"
   },
-  "36b60c44ad4f9a0e": {
-    "first_seen": "2026-05-19T02:50:14.467125+00:00",
-    "source": "The Verge",
-    "title": "Musk v. Altman proved that AI is led by the wrong people"
-  },
   "36bdd90b32e8f9f3": {
     "first_seen": "2026-10-24T03:02:22.756918+00:00",
     "source": "Hacker News Front Page",
@@ -5403,6 +5398,11 @@
     "first_seen": "2026-11-09T04:20:10.400340+00:00",
     "source": "BBC World News",
     "title": "Surgeon having lunch near Krakow shooting undoubtedly saved officer's life, colleague says"
+  },
+  "37a15557d782a080": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "The Verge",
+    "title": "YouTube is demonetizing AI music"
   },
   "37bd676214a5ed25": {
     "first_seen": "2026-11-21T05:22:28.391718+00:00",
@@ -5698,11 +5698,6 @@
     "first_seen": "2026-08-10T01:20:41.835633+00:00",
     "source": "BBC 中文 - 头条",
     "title": "班克斯在英國法庭外作畫 至今花費公帑近15萬英鎊"
-  },
-  "3a65131ceed08f1c": {
-    "first_seen": "2026-05-19T02:50:14.467125+00:00",
-    "source": "36氪 - 最新文章",
-    "title": "氪星晚报 ｜百度：一季度营收321亿元，AI业务收入136亿元；马斯克预计今年美国将广泛使用自动驾驶汽车；巨力索具旗下十余家企业已注销"
   },
   "3a6862a78949102c": {
     "first_seen": "2026-07-20T03:23:41.591168+00:00",
@@ -6418,6 +6413,11 @@
     "first_seen": "2026-08-28T08:44:54.065199+00:00",
     "source": "Hacker News Front Page",
     "title": "Show HN: OpenTIE and OpenXWA, Modern Ports of Tie Fighter and X-Wing Alliance"
+  },
+  "423c82f667c90a75": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "BBC World News",
+    "title": "New 23-hour-a-day Wall Street trading kicks off in Asia"
   },
   "4246c352d18cb724": {
     "first_seen": "2026-09-12T02:51:56.296270+00:00",
@@ -7514,11 +7514,6 @@
     "source": "Hacker News Front Page",
     "title": "Edge0-145B: Frontier AI Capabilities on Your Own Computer"
   },
-  "4e11732fd189ed3d": {
-    "first_seen": "2026-05-19T02:50:14.467125+00:00",
-    "source": "The Guardian - World",
-    "title": "Infectious diseases such as hantavirus and Ebola becoming more frequent and damaging, say experts"
-  },
   "4e11e948ed38bdee": {
     "first_seen": "2026-07-05T02:40:20.187509+00:00",
     "source": "BBC World News",
@@ -7668,11 +7663,6 @@
     "first_seen": "2026-11-20T05:29:32.318326+00:00",
     "source": "36氪 - 最新文章",
     "title": "耐克终于给出了增长计划，但需要一点时间｜投资日现场直击"
-  },
-  "501cd11b0988cb29": {
-    "first_seen": "2026-05-19T02:50:14.467125+00:00",
-    "source": "BBC 中文 - 头条",
-    "title": "剛果民主共和國的伊波拉疫情有多令人擔憂？"
   },
   "502ee340d9a2ac18": {
     "first_seen": "2026-05-23T02:38:46.083528+00:00",
@@ -8038,11 +8028,6 @@
     "first_seen": "2026-11-09T04:20:10.400340+00:00",
     "source": "少数派",
     "title": "苹果产品那些不够颠覆，却值得被学习的细节"
-  },
-  "5446aa300f00d56d": {
-    "first_seen": "2026-05-19T02:50:14.467125+00:00",
-    "source": "BBC World News",
-    "title": "Trump says he called off new Iran attack at request of Gulf states"
   },
   "544c1e02b358d4d1": {
     "first_seen": "2026-11-28T06:01:17.371247+00:00",
@@ -8563,6 +8548,11 @@
     "first_seen": "2026-06-12T03:32:07.711422+00:00",
     "source": "BBC World News",
     "title": "World Cup kicks off in Mexico with Shakira, dancing, and protests"
+  },
+  "58dcfc7a885a2564": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "Hacker News Front Page",
+    "title": "FreeCAD 26.3 released, moving to three releases a year"
   },
   "58fbd384e0294ab0": {
     "first_seen": "2026-09-15T03:06:29.295586+00:00",
@@ -9394,6 +9384,11 @@
     "source": "澳元兑人民币 (AUD/CNY)",
     "title": "1 AUD = 4.7201 CNY ↑+0.17%"
   },
+  "62888268fe0e0c34": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "The Verge",
+    "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects"
+  },
   "62a026c3f5111fe9": {
     "first_seen": "2026-06-05T02:58:23.173124+00:00",
     "source": "The Guardian - World",
@@ -9834,6 +9829,11 @@
     "source": "The Verge",
     "title": "GTA VI: all the news on Rockstar’s next entry in the Grand Theft Auto series"
   },
+  "678b04bc176b336f": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "36氪 - 最新文章",
+    "title": "光源资本郑烜乐：拥抱全新生产力与产业加速融合的聚变黎明"
+  },
   "678ba305487f720a": {
     "first_seen": "2026-05-20T02:50:28.509962+00:00",
     "source": "36氪 - 最新文章",
@@ -9974,6 +9974,11 @@
     "source": "The Verge",
     "title": "Apple and LG team up on new smart home gear, starting with a lock, doorbell, and thermostat"
   },
+  "691c0c4f5a05d384": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "少数派",
+    "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求"
+  },
   "69465d17130aefc9": {
     "first_seen": "2026-11-21T05:22:28.391718+00:00",
     "source": "The Guardian - World",
@@ -10068,11 +10073,6 @@
     "first_seen": "2026-10-12T04:01:52.477371+00:00",
     "source": "36氪 - 最新文章",
     "title": "8点1氪丨尊界公布踏板升级时间；大闸蟹全线崩盘？中小规格跌至5元一只；世卫组织：俄不明原因肺炎事件，无持续传播证据"
-  },
-  "6a6512a985a67c15": {
-    "first_seen": "2026-05-19T02:50:14.467125+00:00",
-    "source": "Hacker News Front Page",
-    "title": "Click (2016)"
   },
   "6a696833935d1b79": {
     "first_seen": "2026-06-25T02:49:40.145764+00:00",
@@ -10674,6 +10674,11 @@
     "source": "Hacker News Front Page",
     "title": "Elixir v1.20: Now a gradually typed language"
   },
+  "707109d3599dc1ff": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "36氪 - 最新文章",
+    "title": "科氪|科技深马，敢想敢不同，2026荣耀深圳马拉松今日开跑"
+  },
   "707bc4f3193e26fb": {
     "first_seen": "2026-10-22T03:02:36.497875+00:00",
     "source": "少数派",
@@ -10874,6 +10879,11 @@
     "source": "36氪 - 最新文章",
     "title": "浪往南走：今年盛夏，WAVES来到番禺"
   },
+  "72afbd376ed08334": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "Hacker News Front Page",
+    "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>"
+  },
   "72d09e096d4d22de": {
     "first_seen": "2026-06-02T03:33:40.756504+00:00",
     "source": "Hacker News Front Page",
@@ -10883,6 +10893,11 @@
     "first_seen": "2026-05-29T02:48:45.372909+00:00",
     "source": "BBC 中文 - 头条",
     "title": "一次偶然的幸運：一位名不見經傳的英國藥劑師如何意外發明了現代火柴"
+  },
+  "72e3d21e2c0ca99e": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "36氪 - 最新文章",
+    "title": "从M3到M4，MiniMax如何重构自身"
   },
   "72f5a73135c2ad71": {
     "first_seen": "2026-10-18T02:46:14.709065+00:00",
@@ -11208,6 +11223,11 @@
     "first_seen": "2026-09-15T03:06:29.295586+00:00",
     "source": "Hacker News Front Page",
     "title": "Charts built for Chat"
+  },
+  "759d4c2cb0de8dc9": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "BBC 中文 - 头条",
+    "title": "馬航MH370搜索重啟，家屬表示「仍抱希望」"
   },
   "75be4520739e99e7": {
     "first_seen": "2026-09-10T02:48:54.639900+00:00",
@@ -12493,6 +12513,11 @@
     "first_seen": "2026-07-24T02:13:23.046475+00:00",
     "source": "少数派",
     "title": "小小云台，稳住「口袋电影机」：DJI Pocket 4P 漫谈"
+  },
+  "80363782931fdc26": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "Hacker News Front Page",
+    "title": "Anonymous Lean proof of resolution of singularities"
   },
   "80397d0584a92a09": {
     "first_seen": "2026-05-22T02:53:46.134276+00:00",
@@ -14364,6 +14389,11 @@
     "source": "Hacker News Front Page",
     "title": "Memory Safe Inline Assembly"
   },
+  "938430b8b3c05172": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "BBC World News",
+    "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says"
+  },
   "9388fdc950e26e6d": {
     "first_seen": "2026-05-27T02:58:22.057271+00:00",
     "source": "36氪 - 最新文章",
@@ -16064,6 +16094,11 @@
     "source": "Hacker News Front Page",
     "title": "A Modern Web App in C"
   },
+  "a474f6d53632ecbe": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "BBC 中文 - 头条",
+    "title": "黃仁勳遭參議院嚴厲質詢　美國科技巨頭的考驗或才剛開始"
+  },
   "a48bb5feb9e93950": {
     "first_seen": "2026-05-23T02:38:46.083528+00:00",
     "source": "36氪 - 最新文章",
@@ -16138,11 +16173,6 @@
     "first_seen": "2026-09-03T02:41:34.911013+00:00",
     "source": "The Verge",
     "title": "Uber beats Waymo as first to launch robotaxis in London"
-  },
-  "a556710c5f22eb6f": {
-    "first_seen": "2026-05-20T02:50:28.509962+00:00",
-    "source": "36氪 - 最新文章",
-    "title": "早期项目 | Chance AI获美图等数百万美元投资，用户数已达20万"
   },
   "a55c0c147a5d5626": {
     "first_seen": "2026-08-20T00:57:37.644521+00:00",
@@ -16484,11 +16514,6 @@
     "source": "少数派",
     "title": "派早报：WWDC26 全球开发者大会开幕等"
   },
-  "a8a37c129980225e": {
-    "first_seen": "2026-05-20T02:50:28.509962+00:00",
-    "source": "Hacker News Front Page",
-    "title": "Remove–AI–Watermarks – CLI and library for removing AI watermarks from images"
-  },
   "a8ac24a5fed69e71": {
     "first_seen": "2026-11-10T05:45:03.193170+00:00",
     "source": "Hacker News Front Page",
@@ -16639,11 +16664,6 @@
     "source": "Hacker News Front Page",
     "title": "Show HN: I simulated closing the Strait of Hormuz on real oil trade data"
   },
-  "aa78ecc64dca6891": {
-    "first_seen": "2026-05-20T02:50:28.509962+00:00",
-    "source": "BBC 中文 - 头条",
-    "title": "特朗普稱因波斯灣國家請求，取消對伊朗新一波攻擊"
-  },
   "aa79994e2844ea8b": {
     "first_seen": "2026-10-13T05:11:13.542135+00:00",
     "source": "BBC 中文 - 头条",
@@ -16768,11 +16788,6 @@
     "first_seen": "2026-08-15T00:57:53.688548+00:00",
     "source": "BBC World News",
     "title": "Afghan women tell the BBC their lives are unrecognisable after five years of Taliban rule"
-  },
-  "abf0f0d3c66b3596": {
-    "first_seen": "2026-05-20T02:50:28.509962+00:00",
-    "source": "The Verge",
-    "title": "We react to Google I/O 2026"
   },
   "abf166fd80606728": {
     "first_seen": "2026-10-16T02:53:33.901776+00:00",
@@ -17208,11 +17223,6 @@
     "first_seen": "2026-05-23T02:38:46.083528+00:00",
     "source": "BBC 中文 - 头条",
     "title": "「我愛世界盃，但價格實在太離譜」：門票價暴漲五倍，球迷什麼反應？"
-  },
-  "b09a258b1d767913": {
-    "first_seen": "2026-05-20T02:50:28.509962+00:00",
-    "source": "BBC World News",
-    "title": "Key people smuggler arrested after BBC uncovered identity"
   },
   "b09ee83033e43f86": {
     "first_seen": "2026-06-10T02:57:15.711678+00:00",
@@ -17838,11 +17848,6 @@
     "first_seen": "2026-10-27T03:28:01.871618+00:00",
     "source": "少数派",
     "title": "秋冬换季护肤买什么，双 11 选购推荐"
-  },
-  "b6560a3dbe91c622": {
-    "first_seen": "2026-05-20T02:50:28.509962+00:00",
-    "source": "The Guardian - World",
-    "title": "WHO considers use of experimental vaccines as Ebola cases and deaths rise in DRC"
   },
   "b66c80208096c7ae": {
     "first_seen": "2026-10-09T04:17:32.782300+00:00",
@@ -18719,11 +18724,6 @@
     "source": "BBC 中文 - 头条",
     "title": "這些西方人為嚮往俄羅斯價值而移民 如今卻落得一個失落"
   },
-  "bece07265dde8750": {
-    "first_seen": "2026-05-20T02:50:28.509962+00:00",
-    "source": "Hacker News Front Page",
-    "title": "Google changes its search box"
-  },
   "bee0855b022a05d4": {
     "first_seen": "2026-06-04T03:36:15.119539+00:00",
     "source": "The Verge",
@@ -19494,11 +19494,6 @@
     "source": "少数派",
     "title": "怀旧手记｜25 年前的笔记本，如何兼顾轻薄、时尚与性能？"
   },
-  "c619ab51f4852c49": {
-    "first_seen": "2026-05-20T02:50:28.509962+00:00",
-    "source": "BBC 中文 - 头条",
-    "title": "中俄關係：真正維繫兩國關係的是什麼？"
-  },
   "c61ab77f95204a2a": {
     "first_seen": "2026-09-01T03:16:19.711521+00:00",
     "source": "The Verge",
@@ -19593,11 +19588,6 @@
     "first_seen": "2026-08-14T01:28:01.448247+00:00",
     "source": "The Guardian - World",
     "title": "French ambassador to CAR investigated over claims he hosted dozens of women"
-  },
-  "c6f5e3867ee8c5f3": {
-    "first_seen": "2026-05-20T02:50:28.509962+00:00",
-    "source": "The Verge",
-    "title": "Wear OS 7 will keep track of deliveries and sports scores on your wrist"
   },
   "c6f7fce2eddef14c": {
     "first_seen": "2026-10-25T02:56:32.149859+00:00",
@@ -19933,6 +19923,11 @@
     "first_seen": "2026-07-24T02:13:23.046475+00:00",
     "source": "Hacker News Front Page",
     "title": "The Visual 6502"
+  },
+  "ca27a82b18060995": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "36氪 - 最新文章",
+    "title": "8点1氪丨法拉第未来被纳斯达克通知退市；VOGUE回应“求职大学生被挂”；摩尔线程交付2万卡全功能GPU刷新单体纪录"
   },
   "ca2c0773d8638ab0": {
     "first_seen": "2026-10-24T03:02:22.756918+00:00",
@@ -20488,6 +20483,11 @@
     "first_seen": "2026-07-25T02:12:17.007066+00:00",
     "source": "BBC World News",
     "title": "Texts reveal 14-year-old allegedly murdered by singer D4vd had pregnancy and abortion"
+  },
+  "cf3162d2c38ef10f": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "BBC 中文 - 头条",
+    "title": "華裔廚師在紐約地鐵遭毆打後身亡  數千民眾遊行悼念"
   },
   "cf4aefe814bc76ec": {
     "first_seen": "2026-07-03T02:33:04.327945+00:00",
@@ -21413,6 +21413,11 @@
     "first_seen": "2026-10-17T02:44:55.820958+00:00",
     "source": "少数派",
     "title": "「弯道超车」赛车入门指北 05：让赛车粉身碎骨，才是保命的真正方式"
+  },
+  "d7cb1ee21da2edb2": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "BBC World News",
+    "title": "Eisenkot says he's ready to form Israeli government"
   },
   "d7ce45464f6cd63f": {
     "first_seen": "2026-06-10T02:57:15.711678+00:00",
@@ -23204,6 +23209,11 @@
     "source": "36氪 - 最新文章",
     "title": "这届世界杯花钱最狠的人，不懂球丨2026世界杯消费报告"
   },
+  "ead0e370247757cf": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "The Verge",
+    "title": "The uncredited father of the CD has died"
+  },
   "eaf09036539fc61e": {
     "first_seen": "2026-08-13T01:29:14.029317+00:00",
     "source": "Hacker News Front Page",
@@ -23448,11 +23458,6 @@
     "first_seen": "2026-10-02T03:47:13.195348+00:00",
     "source": "BBC 中文 - 头条",
     "title": "中國開始打擊AI戀愛關係，是過度干預還是先見之明？"
-  },
-  "ed57c38e3183d2e1": {
-    "first_seen": "2026-05-20T02:50:28.509962+00:00",
-    "source": "少数派",
-    "title": "YoooClaw C·ONE 体验：为 AI Agent 而生的硬件，怎样构筑了数字化的「我」？"
   },
   "ed5d6a9f1c9fefd2": {
     "first_seen": "2026-07-28T02:06:10.651460+00:00",
@@ -23754,6 +23759,11 @@
     "source": "BBC 中文 - 头条",
     "title": "「瘦瘦針」如何改變人們的飲酒習慣？"
   },
+  "f1467ddf3b92fd33": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "BBC 中文 - 头条",
+    "title": "「星球大戰」：太空競賽若演變成軍備競賽，對人類意味著什麼？"
+  },
   "f147f1ba02bf05a4": {
     "first_seen": "2026-09-29T03:55:13.640454+00:00",
     "source": "澳元兑人民币 (AUD/CNY)",
@@ -23828,6 +23838,11 @@
     "first_seen": "2026-07-27T02:31:08.981038+00:00",
     "source": "Hacker News Front Page",
     "title": "We have proof automation now"
+  },
+  "f24afe6b776e1447": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "少数派",
+    "title": "派早报：特斯拉 FSD 在中国落地"
   },
   "f24f3232184a6fe7": {
     "first_seen": "2026-09-15T03:06:29.295586+00:00",
@@ -24374,11 +24389,6 @@
     "source": "Hacker News Front Page",
     "title": "ElevenLabs, TwelveLabs, ThirteenLabs"
   },
-  "f83d1b429bc9e8ca": {
-    "first_seen": "2026-05-20T02:50:28.509962+00:00",
-    "source": "The Guardian - World",
-    "title": "As WHO sounds alarm over Ebola in DRC, what can be learned from previous outbreaks?"
-  },
   "f83f812563eb29b6": {
     "first_seen": "2026-11-14T04:42:07.989874+00:00",
     "source": "BBC World News",
@@ -24574,6 +24584,11 @@
     "source": "The Verge",
     "title": "5 things I already love from the iOS 27 beta"
   },
+  "fa937eb4fb0dcc8d": {
+    "first_seen": "2026-12-07T05:54:44.464925+00:00",
+    "source": "少数派",
+    "title": "LaunchOS：原生的启动台，给念旧的你"
+  },
   "fa958b936d28768b": {
     "first_seen": "2026-09-18T02:54:43.772537+00:00",
     "source": "Hacker News Front Page",
@@ -24714,11 +24729,6 @@
     "source": "36氪 - 最新文章",
     "title": "不等了！一个盲人上手造了个导盲机器人"
   },
-  "fc53047ee0a89e4b": {
-    "first_seen": "2026-05-20T02:50:28.509962+00:00",
-    "source": "少数派",
-    "title": "线下活动｜听完这首，不再 Emo：Leon x 少数派萨克斯音乐奏享会"
-  },
   "fc5af373696839e7": {
     "first_seen": "2026-05-21T02:53:37.250481+00:00",
     "source": "BBC 中文 - 头条",
@@ -24763,11 +24773,6 @@
     "first_seen": "2026-07-11T02:11:15.185907+00:00",
     "source": "Hacker News Front Page",
     "title": "FreeCAD in the Browser"
-  },
-  "fd138f9b5f52bdc8": {
-    "first_seen": "2026-05-20T02:50:28.509962+00:00",
-    "source": "BBC World News",
-    "title": "Ebola outbreak may be spreading faster than first thought, WHO doctor warns"
   },
   "fd29565670e26ee4": {
     "first_seen": "2026-09-20T03:04:47.423784+00:00",
@@ -24893,11 +24898,6 @@
     "first_seen": "2026-06-11T03:32:08.971735+00:00",
     "source": "BBC 中文 - 头条",
     "title": "一部描繪潮汕華僑的中國電影《給阿嬤的情書》為何大賣"
-  },
-  "ff14e2a87b87de12": {
-    "first_seen": "2026-05-20T02:50:28.509962+00:00",
-    "source": "BBC 中文 - 头条",
-    "title": "解讀「中美建設性戰略穩定關係」：習近平新詞反映兩國關係現實境遇"
   },
   "ff2fee7b79f9cdf4": {
     "first_seen": "2026-06-30T02:54:02.823724+00:00",
