@@ -1,7 +1,307 @@
 {
-  "updated_at": "2026-12-07T05:54:37.884982+00:00",
-  "count": 179,
+  "updated_at": "2026-12-08T09:35:59.346432+00:00",
+  "count": 209,
   "items": [
+    {
+      "source": "The Guardian - World",
+      "title": "‘My goal is to get to Saudi Arabia’: the east Africans trapped in Yemen",
+      "url": "https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen",
+      "summary": "<p>Resumption of fighting has endangered vulnerable refugees and changed migration and smuggling routes</p><p>In mid-August, Daniel* and three relatives left their home in Ethiopia for Somalia, where a smuggler with a boat was waiting for them. The smuggler brought them to the Shabwah governorate and told them to get out. They would have to walk the rest of the way.</p><p>It took Daniel, 25, and his relatives a week to reach Aden after walking hundreds of miles, their only rest given by the occasional lorry driver who would pick up hitchhikers. Once in Aden Daniel was surprised to find there was no work for him – and the friends he knew from Ethiopia were sleeping in the streets.</p> <a href=\"https://www.theguardian.com/world/2026/dec/08/my-goal-is-to-get-to-saudi-arabia-the-east-africans-trapped-in-yemen\">Continue reading...</a>",
+      "category": "politics",
+      "published_at": "2026-12-08T05:00:51+00:00",
+      "fetched_at": "2026-12-08T09:35:59.341705+00:00",
+      "fingerprint": "253eb290b8cbfb8c"
+    },
+    {
+      "source": "BBC World News",
+      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nvidia's general counsel Tim Teter made a series of revelations when he was questioned by Congress.",
+      "category": "politics",
+      "published_at": "2026-12-08T01:09:29+00:00",
+      "fetched_at": "2026-12-08T09:35:59.250730+00:00",
+      "fingerprint": "881b34dbb2639003"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "category": "politics",
+      "published_at": "2026-12-08T08:04:14+00:00",
+      "fetched_at": "2026-12-08T09:35:59.250726+00:00",
+      "fingerprint": "1454dfc4228d1b0b"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+      "category": "politics",
+      "published_at": "2026-12-08T05:53:15+00:00",
+      "fetched_at": "2026-12-08T09:35:59.250721+00:00",
+      "fingerprint": "cc014b198b2cabad"
+    },
+    {
+      "source": "BBC World News",
+      "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+      "category": "politics",
+      "published_at": "2026-12-08T09:33:08+00:00",
+      "fetched_at": "2026-12-08T09:35:59.250712+00:00",
+      "fingerprint": "ba8f0df3ef454fe1"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "當中國真人短劇遇冷，觀眾自費赴橫店拍戲：「都喜歡演壞人」",
+      "url": "https://www.bbc.com/zhongwen/articles/cr742vlyq389o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "真人短劇遇冷之際，橫店推出遊客自費拍攝短劇體驗。從《甄嬛傳》到「龍王歸來」，普通人花388元圓主角夢，在鏡頭前宣洩現實生活中無法釋放的情緒。",
+      "category": "politics",
+      "published_at": "2026-12-08T00:39:44+00:00",
+      "fetched_at": "2026-12-08T09:35:59.173817+00:00",
+      "fingerprint": "c16618fb15af416e"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "澳洲華人涉主動替中國國安監視許智峯被捕",
+      "url": "https://www.bbc.com/zhongwen/articles/cwe8545v8r16o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "澳洲警察起訴一名40歲的澳洲華人會計師「蓄意外國干預」等控罪，他涉嫌僱用私家偵探，搜集香港民主活動人士許智峯的個人資料。",
+      "category": "politics",
+      "published_at": "2026-12-08T07:44:49+00:00",
+      "fetched_at": "2026-12-08T09:35:59.173811+00:00",
+      "fingerprint": "49299ee71e58423e"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "「洋流」掀「造神」爭議：台灣選民和學者怎麼看？",
+      "url": "https://www.bbc.com/zhongwen/articles/c98r747662jgo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "沈伯洋落敗，但「洋流」引發的「造神」爭議未止。BBC中文訪問了選民與學者，探討台灣政治為何反覆出現對政治人物的熱烈擁戴與失望，「造神、失望、毀神」三部曲的循環是否正在加速。",
+      "category": "politics",
+      "published_at": "2026-12-08T06:22:00+00:00",
+      "fetched_at": "2026-12-08T09:35:59.173806+00:00",
+      "fingerprint": "14c14640d8ccc06d"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "「很不好」——Nvidia律師詳述得悉黃仁勳婚外情經過",
+      "url": "https://www.bbc.com/zhongwen/articles/c3dx1pr5vqjxo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "Nvidia 總法律顧問蒂姆·泰特（Tim Teter）在美國國會接受質詢時披露了一系列內情。",
+      "category": "politics",
+      "published_at": "2026-12-08T09:33:02+00:00",
+      "fetched_at": "2026-12-08T09:35:59.173801+00:00",
+      "fingerprint": "4a0c2f79e0b4d1ec"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "紐約中國移民廚師梁傑財遇害案，目前已知的案情",
+      "url": "https://www.bbc.com/zhongwen/articles/cmwy8xzq5vwdo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "梁傑財下班乘搭地鐵回家途中遭三名青少年襲擊，當中包括一名12歲男童。他們分別被控謀殺、企圖謀殺及襲擊等罪名。",
+      "category": "politics",
+      "published_at": "2026-12-08T02:35:15+00:00",
+      "fetched_at": "2026-12-08T09:35:59.173780+00:00",
+      "fingerprint": "32cac0d3fff30c64"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-08T09:35:58.711335+00:00",
+      "fingerprint": "01cc0bebaf92ab2e"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "url": "https://mrbruh.com/zoom/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-08T09:35:58.711255+00:00",
+      "fingerprint": "13c83bb770755c02"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-08T09:35:58.711162+00:00",
+      "fingerprint": "01c3a848fddfd1fe"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-08T09:35:58.711071+00:00",
+      "fingerprint": "4bd4e12af03766f1"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-08T09:35:58.710959+00:00",
+      "fingerprint": "cc002c2bf9a00d55"
+    },
+    {
+      "source": "The Verge",
+      "title": "The Verge’s 2026 fitness and wellness gift guide",
+      "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
+      "summary": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new hobby or support healthy habits. With that in mind, we're [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-07T22:04:32+00:00",
+      "fetched_at": "2026-12-08T09:35:58.520700+00:00",
+      "fingerprint": "896a64a0686bcd72"
+    },
+    {
+      "source": "The Verge",
+      "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+      "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+      "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina Nebula Complex, and the \"first-ever high-resolution, panoramic view\" of the Fornax A [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-07T23:46:01+00:00",
+      "fetched_at": "2026-12-08T09:35:58.520695+00:00",
+      "fingerprint": "429860fc2e752d7b"
+    },
+    {
+      "source": "The Verge",
+      "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+      "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
+      "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out basically instantly, was [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-07T23:51:17+00:00",
+      "fetched_at": "2026-12-08T09:35:58.520690+00:00",
+      "fingerprint": "4a0c3c20bddc99b1"
+    },
+    {
+      "source": "The Verge",
+      "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
+      "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+      "summary": "The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that contain tiny working mechanisms - by 3D-printing them out of plastic reportedly fused together with lasers! Today it revealed the third 3D-printed element it's ever shipped at [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-08T00:40:03+00:00",
+      "fetched_at": "2026-12-08T09:35:58.520680+00:00",
+      "fingerprint": "a60f7afca1ee139e"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "沐曦股份领投数千万元，前华为云副总裁想把语音模型装进几十元的芯片",
+      "url": "https://36kr.com/p/4103077275158280?f=rss",
+      "summary": "<p>&nbsp;</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_ab5b8d5fda3c4cf893a367a45d7f48ae@6425360_oswg814756oswg1025oswg634_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">媲美科技</p>\n  <p><strong>文｜赵芮</strong></p>\n  <p><strong>编辑｜张雨忻</strong></p>\n  <p>如今，AI语音模型正在变得越来越擅长与人交流。从模仿真人的声音、感知人的语气和情绪，到适时接话、回应，语音模型正在追求从“说得像真人”走向“能像人一样交流”。</p>\n  <p>不过，目前不少具备自然语音交互能力的模型依赖云端算力运行，用户聊得越多，云端调用费用就越高，因持续的模型调用费用，一些端侧硬件难以拥有这类丰富的语音表现。</p>\n  <p>如果想让一款手机应用或一台售价百元的AI玩具、家电，以可控成本得到这类语音交互体验，需要如何实现？</p>\n  <p>媲美科技（Lychee AI）是一家试图解决这类问题的语音模型公司。核心方向是让AI不仅能生成逼真的声音，还能像真人一样自然地进行语音交流，且最终能将这种能力部署到端侧智能设备上。</p>\n  <p>媲美科技于2024年成立，团队目前30人左右。创始人张纾翔在华为任职17年，是华为云的创始成员之一。他曾任华为云副总裁、软件开发云业务部部长。2017年，张纾翔出任腾讯云副总裁，负责CSIG中国区业务。2022年10月，担任燧原科技高级副总裁，负责前端商业化工作。科研团队成员曾获贝尔实验室金奖，主持浦江实验室多模态大模型项目，并拥有京东AI Lab、腾讯AI Lab及微软的音频研究经验。</p>\n  <p>目前，媲美科技获数千万元天使+轮融资。由国产GPU上市企业沐曦股份和孚腾资本领投，现有股东包括哇牛资本与盛世投资等，沐宸资本担任本轮以及后续轮次的财务顾问。</p>\n  <p>&nbsp;</p>\n  <p><strong>为端侧语音交互积累三种能力</strong></p>\n  <p>媲美科技（Lychee AI）是一家研发AI语音基础模型的公司，核心方向是让AI能生成逼真的声音，还能像真人一样自然地进行语音交流，并最终将这种能力以较低成本部署到智能终端上。</p>\n  <p>围绕这一目标，媲美科技正在三条技术线上并行推进<strong>：声音表现力、模型小型化以及自然交互能力</strong>，这也分别对应了公司现阶段布局的三款语音模型。</p>\n  <p>第一款是约20亿参数的LycheeVoice 2.0，主要面向短剧、影视配音、游戏等对声音表现力要求较高的内容生产场景。可以结合剧情上下文调整角色的情绪，支持12类情感及情绪强度的连续调节，并通过呼吸、叹息、笑声等文字之外的声音细节，丰富角色的表演。</p>\n  <p>短剧配音是媲美切入现有语音市场的一个抓手。这一市场除了能够为公司带来商业收入，也能帮助其积累情感语音建模、语料处理和可控声音生成等技术。他们认为，未来当陪伴玩具与用户聊天时，同样需要丰富且恰当的情感表达能力。</p>\n  <p>据公司介绍，其语音产品已完成头部云厂商为期五个月的技术测试，目前进入商务合同流程。</p>\n  <p>第二款是近期发布的M5-TTS，只有5000万参数。它支持六种语言和粤语、四川话两种方言，可以在四核CPU上进行流式语音合成，支持本地运行。公司希望用它验证，在技术资源有限的设备，小模型在控制算力和成本的同时把字读准、把话说自然。</p>\n  <p>以上这两个模型同属于语音生成方向，指向的是“如何让机器像人一样自然表达”。</p>\n  <p>区别于语音生成，第三款模型LycheeVoice Live 1.0专注于实时语音交互，指向的是另一个问题：如何让机器像人一样自然交流。</p>\n  <p>这类模型采用全双工交互技术，更接近人与人之间的交流。比如，用户可以在AI回答问题时随时打断、补充信息。如果用户只是发出一声表示附和的“嗯”，模型则需要判断是否应该继续说下去。这种能够边听边说的交互方式，主要面向智能客服、个人助手、AI陪伴等场景。</p>\n  <p>这类模型能力需要学习的不仅是人如何说话，还有人如何交流，包括如何理解对方的语气、情绪和意图，以及判断什么时候应该接话、倾听或停止回答。</p>\n  <p>为此，媲美正在积累更贴近真实人际交流的语音数据。据媲美科技介绍，其数据的来源包括早期语音聊天室、广播电台的情感交流节目等。其中，真人聊天对话类的高价值数据达数十万小时。</p>\n  <p>目前，公司采用一条分阶段的发展路线：先通过语音生成和企业项目获得收入，再优化实时语音交互模型，最终切入端侧智能硬件市场。逐步覆盖内容生产、企业Agent和智能硬件三类市场。</p>\n  <p>&nbsp;</p>\n  <p><strong>语音交互未必需要知识渊博的大脑</strong></p>\n  <p>当前，媲美瞄准的端侧硬件有两类，一类是手机、AI眼镜等设备上的个人助手。另一类是AI玩具、智能家电这类售价较低、且对硬件成本敏感的消费电子产品。</p>\n  <p>端侧部署的商业价值，在于减少大规模智能设备持续产生的云端调用开支。对于手机，媲美计划利用设备已有的算力，将日常语音交互留在本地，复杂任务交由云端处理。</p>\n  <p>而对于成本更敏感的玩具和家电，除了减少云端调用费用，还需要进一步控制模型对芯片和内存的需求，降低新增硬件成本。</p>\n  <p><strong>如何在这类端侧产品上，让模型具备接近真人的语音交互能力？</strong></p>\n  <p>这背后实际上是两项相互制约的任务：一方面，模型要足够小，足</p>\n  <p>够便宜，对算力和内存的要求足够低；另一方面，模型又要保留丰富的声音表现力，以及理解情绪、意图和实时交流的能力。</p>\n  <p>为了兼顾两者，媲美正在从模型的训练方式、能力迁移和运行效率等多个层面进行探索。</p>\n  <p>首先，媲美在探索能否减少语音模型对大型文本模型的依赖。</p>\n  <p>近年来，为了让机器与人的交流更加自然，端到端语音模型成为行业重要研发方向，即让模型直接理解和生成语音。一些语音模型通常以一个已经训练好的文本大语言模型为底座，再增加语音理解和生成能力。这能够继承大语言模型的知识和推理能力，但也带来了较大的参数规模和算力需求。</p>\n  <p>在媲美科技看来，很多日常语音交互场景，并不需要如此丰富的通用智能。</p>\n  <p>CTO江周平举了一个例子：一个尚未上幼儿园的孩子，虽然不认识文字，却已经能够听懂父母的话、表达自己的需求。人类是先学会说话，再学会认字的。况且还有很多没有文字的民族存在。</p>\n  <p>媲美正在沿这一逻辑探索新的训练范式：与2021年，Meta的研究团队提出生成式口语语言建模（GSLM）类似，探索直接从音频中学习语言。媲美希望借鉴这一思路，让模型更多地从声音里学，而不必先以大型文本模型为起点。这为把模型做小提供了一种可能。</p>\n  <p>但模型足够小，只是第一步。如何在有限的参数规模下，保留丰富的声音表现力，也是媲美需要解决的问题。</p>\n  <p>目前，媲美已经分别研发了约20亿参数的高表现力语音生成模型和5,000万参数的轻量化语音生成模型。接下来，媲美希望用大模型生成的语音作示范，让小模型学习大模型的表达方式，将精准的情感控制、语气变化等能力迁移至2000-5000万参数量级的小模型中。</p>\n  <p>与此同时，公司也在通过语音聊天室、广播电台的情感交流节目等真实对话数据，让交互模型学习人类的交流习惯，包括如何理解对方的情绪、什么时候应该接话、什么时候应该倾听。</p>\n  <p><strong>而面向日常对话的小模型，在知识储备和复杂推理上需要有所取舍。</strong>媲美科技的解决思路，是让不同的模型承担不同的任务。</p>\n  <p>他们将端侧语音模型比作一个“情商很高的前台实习生”。它未必知道所有问题的答案，但擅长与人交流，也知道应该去哪里寻找答案。</p>\n  <p>比如，端侧模型专注自然交流，泡茶机厂商可以为模型导入茶叶知识、冲泡方法和产品说明，让设备具备特定场景下的专业问答能力；遇到需要复杂推理的问题，则可以联网调用能力更强的大模型。</p>\n  <p>这样一来，端侧模型只需要掌握日常交流所需的智能，无需将所有知识和复杂推理能力都装进自身的参数中。</p>\n  <p>除了控制模型的体量，媲美还需要进一步提高模型在低成本芯片上的运行效率。</p>\n  <p>江周平介绍，模型运行时频繁读取和搬运数据，会对内存容量、带宽和运行速度提出更高的要求，而这些对于智能硬件厂商来说都意味着成本。因此，从网络结构设计到模型训练，再到芯片适配，媲美都需要围绕最终的硬件运行条件进行优化。</p>\n  <p>模型参数量小，并不意味着运行效率一定高。即使参数规模相近，不同的模型结构和计算方式，也会带来显著的速度和内存占用差异。</p>\n  <p>媲美的另一项技术是从模型设计之初就考虑芯片的算力、内存和带宽条件，通过模型与芯片的协同优化，让有限的硬件资源得到充分利用。</p>\n  <p>目前，媲美正联合开源鸿蒙，与采用RISC-V架构的边缘AI芯片公司开展合作，同时也在与高通接触，探索语音模型在手机及其他智能终端上的部署路径。</p>\n  <p>通过上述技术探索，媲美希望将语音理解、生成、实时交互以及一定的推理能力集成到一个10亿参数以内的模型中，接下来要在几十元量级的目标芯片上验证离线运行，断网后能不能稳定对话，用户改口时能多快停声，以及整套系统需要多少内存、耗多少电。</p>\n  <p>&nbsp;</p>\n  <p><strong>在几十元的芯片上，寻找增量市场</strong></p>\n  <p>在媲美科技看来，语音模型的成本，不仅决定了一门生意的利润空间，也决定了它能进入多大的市场。</p>\n  <p>据公司介绍，目前，一颗成本仅为几元的传统语音控制芯片，已经可以让家电听懂二十条左右的预设指令。但如果想让这些设备与人自然交流，就需要接入能力更强的语音模型，而后者的使用成本，又是许多低价智能硬件难以承受的。</p>\n  <p>一边是便宜却交互能力有限的语音芯片，一边是<strong>能自然对话、却要按使用量持续付费</strong>的云端模型。两者之间，是媲美看中的市场机会。</p>\n  <p>以AI玩具为例，玩具厂商最希望看到的，是孩子每天都抱着玩具聊天。但在云端推理模式下，孩子聊得越起劲，厂商的成本账单就越长。媲美接触过的一些AI玩具厂商，每小时的模型调用成本达到3元。对于一款售价只有百余元的玩具而言，产品售出后的持续开支，甚至可能超过产品本身的售价。为了控制成本，厂商反而需要限制用户的聊天时长。</p>\n  <p>如果语音模型能够直接运行在玩具内部的芯片上，厂商就可以在生产环节一次性投入硬件成本，减少产品售出后持续发生的云端推理开支。</p>\n  <p>当语音交互不再是一项持续产生高额开支的服务，它就有机会成为普通消费电子产品的一项标配功能。</p>\n  <p>目前，媲美正在通过AI玩具试水这一市场。公司与沐曦股份合作推出的AI玩具“曦仔”已签约3000台。此外，公司也在与赛力斯、吉利等汽车厂商共同定义AI陪伴玩偶等产品，借助汽车品牌的会员体系和商城进入消费市场。</p>\n  <p>但AI玩具只是媲美切入消费电子市场的第一站。公司更看重的是，不同类型的智能硬件对自然语音交互能力的共同需求。同一套能力，玩具厂商用它陪孩子聊天，汽车厂商把它装进陪伴玩偶，家电厂商用它查说明书、管设备。</p>\n  <p>按照公司的设想，未来，媲美将与芯片厂商合作，开发能够在低成本芯片上运行的语音交互模型，并将芯片成本控制几十元量级。玩具、家电等硬件厂商在生产设备时，可以采购这类芯片，为产品加入自然语音交互功能。这一设想目前已经被海外Liquid AI验证，其正与AMD、高通、英伟达等展开合作，媲美目前也与高通接触。</p>\n  <p>具体而言，媲美负责提供通用的语音交互能力，硬件厂商则根据产品用途导入相应的知识库增补交互内容。比如，咖啡机厂商可以导入咖啡制作和设备操作知识。这样，同一套基础模型经过适配，便有机会进入不同类型的消费电子产品。</p>\n  <p>借助芯片厂商和消费电子产业链，商业增长则从过去的云端调用，扩展为搭载其模型的硬件出货量。<strong>收入模式也随之改变：不再按每轮对话收费，而是每台设备出厂时付一次授权费。</strong></p>\n  <p>这也是媲美将芯片成本控制在几十元量级的重要原因。芯片越便宜，能够负担语音交互功能的产品就可能越多。过去只能听懂简单指令的家电，以及一些尚未引入语音功能的消费电子产品，都有可能成为语音模型的新增应用场景。</p>\n  <p>不过，这一市场并非没有竞争者。字节、阿里、京东已在语音和多模态模型上投入，云端语音服务的价格也在不断下降。面壁正推进设备小模型，阶跃和模思团队也在研发语音或多模态模型，思必驰、云知声等传统语音厂商拥有成熟的硬件客户和产业渠道。</p>\n  <p>媲美能否在交互体验和部署成本上建立优势，有多少过去用不起语音模型的硬件厂商，愿意成为它的新客户，还需要更多产品和订单来验证。</p>\n  <p><strong>图片来源｜企业供图</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_02d29392f7da4a5a8f731141b26bf327@6425360_oswg451973oswg1080oswg286_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">作者名片</p>\n  <p class=\"editor-note\">本文来自微信公众号<a href=\"https://mp.weixin.qq.com/s/e5TNKnhJbqExu65hq--LOg\" rel=\"noopener noreferrer\" target=\"_blank\">“智能涌现”</a>，作者：赵芮，36氪经授权发布。</p>",
+      "category": "tech",
+      "published_at": "2026-12-08T04:29:02+00:00",
+      "fetched_at": "2026-12-08T09:35:58.445172+00:00",
+      "fingerprint": "01d06756d543ce5e"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "与翰森制药达成最高3.17亿元合作，「昂心生物」累计完成数千万美元融资｜36氪首发",
+      "url": "https://36kr.com/p/4097338439418881?f=rss",
+      "summary": "<p>文 | 刘凌果</p>\n  <p>编辑 | 海若镜</p>\n  <p>36氪获悉，AI制药公司昂心生物（AilsynBio）自成立以来已累计完成数千万美元融资，投资方包括亚洲头部美元基金、产业基金等。募集资金将主要用于AI药物研发平台迭代、自研管线推进及团队扩充。</p>\n  <p>昂心生物成立于2023年，自成立之初就专注于AI原生口服环肽药物研发，致力于成为一家AI Native创新药企。</p>\n  <p>上个月，昂心与翰森制药达成合作开发协议，后者将利用昂心的AI平台发现新型口服环肽候选药物。据协议，昂心有望获得最高3.17亿元人民币的合作款项，以及未来合作产品销售净额的个位数百分比提成。</p>\n  <p>公司创始人、CEO杨冠雅毕业于香港大学化学系，拥有计算化学与AI交叉研究背景，博士毕业后曾先后在投行、跨国药企从事AI制药相关工作。“这些经历让我能够从科研、产业、商业三个维度去理解AI制药如何创造实际价值。”杨冠雅向36氪表示，从创办昂心之初，她便希望将生成式AI、物理建模及实验验证结合起来，以此进行较为复杂的分子设计，最终把药推到临床以及上市。</p>\n  <p>昂心深耕的口服环肽，是今年创新药领域颇为热门的细分赛道。据国金证券7月研报，今年以来全球环肽领域BD交易总额已达61.7亿美元，创历史新高。</p>\n  <p>今年9月，诺和诺德与Orbis Medicines达成最高14亿美元的合作，借助后者的AI平台开发口服大环分子药物；10月，吉利德宣布以12.75亿美元的首付款收购瀚辰星泰一项尚处于一期临床的口服环肽药物项目。</p>\n  <p>药企出手愈发阔绰背后，是口服环肽的商业潜力正得到验证。今年3月，强生与Protagonist合作开发的口服环肽药物Icotrokinra在美国上市，用于治疗中重度斑块状银屑病，据路透社报道，有分析师称，该药物年销售峰值有望超80亿美元。</p>\n  <p>“环肽处在小分子和抗体药物中间的位置，拥有较大的结合界面，分子量又远小于抗体，经过结构改造后有望实现口服给药。”杨冠雅表示，对于自身免疫、代谢性疾病等需要长期用药的慢病患者来说，口服给药有助于降低用药门槛、提高治疗依从性，环肽也因此有望“替代”部分注射给药的抗体药物。</p>\n  <p>另一方面，基于相对较小的分子量，环肽经过结构改造后，有机会穿透细胞膜，在细胞内部结合一部分小分子、抗体均难以触及的“不可成药”靶点。</p>\n  <p>既然在给药方式以及靶点结合能力上兼具优势，为何过去鲜少有口服环肽药物问世？</p>\n  <p>“环肽药物研发中，最困难的就是得在活性、口服生物利用度等诸多指标之间找到平衡，让分子既能被人体吸收，又能牢牢抓住靶��、发挥药效。传统的方法往往是先找到有活性的分子，再反复改造其透膜性、稳定性等，但改完之后又可能导致分子活性降低，往往顾此失彼。我们通过多目标优化，从分子设计阶段就同时兼顾活性、透膜性和稳定性等要求，这也是我们能够持续提供具有较高成药潜力分子的关键。”杨冠雅解释。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_8ca0961afa224089a37cb2b2a05e8226@6419480_oswg2354767oswg1448oswg1086_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">昂心生物多肽药物发现平台</p>\n  <p>杨冠雅介绍，在昂心一项针对自身免疫疾病的研发项目中，明确靶点及研发目标后，团队先利用生成式AI探索氨基酸序列与结构的组合，将活性、选择性、成药性等指标纳入评价体系，引导AI生成分子；同时，借助物理计算判断分子设计是否合理，再由药物化学团队结合构效关系、合成可行性，挑选进入实验的分子。</p>\n  <p>在这一项目的第一轮测试中，团队仅合成十余条环肽，便找到了两条生化抑制活性达到纳摩尔级别（即在极低浓度下便能对靶点产生抑制作用）的分子。目前，该项目已推进至先导分子阶段。</p>\n  <p>在改善环肽成药性的过程中，往往需要引入非天然氨基酸，比如改造肽链上容易被酶切断的部位，使其不易被消化道中的酶识别、降解。但AlphaFold等主要基于天然蛋白质数据训练的模型，对这类经过化学改造的分子，预测能力相对有限。</p>\n  <p>因此，昂心从头搭建了自有针对环肽的物理驱动AI模型，降低对历史实验数据的依赖，大大提高了AI生成及预测环肽分子的准确性。据杨冠雅介绍，目前，昂心已储备数万种非天然氨基酸，其中多数由团队自主设计，均已验证合成可行性。</p>\n  <p>除了提高早期分子发现效率，AI也拓宽了药物化学家寻找分子“更优解”的空间。传统药物化学家在优化环肽时，往往保留肽链上发挥关键作用的氨基酸，再逐个替换其他位置的氨基酸，反复测试分子性质的变化。而借助计算平台，昂心可先在计算机中模拟数百万种候选分子，再有针对性地开展实验。</p>\n  <p>基于此，杨冠雅介绍，目前昂心已将单轮AI设计、合成及实验结果反馈的周期缩短至一个月以内，而在传统研发模式下，从分子筛选到合成、验证，往往需要三至六个月。</p>\n  <p>回流数据也在持续反哺模型。据介绍，在公司内部项目测试中，将首轮湿实验结果反馈给模型后，第一轮仅为30%左右的分子设计命中率，在第二轮提升至70%。目前昂心自有实验平台每月可积累百万级数据。</p>\n  <p>为了让分子设计、实验验证、数据回流环节更紧密咬合，今年7月，昂心推出多智能体药物研发平台Peptide-Native AI Drug Discovery Platform。科研人员输入靶点、肽链长度等设计要求后，主智能体将自动识别靶点的关键结合位点，并基于靶点生成环肽分子，再经多轮评分、优化等，筛出值得进一步实验验证的候选分子。</p>\n  <p>商业化方面，据介绍，昂心成立不到一年便拿到了订单，早期曾尝试CRO研发服务、模型授权等多种盈利模式。随着平台能力逐渐受到认可，公司的商业模式也正逐步转向管线共同开发，同时推进自研管线，以期获得BD及上市销售带来的收益。</p>\n  <p>“模型当然很重要，但最终还是要落到药上。”杨冠雅说。目前，昂心的自研管线主要围绕自身免疫疾病展开，目前正快速向临床方向推进，部分分子在初步实验中已表现出与对标抗体相近的活性。</p>",
+      "category": "tech",
+      "published_at": "2026-12-08T05:08:30+00:00",
+      "fetched_at": "2026-12-08T09:35:58.445167+00:00",
+      "fingerprint": "2918f0f0d4dd5d64"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "Personal Agent：AI2C 的下一场豪赌",
+      "url": "https://36kr.com/p/4102959453767424?f=rss",
+      "summary": "<p>1994 年，MIT 媒体实验室的研究者 Pattie Maes 就设想过一种软件，它能够学习用户的习惯，主动筛选信息、管理邮件、安排会议，甚至替用户完成日常操作。</p>\n  <p>三十多年后，这个设想成为科技巨头争相布局的产品方向。</p>\n  <p>2026 年初，OpenClaw 在开发者社区爆火，很多人第一次直观感受到AI 不只能回答问题，还可以连接各种工具，操作电脑，持续替自己处理事务。</p>\n  <p>至此，Personal Agent（个人智能体，以下简称 PA）正式从极客群体走向大众视野。</p>\n  <p>随后，大厂和创业公司迅速跟进。</p>\n  <p>2 月，OpenClaw 创始人 Peter Steinberger 加入 OpenAI，参与下一代个人 Agent 的研发；</p>\n  <p>5 月，Google 发布PA产品 Gemini Spark（后更名 Gemini Tasks）；</p>\n  <p>8-9 月，xAI、Meta、OpenAI 相继推出 Grok Bot、Muse 和 Dots。</p>\n  <p>海外创业公司也加速入场，其中，通用型 PA 公司 Instinct 上线仅三周，用户就超过了 10 万，9 月，该公司官宣完成 10 亿美元 C 轮融资后，估值直接从8月的25亿美元飙升至 100 亿美元。</p>\n  <p>国内市场也在迅速升温。</p>\n  <p>首当其冲的是互联网大厂，腾讯、阿里、字节火速依托微信、淘宝等超级 APP 和既有服务生态布局 PA；小米、华为、荣耀等手机厂商则试图将 PA 深度嵌入操作系统，争夺系统级入口；基模厂商阶跃星辰也推出自有终端品牌，沿着相似的路径切入 PA 赛道。与此同时，字节还通过豆包手机助手与手机厂商合作，探索 PA 在手机端的落地；与此同时，Manus、Today AI 等创业公司也发布了独立 PA 产品。</p>\n  <p>Dealroom 在 2026 年 9 月第发布的统计显示，在其追踪的 17 款大型科技公司个人 Agent 产品中，有 9 款于当年进入消费者市场，其中 5 款集中在 8 月以后。其追踪的 49 家 PA 创业公司中，21 家在年内获得融资，总额约 18 亿美元，但其中 Instinct 一家就占了 14 亿美元，遥遥领先。</p>\n  <p>从应用场景来看，PA 正沿着生活和工作两条线展开。</p>\n  <p>在生活中，PA尝试接管旅行规划、机票酒店预订、购物比价、餐饮推荐、日程安排等事务，甚至介入支付和消费决策。</p>\n  <p>在工作场景中，PA 的应用延伸至邮件处理、会议安排、资料研究、文档制作和项目协作，飞书、钉钉、企业微信等办公平台都将嵌入了自家PA产品。</p>\n  <p>相对来说，生活场景的需求更分散、复杂和个性化，因此会更接近PA成为人类在数字世界代理人的定位。</p>\n  <h2>01 旧设想，新热度</h2>\n  <p>一个存在了三十多年的概念，为什么是在今年集中迎来爆发？</p>\n  <p>过去，个人助理经历了从 PDA （个人数字助理）到 Siri、再到大模型 Agent 的演进。</p>\n  <p>早期的 PDA 能够帮助用户管理日程、通讯录和待办事项，但操作仍然依赖人工；</p>\n  <p>Siri 等语音助手虽然让用户通过自然语言查询信息、设置提醒和调用服务，但仍以响应明确指令为主，无法处理复杂事务。</p>\n  <p>直到大模型 Agent 出现，个人助理才开始从“听懂指令”走向“理解目标”，并逐渐具备了拆解任务、规划步骤、调用工具和操作电脑的能力，这才开始试水为用户完成一连串实际任务。</p>\n  <p>可以说，技术条件的成熟，是 PA 产品化的基础；而年初 OpenClaw 的爆火，则是一次非常重要的市场教育，它让大众看到PA的实际价值，到这，PA才真正有了市场需求。两股力量叠加，直接推动科技公司加速推出面向C端的 PA 产品。</p>\n  <p>而一旦 PA 真正能够替用户办事，它就可能成为新的服务分发入口，PA直接掌握用户需求，决定调用哪个 App、选择哪家商家、使用哪项服务，那时，就将是以PA为调度中枢的新时代，现有市场格局也将顺势改变。</p>\n  <p>这就解释了为什么科技公司要开始争夺 PA。</p>\n  <p>真正打响PA争夺战发令枪的是Meta 对 Muse 破天荒的推广力度。产品上线第二天，Meta 就开始在自有平台推广 Muse；不到 10 天，Muse 获得的内部广告推广资源已经超过 Facebook、Instagram 和 WhatsApp；9 月中下旬，Muse 在 Meta 每日自有广告展示量中的占比一度达到 50%。与此同时，Meta 还在 Reddit、TikTok、YouTube 等外部平台投放广告。上线 12 天，Muse 全球安装量达到 280 万，超过 ChatGPT 移动端同期表现。</p>\n  <p>从 OpenClaw 带动的技术和认知热潮，到大厂密集推出产品，再到 Meta 动用成熟的流量体系争夺消费者，PA 正在从一个沉寂多年的技术设想，变成一场真实的产业竞争。</p>\n  <p>不过，热度之下也有不少质疑。</p>\n  <p>现在的PA产品同质化严重，也有分析提到，这类产品目前技术壁垒并不高，有从业者表示三个月左右就能复刻同类产品。</p>\n  <p>就在11 月，主打家庭事务管理的 AI 助理 Ollie 宣布关停。创始人坦言，随着 Muse、Instinct 等产品入场，公司越来越难以获得用户增长和融资。</p>\n  <p>另一边，拥有数十万用户、三个月累计交互超过 1 亿条的PA Poke，虽然被 Cognition 收购，但创始人也承认，产品运行成本很高，盈利并不容易。</p>\n  <p>目前，部分产品声量虽然很大，但还没进入大规模公开使用阶段。比如百亿估值的Instinct也还在邀请制测试阶段，OpenAI Dots 也是分阶段开放。</p>\n  <p>所以，PA产品能否留住用户、真正替人办事，仍是未知数。</p>\n  <p>这次PA热潮，是AI黔驴技穷背景下的新一代入口，还是又一轮被资本和巨头推高的 AI 新叙事，还需要时间来检验。</p>\n  <h2>02 海外VS国内，不同的PA之路</h2>\n  <p>从目前的产业版图来看，海内外 PA 的发展呈现出不同特点。</p>\n  <p>海外大厂和创业公司都希望能打造一个独立的PA，让它跨越不同应用，为用户完成各种任务。整体呈现通用PA、工作PA和垂类PA都相对丰富的局面。</p>\n  <p>大厂有成熟的模型技术、云端能力和丰富的应用与用户资源，可以为PA提供了很好的执行支撑，通用PA是他们的主攻方向，只有xAI选择了工作PA。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_8ad06f2bb7384be6bcbf1b474dfde01c@5709410_oswg274049oswg2184oswg1230_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">36Kr 制图</p>\n  <p>除通用PA外，创业公司也有很好的垂直场景探索空间。Ferry Health、Voyage Labs 就是从医疗、旅行等垂直场景切入的PA产品，Ghost 则是从专用硬件角度切入。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_18035fda2891412dba15b5ee36b49708@5709410_oswg339386oswg2168oswg1108_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">36Kr 制图</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_b5f15ec118f648ac9f3907deae3e29f6@5709410_oswg354146oswg2166oswg1000_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">36Kr 制图</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_01209f36e5164b26ad7b2db5dc04f8ff@5709410_oswg330254oswg2164oswg1080_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">36Kr 制图</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_9364d752d38e4e25a872a06270b9602e@5709410_oswg332163oswg2166oswg1048_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">36Kr 制图</p>\n  <p>以美国为例，他们没有一个超级APP能够覆盖全部数字生活，用户的邮件、社交、购物、出行、支付等服务，都分散在不同的平台上，所以创业公司无需自己经营一套完整的服务生态，而是可以通过 iMessage、电话、邮箱等入口接收用户委托，再借助浏览器、应用连接和独立的支付工具，替用户调用外部服务。例如Instinct、Tab、Wajo 就是通过短信、电话等入口提供服务。</p>\n  <p>不过，整体来看，海外PA的产品也都处于早期阶段，除Grok Bot、Muse和Instinct之外，其余均没有公布用户或业务表现数据。</p>\n  <p>国内的PA参与者，除大厂和创业公司外，手机厂商也深度参与。</p>\n  <p>可以说，国内大厂是工作PA和通用PA两手都要抓，两手都要硬。</p>\n  <p>阿里、腾讯、字节在工作PA上的布局分别有千问办公、WorkBuddy、豆包工作、企微大圆，在生活和通用PA上，他们还有阿里千问Go、腾讯小微、腾讯小元、字节小豆。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_34abc368a52b42588b8468a729964aa1@5709410_oswg256440oswg2184oswg1226_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">36Kr 制图</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_a499b3d951fc4297bf61d92ece07e549@5709410_oswg347075oswg2182oswg1226_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">36Kr 制图</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_796ac225fd0846de92718719acd6f0e0@5709410_oswg236261oswg2176oswg896_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">36Kr 制图</p>\n  <p>依托现有超级 App 和服务生态，国内大厂把 PA 嵌入用户工作和生活的方方面面。它们庞大的用户基础、丰富的本土服务资源和成熟的应用生态，为PA提供了现成的用户入口和落地场景。</p>\n  <p>这样的生态壁垒，很大程度上限制了第三方PA执行跨平台任务，因此想要找到尚未被大厂覆盖的需求场景，并不容易。此外，国内的消费者为AI产品的付费习惯和市场商业化环境、竞争格局等，也不同于海外市场。国内 PA 创业团队虽然已经开始涌现，但真正形成公开产品、进入市场验证阶段的仍是少数，许多新兴团队还处于产品和商业模式的探索期。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_1cec0a6c7b5641f69b660e2d9d370e99@5709410_oswg431741oswg2178oswg1222_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">36Kr 制图</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_beca9d75297b4d7e84eddc330f3d3463@5709410_oswg109039oswg2172oswg384_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">36Kr 制图</p>\n  <p>现有PA创业公司，头部项目相对集中，目前关注度较高的 Manus 和 Today AI 均是通用PA方向，走得是海外先行的产品发展策略。</p>\n  <p>手机厂商直接掌握手机操作系统和硬件入口，能够在用户授权下获取设备上下文，并调用系统功能、连接第三方应用。这让 PA 有机会从另一个角度接近用户的真实使用场景。这也是手机厂商入局PA的砝码，他们试图把手机当成新的交互入口，去理解用户意图、调用系统和第三方应用，直接替用户操作手机，完成跨应用任务。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_d251e0900d1744c9b15d95cb7054a802@5709410_oswg418034oswg2180oswg1224_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">36Kr 制图</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_7d2adf656a4e4177abc1704c17948b69@5709410_oswg90930oswg2174oswg306_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">36Kr 制图</p>\n  <p>不过，第三方App的服务权限和接口限制、用户对个人隐私和设备权限的顾虑，以及随之而来的监管合规成本，也是摆在他们面前、短期内难以解决的挑战。</p>\n  <h2>03 PA 的终局想象和三道现实门槛</h2>\n  <p>当下，人们对PA终局的想象可以归纳为三条路线。</p>\n  <p>一是成为人们在数字世界的分身或代理人。</p>\n  <p>这也是当前大厂产品叙事中最主流的想象。人只需要说出想要什么，PA就负责完成从搜索、比价、决策到执行的全链路。</p>\n  <p>Meta Muse 的购物场景、OpenAI Dots 对 4000 多个应用的连接，阿里千问Go 打通淘宝高德，都在往这个方向走。</p>\n  <p>二是从替人办事走向认知共生体，和人一起成长。</p>\n  <p>PA通过人的眼睛和耳朵感知信息，借助人的行动影响环境，在PA反馈的过程中，人也获得收获。</p>\n  <p>一篇牛津大学2026年的论文提出了这个共生循环的概念：感知、保存、理解用户、伴随生活、代为行动、共同成长，再回到新的感知。</p>\n  <p>三是成为用户数字生活的新入口，当PA足够成熟，现有App就会下移一层，由PA作为统一入口去连接和调用。</p>\n  <p>这三条路线并不冲突，甚至可能同时发生。但不论 PA 最终走向哪种形态，都有几个现实障碍需要跨越。</p>\n  <p>首先是生态准入。淘宝、支付宝、美团等 150 多款 App 曾声明拒绝豆包助手替用户自动操作；Today AI也遇到过微信、淘宝、美团等高频应用难以打通的问题；亚马逊则禁止 Muse 访问其购物平台。</p>\n  <p>平台不愿轻易让出客户界面、交易数据和用户关系，所以PA 要真正替用户办事，背后还涉及平台之间新的权力分配。</p>\n  <p>这也给创业公司带来了额外的挑战，尤其国内的生态环境，使得创业公司找到尚未被大厂覆盖的应用场景和合适的用户入口至关重要。曾有该领域的创业者坦言，当下的通用做法是借助主流媒体建立品牌认知，这样既能帮助产品触达用户，也能吸引投资机构关注。</p>\n  <p>Muse 在美国市场的快速走红，也离不开 Meta 自有生态的流量和宣发资源。根据 Apptopia 数据，Muse 用户中超过 95% 同时使用 Facebook，63% 使用 Instagram，显示出较高的用户重合度。</p>\n  <p>其次是用户的授权、隐私让渡、信任与监管合规。Meta 的 Muse 就曾引发权限争议，有用户反映，即使拒绝相关消息访问权限，Muse 仍读取了聊天记录；在 Android 设备上，Muse 也涉及默认读取推送通知的权限设置。这让用户不得不去考虑到底应该向 PA 开放多少个人信息、允许它自主完成哪些事情，如果它做出错误决定，造成损失又由谁负责。这些问题都直接影响用户是否愿意把数字生活交给 PA，其重要性不亚于模型能力。</p>\n  <p>最后，除了产品和信任，商业模式也是 PA 必须回答的问题。</p>\n  <p>一个核心矛盾在于，用户处理个人事务的频率可能没有想象中高，但 PA 每次执行任务都需要消耗算力和 Token，在没有普遍稳定交付高质量任务之前，PA的使用成本很容易超过用户愿意支付的价格。</p>\n  <p>Kimi 最早就试过 PA 形态，但因算力成本与订阅收入难以支撑而收缩；腾讯刘炽平也曾解释小微为何要用小模型：“要向全部用户开放，就必须解决成本问题”。摩根士丹利一份报告测算，Muse单用户每月服务成本区间在3美元至130美元，基准情景下为37美元，年化约 445 美元。作为对照，Meta 全球用户年均收入约为 70 美元。虽然两者的统计口径并不完全相同，但足以说明如果 PA 长期依赖高强度模型调用，免费向大规模用户提供服务将面临不小的成本压力。</p>\n  <p>所以，PA 本质上是一个成本较高的赛道，创业公司很难长期支撑大规模免费服务。现阶段，更现实的方向可能是走高端路线，瞄准付费意愿较强的用户，提供更强的上下文理解和任务执行能力。</p>",
+      "category": "tech",
+      "published_at": "2026-12-08T07:45:13+00:00",
+      "fetched_at": "2026-12-08T09:35:58.445162+00:00",
+      "fingerprint": "b75178dc2369ea64"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "黄金「央行叙事」为何失效？",
+      "url": "https://36kr.com/p/4103322192692742?f=rss",
+      "summary": "<p>作者&nbsp;|&nbsp;黄绎达<br />编辑&nbsp;|&nbsp;张帆</p>\n  <p>12月3日，受AI及量子计算技术进步可能威胁现有加密货币体系的消息影响，全球加密货币市场遭遇大规模抛售，比特币当日盘中跌幅一度达到14%，价格跌破50800美元，创近两年来新低，全球加密货币总市值也跌破2万亿美元。<strong>与此同时，部分避险资金涌入黄金市场，当日COMEX黄金期货价格上涨2.52%，报收于3743.8美元/盎司。</strong></p>\n  <p>回顾过去三年，在全球央行持续购金及其他投资者纷纷跟进的推动下，黄金经历了一轮波澜壮阔的牛市。然而，今年以来，黄金行情急转直下，COMEX黄金期货价格在1月创下的5842美元/盎司的历史高点后，一路震荡下行至11月下旬的3453美元/盎司，期间最大回撤幅度超40%。</p>\n  <p>那么，在全球央行持续购金的背景下，究竟是谁在今年卖出黄金？此次加密货币市场的风险事件，又能否成为黄金开启新一轮上涨行情的契机？</p>\n  <h2><strong>01 从央行购金到全球投资者跟进</strong></h2>\n  <p>回顾过去三年的黄金牛市，<strong>央行购金可以说是推动黄金价值重估最为核心的投资逻辑</strong>。</p>\n  <p>2022年以来，受全球地缘政治风险与美元资产信用风险上升的影响，外汇储备多元化逐渐成为各国央行的重要战略选择。2022-2024年，全球央行年度净购金规模连续三年超过1000吨，显著高于此前十年的年均购金水平。</p>\n  <p>进入2025年，随着地缘政治风险持续、美元信用下行也未见明显改善，全球央行推进外汇储备多元化、增持黄金的长期趋势进一步明朗。<strong>越来越多的投资者开始认可这一长期投资逻辑，并加大对黄金的配置力度，黄金市场的买盘结构也随之发生显著变化。</strong></p>\n  <p>世界黄金协会数据显示，2025年全球央行净购金863吨，较2024年有所下降，但全球黄金ETF净流入资金达到890亿美元，全年增持黄金801吨，成为当年全球黄金配置需求最大的增量。与此同时，全球金条及金币投资需求也创下近12年来的新高。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_d5b7bcc5abd44b01bcbb5125620b72d9@5426566_oswg45000oswg1080oswg501_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图：2020年以来全球黄金主要需求变化；资料来源：世界黄金协会，Metals Focus，36氪</p>\n  <p>截至2026年10月末，全球黄金ETF持仓规模达到4275吨，创下历史月末新高，较2024年4月的低点增长近39%；资产管理规模的历史峰值出现在今年2月末，达到7010亿美元，较2024年4月增长超两倍。</p>\n  <p>从央行购金推动黄金的价值重估，到全球投资者跟进并形成庞大的增量买盘，央行、黄金ETF等各类资金的持续流入对黄金行情形成正反馈，推动黄金牛市不断加速。</p>\n  <h2><strong>02 今年谁在卖出黄金？</strong></h2>\n  <p>今年以来，尽管黄金价格经历了持续的大幅调整，但全球央行购金的趋势仍在延续。根据世界黄金协会最新公布的数据，今年前三季度全球央行累计净购金675吨，同比增长6%；其中，今年三季度净购金321吨，同比增长42%，创下2024年四季度以来的单季新高。</p>\n  <p>然而，其他投资者对黄金的配置热情却正在消退，部分资金已经开始撤离黄金市场。</p>\n  <p><strong>首先，全球黄金ETF资金流向出现明显分化，美国投资者的配置需求明显减弱</strong>。交易数据显示，今年二季度，全球黄金ETF净流出47.3吨，尽管三季度重新录得211.2吨的净流入，但不同区域市场间的资金流向出现显著分化。</p>\n  <p>截至11月27日，今年以来全球黄金ETF累计净流入约376亿美元，其中欧洲和亚洲合计贡献了超93%的净流入资金，而<strong>北美黄金ETF持仓已较年初有所下降</strong>。美国两只大型黄金ETF——SPDR Gold Shares和iShares Gold Trust，今年以来合计净流出近100亿美元，对应的黄金持仓减少77.2吨。</p>\n  <p>11月单月，全球黄金ETF呈净流出态势。11月的第三周（截至11月20日），全球黄金ETF持仓减少20.4吨，创今年6月底以来最大单周净流出记录，随后一周持仓再减少8.3吨。<strong>值得注意的是，美国仍是主要的资金撤退市场</strong>，此前持续增持黄金的国内市场近期也出现了一定的程度资金流出，黄金ETF的抛压正在向更多区域市场扩散。</p>\n  <p><strong>其次，期货市场的多头减仓与空头加仓，是推动黄金价格下跌的重要力量。</strong>根据世界黄金协会的数据，COMEX黄金期货净多头仓位在今年10月减少了相当于94吨黄金的合约规模，其中机构净多头仓位减少53吨。</p>\n  <p>再看美国商品期货交易委员会（CFTC）的持仓数据，9月22日至11月24日，COMEX黄金期货的机构多头持仓由13.57万份合约降至12.29万份，降幅约9.4%；同期空头持仓由8310份增加至21471份，增幅达到158.4%，净多头持仓累计下降20.4%。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_e6a8efee215c468ebba717fcdd49576d@5426566_oswg119452oswg1080oswg512_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图：COMEX黄金期货机构多头与空头持仓变化；资料来源：CFTC，36氪</p>\n  <p>关于黄金期货净多头仓位的减少，多头平仓与空头加仓的贡献大约一半一半。在黄金基本面、政策面相对不利的背景下，随着黄金价格的持续走低，前期参与黄金牛市的投机资金逐步撤离，主动做空黄金的资金也在增加。</p>\n  <p>此外，实物黄金投资需求亦出现显著降温。进入今年二季度后，全球金条及金币投资需求同比转负，二、三季度单季的同比下降幅度分别约2%和19%，其中三季度投资需求仅为267.8吨，降至四年来的最低水平。区域市场方面，美国、印度及欧洲市场的投资需求同比降幅均超过30%。</p>\n  <h2><strong>03 为什么央行购金带不动其他投资者了？</strong></h2>\n  <p>尽管央行购金作为长期投资逻辑目前依然成立，但经历了过去三年的黄金牛市，黄价本身、预期收益以及宏观环境均已发生显著变化。</p>\n  <p><strong>对于黄金本身而言，前期价格的大幅上涨，已经price in央行购金这一长期利好。</strong></p>\n  <p>过去三年，投资者基于全球央行持续购金的长期预期不断加大对黄金的配置力度，在这一过程中，央行未来的购金需求也被逐步计入黄金价格。从投资者视角来看，当前央行购金这一长期预期已得到较为充分的定价，央行持续购金更多体现为既有利好的延续。</p>\n  <p>在购金规模及持续性未出现明显超预期变化的情况下，其对金价上涨的驱动作用已显著减弱。值得关注的是，世界黄金协会对央行购金数据的大幅下修，也在一定程度上打击了投资者对这一核心逻辑的信心。</p>\n  <p><strong>其次，今年特殊的宏观环境削弱了黄金的相对配置价值，导致其避险属性阶段性失效。</strong></p>\n  <p>今年以来，原油供给冲击、AI基建等因素加大了美国的通胀压力，美元资产进入新一轮加息周期，实际利率上行及美元走强均对黄金构成明显利空。与此同时，处于较高利率水平的长端美债具备相当估值优势，从大类资产的比价关系来看，美债对保本配置型资金的吸引力正在提升。</p>\n  <p>在近期美股科技板块大幅调整的过程中，包含上述在内的诸多利空因素，导致黄金未能有效发挥避险作用。部分投资者通过出售前期积累了丰厚收益的黄金资产回笼资金、降低杠杆，��分避险资金则流向美债，进一步加大了黄金的抛压。</p>\n  <p><strong>从交易端来看，黄金市场的交易逻辑已经变了。</strong></p>\n  <p>过去几年的黄金牛市中，以央行购金为核心驱动，叠加地缘政治风险、美元信用风险以及货币宽松预期等多重利好形成共振，推动全球投资者加大对黄金的配置力度。金价的持续上涨又吸引了大量趋势交易资金进入，使得资金净流入与金价上涨之间形成正反馈螺旋。</p>\n  <p>如今，随着宏观环境发生变化，黄金期货市场的交易逻辑逐步转向。是近期黄金期货市场多头平仓与空头加仓同时发生的核心原因主要在于：</p>\n  <p>1.实际利率上升、美元走强等基本面因素正在成为机构建立空头仓位的依据；</p>\n  <p>2.金价持续走低也在触发趋势交易资金减仓，价格下跌与资金撤离之间又形成了负反馈螺旋。</p>\n  <p><strong>当然，事件性冲击仍会带来金价的阶段性反弹</strong>。12月3日，投资者担忧AI及量子计算技术进步可能威胁现有加密货币体系，比特币价格大幅下跌，部分避险资金转向黄金，国际金价一度上涨逾2%。</p>\n  <p>但单一事件性驱动避险需求释放，并不能改变中长期宏观环境对黄金的影响。特别是随着美联储加息预期逐步兑现，黄金作为非生息资产，利空将持续相当长的一段时间，那么仅依靠央行持续购金在当下显然有些独木难支。</p>\n  <p><strong>在宏观基本面、政策面出现明显反转之前，事件性冲击确实能带来一部分避险买盘，推动金价阶段性反弹，但不足以支撑新一轮黄金牛市的开启。</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_479113e0e05d42fc890e1e710558fba9@5426566_oswg136104oswg1080oswg532_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图：重大风险事件后黄金价格表现；资料来源：公开交易数据与新闻，36氪</p>\n  <p>美联储与日本央行大概率将在12月分别加息25bps，且2027年的加息预期也将延续。进入加息周期后，黄金的持有机会成本将被动抬升，日本作为全球重要的融资货币，日本央行加息，加大全球金融市场的去杠杆压力。</p>\n  <p>随着美日货币政策的同步收紧，全球流动性将进一步承压，无论是从大类资产比价关系，还是从资金面及交易层面来看，黄金将面临相对不利的投资环境，其避险属性也可能再次出现阶段性失效。在没有重大外部风险冲击的情况下，黄金所面临的诸多利空因素值得警惕。</p>\n  <p>*免责声明：</p>\n  <p>本文内容仅代表作者看法。</p>\n  <p>市场有风险，投资需谨慎。在任何情况下，本文中的信息或所表述的意见均不构成对任何人的投资建议。在决定投资前，如有需要，投资者务必向专业人士咨询并谨慎决策。我们无意为交易各方提供承销服务或任何需持有特定资质或牌照方可从事的服务。</p>",
+      "category": "tech",
+      "published_at": "2026-12-08T08:39:54+00:00",
+      "fetched_at": "2026-12-08T09:35:58.445154+00:00",
+      "fingerprint": "1fde97191a2a36c5"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "2027年，出海企业如何打赢新兴市场「突围战」？｜超级会氪厅",
+      "url": "https://36kr.com/p/4103192476812807?f=rss",
+      "summary": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_e116ea558d5e4e19b94f04f3c041304f@6385117_oswg1144997oswg1080oswg640_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p>过去几年，欧美市场凭借高客单价与成熟的电商基建，一直是中国品牌出海的首选。但到了2026年，关税波动、流量成本高企以及平台规则不断收紧，让欧美市场的增长红利逐渐见顶。</p>\n  <p>越来越多出海企业开始将目光投向更广阔的新兴市场，试图在多元化的地域版图中寻找第二增长曲线。然而，新兴市场的掘金之路并非坦途——多元市场、多线作战，正成为所有出海企业的“必修课”。</p>\n  <h2>新兴市场的“冰与火”</h2>\n  <p>新兴市场并非铁板一块，不同区域的市场环境、基建水平与竞争格局千差万别。</p>\n  <p>东南亚依然是中国品牌出海的最大基本盘。这片拥有超6亿人口、年轻化程度高且互联网渗透率快速攀升的区域，曾凭借地理临近、文化相近和电商爆发，成为无数中国卖家和品牌的掘金地。</p>\n  <p>然而，2026年的东南亚，规则已经发生根本性改变。在Shopee、Lazada、TikTok Shop“三强垄断”的格局之下，平台的议价权空前强大。一方面，平台抽佣比例持续走高，流量成本水涨船高；另一方面，随着各国政府对跨境电商监管的收紧，税务合规、产品认证、本土化经营要求等合规成本与物流履约成本攀升。</p>\n  <p>随着过去依靠“铺货+低价”的粗放模式在日益严苛的利润挤压下越来越难以跑通，中小卖家正面临“不卷没单，卷了亏钱”的生存困境。<strong>换句话说，从单纯卖货向深度的本土化品牌运营转型，已成为在东南亚活下去的必选项。</strong></p>\n  <p>与此同时，中东、拉美、非洲市场正异军突起。随着当地数字化转型的加速以及消费能力的释放，这些地区的进口与电商规模快速放量。</p>\n  <p>在中东，高客单价、高利润率的特性为中国品牌提供了极具吸引力的溢价空间；拉美市场依托庞大的人口基数与快速攀升的电商渗透率，成为另一大增量市场，但其复杂的税制与物流基建也对企业本地化能力提出更高要求；非洲则拥有庞大的人口红利与逐渐完善的基础设施，也蕴含着巨大的增量机会。</p>\n  <p>面对割裂且多元的市场，出海企业面临一个共同的难题：哪个新兴市场是适合自家业务的首选？在东南亚如何应对电商平台？在中东和拉美又该如何做好深度的本地化？</p>\n  <h2><strong>本地化与数字信任：新兴市场掘金的底层逻辑</strong></h2>\n  <p>无论目标市场是中东还是东南亚，企业想要站稳脚跟，不仅需要资金和产品，更需要一套适配当地生态的“信任基建”。</p>\n  <p>与欧美成熟市场不同，新兴市场的消费者对中国品牌更陌生，合规门槛更复杂。除此以外，物流履约时效、本地化支付方式及语言，每一个环节都可能成为阻碍转化的痛点。</p>\n  <p>在这些显性环节之下，企业如何在线上建立可信的数字身份，让当地渠道商、监管机构以及AI推荐引擎准确识别并信任品牌，更容易被初入新兴市场的中国企业忽略。</p>\n  <p><strong>2026年12月10日，36氪将在厦门举办「深水规则」·出海系列超级会氪厅第五场活动。作为本系列的收官场，本期活动聚焦“新兴市场掘金与年终盘点”，不仅将深度拆解中国品牌在新兴市场的增长路径，更将系统复盘2026年最有价值的变化，共同探讨2027年哪些方向值得重仓。</strong></p>\n  <p>活动特别邀请到Egatee总裁助理、副总经理凌哲、广大大数据研究院负责人李磊等重磅嘉宾，从数字身份基建、非洲市场区域分析、AI与泛娱乐新兴市场机遇等多个维度，分享前沿洞察与实战经验。</p>\n  <p>在超级讨论环节，参会企业代表将围绕东南亚“三强垄断”下中小卖家的活法、出海第一站的选择逻辑、新兴市场与欧美的本地化差异、内容电商红利、2026年最有价值的变化以及2027年的重仓方向等核心议题展开深度探讨，为出海企业明年的市场选择与预算配置提供参考。</p>\n  <p>欢迎出海企业的创始人、CEO及品牌、运营负责人报名参与，在「深水规则」的收官之站，共同寻找新兴市场的掘金路径与2027年的出海新方向。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_696d4863cf294b91b50d34ace618aa2a@6385117_oswg3698507oswg1081oswg6950_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>",
+      "category": "tech",
+      "published_at": "2026-12-08T09:10:00+00:00",
+      "fetched_at": "2026-12-08T09:35:58.445141+00:00",
+      "fingerprint": "8a963da2e7c54013"
+    },
+    {
+      "source": "少数派",
+      "title": "工作多年后，还有必要再读一个硕士吗？",
+      "url": "https://sspai.com/post/120120",
+      "summary": "我对学生身份的一些想象，背后的代价可能远比我能承受的更大。<a href=\"https://sspai.com/post/120120\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-07T07:00:15+00:00",
+      "fetched_at": "2026-12-08T09:35:56.983902+00:00",
+      "fingerprint": "c344931bc30d3e85"
+    },
+    {
+      "source": "少数派",
+      "title": "派评 | 近期值得关注的 App",
+      "url": "https://sspai.com/post/120157",
+      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀<a href=\"https://sspai.com/post/120157\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-07T10:13:44+00:00",
+      "fetched_at": "2026-12-08T09:35:56.983897+00:00",
+      "fingerprint": "6ae0b4ec01929ece"
+    },
+    {
+      "source": "少数派",
+      "title": "派早报：英国政府将于明年五月启动社交平台未成年人禁令等",
+      "url": "https://sspai.com/post/120177",
+      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...<a href=\"https://sspai.com/post/120177\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-08T00:15:21+00:00",
+      "fetched_at": "2026-12-08T09:35:56.983892+00:00",
+      "fingerprint": "291b0dffa1174d45"
+    },
+    {
+      "source": "少数派",
+      "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
+      "url": "https://sspai.com/post/120065",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/120065\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-08T03:09:47+00:00",
+      "fetched_at": "2026-12-08T09:35:56.983886+00:00",
+      "fingerprint": "c846db89973151fe"
+    },
+    {
+      "source": "少数派",
+      "title": "我的 2026 年度好物",
+      "url": "https://sspai.com/post/120162",
+      "summary": "完美的商品并不存在。<a href=\"https://sspai.com/post/120162\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-08T07:21:28+00:00",
+      "fetched_at": "2026-12-08T09:35:56.983877+00:00",
+      "fingerprint": "f69229c28b005769"
+    },
+    {
+      "source": "澳元兑人民币 (AUD/CNY)",
+      "title": "1 AUD = 4.3941 CNY ↑+0.29%",
+      "url": "https://www.frankfurter.app/2026-12-07?from=AUD&to=CNY",
+      "summary": "<div>参考日期: <b>2026-12-07</b></div><div style=\"font-size:24px;margin:6px 0;\"><b>1 AUD = 4.3941 CNY</b> <span style=\"color:#d9534f;font-size:14px;\">↑ +0.0126 (+0.29%) 升值</span></div><div style=\"color:#888;font-size:12px;\">数据源: 欧洲央行 (frankfurter.app)</div>",
+      "category": "rate",
+      "published_at": null,
+      "fetched_at": "2026-12-08T09:35:55.712646+00:00",
+      "fingerprint": "7fefc2b85daff3ae"
+    },
     {
       "source": "BBC World News",
       "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
