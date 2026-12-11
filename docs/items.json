@@ -1,7 +1,297 @@
 {
-  "updated_at": "2026-12-10T12:42:34.994108+00:00",
-  "count": 214,
+  "updated_at": "2026-12-11T13:24:01.751053+00:00",
+  "count": 186,
   "items": [
+    {
+      "source": "The Guardian - World",
+      "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+      "summary": "<p>Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers</p><p>Eritrea has condemned the UK’s move to suspend visas for all nationals of the east African country.</p><p>Yemane Meskel, Eritrea’s information minister, told Agence France-Presse on Friday that his country’s government did not accept forced repatriation of refugees.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns\">Continue reading...</a>",
+      "category": "politics",
+      "published_at": "2026-12-11T11:48:18+00:00",
+      "fetched_at": "2026-12-11T13:24:01.747700+00:00",
+      "fingerprint": "b0137051745e4796"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+      "category": "politics",
+      "published_at": "2026-12-11T04:17:38+00:00",
+      "fetched_at": "2026-12-11T13:24:01.658063+00:00",
+      "fingerprint": "000e27fe00d2d32f"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Eritreans flee to the mountains as military call-up intensifies",
+      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+      "category": "politics",
+      "published_at": "2026-12-11T08:02:42+00:00",
+      "fetched_at": "2026-12-11T13:24:01.658059+00:00",
+      "fingerprint": "801e61d3358db9db"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+      "category": "politics",
+      "published_at": "2026-12-11T11:40:39+00:00",
+      "fetched_at": "2026-12-11T13:24:01.658055+00:00",
+      "fingerprint": "1404fd2528955dc1"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Car bomb kills Ukrainian general in centre of Kyiv",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "summary": "Sources tell the BBC that Brig Gen Serhi Sirchenko was killed and the bombing is being classed as a \"terrorist act\".",
+      "category": "politics",
+      "published_at": "2026-12-11T13:16:33+00:00",
+      "fetched_at": "2026-12-11T13:24:01.658048+00:00",
+      "fingerprint": "72478cf7fc76db50"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "Muse登陸台灣香港：AI代理能做什麼？風險怎麼防？",
+      "url": "https://www.bbc.com/zhongwen/articles/cq702yd3896yo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "人工智能代理能協助用戶「辦事」，但科技專家警告，免費的應用背後有代價，大量個資或會被科技公司利用。「你覺得Meta和Muse會做慈善嗎？大家要醒一醒，不要只顧著使用，你使用會貢獻很多資料。」",
+      "category": "politics",
+      "published_at": "2026-12-11T10:07:58+00:00",
+      "fetched_at": "2026-12-11T13:24:01.486297+00:00",
+      "fingerprint": "f6bb6a15bd28c99e"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "中央經濟工作會議定調2027：就業躍升為最大關切",
+      "url": "https://www.bbc.com/zhongwen/articles/ckdd1lq9953ro/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "亞洲協會在發給BBC中文的分析中預計，2027年中國增長目標將定在4.5%左右；北京將維持大體支持性的財政和貨幣立場，但財政赤字不會大幅擴張。",
+      "category": "politics",
+      "published_at": "2026-12-11T11:19:33+00:00",
+      "fetched_at": "2026-12-11T13:24:01.486293+00:00",
+      "fingerprint": "bbcc989589cf0423"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "特朗普稱曾就梁傑財案致電習近平 市長曼達尼就回應遲緩致歉",
+      "url": "https://www.bbc.com/zhongwen/articles/cmz7458q9z0qo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "據與會人士表示，紐約市長曼達尼承認自己對中國籍廚師梁傑財遭毆打致死一案的回應過慢。",
+      "category": "politics",
+      "published_at": "2026-12-11T06:30:47+00:00",
+      "fetched_at": "2026-12-11T13:24:01.486290+00:00",
+      "fingerprint": "d54109956331567b"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "哈里、梅根、馬克龍全遭殃 道德黑客曝光護照資料外洩事件",
+      "url": "https://www.bbc.com/zhongwen/articles/c5gm3d0gx9kko/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "這名處於此次資料外洩事件核心的安全研究員表示，他揭露了六個國家出入境與移民管理系統中的漏洞，這些漏洞讓他能夠存取數百萬本護照和簽證資料。",
+      "category": "politics",
+      "published_at": "2026-12-11T12:51:10+00:00",
+      "fetched_at": "2026-12-11T13:24:01.486286+00:00",
+      "fingerprint": "f94e5ff669d8b1af"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "「在街上不要說中文」：東京推人落軌案後，在日華人夾在悲傷與敵意之間",
+      "url": "https://www.bbc.com/zhongwen/articles/cvy0e62kd857o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "案發後，前往悼念的人群中有中國留學生和在日華人，但他們也成為網絡謾罵的目標，有人甚至不敢在外說中文。",
+      "category": "politics",
+      "published_at": "2026-12-11T09:01:26+00:00",
+      "fetched_at": "2026-12-11T13:24:01.486278+00:00",
+      "fingerprint": "2ad48720c53e560c"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
+      "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-11T13:24:01.115868+00:00",
+      "fingerprint": "5115bc51451d3a5b"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-11T13:24:01.115809+00:00",
+      "fingerprint": "97bac3bfa563549a"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-11T13:24:01.115739+00:00",
+      "fingerprint": "ecd1b873a8d97f04"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-11T13:24:01.115676+00:00",
+      "fingerprint": "0e6525780b25591f"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-11T13:24:01.115601+00:00",
+      "fingerprint": "0f096e9a0f2ca6b6"
+    },
+    {
+      "source": "The Verge",
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-11T09:07:13+00:00",
+      "fetched_at": "2026-12-11T13:24:00.864199+00:00",
+      "fingerprint": "15192b221ddbcae2"
+    },
+    {
+      "source": "The Verge",
+      "title": "2026 was a year for the film nerds",
+      "url": "https://www.theverge.com/entertainment/1048359/film-2026",
+      "summary": "Times are strange in Hollywood. Consolidation is threatening the established order, new formats are destroying attention spans, and the murky shadow of AI looms large. All of those things, along with dangers we're not even aware of yet, could one day completely upend the way you experience movies. But we're not there yet - in [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-11T12:00:00+00:00",
+      "fetched_at": "2026-12-11T13:24:00.864196+00:00",
+      "fingerprint": "03013f773b7f54ae"
+    },
+    {
+      "source": "The Verge",
+      "title": "Elizabeth Warren is sharpening her knives for AI industry",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-11T13:00:00+00:00",
+      "fetched_at": "2026-12-11T13:24:00.864193+00:00",
+      "fingerprint": "afe76e65272a854f"
+    },
+    {
+      "source": "The Verge",
+      "title": "Meta’s Muse Charm is a little too cute",
+      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-11T13:00:00+00:00",
+      "fetched_at": "2026-12-11T13:24:00.864187+00:00",
+      "fingerprint": "6a56f766ef28d043"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "在 36氪AI测评圈子，找一群真正在用 AI 的同路人",
+      "url": "https://36kr.com/p/4107482915849735?f=rss",
+      "summary": "<p>这两年用 AI，最真实的感受大概就一个字：<strong>快。</strong></p>\n  <p>周一刚摸清一个工具的脾气，这周刷手机，首页又冒出三个“号称彻底颠覆工作流”的新产品；昨天刚把一套提示词调明白，今早一睁眼，模型又更新了一代。</p>\n  <p>有时候睡一觉起来，甚至有种“<strong>昨天白学了</strong>”的错觉。</p>\n  <p>工具越出越多，收藏夹也越塞越满。微信和小红书里躺着几十篇“保姆级教程”“10 分钟搞定周报 / PPT / 剪辑”，每次刷到的时候都热血沸腾，心想“明天上班就用上”。</p>\n  <p>结果真到了DDL，老板在群里催稿，你兴冲冲翻出工具、照着配好流程，埋头折腾了四十分钟——出来的东西根本没法交差。最后只能叹口气，关掉 AI，老老实实地打开 Word 和 Excel 自己手敲。</p>\n  <p><strong>36氪AI测评每天都在一线测新工具、跑新玩法，后台收得最多的私信，几乎全都是这种“一看就会，一干就废”的崩溃瞬间：</strong></p>\n  <p>• “照着教程配好了全套工具，结果一换到自己的工作流里直接傻眼，压根跑不通。”</p>\n  <p>• “提示词改了七八遍，AI 还是答非所问，感觉自己在和外星人沟通。”</p>\n  <p>• “好不容易做了条十几秒的短片，前面运镜构图全在线，结果女主一回头，直接换了张脸。”</p>\n  <p>• “我就让 AI 把页面上的‘报名’按钮往上挪一点。位置倒是挪对了，但现在点‘报名’彻底没反应了……”</p>\n  <p>• “装了个号称能自动写周报的 Skill，结果每到周五下午，我还得自己翻群聊、扒文档，把这周干的活一条条复制粘贴喂给它，比我自己写还累。”</p>\n  <p><strong>说到底，一个 AI 工具好不好用，看十篇测评、背一百条提示词，都不如拿到自己的真实活儿里跑一遍。</strong></p>\n  <p>而当你真卡在某一步、急得想砸键盘的时候，最需要的往往不是一份冷冰冰的说明书，而是旁边刚好有个刚踩过坑的人探过头来说一句：“哎，我上周也卡在这儿了，你把这一步改一下就行。”</p>\n  <p><strong>所以，36氪AI测评搭了几个聊点实在的 AI 圈子，想把真正在工作和生活里用 AI 的人聚到一块儿，互相搭把手：</strong></p>\n  <p>•&nbsp;<strong>Workbuddy 圈子：</strong>看怎么用 Workbuddy 接管日常琐事，把打工人从重复劳动里解救出来。</p>\n  <p>•&nbsp;<strong>Skill 工具圈：</strong>搜集好用的Skill，看怎么安装、怎么调试，或者自己写了个Skill，也能分享给大家。</p>\n  <p>•&nbsp;<strong>Agent 指挥官：</strong>别盯着单个对话框干等了！专聊怎么让多个 Agent 分工并行，把复杂任务拆明白，你只管最后收菜。</p>\n  <p>•&nbsp;<strong>Vibe Coding 实验室：</strong>不是科班也能搓！聊聊怎么用 AI 写代码，从想法到上线，手把手搓出自己的网站、小程序和插件。</p>\n  <p>•&nbsp;<strong>AIGC 片场：</strong>AI 视频、短剧玩家的实战片场！专切磋怎么控画风、稳住人物脸不崩，把一条片子真正做出来。</p>\n  <p>•&nbsp;<strong>OPC茶水间：</strong>一人公司和独立创作者的串门地儿！发帖亮出你在做什么，找搭子、接单、互换资源。</p>\n  <p>•&nbsp;<strong>AI 知识急救站：</strong>笔记存了一堆却搜不到？专聊怎么搭一套真能用的 AI 知识库，解决资料整理和 RAG 答非所问。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_87d92b30a5c44e2798751714fb41d961@6430009_oswg14964oswg1633oswg289_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <h3><strong>来这个圈子，能干嘛？</strong></h3>\n  <p>•&nbsp;<strong>把卡住的问题发出来：</strong>工具装好不知道喂啥材料？报错满屏看不懂？别自己硬扛。把你的目标、试过的办法和卡点直接发出来，圈子里大概率有人刚踩过一模一样的坑，顺手回你一句，就能帮你省掉两小时。</p>\n  <p>•&nbsp;<strong>看看大家平时到底怎么用工具：</strong>写方案、做图、整理数据，能干的工具有七八个，但反而很难选择真正适合你的工具。除了看 36氪AI测评的实测笔记，你还能直接看到圈友们的一手用法：原来这个功能还能这么用、那两个工具搭在一起居然这么顺。跟着抄作业，比自己瞎摸索快得多。</p>\n  <p>•&nbsp;<strong>跑通了什么好办法，顺手晒一晒：</strong>哪怕只是一句特别好使的提示词、一个顺手的工作流，或者你自己攒的小 Skill，都值得发出来。你可以顺着别人的步骤操作，遇到不同结果再接着问；也可以把自己跑通的过程留下来，让后来的人少绕一些路。</p>\n  <p>•&nbsp;<strong>给你的 Demo，找到第一批真正会用的人：</strong>如果你自己做了 AI 工具、小产品或者 Skill，别等它“完美上线”了再发，欢迎直接丢进圈子里。圈友们会帮你测出你自己注意不到的卡点，甚至告诉你这个功能在他的工作里还能怎么用。说不定，你的第一批核心用户和合作搭子就在这里。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_2a79a0f71a964b5e91b18d03ab3c09cf@6430009_oswg16526oswg1629oswg289_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <h3><strong>同时，也欢迎你来加入我们，成为「36氪AI测评圈子达人」</strong></h3>\n  <p>如果你愿意<strong>分享自己的探索</strong>，也<strong>期待和一群认真做事的人共同成长</strong>，欢迎成为我们的共创伙伴。你可以从熟悉的领域出发，分享用法、发起讨论，或带着一个还在打磨的项目，和大家一起试。</p>\n  <p>我们希望为你提供一个能实践想法、积累经验的空间。在这里，你的分享有机会帮助别人解决问题，你也能从成员的反馈中发现新的思路。<strong>36氪AI测评会通过内容推荐、实践展示和交流活动，让有价值的经验与作品被更多人看到。</strong></p>\n  <p>不必等到自己足够成熟再加入。带着已有的积累和仍想弄明白的问题来，在帮助别人的过程中完善自己的方法，也让彼此的下一次尝试更有把握。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_074a019f369442b3b89ca8c07121d5a6@6430009_oswg16005oswg1498oswg289_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <h3><strong>成为达人后，36氪AI测评能为你做什么？</strong></h3>\n  <p>•&nbsp;<strong>专属身份：</strong>你会获得「36氪AI测评圈子达人」的专属认证身份，参与平台内容共建和交流活动。持续积累的实测、作品与分享，将成为其他成员了解你专业能力和实践经验的窗口。</p>\n  <p>•&nbsp;<strong>内容与项目曝光：</strong>如果你写了一篇很扎实的工具对比、一份能直接抄作业的实用技巧，或者一次血泪踩坑复盘，将有机会搬上 36氪主站优质内容栏目、36氪AI测评的公众号、视频号等子媒体渠道。如果你有自己的 AI 小产品或工具，我们也很乐意帮你推荐给更多用户上手体验，让项目触达潜在用户，获取使用反馈与合作机会。</p>\n  <p>•&nbsp;<strong>线下交流：</strong>平台举办相关大会及线下交流活动时，将优先考虑邀请达人担任分享嘉宾，与开发者、创业者和行业从业者交流。</p>\n  <p>（关于分享频率，真别有压力！每月先以 10 条为目标，形式包括工具实测、操作记录、工作流、使用技巧及项目进展。我们重视内容的实际参考价值，也期待你参与讨论、回应成员问题，在持续交流中积累自己的专业声誉。）</p>\n  <p><strong>如果你正好想分享一个刚跑通的小方法，或者手里有个做了一半的小项目想找人一起试试水，别犹豫，带着它来找我们吧。</strong></p>\n  <h3><strong>申请成为圈子大使</strong>：<strong>点击活动链接：</strong><a href=\"https://ai.36kr.com/sign-up-activity/1960\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>https://ai.36kr.com/sign-up-activity/1960</strong></a><strong>【立即报名】，</strong>我们评估后会尽快和您邮件联络。</h3>\n  <p>&nbsp;</p>\n  <p>&nbsp;</p>",
+      "category": "tech",
+      "published_at": "2026-12-11T07:18:36+00:00",
+      "fetched_at": "2026-12-11T13:24:00.735758+00:00",
+      "fingerprint": "146a843c3390ec84"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "对话鹰角CEO丨拿下Google Play年度游戏，对终末地来说只是开始",
+      "url": "https://36kr.com/p/4107346188305928?f=rss",
+      "summary": "<p>文丨果脯</p>\n  <p>12月9日，《明日方舟：终末地》（后称「终末地」）宣布了与《流浪地球3》的联动企划。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_093e73b365a04057857ad94fc9d0428f@6202862_oswg1171974oswg1080oswg754_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">终末地与《流浪地球3》联动KV</p>\n  <p>后者的含金量自不必多说，而考虑到影片上线时间与游戏一周年相近，鹰角指不定也在憋着什么大狠活——就像他们元旦办个音乐会，都要把汉斯·季默都拎过来，下个2.0大版本还要把本家强关联的「罗德岛」正式搬上桌……</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_6b6eb7dca5a3466ca792626494bb8076@6202862_oswg481257oswg1080oswg606_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">不久前终末地的前瞻</p>\n  <p>作为鹰角核心IP新作，「终末地」自上线以来持续保持着良好表现。其开服两周，全球全平台累计流水就突破12亿，后续多个版本都跑出了良好表现。</p>\n  <p>而在半个月前，他们还斩获了Google Play全球范围的「年度最佳游戏」和多个地区的「年度最佳剧情游戏」这两大奖项。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_2cd987a740be4bd8933739528a13a53d@6202862_oswg577754oswg1080oswg488_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">Google Play 2026 年度最佳&nbsp;</p>\n  <p>同时，他们也拿到了TGA年度最佳移动游戏奖的提名。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_a62cd15367bd47b29a7da3551fc29368@6202862_oswg527728oswg1080oswg604_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">TGA提名</p>\n  <p>如果你是深度玩家，恐怕不意外「终末地」为何能取得如此成绩。一方面，他凭借足够高的整体质量及区别于市场的风格化视觉设计，一路跑完了整个2026的游戏产品大战，并最终斩获了年度最佳的奖项。</p>\n  <p>而具体质量有多高，其实单从游戏一个细节就能看出来：如果你是完全自动播放语音，游戏的音乐与演出、台词都能完全卡点。游戏每次的版本更新，也因为内容玩法、技术迭代</p>\n  <p>另一方面，很多人会忽略「终末地」乃至鹰角旗下产品的一大属性：他们有着极强的人文温度。</p>\n  <p>比如剧情内外极强的现代思想内核，又比如从最早被认为是Bug的��墨镜，到1.7版本大家广为称道，调侃「海猫老年人」的高密度致敬梗。这些细节，其实都传递着鹰角的设计美学：游戏是一种能让人快乐、满足的东西，不论对设计者还是玩家而言。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_06d6a078254d4617902e2365fecfd28b@6202862_oswg749997oswg1080oswg584_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">角色小刻</p>\n  <p>在上周Google Play年度颁奖典礼结束后，我跟其他同行媒体，也与鹰角联合创始人兼CEO黄一峰、Google Play大中华区游戏商业拓展负责人赵伊江（Leon）围绕「终末地」进行了对话。考虑到阅读体验，内容有所删减与调整：</p>\n  <p><strong>Q：「终末地」作为公司核心IP新作，公司内部怎么复盘这部款产品的成功？</strong></p>\n  <p><strong>黄一峰：</strong>「终末地」比较成功的地方，其实是拿出了一套我们自己比较擅长、自洽的内容调性。</p>\n  <p>以美术为例，在开发「终末地」时，团队没有考虑直接模仿市面上比较主流的渲染设计，而是希望基于3D做出独属于我们的风格，所以一直在探索「写实」和「风格化」之间的边界。</p>\n  <p>最终呈现的效果，大家也有目共睹。游戏里会有很多非常写实的光照和材质表现，足够细腻、有质感，同时也保留了二次元角色中，玩家们比较喜欢的幻想色彩和艺术创作感。比如在设计角色服装时，我们会参考现实中相对应的材质表现，同时在这基础上加入一些手绘笔触，并通过技术将两者融合在一起。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_ce16d5843564463b83b7e41dc25c80ae@6202862_oswg648892oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">游戏内角色界面</p>\n  <p>当然，这里面其实还有一层创作理念——很多国内作品在传达中国元素时，大多会选择比较擅长的国风设计。而我们这边更擅长现代化的表达，比如中国现代工业化元素、比较新的设计理念，以及更时代化、全球化的元素。</p>\n  <p>比如武陵城有许多混凝土立面加钟形装置的设计，其实是致敬了中国美术学院和杭州国家版本馆。</p>\n  <p>我认为包括「终末地」、鹰角以及国内其他创作者，都在寻找所谓新时代的中国表达，也就是「新中式」。虽然这个词有点刻板印象，但本质上我们追求的是一种更为自洽、熟悉的内容表达。</p>\n  <p><strong>Q：就我个人体验来看，「终末地」在技术层面也有不小的突破，包括游戏整体的优化、完成度等等。考虑到2D到3D的跨度，「终末地」在这方面又做到了哪些事情？</strong></p>\n  <p><strong>黄一峰：</strong>这块我们确实投入了非常海量的精力，但依旧不敢说做到完美。毕竟，「终末地」追求高品质且兼顾写实质感，对画面精度——即分辨率、同屏面数这些指标都有很高要求，开发时技术压力相当大。</p>\n  <p>具体来看，当时我们主要还是做了两个事。</p>\n  <p>第一，虽然我们用的是Unity引擎，但基本重写了很多模块的源码。</p>\n  <p>比如考虑到「终末地」需要高精度的渲染，较高的互动需求，我们在底层定制了一个独立于数据的框架，也就是大家常说的ECS或DOD，能够支撑每帧数万个可渲染对象的吞吐。</p>\n  <p>同时我们也基本完全重写了Unity的渲染模块。因为「终末地」是跨端游戏，我们还做了一套在不同平台都能尽量发挥硬件特性，保证最终表现结果相对一致的方案，保证能「压榨」各端的最大潜力。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_c65ba4ffb3de4178ac73814134699042@6202862_oswg1168224oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">游戏基建后的俯视效果</p>\n  <p>此外，因为我们做了基建玩法，允许玩家在世界上自由摆放各种设备，这其中也涉及海量的建筑动画和渲染，所以我们会在底层用更加偏向数据友好的表达方式，并把很多动画计算从CPU移到了GPU。</p>\n  <p>第二则是，我既是「终末地」的主创之一，同时也是产品的技术研发负责人，能给技术给予足够多的关注。</p>\n  <p>在游戏上线一年多以前，我们就组织了一个专项小组做性能优化，每隔两周就会把当前最新落地的技术、包体情况做一次复盘，把所有性能分析、性能报告以及目标的预警、预期差距都拿出来，分享讨论接下来要怎么做。</p>\n  <p>这个双周一次的流程，直到现在已经跑了两年多，从没停过，我个人每次也都会参加。每个迭代后的版本，我都会自己用各个设备亲自体验一下。</p>\n  <p><strong>Q：为什么优化这事需要这么亲力亲为？</strong></p>\n  <p><strong>黄一峰：</strong>实际上，开发者做双端乃至多端产品，想要在各端都达到比较好的体验，比较需要团队自上而下的关注。</p>\n  <p>很多时候，做性能优化是一件「反工程」的事，大家都想往前冲，把效果做好，而优化是要把大家往回拉、做限制。包括我们自己团队内的同学，也很容易遇到一种情况，就是过于集中关注顶配PC的体验，从而忽略了多端体验。这样一来，就需要至少有一个人能在足够早的时间，去关注各平台的体验。</p>\n  <p>���能优化这事没有什么魔法，它是一个长期攻坚的东西，只有花足够多的时间在上面，它才能变好。</p>\n  <p><strong>Leon：</strong>跨端体验这块，在「终末地」发布前我和一峰也讨论过好几轮。作为鹰角首个在全球范围自研自发的跨平台游戏，他们面临的挑战其实相当大。PC端固然对应了更高品质的体验，但移动设备玩家基数往往更大，实际上对游戏形成社群、做好品牌传播有很大帮助。</p>\n  <p><strong>Q：「终末地」作为鹰角首个自主全球发行的产品，在本地化方面也有不少特色化呈现，比如大量保留汉字。在开发时，你们具体是怎么考虑和设计的？</strong></p>\n  <p><strong>黄一峰：</strong>像武陵城其实是我们比较自豪，也比较得意的一个场景，里面也涉及了大量中国元素的表达。</p>\n  <p>在设计时，我们考虑过多种不同的方案，比如使用拼音来代替一些场景汉字。因为很多海外玩家看不懂汉字，对他们而言汉字是一种符号，很难直接理解其字面意思。</p>\n  <p>但如果真的把汉字转化成拼音呈现，整个内容的调性又会发生转变，最终把武陵城转变成类似「唐人街」的某种东西。</p>\n  <p>相对应的，我们也发现，现在全球玩家对中华文化其实相当有兴趣，也愿意耐心去了解其背后的故事。比如其他国家有很多人把中文纹在身上，或者是使用各类中文贴纸。他们会觉得这样比较酷。</p>\n  <p>所以综合考虑之后，我们还是保留了汉字作为主标识，并用别的方式辅助玩家理解。比如你要做一家火锅店，就不是只靠汉字招牌去提示，还得把火锅的视觉和场景要素做出来，像门口放一个NPC去吆喝——吆喝的话其实就可以做语言本地化，比如用英语或是当地语言，这样也能形成自洽。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_67d72ec7581e49079fcaf42e00a2e56e@6202862_oswg916233oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">武陵城里的火锅店</p>\n  <p><strong>Leon：</strong>其实优秀的东西既是民族的，也是世界的。</p>\n  <p>我是2009年加入Google，2015年加入Google Play团队，到明年1月就快满12年了。</p>\n  <p>我过去其实想到过中国开发者会在商业化上非常成功，但确实也没想到过去7年里，Google Play的Best Game奖项有5个是中国开发者的作品。而像今年的TGA，在Best Mobile Game的提名里，5款产品有4个是中国游戏。</p>\n  <p>这也说明，在全球市场里，中国游戏不仅在商业化上成功，也收获了不同玩家的喜爱和认可。像Google Play奖项的评审委员会成员并非都有很强的中国甚至亚洲背景，但他们依然觉得中国游戏就是最好的，这其实说明了很多问题。</p>\n  <p><strong>Q：我们也注意到，今年鹰角和Google Play其实有不少紧密联动。作为平台方，Google Play在出海方面与「终末地」达成过哪些合作？</strong></p>\n  <p><strong>Leon：</strong>Google Play本质上是一个内容平台，我们的工作就是把优秀的内容推荐给用户，其中就包括线上和线下推广。</p>\n  <p>而针对鹰角这样，有丰富国内发行经验，但没有尝试过海外的团队，我们在设有名为「import」的本地化与商务拓展团队，主要驻扎东京、首尔，以及美国、东南亚等地，他们对当地文化和游戏市场都有较深入的了解。</p>\n  <p><strong>黄一峰：</strong>日韩作为「明日方舟」IP影响力较大的两个市场，「import」团队和我们一起做了很多因地制宜、在地化的运营。</p>\n  <p>比如在东京电玩展上，我印象很深的是展会上为「终末地」专门定制了类似互动小游戏的内容。这不是常规的推广形式，需要非常了解作品和IP调性才能做出来，当时的玩家反馈也非常好。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_de4e210498324d13a3cdbeb83343123b@6202862_oswg685365oswg1018oswg570_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">终末地在2026东京电玩展</p>\n  <p><strong>Q：基于Google Play近年合作和市场观察，你们认为全球游戏市场如今正经历着怎样的变化？</strong></p>\n  <p><strong>Leon：</strong>如果把游戏直接理解成一种娱乐形态，我们其实观察到一个现象：过去几年里，短视频和短剧的用户时间都在提升，而AI的出现更是解放生产，提供了大量内容供给和选择。而随着选择增多，用户也就更有理由在短剧和短视频里花更多时间。</p>\n  <p>如果用户在娱乐上的整体时间不变，游戏能占用的时间自然就会相应降低。</p>\n  <p>同时，玩游戏有门槛，它需要新手引导和学习，有的游戏可能要玩几十分钟才能摸到真正的核心精髓。虽然游戏开发者会尽量把兴奋点前置，不同类型的游戏门槛也不一样，但相比起短剧和短视频，游戏整体的内容消费门槛要更高一些。</p>\n  <p><strong>Q：鹰角一向是强内容向的团队，想必也比较直观感受到当下AI的冲击。</strong></p>\n  <p><strong>黄一峰：</strong>AI是一个避不开的话题。不只是游戏行业，任何行业它都是目前大家热议和关注的方向，但我觉得在游戏开发领域，AI现在主要起到的作用还是更快的方向探索，以及在制作过程中一些节点上的提效，没办法代替创作者本身。</p>\n  <p>而对鹰角而言，我们做的是比较重度内容的品类，所以对这个事情还比较审慎。</p>\n  <p>目前，我们无论是团队内部的同学还是外部的协作团队，都会去探索在整个生产管线中用AI提效，包括尝试一些更快的落地技术方案。</p>\n  <p>举个具体例子，游戏包体大小一直是一个比较大的痛点，尤其对「终末地」这种量级的产品而言。因此我们会尝试用AI去做各种包体压缩，比如调整光照数据或者是其他比较占用包体空间的资源，从而减少内存和存储占用。</p>\n  <p><strong>Q：那市场开发者会需要做哪些准备去应对这些变化？游戏以后会不会越来越难做？</strong></p>\n  <p><strong>Leon：</strong>游戏总是有机会的。</p>\n  <p>不可否认，用户的时间有限，如果一款游戏的用户跟短剧、短视频重叠度非常大，而后者在某些方面又更吸引用户的化，它整体的娱乐市场肯定会面临挑战。但我觉得游戏还是有它独特的魅力，因为它是一个互动类的娱乐形态。</p>\n  <p><strong>黄一峰：</strong>站在感性角度，我始终认为游戏是一个朝阳行业。从绝对时间来说，即便看海外那些有游戏学院、有专业科班教材和教学方法的体系，整个行业从诞生到现在也就几十年，还很年轻。它远没有最接近的电影行业那么发达，还有很多游戏形式、玩法和题材没有尝试过。</p>\n  <p>游戏这种「交互艺术」带来的娱乐体验，其实很难被别的媒介代替。尽管我做游戏也就10年左右，但从小到大，看着行业起起落落，能发现它其实是一个螺旋上升的过程。每当人们觉得太卷，没太多新东西可做，甚至「红海得不能再红海」的时候，市场都会有黑马杀出来。</p>\n  <p>客观来说，鹰角推出《明日方舟》的时候，也有一定的时代机遇再里面。尤其中国游戏行业在最近几十年涌现出了很多很有想法、有创意、才华横溢的年轻人，加上产业资源和市场基础都在的情况下，我觉得未来依旧很有机会。毕竟增速降低其实只是一个暂时的事情，游戏作为娱乐行业在某种意义上是永恒的。</p>\n  <p>而从理性角度，我只能提供一些行业观察。</p>\n  <p>国内移动市场明显比较发达，反而是PC端的潜力没有被完全发挥出来。现在国内PC端其实也在增长，而且还挺显著。放眼全球，因为我们自己做全球发行和跨端游戏，也能看到全球大部分地区PC的比例都在增长——比如一款游戏，如果把它的活跃和营收按照不同平台去划分，PC端的比例越来越高。</p>\n  <p>所谓的「停滞」，很可能不是市场本身的问题，而是创作者陷入了螺旋上升中的瓶颈。但如果哪一个团队能够脱颖而出，你会突然发现市场好像又变好了。</p>\n  <p>本文首发自<a href=\"https://mp.weixin.qq.com/s/siZIoCBax4R1cP7fpQfWDg\" rel=\"noopener noreferrer\" target=\"_blank\">“36氪游戏”</a>。</p>",
+      "category": "tech",
+      "published_at": "2026-12-11T07:23:04+00:00",
+      "fetched_at": "2026-12-11T13:24:00.735754+00:00",
+      "fingerprint": "de70be962d96822b"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "数字游牧 2.0时代，一个人是起点，一群人才是答案",
+      "url": "https://36kr.com/p/4107441482991362?f=rss",
+      "summary": "<p>在山岚与茶香之间醒来，打开电脑，让几个 AI 智能体分头处理设计、代码与客户服务；上午在家中改产品，下午飞往宁波，和新朋友聊一个刚冒出来的想法。工作不再被一间办公室定义，生活也不再被一条通勤路线切割——一个人、一台电脑、一套 AI 工具，就是一家完整运转的公司。</p>\n  <p>他们有一个共同的名字：数字游民。智联招聘与清华大学社会科学学院联合发布的《2026中国数字游民发展报告》显示，我国数字游民群体规模已突破800万人，同比增长32%，其中90后、00后占了七成多。这种“只工作不上班”的生存模式，正在彻底颠覆传统的雇佣逻辑。当 AI 将技术门槛拉平，行业认知、用户洞察与审美等高维能力，反而成了最贵的资产。正因如此，数字游民区别于常规的数字劳动形态，自由独立、自主驱动是它天生就有的底色。</p>\n  <p>可真正走过这段路的人才知道，难题往往不在一个人怎么干活。没有同事可以随手拉来头脑风暴，没有前辈可以请教，踩过的坑无人提醒，做成的事也没有及时的正反馈。自由给了全部的时间与空间，却也悄悄拿走了熟悉的参照系——当一个人把日子过得足够流动，“我到底想要什么样的生活、我又是谁”，反而成了必须一次次回答的问题。</p>\n  <p><strong>AI 的高速发展不断抬高个体能力的上限，但真正稀缺的，是如何把自主时间嵌入社会协作网络，进而打磨出能安身立命的商业模式。</strong>这正是我们打算发起一场圆桌讨论的初衷：让散落各处的数字游民深度地“聚”起来。这一次，我们在宁波鄞州的山林溪，期待看见彼此、认可彼此。因为高质量社交的本质，从来不是名片的交换，而是终于有一群人，能真正读懂你的个体情绪与生存境遇。</p>\n  <p><strong>12月18日（周五）下午，宁波鄞州江山万里山林溪·茶研茶室将举办\"数字游牧2.0——AI时代的一人公司商业实践\"交流活动</strong>。活动由鄞州区发展和改革局、横溪镇人民政府和36氪主办，与江山万里·山林溪合作。活动定位为面向青年创造者的线下交流场景，围绕数字游民、独立开发者与一人公司（OPC）在人工智能时代的商业实践，通过主题分享与青年圆桌深化连接、沉淀人才档案，以场景聚人、以社区留人，推动游民的原创设计、内容营销、品牌等能力与鄞州本地经营及本地企业对接，并把活动成果沉淀为可持续运营的青年创业生态。</p>\n  <h2><strong>这场圆桌，你会带走什么？</strong></h2>\n  <p>四位嘉宾，每人15分钟，围绕产品创业、社区创业、创意创业三个方向，摆出四种「一个人也能活成一支队伍」的真实样本。</p>\n  <p>有人从实体商业跨界到内容行业，如今转身打造一款陪孩子长大的 AI 系统——<strong>赵斌植</strong>，宁波回响人工智能科技 CEO。作为连续创业者，他曾操盘商业地产与文旅地产，创办过剧本杀内容发行厂牌，现为宁波大学兼职硕士导师，研究人机交互。对他而言，跨界不仅是履历的丰富，更是产品直觉的源泉——他分享的是，如何将走过的路，转化为做产品的判断力。</p>\n  <p>有人在一座城市将青年创作者聚成了社群——<strong>许方梁</strong>，Emerge 甬现科创社区主理人、抖音 AI 创变者计划合伙人。作为宁波诺丁汉大学研究生，他扎根鄞州区，将这里作为自己创业与连接青年的主阵地。他拥有港股 AI 上市公司与头部投行的履历，也带着一年援藏的经历。他的职业路径并非一条直线：既见过投行的高效率，也体验过高原的慢生活。这种阅历沉淀成一种包容的气度，也成了他构建科创社区、凝聚多元人才的底气。</p>\n  <p>有人从中国美院出发，在大理做社区共创，在黑客松获奖后转向 AI 创业——<strong>静宜</strong>曾探索 Shopify 独立站、共享餐桌 App「食刻」等项目，现创立 AI 宠物项目 moodmold 宠小传，并获得上海徐汇资本种子轮投资。她敏锐地感知那些细微的情绪，致力于通过 AI 与设计探索人与动物之间的情感连接。她让 AI 不只是冰冷的模型，更是有温度的情感载体。</p>\n  <p>有人曾操盘博主实现从 0 到 300 万粉丝的增长——<strong>朱泽惠（Jana）</strong>，AI＋小红书营销讲师、新闻与传播硕士，拥有 7 年内容营销与 IP 运营经验。她曾就职于头部平台，服务过一众你叫得出名字的品牌。基于在品牌实战与自媒体教学两端的深耕，她打出了“AI＋营销”这张王牌。对她而言，个人 IP 打造不再是玄学，而是一套可拆解、可复制、可教学的商业实操。</p>\n  <p>圆桌会围绕一个最实际的切口展开——「第一笔收入」，从独立创业的起点、商业验证、AI 生产力，一路聊到持续经营和社区协作。圆桌Q&amp;A之后，还有 30 秒快闪、自由交流与观光车体验——让认识，从「听过」变成「聊过」。</p>\n  <p>&nbsp;</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_1d78b0b1f77a4c7bac01d94b2e090dd7@6460703_oswg1821440oswg1021oswg2310_img_jpg?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p>&nbsp;</p>\n  <p>你来时，是来看一场清风明月；<br />你走时，身边会多几个同行者。</p>\n  <p>聊完散场，希望你沿着山道往外走时，不再是“独来独往的工作机器人”。刚才坐在你对面的那个人，明天可能会成为你的合作方、你的客户,或者半夜能回你消息的那个人。我们相信，最好的创业故事，从来不是个体的孤勇，而是群像的彼此成就。</p>\n  <p>好的氛围更需要你的积极参与。一次深度的圆桌，一个下午的认真交谈，能种下一颗野蛮生长的种子。我们愿意先摆上这把椅子、这一壶茶，未来等你来一起把它养成茂盛的树。</p>\n  <p>12月18日，山林溪的茶室里，愿你找到滋养自己的土壤。</p>",
+      "category": "tech",
+      "published_at": "2026-12-11T08:10:21+00:00",
+      "fetched_at": "2026-12-11T13:24:00.735750+00:00",
+      "fingerprint": "535b1ddbdc44dc3c"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "大模型公司，开始重金雇人省钱",
+      "url": "https://36kr.com/p/4107566854227463?f=rss",
+      "summary": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_c78818df0d7a4685a0f04615ab5b2568@6425360_oswg55227oswg1025oswg306_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">智能涌现</p>\n  <p>&nbsp;</p>\n  <p><strong>文｜赵芮</strong></p>\n  <p><strong>编辑｜张雨忻</strong></p>\n  <p>&nbsp;</p>\n  <p><strong>求中得上</strong></p>\n  <p>今年秋招，一直在Infra方向实习的李亦鑫（化名）几乎没为找工作发愁。&nbsp;</p>\n  <p>李亦鑫是国内Top2院校的研究生，一直在算力资源管理、集群调度等方向实习，也就是“如何提高算力的利用效率”。7月底开始面试，8月就拿到了满意的Offer。这期间，他投了十几家公司，Infra独角兽、大模型公司、大厂等几乎都在顺利推进。&nbsp;</p>\n  <p>最终，一家大模型公司率先先开出百万年薪的总包。由于这家公司能让他接触到更多算力资源，他果断取消了其他公司的后续面试。&nbsp;</p>\n  <p>而两年前，这样的结果根本不在李亦鑫的预期之中。&nbsp;</p>\n  <p>2024年，他入学研究生时，大厂和模型厂正加速训练自己的大模型，算法研究生炙手可热。在当时脉脉发布的一份报告里，算法工程师在所有统计的大模型高薪岗位中，需求最多，且薪资排名第一。对于清北复交等重点实验室的算法博士生来说，200万年薪似乎是基本的心理预期，社招有的能达到千万年薪。对比Infra的高薪岗位，基本到不了300万。&nbsp;</p>\n  <p>热度上的差异传导至校园。李亦鑫所在的班级一共三十多人，选择Infra这一方向的不到三分之一。同届师门的十几位同学里，只有一两个选择了Infra，大多数人投入算法方向。往届的不少师长也在往大模型算法序列转型。&nbsp;</p>\n  <p>然而，李亦鑫选择Infra方向的初衷十分简单：“卷不动”。&nbsp;</p>\n  <p>在他的印象里，“基模算法的同学很耀眼，但是付出也对等。”算法方向的实习和就业明显对科研成果要求高，为了提高顶会的命中率，大家的日常会被各种学术会议的ddl切割。有的人为了赶论文，可以连续半个月每天只睡三个小时。&nbsp;</p>\n  <p>一次李亦鑫和正在大厂基模组实习的师兄通话，二人聊到晚上十一点时，师兄突然匆匆挂断，说：“我该去开会了”。&nbsp;</p>\n  <p>这种局面让李亦鑫感觉难以竞争，再加上本身不喜欢做科研，他只好选了一条当时看来并不热门的路。Infra方向不将科研成果视为必须，且实习期间大多时候能七八点下班，“如果不用支持算法那边的突发情况，平时基本不会on call”。&nbsp;</p>\n  <p>没想到，临近毕业， <strong>原本是“退而求其次”的选择，却成了市场上的香饽饽。</strong></p>\n  <p>一方面，市场上的基模算法岗似乎在过去两年快速饱和——李亦鑫身边手握五六篇顶会，却还在被“泡池子”的同学大有人在，很多人都被告知“没有hc了”。&nbsp;</p>\n  <p>与此同时，AI Infra正在得到越来越高的重视。&nbsp;</p>\n  <p>2024年底，Deepseek V3的出现让行业开始思考，模型的前沿能力是不是一定要靠无限堆卡来实现？它用2048张H800跑完14.8万亿token，正式训练算力成本约557.6万美元。在此之前，行业默认训一个前沿模型需要上万张顶级卡、数亿美元量级投入。这也让行业开始注重训练效率、推理成本和算力利用率等的Infra人才。&nbsp;</p>\n  <p>今年脉脉的一份职场报告统计， <strong>2026年1—4月，高性能计算工程师（Infra方向）新发岗位数量同比增长1064.44%，位居扩招岗位涨幅榜第一；AI Infra岗位平均招聘月薪达到73702元，甚至略高于大模型算法岗位的71534元。</strong></p>\n  <p>一位行业猎头也表示，25年开始，她接到越来越多大厂、模型公司对Infra岗位的需求。到今年，有行业经验的候选人薪资常常翻倍。一位24年转AI Infra的候选人，今年在大厂薪资已翻了三倍，年终奖能拿近14个月的工资。&nbsp;</p>\n  <p>今年8月，李亦鑫成了师门里最快拿到offer的人。&nbsp;</p>\n  <p>“当初以‘凑实习’的心态去了一家不起眼的Infra初创，结果恰逢业务初期，在那里学习到大模型训练需要的完整支撑链路，后来又争取到在大模型公司接触千卡集群的机会。”这些并非完美的规划，却阴差阳错地在今年拼凑成一份被就业市场看重的履历。回想这些，李亦鑫觉得自己幸运地“求中得上”了。&nbsp;</p>\n  <p>&nbsp;</p>\n  <p><strong>Infra工程师为什么变值钱了</strong></p>\n  <p>此前很长一段时间，李亦鑫都觉得，在大模型这个领域算法是绝对的中心和主角。但今年以来，他的想法变了。&nbsp;</p>\n  <p>一方面，国内的高端显卡正在变成一种需要精打细算使用的资源。&nbsp;</p>\n  <p>今年初，一台搭载8张英伟达B300芯片的服务器只需要450万元，进入11月后，报价超过2000万元。高昂的价格把很多公司都挡在了门外。此外，向东南亚数据中心租赁算力的路也在逐渐被堵死。&nbsp;</p>\n  <p><strong>高端算力越来越难获得，过去用于补位的国产芯片和消费级显卡，开始被推上模型实验与运行的一线。</strong></p>\n  <p>张毅（化名）是一家大模型公司基模组的算法工程师。他现在日常的一部分实验，已经转移到原本面向游戏玩家的消费级显卡上。据他估算，公司拥有的这类显卡，数量接近高端卡的20倍。&nbsp;</p>\n  <p>但这并不意味着消费级显卡能够直接取代高端GPU。一大问题是，单张消费级显卡装不下大模型的任务，只能交给多张显卡共同处理。而这些显卡之间交换数据的速度又远不及高端GPU。原本可以顺畅完成的计算，换到这类显卡上，可能会变得十分缓慢，甚至无法正常运行。&nbsp;</p>\n  <p>“卡降级了，活不能缩水”， <strong>如何让平替芯片打出顶配芯片的战绩，成了Infra工程师需要支持的难题。</strong> 于是大批Infra工程师需要想办法改造软件、提高平替显卡的工作效率，让它们承担更多日常实验，也把稀缺的高端显卡留给最关键的大规模训练。&nbsp;</p>\n  <p><strong>算力的紧张，同时挤压着大模型研发的试错空间，这也让实验效率变得更加重要——这同样也是Infra的活。</strong></p>\n  <p>在张毅看来，现阶段的大模型研发，已经越来越像一项“高度工业化的工作”。经过几年的探索，主流大模型的技术路线逐渐形成共识。相比从头探索新的架构，目前张毅的日常工作主要围绕着一些细致方案的打磨上：什么数据更有价值、不同数据该如何搭配、训练方案怎么调整进行。&nbsp;</p>\n  <p>这类细微的选择没有标准答案，要么凭经验“拍脑袋”，要么靠跑实验得到答案。&nbsp;</p>\n  <p>最近，公司Infra团队优化了过往的模型计算过程，让张毅的实验效率提高了三倍。这让他在同样的时间和算力条件下，有了更多实验机会验证猜想，找到准确的归因。&nbsp;</p>\n  <p><strong>当技术路线相似，模型能力的提升转向细微的方案改进，张毅觉得，Infra也逐渐从幕后支持变成能决定竞争排位的主角之一。</strong> “谁能在有限的时间下积累更多有效方法，本身也是这一阶段模型竞争的关键。”&nbsp;</p>\n  <p><strong>另外，Infra的工程效率也直接指向了公司的毛利。</strong></p>\n  <p>国家数据局数据显示，从2024年初到2026年3月，中国日均Token调用量增长了1000多倍。若这类推理成本降不下来，产品越受欢迎，企业反而可能亏得越多。24年底，OpenAI曾推出每月收费200美元的ChatGPT Pro会员，价格是普通Plus会员的10倍。不到一个月，Altman就在社交平台上坦言，这项业务仍在亏钱，用户的使用量远超预期。&nbsp;</p>\n  <p>类似的困境也出现在国内的字节跳动等大厂身上。如何降低每一次模型计算的成本，成了模型公司日益紧迫的商业问题。&nbsp;</p>\n  <p>今年在跟公司沟通用人需求时，一位猎头明显能感觉到公司对Infra的焦灼。 <strong>他们对能够降低单位Token成本、提高集群利用率和万卡稳定性的人才最为期待。</strong></p>\n  <p>25年2月，月之暗面的一项研究，获得国际计算机系统领域顶级会议FAST的最佳论文奖。这项研究不是让模型变得更聪明，而是通过Infra优化，让同样规模的显卡集群，能处理的一倍以上的用户请求。&nbsp;</p>\n  <p>今年，这类技术优化带来的收益，也已体现在模型公司的财报中。&nbsp;</p>\n  <p>2026年初，智谱提出“All-in-Infra”战略。半年后，公司每生成单位Token所需的推理成本较年初下降80%，开放平台及API业务的毛利率也由去年同期的负数升至24.6%。MiniMax同样在财报中，将毛利率的改善主要归因于基础设施效率的提升。&nbsp;</p>\n  <p><strong>而当推理成本开始直接影响一家公司的商业回报，模型公司也需要把这笔账算得更早——在模型尚未被造出来之前，就考虑它未来运行起来需要花多少钱。</strong></p>\n  <p>MiniMax今年开始招聘一个名为“大模型效率研究员—模型结构方向”的岗位。岗位的核心，是充当大模型算法与硬件系统之间的桥梁，同时理解两层知识，以便团队在模型设计的最早期，就注入对效率的考量，而不仅是事后优化。&nbsp;</p>\n  <p>各家大厂也正在把Infra能力逐渐纳入模型研发的核心体系中。&nbsp;</p>\n  <p>去年年中，阿里千问开始在模型团队内部组建Infra团队。此前，这部分工作主要依靠阿里云的人工智能平台PAI提供支持。同年12月，腾讯调整大模型研发架构，独立成立AI Infra部，由首席AI科学家姚顺雨同时负责大语言模型和基础设施研发。今年，字节把火山方舟并入Seed作为Seed Infra部门，还将机器学习系统列为六大核心人才招聘方向之一。&nbsp;</p>\n  <p><strong>过去，算法工程师提出想法，Infra工程师想办法支持；如今，双方越来越需要坐在同一张桌子前，共同决定模型应该被训成什么样子。</strong></p>\n  <p>&nbsp;</p>\n  <p><strong>两类“受欢迎”的人</strong></p>\n  <p>Infra人才变吃香了，但并非所有人都能幸运入场。&nbsp;</p>\n  <p>陈雨薇（化名）是一位长期为AI公司招聘的猎头。据她回忆，DeepSeek V3出现后，行业开始重视工程效率。当时，大厂愿意接受没有AI Infra直接经验的候选人，只要C++基础扎实，或者有分布式系统开发经历，配合不错的学校背景和竞赛成绩，就有机会转入这一方向，甚至进入基模团队。&nbsp;</p>\n  <p>但到今年，陈雨薇发现， <strong>对于Infra候选人，目前头部模型公司越来越青睐一种复合型人才：向上理解模型算法，向下熟悉底层算子与芯片的运行特性，或是同时具备训练与推理Infra的综合经验。</strong></p>\n  <p><strong>本质上，这是因为过去各自独立的技术环节，现在越来越需要协同优化。</strong></p>\n  <p>过去，算法团队负责提升模型能力，Infra团队负责让模型高效运行；如今，随着算力紧缺、商业化压力加大，公司越来越需要在模型设计环节，就综合考虑模型能力、计算效率与运行成本，而不是等模型造出来后再补救。&nbsp;</p>\n  <p>而拥有复合经验的Infra工程师，能理解不同环节如何相互影响，也更能在模型出现问题时，找到影响整体效率的结症，而非仅在单一环节反复优化。&nbsp;</p>\n  <p><strong>如果不具备复合能力，公司则期待Infra候选人能在某个技术环节做到行业顶尖。</strong></p>\n  <p>这一点，同样来自Top2高校柳超（化名）深有体会。实习时，他曾花了三个多月优化一段模型训练模块的计算，将运行时间缩短了五六百毫秒。但他在大厂基模团队的第一轮面试环节就落了选，HR直言，项目成果还不够SOTA(顶级）。他估计，如果想入选，自己还需要再挤出50毫秒，同时补上通信和底层算子方面的能力。&nbsp;</p>\n  <p><strong>于是那些经验成熟的Infra工程师，正在被公司疯狂抢夺。</strong></p>\n  <p>今年，陈雨薇找到一位拥有近5年工作经验的Infra工程师，他不仅做过训练和推理框架，还熟悉强化学习和底层算子。顺利地通过所有面试后，谈薪环节进行地异常激烈：另外一位猎头的公司开出了更高的价格，陈雨薇立刻去争取更高预算，而预算刚到手，又有第三家公司加价。&nbsp;</p>\n  <p>几家公司就这样轮番抬价，在最初年薪的基础上你加十万，我加二十。最终候选人年薪涨到了约400万元，已经是原来的两倍。&nbsp;</p>\n  <p>一次低效的Infra技术决策，可能会让上万张显卡持续浪费算力；一个不合理的模型设计，也可能在日后数以亿计的用户调用中不断推高成本。公司若能用几百万年薪找到能解决这些问题的人，是一笔划算的买卖。&nbsp;</p>\n  <p><strong>更直接的人才争夺，是从招聘市场延伸到竞争对手内部。</strong></p>\n  <p>一位在华为做推理Infra的员工表示，今年公司里十几位技术骨干被互联网大厂以2-3倍的薪资挖走。一些专门做Infra的创业公司也成了猎头重点挖掘的对象。&nbsp;</p>\n  <p>近期，一家清华系的Infra初创告诉我们，公司被挖走3位员工，为了减少与猎头碰面的机会，他们专门把办公点从清华附近搬走，“去一个不容易碰到猎头的地方”。&nbsp;</p>\n  <p>再向上传导，大学校园里的风向也在发生变化。&nbsp;</p>\n  <p>柳超发现，身边越来越多学弟学妹开始转向Infra——2027届Infra交流群里还只有一百多人，到了2028届，人数已经达到四五百。在社交媒体上，他今年也开始频繁刷到“转型Infra”的教学贴。&nbsp;</p>\n  <p>只是，当学生们循着新的风口转身，行业门槛也正水涨船高。两年前，算法岗位也曾经历过相似的热潮。如今算法岗位上的人才拥挤，似乎也将在Infra岗位上重演。&nbsp;</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_459e872f8b2347b493997848ca607200@6425360_oswg451973oswg1080oswg286_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">作者名片</p>\n  <p class=\"editor-note\">本文来自微信公众号<a href=\"https://mp.weixin.qq.com/s/3eR7kYpt8SI8OH8UUPDrow\" rel=\"noopener noreferrer\" target=\"_blank\">“智能涌现”</a>，作者：赵芮，36氪经授权发布。</p>",
+      "category": "tech",
+      "published_at": "2026-12-11T08:37:50+00:00",
+      "fetched_at": "2026-12-11T13:24:00.735745+00:00",
+      "fingerprint": "a5e463574f3293d7"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "「一票难求」的珠海航展，我们走了100+展位，看了些什么？｜直击2026珠海航展",
+      "url": "https://36kr.com/p/4107572667647490?f=rss",
+      "summary": "<p>今年的珠海航展，多少有点“费腿”。</p>\n  <p>12月7日，第十六届中国国际航空航天博览会在珠海国际航展中心开幕。本届航展主展区展馆增至14个，室内展览面积近15万平方米。同时设置莲洲无人装备展示区、高栏港海上装备展示区，首次形成“一展三区”的整体布局。</p>\n  <p>官方数据显示，本届航展吸引来自近50个国家和地区的超1100家企业，参展装备超过3000件，<strong>其中约10%为首展、首秀。</strong>展馆多、展品密，想在一两天内看完，基本不可能。</p>\n  <p>这里既有歼-20A、运-20B等首次亮相的新装备，也有<strong>eVTOL、无人机、商业火箭和卫星集中列阵。</strong>开幕后的几天里，我们穿行低空经济、商业航天主展区，边走边看、边逛边问。</p>\n  <p>接下来，多图预警！欢迎跟着36氪未来产业，一起云“暴走”、云探展——</p>\n  <h2><strong>虽然大多还不能飞，但不耽误飞行器“做大”</strong></h2>\n  <p>本届航展，低空经济有了更集中的连片展示空间：12号馆集中展示eVTOL整机，13号馆则涵盖无人机及配套系统。现场热度不减，整机厂商大多把1:1全尺寸展机搬到现场，不少中外观众排队进舱，提前体验一把“空中出行”。</p>\n  <p><strong>在展馆里走一圈，最直观的变化是，飞行器正在“变大”。</strong></p>\n  <p>前几年，低空展厅里的eVTOL还以两座、四座和短程飞行为主；今年，不少厂商带来了5—10座的新产品。<strong>无论eVTOL还是无人机，大吨位、长航程都成为更多产品共同的方向。</strong></p>\n  <p>一些展商告诉我们，“做大”并非单纯追求参数，而是为了满足实际应用场景对运力、载重和航程的要求。产品变化的背后，也是厂商对未来运营效率的考量。</p>\n  <h3><strong>峰飞航空：“大家伙”来了，9座V5000天际⻰首次亮相</strong></h3>\n  <p>峰飞航空的展台是低空经济展馆中面积最大的一个，展台中央摆放着本届航展首次公开亮相的V5000天际龙1+9座载人构型。据介绍，这一构型的纯电版最大航程为250公里，混动版最大航程可达1500公里。</p>\n  <p>比起航程参数，客舱设计更能直观地体现出它的载人定位：舱内过道高度达到1.85米，储物空间为1200L，客舱后部甚至单独配备了卫生间。我们也进舱实际体验了一下，整体空间非常宽裕，身高一六五，在舱内直立行走毫无压力。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_63c00d0e4b2b4f63ac703c2eec587e5a@6413691_oswg96102oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>沃飞长空：坐进AE200，先“飞”一趟</strong></h3>\n  <p>沃飞长空在航展现场展示了全新应急医疗构型、AE200飞行模拟舱、AE200地面补能体系等。AE200采用“八轴内四倾转”构型，可满足低空出行、低空文旅、应急救援等场景应用需求。</p>\n  <p>在沃飞长空展台，观众不只能看飞机，还能坐进AE200飞行模拟舱，沉浸式体验从垂直起飞到空中巡航的过程。这个模拟舱不只是让观众“过把瘾”，也可用于人机功效评估、飞行动态仿真和试飞员训练。</p>\n  <p>现场展出的AE200应急医疗构型，则展示了这款飞行器的另一种用法。基于通用飞行平台，AE200通过模块化设计和专业医疗设备集成，实现客舱布局与医疗设备配置的无损快速转换。简单来说，就是同一个飞行平台，可以根据低空出行、低空文旅或应急救援等不同任务调整舱内配置。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_31a63e219f1b438f8fb01203ce04a3ac@6413691_oswg127218oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>齐飞航空：5座W280已获TC受理</strong></h3>\n  <p>齐飞航空展出的W280采用复合翼构型，可搭载1名飞行员和4名乘员。该机型的最大起飞全重为3.18吨，最大航程280公里，最大飞行速度280公里/小时，单次飞行时间可达70分钟。</p>\n  <p>在配套方面，W280座舱座椅由中航工业下属救生装备公司提供，为飞行员和乘客提供安全保护；动力方面则与中国中车、欣旺达等展开密切合作。据介绍，W280机型从总装下线、首飞、转换飞行，再到今年9月获得适航受理，总共用了一年时间。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_d1763df396b141b6bae3b0b35973cf89@6413691_oswg114518oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>高域：一款展示座舱，一款公开飞行</strong></h3>\n  <p>高域本届航展带来了“双会场、双机型”阵容。在金湾主会场，其复合翼飞行器GOVY AirJet亮相。</p>\n  <p>走进AirJet客舱，很容易感受到汽车行业的设计思路：座椅布局可以灵活调整，内饰也更强调乘坐体验。据现场介绍，高域通过复用汽车供应链降低基础制造成本，将更多资源投入用户体验，为客户提供更加多元的产品选择。</p>\n  <p>另据公开信息显示，高域的多旋翼飞行汽车GOVY AirCab在莲洲无人装备展示区完成了在本届航展的首次公开飞行演示。这也是唯一一家在莲洲与金湾两个会场同时设展、同步展出复合翼与多旋翼两种构型的eVTOL公司。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_ea631f18eada43c18e6ea7a6f9113cbb@6413691_oswg99864oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>维新宇航：Vector 5完成全尺寸首飞</strong></h3>\n  <p>维新宇航在展区展出了其核心产品Vector 5。这是一款7座3吨级复合翼纯电eVTOL，主打医疗急救、应急巡检和城际商务飞行等大载重、高安全场景。据介绍，目前Vector 5已经完成全尺寸首飞测试，接下来将重点围绕飞行控制技术、快充配套技术、低空通信技术这三大核心科研方向做投入。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_88b54092ecfd4084b132be5484f4f12b@6413691_oswg122094oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>易飞智造：把安全冗余摆到台前</strong></h3>\n  <p>易飞智造展示了EF20六座eVTOL，瞄准的是城际摆渡与旅游观光场景。该机型采用混合动力加全倾转六旋翼构型，以分布式动力、非相似四余度飞控构建多重安全冗余。据现场介绍，EF20搭载易飞智造自研的“安全飞行智能体”，融合多维感知和智能计算能力，为飞行安全提供更多保障。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_1ffbc04b533b40b4a81558df90368855@6413691_oswg115684oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>蓝色向量：航展期间预售订单超100架</strong></h3>\n  <p>蓝色向量展出的SKYLA V30是一款6座、2吨级纯电动eVTOL。这款飞机基于“SIENS理念”进行正向设计，五个字母分别代表安全（Safe）、智能（Intelligent）、高效（Efficient）、低噪（Noiseless）和可持续（Sustainable）。据现场介绍，SKYLA V30全尺寸验证机已于今年8月正式下线。该机型在航展期间的预售订单总量已超过100架。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_cf04695b9ab54823ba637ae8234e4ea8@6413691_oswg118726oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>联合飞机：把MPV开到了天上</strong></h3>\n  <p>联合飞机展位系统展示了涵盖镧影R6000“空中MPV”、纵列式重载无人直升机铂影T1400、无人直升机TD550等机型。</p>\n  <p>其中，在现场正式发布的“空中MPV”是镧影R6000的商务载人版本，采用涡轴动力，是一款6吨级机型，巡航速度可达550公里/小时，最大航程4000公里，实用升限7620米。</p>\n  <p>据现场介绍，联合飞机还在同步研制铂影T1400纵列式无人直升机的载人版本，主要面向4—6人出行。该版本的巡航速度为240公里/小时，最大航程1000公里，人均动力成本目标约为0.2—0.6元/公里。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_51dbe94ba5c542e8a28325be39445e62@6413691_oswg131048oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>天翎科：已完成大角度倾转试飞</strong></h3>\n  <p>天翎科是现场唯一采用倾转涵道构型的展商。其展出的核心型号L600采用混动增程全倾转涵道翼构型设计，最大航程达600公里，巡航速度360公里/小时，有效载荷500kg。</p>\n  <p>航展期间，天翎科披露了最新研发进展：L600已完成大角度倾转试飞。据现场介绍，围绕L600，天翎科已完成从缩比台架到全尺寸试飞的关键技术闭环，累计开展5轮风洞试验，全尺寸飞机累计试飞超过300架次。天翎科还与荷兰AAMG在现场签署了50架L600P确认订单。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_bad60d06c442469b8ac6bf2eaa9f978e@6413691_oswg157544oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>览翌航空：两天新增270架订单</strong></h3>\n  <p>览翌航空展出了LE200“鳐”客运eVTOL全尺寸展机。该机型目前已完成转换试飞试验，试飞中的最大飞行速度接近140公里/小时。据介绍，航展开幕前两日，览翌航空新获得3家客户的270架飞机订单。截至目前，览翌航空共获得来自17家客户的1130架飞机订单。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_9a244329f97449fdbf51a845272d59ea@6413691_oswg167534oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>零重力：想构建“第三种交通形态”</strong></h3>\n  <p>零重力展区的slogan是“构建地球的第三种交通生态”。他们在室内展厅展示了ZG-T6、RX1E-A模型和RX1E-S模型。其中1:1展示的ZG-T6是一款全倾转六旋翼载人eVTOL，最大起飞重量2500kg，设计巡航速度250km/h，航程300km，航时90min。目前ZG-T6全尺寸工程样机已总装下线并开启试验飞行。</p>\n  <p>与室内展厅一门之隔的室外展区，零重力还展出了无人驾驶的载人eVTOL：ZG-ONE“鹊飞”。与周边的大型飞行器相比，这款以太空登陆舱为原型的产品显得有些“袖珍”：最大起飞重量800kg，可搭载2人，巡航速度75公里/小时，航程20公里，主要面向的是低空文旅观光和短途交通接驳等场景。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_122f57aa709e4f679a612022aa77f517@6413691_oswg84028oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>象行天际：把增程动力搬上货运飞机</strong></h3>\n  <p>增程式汽车的动力方案和供应链，也能用来造大型货运飞机吗？象行天际在本届航展首次亮相的C1000，就采用了这一思路。象行天际是无人机厂商德智航创旗下专注大型货运eSTOL（电动短距起降飞行器）的子品牌，C1000计划于明年首飞。</p>\n  <p>据现场介绍，C1000采用活塞增程分布式电推进路线，搭载车规级增程动力系统，并复用汽车供应链，以降低制造成本。简单来说，就是把汽车产业已有的增程动力和配套能力，用到货运飞机上。该机还配备了自研智能飞控感知体系，用于支持复杂环境下的稳定作业。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_24f1f1672ae24a6fa0c24aa7b92233f3@6413691_oswg129802oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>航景创新：能“干重活”的无人直升机</strong></h3>\n  <p>飞行器可不是“轻飘飘”的。航景创新在现场展出了一组专门“干重活”的无人直升机。FWH-1500最大载重1000kg，可执行高原吊运、应急投送和航空物探；FWH-3000则能把1吨货物装进8.2立方米货舱，无人车可以直接驶入。在交付方面，已有6架FWH-1500交付中国安能，物探解决方案批量交付中东矿业客户，南方电网重载运投项目也已验收。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_c547194d629e450ca27d075d995cc3fd@6413691_oswg73624oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <p>低空展馆外的静态展区，还停着一排大大小小的飞行器：<strong>白鲸航线W8000、翊飞航空ES1000、蔚蓝空间云帆-2W、翊风智行Y800、山河星航SA750U、飞行时代F2500</strong>......在室内热火朝天地聊完一圈，出门再撞上这一排，路过的观众很难不停下脚步，现场也时不时地形成了小小的“堵车”。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_f9e2f987206f457780fa893bfd4fc1f6@6413691_oswg7827520oswg4936oswg6581_img_jpg?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p>观众的镜头和脚步总会先被整机吸引，但只要在展馆里多走几步就会发现，这些“明星产品”其实被密密麻麻的供应商展位包围着。这些供应链企业不是奔着曝光来的，对他们而言，航展更像一次集中见客户的机会——</p>\n  <h3><strong>边界智控：eVTOL背后的飞行“大脑”</strong></h3>\n  <p>载人eVTOL的聚光灯多在整机厂，飞控“藏在”飞机里，却是整机安全的核心底座，也是技术门槛最高的一环。边界智控本次参展的主打产品REG300，就是面向载客级eVTOL与电动公务机的高安全等级飞控计算机。</p>\n  <p>REG300按适航正向开发体系打造，采用“三余度+双通道”异构冗余设计：三台计算机中一台故障，另两台以2:1投票剔除；每台内部分计算、监控两路，用不同芯片方案交叉比对，把灾难性失效概率压到每飞行小时10⁻⁹量级。这也是它与消费级无人机飞控的根本区别——载人机型对事故零容忍，研发不能靠“试错法”，只能在飞行前通过仿真与验证把风险算清。</p>\n  <p>据现场工作人员介绍，此前完成有人驾驶首飞的中国商飞CE-25A电动公务机、近日刚刚完成有人驾驶全转换五边航线飞行的沃兰特VE25-100，均搭载了边界智控的REG300。</p>\n  <p>飞控之外，此次航展现场还对外发布了组合导航、VIO视觉惯性里程计和DAA感知避障，意味着其产品矩阵开始向以飞控为核心的智能飞行延展。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_44cb8aa77805439788ba254c9dae80b4@6413691_oswg35018oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>诺云驱动：新品来了，是“转得慢”的电机</strong></h3>\n  <p>电机是不是转得越快，飞机就飞得越好？答案可能并非如此。诺云驱动现场展示的面向3吨级整机的新品，就采用大扭矩、低转速设计：大扭矩负责提供大型飞行器所需的动力，低转速则有助于控制噪声，同时满足更高的安全性要求。</p>\n  <p>据负责人介绍，这款新品目前仍是原型机，预计明年上半年正式测试。此外围绕不同机型，诺云还展出了面向货运无人机的分体式风冷方案，以及参与商飞项目竞标的液冷集成方案。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_fa89a1d6b2414362a633811e5a72385c@6413691_oswg48430oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>松正航空动力：从货运无人机到载人eVTOL，电驱怎么配</strong></h3>\n  <p>松正航空动力这次带来了覆盖不同场景的电驱产品：风冷分体电动力单元覆盖10—60kW，面向货运和轻量化场景，已进入多个客户的实际使用；风冷集成电动力单元覆盖30—90kW，面向2—3吨级载人eVTOL，目前正在配合沃兰特VE25-100项目推进；混合冷电动力单元和混动发电系统，则瞄准100kW级功率及3吨级起飞重量，为下一代机型做准备。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_2bf50ba0482045f8a7fca75f1dbdb85d@6413691_oswg45898oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>鸿鹏航空动力：飞行器的“心脏”，有了更多国产选择</strong></h3>\n  <p>鸿鹏航空动力一次带来三款发动机：D180重油活塞发动机面向大型货运无人机和无人飞艇，G55汽油活塞发动机适配巡检、农林作业等中小型平台，TJ24涡喷发动机则瞄准高速、快速响应场景。三条技术路线背后，是同一套“低成本+适航”的思路，对需要高频运营的飞行器来说，发动机不仅要“带得动”，还得让下游用得起、修得方便。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_21bcec240cab4c7f95421c1c24de7cc9@6413691_oswg83218oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>羲禾航空：“不愁卖”的桨叶</strong></h3>\n  <p>桨叶不是“装上能转”就行。羲禾航空的电动变距螺旋桨，能根据飞行速度自动调整桨叶角度，在不同飞行阶段提供更合适的拉力；针对高空结冰问题，桨叶还配备了加热与自动除冰功能。其产品可适配无人机、eVTOL和通航飞行器，并提供螺旋桨与发动机、整机的一体化匹配。</p>\n  <p>聊到市场环境，现场介绍人员也显得颇有底气：一些整机厂得靠融资维持，但好桨叶自有客户找上门。这句玩笑背后，也是核心零部件企业的生存逻辑，比起卖力吆喝，产品竞争力更能把客户带到展台前。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_016fe4339c12410b8ea3ae9b49eaf618@6413691_oswg57752oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h2><strong>商业航天，队伍也变大了</strong></h2>\n  <p>商业航天展位集中在11号馆，占该馆面积的一半以上。放到整个航展里，这片区域算不上大，不过人气却丝毫不弱——火箭、发动机和卫星模型前，总能看到驻足细看、拍照的观众。</p>\n  <h3><strong>大航跃迁：把“筷子夹”搬到了航展现场</strong></h3>\n  <p>大航跃迁是我们在现场看到的唯一一家把“筷子夹”搬到展台的火箭企业。围绕这套回收方案，大航跃迁还在现场还展示了火箭和回收装置的智能控制系统。</p>\n  <p>据介绍，“火石一号”负责火箭的姿态调整、分离控制和发动机点火关机，相当于火箭的“大脑”；“小火石”则负责回收装置的智能控制，配合“筷子夹”完成回收。公司近期已完成发动机首次点火，未来还计划将塔架回收方案用于海上平台，以减少回收过程中的燃料消耗。</p>\n  <p>展台上的跃迁一号模型，则承载着这套复用设想。这是一款70米高的可重复使用液氧甲烷火箭，近地轨道运力18吨，主要面向商业卫星发射和规模化组网。目前，其二级动力、结构、系统、电气等关键系统已完成地面验证，转入试车准备阶段，目标是2027年首飞。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_6fdc702beda84034b7d1e0c164b2b0c0@6413691_oswg125864oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>东方空间：用固体“养”液体</strong></h3>\n  <p>在东方空间展台，两款火箭分列两侧，发动机却被放在了最中心的位置。这也是我们逛商业火箭展台时的一个直观感受：发动机不再只是藏在箭体内部，而是占据了不少公司的展台“C位”。</p>\n  <p>东方空间展出的“原力-110”，就是为大型可回收液体运载火箭“引力二号”打造的液氧煤油发动机。它的海平面推力为110吨，具备40%—110%的大范围变推能力，设计目标复用20次以上，目前已完成长程整机热试车。</p>\n  <p>现场工作人员告诉我们，东方空间目前采取“用固体养液体”的双轨路线：引力一号固体火箭已完成4次发射，最近两次仅相隔56天；正在研制的引力二号液体火箭，则瞄准低成本和可重复使用，需要持续、大量的资金投入。东方空间的思路是先通过固体火箭的商业化运营形成正向现金流，再反哺液体火箭研发，支撑下一代产品。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_edc3e21dc491473dbc63f7b2a69ab24b@6413691_oswg122776oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>箭元科技：年底将具备首飞条件</strong></h3>\n  <p>箭元科技是国内首个采用“不锈钢箭体+液氧甲烷”方案，开发可回收可复用中大型运载火箭的民营企业。立于其展台正中央的，就是正在冲刺首飞的“元行者一号”火箭模型。</p>\n  <p>这款火箭采用的是不锈钢箭体+液氧甲烷路线，近地轨道一次性运力约14吨，采用分阶段验证的回收方式。“元行者一号”首飞先实施海上溅落回收，验证一级精确制导、减速和悬停等核心能力，随后向捕获回收快速迭代。据悉，“元行者一号”将于2026年底具备首飞条件。</p>\n  <p>“元行者一号”的一子级全尺寸验证箭已经完成国内首次不锈钢火箭的海上溅落回收试验。此外，发动机、伺服机构等核心部件的复用验证也已完成。接下来，箭元将进入关键能力密集兑现的阶段。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_f2dce405ac834489a688a0fc49303429@6413691_oswg153536oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <p>此外，<strong>蓝箭航天、星河动力、星际荣耀</strong>等火箭公司都把自己的当家火箭模型带到了现场，几家展位前不时围满观众。对普通观众来说，这也是一次把国内商业火箭的“主力阵容”近距离看一遍的机会。</p>\n  <p>蓝箭航天展台很好找，一进11号馆，迎面就是。展台布置不算复杂，朱雀三号遥二模型前却始终围满了人。今年8月19日，朱雀三号遥二发射后，一子级依靠着陆支腿在预定回收场坪软着陆，完成我国首次入轨级运载火箭一子级陆地回收。</p>\n  <p>星河动力一口气带来了四款火箭模型，谷神星、智神星两条产品线同台亮相。今年9月，智神星一号首飞成功；11月，谷神星二号遥三也发射成功。液体火箭方面，智神星二号主发动机“苍穹-90”刚在一周前完成了150秒长程试车。</p>\n  <p>星际荣耀展台的主角是双曲线三号可重复使用液体运载火箭。11月25日，星际荣耀刚公布该火箭尾段极限载荷静力试验进展；成都双流基地也预计今年底竣工，投产后将具备可重复使用液体火箭的总装、试验和生产配套能力。火箭技术路线之外，这些制造与试验能力，同样关系到未来能否支撑大型星座组网。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_d5c0b8934f62405f8650d2971c127d8b@6413691_oswg3233486oswg3666oswg5500_img_jpg?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <h3><strong>银河航天：把卫星“拆开”，把网络“跑起来”</strong></h3>\n  <p>银河航天的展台，适合重点看两样东西：卫星里面有什么，卫星网络怎么跑。</p>\n  <p>现场的“通感智算”一体化技术验证星透明模型，按照今年9月发射的实体卫星1:2制作。这颗卫星计划在轨验证5G NTN通信、星载AI智算、星地激光通信等技术，探索把通信、感知和计算能力集成到同一颗卫星上。</p>\n  <p>而旁边配备的星座仿真平台，则把卫星网络的运行过程直观地演示出来。现场的天地一体化通信模拟设备传输视频和文件时，大屏会同步显示卫星状态、传输路径、吞吐量和时延。这套展示系统既可面向公众进行科普展示，也可为客户业务验证、高校教学及科研演练提供支持。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_ca34104063bc4ca39ceeb85040e001d2@6413691_oswg92984oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>中科卫星：“通感算一体”是趋势，要在真实场景里干活</strong></h3>\n  <p>作为商业卫星公司，中科卫星一直比较低调，但实际在轨数量并不少。</p>\n  <p>其业务主要分为三大板块：第一块是整星设计与制造，有产业园、有卫星产线；第二块是卫星运营，从天上到地面，除发射外全都做；第三块是数据产品与应用服务。主业仍是遥感卫星，SAR载荷研制能力是基本盘，目前在轨14颗，其中SAR卫星占10颗。</p>\n  <p>“通感算一体”被认为是未来发展方向，据现场负责人介绍，中科卫星今年已发射4颗感算星。这套感算一体的卫星，已经能在真实场景里干活。比如北极航线保障专项中，船载终端由他们架设，卫星可提示前方25平方公里海冰分布，帮货轮避开冰山；台风“巴威”过境时，300公里幅宽一次覆盖大片区域，哪里水库超警、道路内涝，很快就能通知到县市。</p>\n  <p>总之，随着通感算能力的进一步提升，卫星将会在实际的生产生活中，发挥更大的应用价值。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_ee47e1eb69ce4e54ae6a211e94c18524@6413691_oswg110978oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>无限宇航：让卫星搭上“太空巴士”</strong></h3>\n  <p>单看展台设计，无限宇航大概是商业航天展区里最特别的一家：从空间布置到仿真模型，都围绕“太空巴士”展开，形式与主题相当贴合。</p>\n  <p>那么“太空巴士”这个概念如何理解？简单来说，火箭先将卫星送入初始轨道，再由它把卫星分别送往目标轨道，实现一箭多星的异轨部署。按照设计，未来太空巴士还能承担在轨补加燃料、故障维修、载荷搭载和空间碎片清理等任务。现场人员告诉我们，太空巴士目前仍处于测试阶段，预计明年7月左右首飞，在轨寿命预计为3—5年。</p>\n  <p>除了太空巴士，无限宇航还展出了冷气、单组元和双组元三类空间动力系统。其中，10N—300N双组元液体动力系统已批量生产交付，可用于航天器的姿态控制和轨道调节。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_870b259028b44f36b0dc4bab6187e742@6413691_oswg78712oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h2><strong>不止上天，其实还能下海、入地</strong></h2>\n  <p>除了各种能上天的飞机、卫星、火箭。还有几个我们觉得也很有趣的产品，比如潜水器、全地形摩托车、飞行模拟器。总结：看过会想体验一下。</p>\n  <h3><strong>鲛子号载人潜水器：《现在就出发》同款</strong></h3>\n  <p>没错，就是“万众瞩目”的第四季第一期，海南蜈支洲岛，小白和丞丞因为不能潜水去坐的那一台观光潜水艇！</p>\n  <p>展位工作人员一秒读懂我们没说出口的问题。“综艺里大家看到的就是我们这一款鲛子号，只不过他们（节目里）乘坐的是蓝色。”</p>\n  <p>除了配色不同，来参展的这台鲛子号算是一个“升级版”，前部多配了一个ROV，坐在舱内就可以遥控作业。据介绍，鲛子号是国内首台自主研发的小型观光载人潜水器，整机长3.7米、宽2.7米、高2.73米，标签包括：耐压密封、水下AI、具身智能机械臂，并配有自动上浮、生命支持系统等安全设计......</p>\n  <p>它不是能无人驾驶的“大玩具”，工作人员强调，鲛子号需要由专业驾驶员来操作。商业化方面，其自2024年底起在三亚持续运营，除了蜈支洲岛外，大东海、亚龙湾，以及上海世茂洲际酒店、广西涠洲岛等地也均有落地。</p>\n  <p>这台造价百万级的潜水器，体验一次价格在300到500元，可以在水下停留20分钟，你想去吗？</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_d9ab7b6097b04b23a699daf0653ec5cd@6413691_oswg214222oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>越野ATV：也可以是会跑的无人机“充电宝”</strong></h3>\n  <p>两台纯电越野ATV和摩托车停在展台，在航展里很少见。</p>\n  <p>项目看点不在车本身，而在“车+系留无人机”的组合：车可视为全地形纯电平台，尾箱位可装系留箱和系留无人机，车载电池直接给无人机供电，相当于一台会跑的移动电源，山区窄路也能快速机动。</p>\n  <p>在实际应用中，它的算账逻辑也不同于无人值守基站+无人机的固定方案，而是大规格UTV带快速换电模块，再配一架大型森林消防无人机，车沿既定路线开、到点放飞绕一圈再驶向下一点，整套成本比固定基站低得多。</p>\n  <p>据介绍，该产品包括文旅版及定制版，to B端目前主要用于消防应急、边防巡检等场景，未来也将进一步推进海外市场的应用落地。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_bc8f2274e65e4673b80158d6d180550d@6413691_oswg142308oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <h3><strong>A320模拟器：不会开真飞机？可以先来驾驶舱过把瘾</strong></h3>\n  <p>一台A320的1:1驾驶舱摆在展台，起飞、降落全过程都能复现真实飞行状态，这是摩陀娑罗带来的飞行模拟器。该团队专注飞行模拟器研发制造，官网称其为全球唯一量产mini型单人全舱模拟器A32X Lite，产品线从游戏级覆盖到培训级和专业D级。</p>\n  <p>据现场工作人员介绍，目前其开发的产品主要面向两条路线：一是飞行爱好者；二是通过认证后，可向航空公司提供基础训练，也可用于航空科普和体验，科创馆、航空体验馆均可采购。当然，目前还处于认证阶段。</p>\n  <p>看起来挺酷的，你想试试吗？</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_8f1dbe82e6c1495c9191c288c1c59268@6413691_oswg195716oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>",
+      "category": "tech",
+      "published_at": "2026-12-11T09:12:22+00:00",
+      "fetched_at": "2026-12-11T13:24:00.735732+00:00",
+      "fingerprint": "62fbc8ece71a041f"
+    },
+    {
+      "source": "少数派",
+      "title": "派早报：小米推出多款新品等",
+      "url": "https://sspai.com/post/120372",
+      "summary": "大上科技发布彩色墨水屏手机投屏器 Link2C 等。<a href=\"https://sspai.com/post/120372\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-11T00:43:14+00:00",
+      "fetched_at": "2026-12-11T13:23:58.076244+00:00",
+      "fingerprint": "cd18509bc6ec0435"
+    },
+    {
+      "source": "少数派",
+      "title": "AI 时代，孩子还需要培养阅读能力吗？",
+      "url": "https://sspai.com/post/118462",
+      "summary": "人会选择最省力的路径。那时，不仅是 AI 的工作原理，连 AI 的工作产出本身，也将变成「黑箱」。<a href=\"https://sspai.com/post/118462\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-11T02:45:51+00:00",
+      "fetched_at": "2026-12-11T13:23:58.076240+00:00",
+      "fingerprint": "c9a90ee680edb2db"
+    },
+    {
+      "source": "少数派",
+      "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+      "url": "https://sspai.com/post/84834",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/84834\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-11T07:00:36+00:00",
+      "fetched_at": "2026-12-11T13:23:58.076236+00:00",
+      "fingerprint": "874e2adfdc5f517c"
+    },
+    {
+      "source": "少数派",
+      "title": "本周看什么 | 最近值得一看的 11 部作品",
+      "url": "https://sspai.com/post/120420",
+      "summary": "☕️TL;DR近期佳作推荐：[韩剧]第二个信号、[电影]目击者约瑟芬、[电影]悲惨世界、[英剧]斯特莱克探案集：奔跑的坟墓、[美剧]伦敦只有谋杀、[英剧]账单全包、[电影]蚊子杯：最后一役、[电影]荒 ...<a href=\"https://sspai.com/post/120420\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-11T10:43:13+00:00",
+      "fetched_at": "2026-12-11T13:23:58.076228+00:00",
+      "fingerprint": "89a25f025ab54692"
+    },
+    {
+      "source": "澳元兑人民币 (AUD/CNY)",
+      "title": "1 AUD = 4.3932 CNY ↓-0.14%",
+      "url": "https://www.frankfurter.app/2026-12-10?from=AUD&to=CNY",
+      "summary": "<div>参考日期: <b>2026-12-10</b></div><div style=\"font-size:24px;margin:6px 0;\"><b>1 AUD = 4.3932 CNY</b> <span style=\"color:#5cb85c;font-size:14px;\">↓ -0.0060 (-0.14%) 贬值</span></div><div style=\"color:#888;font-size:12px;\">数据源: 欧洲央行 (frankfurter.app)</div>",
+      "category": "rate",
+      "published_at": null,
+      "fetched_at": "2026-12-11T13:23:55.259090+00:00",
+      "fingerprint": "50b3d801b9f79f77"
+    },
     {
       "source": "The Guardian - World",
       "title": "Top retailers sold real ostrich feathers labelled as fake, investigation finds",
@@ -1571,576 +1861,6 @@
       "published_at": null,
       "fetched_at": "2026-12-05T05:47:48.228777+00:00",
       "fingerprint": "fb90825bd97bde31"
-    },
-    {
-      "source": "The Guardian - World",
-      "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
-      "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
-      "summary": "<p>Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year<br /></p><p>One of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief executive after the alleged discovery of illegal firearms and wildlife trophies.</p><p>Justin Heath was taken into custody on suspicion of possessing wildlife trophies of endangered species alongside unregistered weapons after a search was said to have uncovered unregistered guns and ammunition as well as two elephant tusks and a dried lion skin that investigators claimed <a href=\"https://x.com/DCI_Kenya/status/2127012219632112022\">had not been declared to the wildlife authorities</a>. He has not been charged to date and has made no comment on his arrest.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe\">Continue reading...</a>",
-      "category": "politics",
-      "published_at": "2026-12-04T07:00:39+00:00",
-      "fetched_at": "2026-12-04T12:41:37.777636+00:00",
-      "fingerprint": "6b7359659511376c"
-    },
-    {
-      "source": "BBC World News",
-      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
-      "category": "politics",
-      "published_at": "2026-12-04T12:00:42+00:00",
-      "fetched_at": "2026-12-04T12:41:37.644059+00:00",
-      "fingerprint": "c898fbbaef292e48"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-      "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
-      "category": "politics",
-      "published_at": "2026-12-04T04:38:48+00:00",
-      "fetched_at": "2026-12-04T12:41:37.644056+00:00",
-      "fingerprint": "c5d260915a648773"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in the town of Sarov.",
-      "category": "politics",
-      "published_at": "2026-12-04T09:21:24+00:00",
-      "fetched_at": "2026-12-04T12:41:37.644044+00:00",
-      "fingerprint": "eed61d06ca0882ed"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "今年厄爾尼諾現象史上最強，全球氣溫推至歷史新高",
-      "url": "https://www.bbc.com/zhongwen/articles/crwy48g1ng9no/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "聯合國氣象及氣候機構表示，今年的厄爾尼諾現象是1950年有紀錄以來最強的一次。",
-      "category": "politics",
-      "published_at": "2026-12-04T09:57:17+00:00",
-      "fetched_at": "2026-12-04T12:41:37.543325+00:00",
-      "fingerprint": "c5d9da5d29c34442"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "黃仁勳在聽證會承認「晶片被走私到中國」",
-      "url": "https://www.bbc.com/zhongwen/articles/ckr5g7z3dmljo/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "黃仁勳歷經了三小時激烈的答問。美國總統特朗普在聽證會期間受訪稱仍然支持黃仁勳，但未來幾天「很容易改變主意」。",
-      "category": "politics",
-      "published_at": "2026-12-04T02:35:44+00:00",
-      "fetched_at": "2026-12-04T12:41:37.543320+00:00",
-      "fingerprint": "c92d0f482c23cfcc"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "中國提新規 擬限制人類與機器人建立情感關係",
-      "url": "https://www.bbc.com/zhongwen/articles/cm1wrzz0lwrvo/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "擬議中的新規旨在防止人們愛上機器人，並限制「過度情感陪伴」。",
-      "category": "politics",
-      "published_at": "2026-12-04T03:19:01+00:00",
-      "fetched_at": "2026-12-04T12:41:37.543316+00:00",
-      "fingerprint": "d008ee712d291247"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "黃之鋒就「勾結外國勢力危害國家安全」十年刑期提上訴",
-      "url": "https://www.bbc.com/zhongwen/articles/cmgj3wzwwj6vo/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "黃之鋒上月因「勾結外國勢力危害國家安全」罪被判囚10年，現已就刑期提出上訴。",
-      "category": "politics",
-      "published_at": "2026-12-04T06:53:37+00:00",
-      "fetched_at": "2026-12-04T12:41:37.543313+00:00",
-      "fingerprint": "b3756ba6eed9388c"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "香港蔡天鳳「烹屍命案」：前夫家三名被告謀殺罪成，判囚終生",
-      "url": "https://www.bbc.com/zhongwen/articles/crd61xx27y1wo/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "案件引起香港及海外社會廣泛關注，控辯雙方對於蔡天鳳如何被殺，在法庭上出現三個互相矛盾的版本。",
-      "category": "politics",
-      "published_at": "2026-12-04T04:24:57+00:00",
-      "fetched_at": "2026-12-04T12:41:37.543304+00:00",
-      "fingerprint": "c91fd46c88094056"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-04T12:41:37.198005+00:00",
-      "fingerprint": "7e2258c27f963b23"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Avoiding embarrassment is getting expensive",
-      "url": "https://tornikeo.com/avoiding-embarrassment/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-04T12:41:37.197930+00:00",
-      "fingerprint": "7729977605c43a2b"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-04T12:41:37.197840+00:00",
-      "fingerprint": "e5f2440055eca3d2"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "An OS with no threads: The Actor Model",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-04T12:41:37.197757+00:00",
-      "fingerprint": "2520017ce5d2915b"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-04T12:41:37.197659+00:00",
-      "fingerprint": "8353aa64d63f60dc"
-    },
-    {
-      "source": "The Verge",
-      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
-      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the topic was clear from the get-go: Tesla said [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-04T00:06:25+00:00",
-      "fetched_at": "2026-12-04T12:41:36.886975+00:00",
-      "fingerprint": "c51a92da80a9efaa"
-    },
-    {
-      "source": "The Verge",
-      "title": "Googlebooks now let you remap Caps Lock",
-      "url": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
-      "summary": "Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts. The December 2026 Googlebook update adds the ability to remap the Quick Insert button, which replaced the usual Caps Lock key and instead required you to hold the [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-04T11:02:49+00:00",
-      "fetched_at": "2026-12-04T12:41:36.886971+00:00",
-      "fingerprint": "7dba4639c09b0520"
-    },
-    {
-      "source": "The Verge",
-      "title": "Reframing reality",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-04T12:00:00+00:00",
-      "fetched_at": "2026-12-04T12:41:36.886964+00:00",
-      "fingerprint": "48f4bde22a126992"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "36氪首发丨北大项目孵化，具身智能“大小脑”融合芯片公司完成数亿元天使轮融资",
-      "url": "https://36kr.com/p/4097308810003457?f=rss",
-      "summary": "<p>作者&nbsp;|&nbsp;乔钰杰</p>\n  <p>编辑&nbsp;|&nbsp;袁斯来</p>\n  <blockquote>\n   <p>本文约2900字，建议阅读7分钟</p>\n  </blockquote>\n  <p>硬氪获悉，北京维泛智能科技有限公司（以下简称“维泛智能”）近日完成数亿元天使轮融资。本轮融资主要投资方包括老股东燕创集团（连续三轮投资）、乐聚系投资人，以及新股东同新汇金、中关村科学城、海棠基金、正轩资本、清流资本等。</p>\n  <p>维泛智能成立于2025年5月，孵化自北京大学类脑芯片实验室（PAICORE Lab），专注于具身智能“大小脑”融合芯片研发，致力于打造全国产化的机器人核心计算方案。</p>\n  <p>联合创始人殷积磊毕业于北京大学，拥有超过20年半导体行业经验，曾任知存科技COO兼研发副总裁，以及IBM、GlobalFoundries芯片研发总监，并曾在MTK、VIA等企业从事芯片研发工作。团队核心成员来自IBM、华为、腾讯等企业。</p>\n  <p>殷积磊向硬氪介绍，目前，机器人计算系统普遍采用“大脑+小脑”的分层架构。大脑主要负责环境感知、视觉理解和任务决策等AI计算，小脑则负责运动控制、关节控制和实时响应，两者承担不同类型的计算任务。硬件选型上，小脑通常采用国产运动控制芯片，大脑则更多依赖英伟达的计算平台。</p>\n  <p>这种分层架构意味着，两套系统分别部署在不同的计算板卡上，再通过接口进行连接，部分方案还需要额外配置算力背包或算力卡。“不仅增加了硬件成本，也会带来额外的功耗、系统延迟和软硬件适配复杂度。”殷积磊表示。</p>\n  <p><strong>针对这一问题，维泛智能提出了“大小脑融合一体”的技术方案，希望将机器人的AI计算与运动控制整合到统一的硬件和软件架构中，减少不同计算系统之间的协同开销。</strong></p>\n  <p>在底层硬件上，公司的核心产品是自研BiGPU芯片。该芯片基于RISC-V架构开发，并针对AI融合计算改造底层指令集，可以在一套硬件架构中同时支持脉冲神经网络（SNN）、卷积神经网络（CNN），以及Attention、Transformer等不同类型的神经网络算法。</p>\n  <p>殷积磊介绍，目前主流AI计算主要基于张量计算，底层涉及大量矩阵乘加运算。传统计算架构需要完成大量乘法和累加操作，而乘法运算通常比加法消耗更多的计算资源和功耗。</p>\n  <p>SNN则提供了另一种计算路径。与传统神经网络连续进行数值计算不同，脉冲神经网络通过模拟生物神经元的脉冲发放机制传递信息，可以根据输入信号的变化进行事件驱动式计算。<strong>维泛智能希望将SNN与传统神经网络计算结合起来，在保留主流AI算法适配能力的同时，利用脉冲计算降低部分计算任务的能耗。</strong></p>\n  <p>这一技术路线与具身智能的应用需求有关。机器人需要在有限的电池容量和功耗预算下，同时完成环境感知、任务决策和运动控制，对计算效率、实时性和能耗都有较高要求。如果能够在同一套计算平台上完成不同类型的计算任务，就有机会减少硬件冗余，降低整机的功耗和系统复杂度。</p>\n  <p><strong>自研芯片之外，公司还在构建与之配套的软件体系，形成从硬件、操作系统到算法部署工具的完整技术链条。</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_cbe29bdb21354893b40d87bc2ee5f393@5920579_oswg86689oswg657oswg642_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">（图源/企业）</p>\n  <p>公司将这套软件体系称为BrainOS，定位为面向机器人的操作系统。在BrainOS之上，公司还开发了MindFlow框架和OmniRT部署工具。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_30e8e6af74ff4c639318baa9419889af@5920579_oswg59380oswg1080oswg690_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">（图源/企业）</p>\n  <p>其中，MindFlow是一套基于Agent的Harness框架，主要负责调用和调度不同算法，协同完成感知、决策和执��任务；OmniRT则主要负责算法适配和部署，定位类似于英伟达的TensorRT，但希望覆盖更广泛的算法类型和计算场景，解决不同算法在底层硬件上的部署与运行问题。</p>\n  <p><strong>通过这套软件工具链，开发者可以将不同类型的AI算法部署到公司的芯片及计算平台上，减少底层硬件差异带来的适配工作。</strong></p>\n  <p>殷积磊表示，公司希望在硬件层面获得脉冲计算带来的能效优势，同时在软件层面尽可能兼容主流AI开发生态，降低开发者的学习和迁移成本。</p>\n  <p>近期，维泛智能已经基于英伟达Thor芯片完成一套机器人大小脑融合参考设计，将大脑AI计算与小脑运动控制部署在同一套计算平台上。这套参考设计也是公司此前技术构想的一次落地验证。未来计划通过技术授权的方式向其他机器人厂商开放，帮助客户降低整机成本、功耗和系统设计复杂度。</p>\n  <p>商业模式上，维泛智能计划形成三个层次的业务：底层通过销售自研芯片获得收入；中间层提供BrainOS操作系统及算法部署工具；上层则整合软硬件能力，向机器人厂商提供大小脑融合一体解决方案。</p>\n  <p>此外，公司也在探索AI芯片IP授权业务。对于有AI芯片研发需求、但缺乏底层计算架构和软件工具链积累的企业，维泛智能可以提供BiGPU核心IP，并配套编译器及软件工具链。客户可以根据自身产品的算力需求，对IP进行配置和集成，开发不同规格的AI芯片。</p>\n  <p>目前，公司已完成自研芯片的前端设计，正在推进后端设计，预计于2027年完成流片。</p>\n  <p><strong>以下为硬氪与殷积磊交流节选：</strong></p>\n  <p><strong>硬氪：过去业界也有不少企业尝试过类脑的技术路线，为什么这类架构此前没有出现大规模商业化案例？维泛智能如何解决这一问题？</strong></p>\n  <p><strong>殷积磊：</strong>过去的一些类脑芯片，要么采用纯SNN脉冲神经网络架构，要么采用异构融合计算架构。但这类方案在商业化过程中面临的一个主要挑战，是软件生态与主流AI开发体系之间存在较大差距。现在无论是云端还是端侧AI计算，英伟达CUDA生态都占据了重要位置。开发者已经习惯了这套软件体系，如果采用一套全新的计算架构，就需要重新学习和迁移算法，成本比较高。</p>\n  <p>我们这次采用的是同构融合的思路，把SNN脉冲神经网络计算与传统Transformer、CNN等神经网络计算整合到一套硬件架构中。一方面，希望通过脉冲计算降低功耗；另一方面，在软件层面尽可能实现CUDA兼容，让开发者能够沿用主流开发生态。</p>\n  <p>我们总结过去的经验，核心就是软件上尽可能获得生态优势，硬件上获得功耗优势。我们的壁垒在于软硬件协同。只有真正理解上层算法，并能够针对底层芯片进行优化和高效部署，整套系统才能发挥出更好的效果。</p>\n  <p>过去半年，我们已经把此前的一些技术构想逐步落地，包括软件框架、操作系统，以及机器人大小脑融合参考设计。这套参考设计目前已经完成，后续希望通过授权的方式向其他机器人厂商开放，帮助客户降低成本、功耗、延迟和系统设计复杂度。</p>\n  <p><strong>硬氪：采用脉冲式计算如何解决计算过程中可能出现的精度损失问题？</strong></p>\n  <p><strong>殷积磊：</strong>实际上，无论是端侧推理还是云端推理，都会涉及量化。比如8bit和16bit精度之间，就需要在计算精度、算力、带宽和功耗之间进行权衡。并不是所有场景都需要最高精度，关键是通过具体场景的实验，找到满足任务要求的精度水平。SNN也是类似的逻辑。不同任务对精度的要求不同，我们需要通过实验验证，在满足实际应用需求的前提下，尽可能降低计算复杂度和功耗。</p>\n  <p><strong>硬氪：维泛智能计划开展芯片IP授权业务，潜在客户主要是哪类企业？IP授权会不会与公司未来自研芯片业务形成竞争？</strong></p>\n  <p><strong>殷积磊：</strong>IP授权的客户主要是有芯片研发需求的企业，以及一些希望自主研发AI芯片的初创公司和大型企业。现在很多企业都有国产化AI芯片的需求，但从零开始研发一颗芯片，技术门槛和研发投入都非常高。如果我们能够提供成熟的BiGPU IP模块，以及配套的编译器和软件工具链，客户就可以在此基础上进行集成，缩短芯片研发周期。</p>\n  <p>不同客户对算力的需求差异很大，有的需要10TOPS，有的需要50TOPS，甚至500TOPS。我们的IP可以根据客户需求进行不同程度的配置和扩展，再配合上层的软件工具链，形成一套完整的国产化AI计算方案。</p>\n  <p>IP授权和我们自己做芯片并不冲突。我们目前规划的标准版芯片算力约为256TOPS，但端侧市场本身就非常碎片化，不同产品的算力需求差异很大，不可能由一家企业覆盖所有端侧计算场景。我们自己做标准芯片，同时通过IP授权服务不同需求的客户，可以让底层技术进入更多产品和应用场景。</p>",
-      "category": "tech",
-      "published_at": "2026-12-04T02:39:13+00:00",
-      "fetched_at": "2026-12-04T12:41:36.675296+00:00",
-      "fingerprint": "1ea09dd34f8d09d7"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "圆桌对话：预见新场景——立足当下落地痛点，共同预见未来可能性 | 36氪 2026WISE商业之王大会",
-      "url": "https://36kr.com/p/4097733899912192?f=rss",
-      "summary": "<p>机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&amp;文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。</p>\n  <p>这场分会场的与众不同之处，在于它聊的不是技术有多强，而是生意怎么成：机器人进商场，是替人还是加岗；成本能不能扛住，出了问题谁负责；当规则与资金的服务体系先于机器人到位，落地才有了前提。</p>\n  <p>接下来，36氪将以现场忠实的记录者身份，完整刻录这一天的呼唤与回应——每一个参与产业的角色，都值得被逐字记下。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_9eb76f8bc9ca4cf6a97d7c5174c1103e@6301044_oswg152913oswg1265oswg841_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_c7993002949647ada0f748b4bd72cd60@6301044_oswg131672oswg1265oswg841_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p><strong>郑王宇 | 36氪基金投资副总裁（主持人）</strong></p>\n  <p><strong>马妍 | 执惠文旅创新研究院院长</strong></p>\n  <p><strong>李涛 | 万达酒店及度假村新程事业部运营负责人</strong></p>\n  <p><strong>房海南 | 因时科技CMO</strong></p>\n  <p><strong>樊雯雯 | 招商银行北京自贸商务区支行公司业务主管行长</strong></p>\n  <p><strong>钟延红 | 兰台律所高级合伙人</strong></p>\n  <p><strong>郑王宇：</strong>大家好，我是本场圆桌的主持人、36氪基金投资副总裁郑王宇。今天的对话从机遇到困境、到长效运营，我们一路走过了具身智能落地文商旅的当下，接下来这场圆桌要聊一聊未来——《预见新场景：立足当下落地的痛点，共同预见未来的可能性》。本场嘉宾分别来自场景方、技术方、金融还有法律领域，阵容非常多元化。我们先设计了六个层层递进的议题：从持续发现到技术更迭，从边界约束到前沿探讨，还有产业链协同和预见未来，串起来就是一条从当下走到未来的完整路径。我们今天不一定能给出标准答案，但是碰撞本身就是这场圆桌的意义。首先请各位老师一句话介绍自己。</p>\n  <p><strong>马妍：</strong>非常高兴受到36氪的邀请来参加本次圆桌会议。我是来自执惠集团的马妍，负责公司的业务板块，包括项目咨询、策划，还包括新的场景研究院的相关创新工作。今天来到这个场景，我有些紧张，因为本身文旅产业和具身智能机器人相融合的点，其实还是相对比较少的。对于具身智能机器人到底是什么样的产品、在我们的产业当中能够形成什么样的辅助或者助力，其实是有着很多疑问的。为了参加这次会议，我也做了一些简单的功课，大概了解了当下具身智能机器人在文旅场景中的一些应用和现状的问题，希望通过这次和多方老师的交流探讨，为文旅产业找到更多元化、有意思的突破点的想法和创意。</p>\n  <p><strong>李涛：</strong>各位好，各位场上的嘉宾和场下的大佬，大家下午好！我是来自万达酒店及度假村的李涛。我们目前在营酒店有340多家，筹备酒店是500多家，海外在东南亚、欧洲和非洲有多家在营和筹备酒店，今天很荣幸和各位一起预见新场景，谢谢。</p>\n  <p><strong>房海南：</strong>大家好，我是来自因时科技的房海南。因时科技成立于2016年，10年前我们开始做机器人的核心零部件。今天在具身这个行业里面，我们基本上是市面上出货量最多的灵巧手企业，包括我们的核心产品也可以帮助整个智能制造行业实现自动化和智能化升级。从因时10年前到今天一步步走来，我们一直在追求的是极致的技术和产品，希望能够通过我们的努力，推动整个具身行业更长远的、更良性的发展，谢谢。</p>\n  <p><strong>樊雯雯：</strong>主持人、大家好，我是来自招商银行北京自贸试验区商务中心区支行的樊雯雯，今天到场的也有我们团队的一些伙伴，他们随时准备为各位大咖提供专业的金融服务。也是非常期待能跟大家在这个场合一起碰撞出新的火花，探讨新的机遇。招商银行一直致力于服务科创企业、提供全生命周期的解决方案，创造”一样和不一样“”，感谢主持人。</p>\n  <p><strong>钟延红：</strong>主持人好，各位嘉宾好，大家好。我是来自兰台律师事务所的高级合伙人钟延红，我主要做的是知识产权法律业务。知识产权律师很大的一块工作是跟技术打交道。我们在给一些技术创新企业提供法律服务的过程当中，也越来越关注如何通过法律制度以及商业规则的设计，把科技创新踏踏实实地变成可以实现的商业价值。所以今天感谢邀请，也希望从这个角度跟大家分享一下我们的一些想法，谢谢。</p>\n  <p><strong>郑王宇：</strong>谢谢各位。第一个环节，谈一谈持续发现。具身智能正在从展示试点走向一种常态化的嵌入，想请问在座各位：当下还有哪些文商旅场景最有希望率先解锁？马老师，您是做文旅创新研究的，想听听您先来画一幅最值得关注的场景图。</p>\n  <p><strong>马妍：</strong>谢谢主持人。我坐在第一个位置上有一些惶恐，我面对着各位行业大佬，比我专业度高得多，所以我也就直言不讳地把我在文旅产业或者研究里面遇到的问题或者新的想法抛出来，我们进行共同的探讨。</p>\n  <p>说到科技、具身智能机器人，我想到小时候听到的一句话，叫科技改变生活。其实我们不难看到，刚才您提到了“常态化嵌入”这个词——对于我们普通人的认知，机器人就是一个看的东西，与我们生活相连接的内容其实并不多。但实际上在我们的生活场景当中，比如现在已经普及的扫地机器人，还有擦窗机器人，包括相对比较成熟的酒店配送机器人，还有最近两年的外骨骼登山机器人，其实已经慢慢融入到了我们的常态场景当中。</p>\n  <p>我会发现，这些东西融入进来，它改变的是人的生活方式，或者说是一个新的理念、新的认知方式的介入。只有这种能够改变、或者说优化、或者提供新的体验的场景，才会给未来常态化嵌入一个比较直接的路径。所以从文商旅的角度，我觉得更多的也是会从这两个方面创造和改变，进入日常生活的路径去做区分。这同时也是我们做文旅项目的时候必不可少的一个考虑要素，就是用户的需求和习惯。</p>\n  <p>具体的场景我可能没有办法给到是演艺空间还是酒店空间，但我愿意把它从需求端分成两个类型：第一个类型就是服务场景——对于文商旅产业，其实就是一个服务的行业体系，很多人希望通过这个场景，能够给到我很具象、很便捷、能够把我的后顾之忧解决掉的。第二个是体验——很多文商旅项目关注的最核心的点，就是运营内容的感受度、体验度。现在很多我们都会提到沉浸式的体验，或者情绪上的、感情的交织。其实我们如何改变一些传统文旅场景的方式，创造一个更新、更有意义的体验内容，这样的场景可能是具身智能机器人能够快速解锁形成落地的文旅场景。</p>\n  <p><strong>郑王宇：</strong>谢谢马老师，从需求出发。李总，从产业上的真实运营来看，哪些场景是嘴上热门、实际非常冷清？又有哪些是不声不响没被关注到、但真正跑起来的？</p>\n  <p><strong>李涛：</strong>首先分享一个真实案例。我们在泉州万达文华酒店大堂放了一台机械臂的咖啡师，客人在旁边看它做完一杯咖啡以后，第一反应是先拍照发朋友圈。我们的常规送物和带路机器人都是展示型的，这台机械臂既是一道景观，也是生产型的具身智能。其实今年商务部等八个部门也明确提出要加快酒店业的智能化升级，IDC也判断2026年中国商用服务机器人的市场规模将近4亿美元，这就说明这个赛道正从演示走向常态化。我们比较看好的是公区动态巡防、会务智能管家和客房前置准备这类场景。高端酒店其实要的不是炫技，而是可感知、可拍照、可传播的差异化体验，谢谢。</p>\n  <p><strong>郑王宇：</strong>房总，从供给侧深耕多年的视角看，当下技术最够得着、最应该优先投入的是哪些场景？</p>\n  <p><strong>房海南：</strong>从我们的角度来看，“够得着”和“优先投入”可能要分开去考虑。“够得着”的，可能会在简单一些的场景里面。今天我们看到在提供情绪价值上、表演上，已经有一部分在应用了，这在一年前，是不敢想象的。这个需求被挖掘出来，并且机器人可以去做，这个在我看来就很好。</p>\n  <p>优先去做的事情，其实今年我们国家也给了一些指引，比如优先让机器人解决一些脏难险的工作，这个我认为就非常好。我们在过往接触到很多下游的需求，比如很多基础的制造行业，依然有非常多不适合人类工作的场景，还需要很多人工去完成工作。</p>\n  <p>举一个很简单的例子。过去有一个非常大的上市化工厂，他们的需求就是他们的化工粉料，是很大一包的，需要把它集中打包搬运到车上。这个过程要人去做，但实际上它对人是有害的，因此人要做很多防护。这家工厂的需求就是机器人的双臂加手是不是能做这个工作。所以今天我们认为去解决这些问题就比较有优先级。</p>\n  <p>包括今天看到还有一部分机器人在巡检，包括电力场景、以及一些边远地区等，我觉得这些对人不是很友好的工作，机器人应该优先解决。让人类享受美好的生活，把那些又脏又繁重、又危险的工作交给机器人去做。</p>\n  <p><strong>郑王宇：</strong>樊行，从金融行业的视角，第一是金融行业有哪些场景已经在落地，第二是具身智能行业和其他行业，怎么看它们的区别和优势？</p>\n  <p><strong>樊雯雯：</strong>谢谢主持人。在金融行业来看，具身智能行业还是有非常独特的一个行业。首先，它更新了资本的组织形式：现在很多资本都融入到了具身智能这个行业。具身智能从整体的行业模式来看，融入了算力、算法、大模型，但同时它又有硬件和传感器，所以它既不是一个传统的行业、不是一个工业机器人，也不是一个传统的软件行业、单纯可复制的SaaS平台。所以这就引出了第二个特点：它是一个场景依托下的行业，是一个被场景定义的产业以及产品，跟我们今天的主题完全契合——我们要找到这个新模式下推动这个行业发展的策略和方向。</p>\n  <p>对我们来说，客户们对招商银行的要求、对我们的期待，已经远远超过了单一的资金提供方。从股权融资撮合，到全生命周期智能系统的提供，再到上下游生态资源的对接，我们已经成为了这些科创企业成长的忠实陪伴者：从初创、发展、一直到在资本市场上市、都需要我们在整个流程上帮助企业做好全生命周期的规划。所以这对金融机构提出了更加高、更加新的要求，我们也在不断学习，对产业的新想法、相关的新业态都要不断学习，创新我们的评价系统和信贷产品——应运而生的就是我们的招金贷、科创贷等新的债权融资模式。</p>\n  <p><strong>郑王宇：</strong>最后问钟律师。您是做知识产权的律师，在这么多创新场景当中，哪些合规是相对清晰、适合率先放行的，哪些又是必须慎之又慎的？</p>\n  <p><strong>钟延红：</strong>大家经常说你们律师不能经商、满脑子想的全是风险——哪有经商的没有风险的？落实到刚才讨论的这个话题，对于以后落地的新场景，我还是从风险的角度进行考量：对于一些任务明确、范围可控，如果出现异常可以随时及时人工接管的这些场景，可以适当放行，比如我们提到的酒店机器人的配送、博物馆的导览。如果涉及到了人身安全——比如老人的搬扶、无陪伴儿童的陪护，还有一些涉及个人信息、个人隐私的——上午的时候我在主会场跟产业交流，交流过程中我们互相说到了一个场景：如果把一个机器人放在街头、放在社区，你要追踪、要采集路上的行人和消费者的信息，这些都是需要慎重的。</p>\n  <p>所以我们的划线方式是：适合的场景，我们不能看它科技的能力上限，而是看它风险的可控下限。</p>\n  <p><strong>郑王宇：</strong>谢谢钟律师，谢谢几位嘉宾刚才给我们勾画的场景机会图。第二个问题，讨论技术更迭：未来两到三年，有哪些之前实现不了、但技术一旦成熟就能一下子落地的文商旅交互和场景？先请马老师。</p>\n  <p><strong>马妍：</strong>关于这一点，其实我也是最近比较关注场景的更迭，以及具身智能机器人未来会是怎么样的加持。当下我们算是已经步入到了大的AI时代背景，不管是日常生活、还是工作上要处理的任务等等，都会用到AI的工具来辅助。它帮我们解决了很多问题，也给我们提出了一个新的思考的维度。</p>\n  <p>放回到具身智能机器人和场景相结合，我有一个畅想：我们一直在讲服务，那有没有可能在不同的场景下，有一个24小时非常了解我的管家出现？今天听到了很多技术公司分享的行业内比较高精尖的产品类型和应用，其实也能够把这个我想的点有一个比较好的基础支撑。</p>\n  <p>结合AI的话，AI在交互的过程当中收集了很多我们的行为习惯、个人想法，我可能会在什么时间做什么事情、我是一个什么样的人，甚至医疗健康相关的数据，可能都会打包成为AI对你专属定制的一个包裹样的东西。与未来具身智能机器人结合，有没有可能出现一个能够把所有服务于C端也好、B端也好的碎片化的服务统揽的机器人：我们拿着自己AI的钥匙，到达不同的不管是会展还是休闲度假的场景，直接把我的包丢给它，变成了这个机器人的大脑；那它就可以成为我在这段旅行当中，给我一个24小时最懂我的管家式的服务。这是我觉得未来两到三年经过一段更迭之后，有可能实现的、且比较能够被现代人所接受的一个新的产品。</p>\n  <p><strong>郑王宇：</strong>李总，站在一线场景方，您最希望未来两到三年技术能走到哪一个场景？</p>\n  <p><strong>李涛：</strong>过去酒店机器人我们总结下来有四个短板：环境适应度、语义刻板、不会柔性交互、复杂地形容易卡壳。未来两三年随着具身感知多模态的成熟，我们最希望补齐三件事情。一是从被动呼叫转为主动服务：在客人徘徊的时候，机器人能上去询问，也能识别客人不想被打扰并适时退场。二是一句话全链路：比如客人说半小时后用餐，系统会自动生成工单，打通前厅和后厨。三是多语种随行翻译，这在土耳其、泰国、老挝的这些酒店是刚需。所以接下来最主要的价值，还是在服务增效加企业增量的场景上。</p>\n  <p><strong>郑王宇：</strong>房总，未来两到三年，技术侧上最先成熟、最可能把过去做不了的变成能做的能力是什么？</p>\n  <p><strong>房海南：</strong>作为一个从业者，这两年最大的感受就是日新月异，技术发展非常快。一年多前我的感受还是：AI是AI、机器人是机器人，今天大家合并叫具身智能。有一个莫拉维克悖论，是说机器人的智力水平可以非常高，但它却干不了一件小朋友都能做的比如端水之类的事情，那些看起来人类觉得毫不费力的本能动作，对机器而言反而是巨大的计算挑战‌‌‌。但是这两年我们看到，大家在解决这个问题的速度上非常快。</p>\n  <p>所以这个问题我给不出一个非常明确的答案，但的确是：如果技术的发展能保持这样的速度，能够在这两三年内让机器人具备比较强的学习能力，那未来让机器人去完成这些工作——包括刚才李总提的几个需求——应该还是比较容易去满足的。到具体的场景里面，对机器人来说就是我去学习，跟我们人去接受一份工作前要接受培训一样：通过培训就具备技能，然后完成这项工作。</p>\n  <p><strong>郑王宇：</strong>樊行，这些技术迭代带来的新场景里，从资本和信贷赋能的角度有哪些创新？</p>\n  <p><strong>樊雯雯：</strong>具身行业、AI的发展日新月异，也要求金融机构根据产业形态的发展不断学习和创新。在这个过程中，我们早就摒弃了之前看抵押、看报表的固有思维，早早躬身进入了生态以及行业之中，跟企业站在一起，跟投资机构用一样的角度去看待初创的尚未实现收入利润的高精尖科创企业。包括企业每一个技术更迭、企业的每一个里程碑的实践，都成为了非常重们判断企业情况和阶段的最重要的节点，用投资机构的眼光去判断这个企业能否给到它债权的资的支持。</p>\n  <p>当然，资金支持只是一个开始，我们给到企业的还有很多的数智化的功能以及系统。刚才说到我们有AI First战略，去年我们投入150亿去打造全新的数智化银行。在这个过程中我们为企业提供了从股权撮合平台招募圈，到发人事全流程数字化的薪福通平台，再到管理企业资金和账户的CBS财资管理云、司库等等——招行免费提供这些系统，为具身智能企业提供从资金、到资本、到公司运营，从初创一直到成熟的全链条解决方案。</p>\n  <p><strong>郑王宇：</strong>最后问钟律师，因技术而更新的场景，最容易在哪个环节出现法律问题？有没有案例？</p>\n  <p><strong>钟延红：</strong>最容易出问题的地方，我的考量是：我们现在谈论具身智能的时候，可能说它是一个执行指令的工具；但我们要预见未来，它慢慢地像刚才李总说的，要实现交互了，可能能够独自完成任务，成为一个完成服务的执行者。这些功能已经变了、升级了，最容易出现问题的是相应的授权，与它匹配的责任的边界没有跟上。</p>\n  <p>说一个例子��也是刚才李总说的酒店送餐机器人。后来它不断更新、技术迭代之后，可能可以给你推荐餐厅了，可能可以帮助消费者下单了。真是在这种情况之下出现了问题，谁来承担责任？这都需要重新考量。所以我觉得在新的功能上线、产品技术更新迭代的时候，有三个问题要重新考虑来判断：它代表了谁，它使用了谁的资源、使用了哪些信息；如果出现了问题，谁来承担责任。这个是要重新考量的。</p>\n  <p><strong>郑王宇：</strong>第三个问题：场景落地光有技术远远不够，还有一道绕不过去的关卡——安全和合规；另一个绕不开的是具身智能出海。这两件事都指向一个问题：整个行业怎么走得更稳当。马老师，在您看好的新场景里，哪一类的安全和合规门槛是最容易被低估的？</p>\n  <p><strong>马妍：</strong>刚才钟律说的安全性的问题和一些授权，我觉得可能会在未来场景当中不断地碰到。除了个人的隐私信息以外，还有像一直被训练之后的AI模型机器人，它有自己的意识，可以为客人下单、做一些客人并没有授权的事情，这会是一个比较大的信息安全上的隐患。</p>\n  <p>另外是我自己考虑的一个点：具身智能机器人是要交付到场景运营方去运营的，它毕竟是一个机器，中间可能会出现更多我们难以预测的问题。这些安全问题发生了之后，责任的边界如何界定？技术方或者场景运营方对于这个事件怎么统筹、怎么解决？我觉得这个可能是未来会面临的比较重要的问题。至于出海，我可能不太了解目前我们具身机器人出海的现状，对于海外使用场景的交付和后面一系列维护是什么规则，可能是我们未来需要考虑的点。</p>\n  <p><strong>郑王宇：</strong>李总，当您把一个新的场景推向规模化复制落地的时候，怎么看待安全合规本身？有没有能够推进的案例可以分享？</p>\n  <p><strong>李涛：</strong>对于运营方来说，合规和安全永远是一票否决项，其实也是很多试点最后卡壳的根源。我们内部有四道门槛：一是隐私数据的边界，绝对不允许在客房和一些私密的空间做无差别的感知；二是人身和运营安全，机器人的制动、防撞、急停标准必须适配酒店这种人流比较密集混杂的环境；三是服务责任的界定，机器人给错指引、造成客损，必须有快速的人工接管通道和兜底预案；四是内容合规，必须是带知识库的白盒管控，防止信息偏差和营销话术的风险。底线总结起来就是一句话：先划禁区，做权限，写清权责，再让机器人进来，谢谢。</p>\n  <p><strong>郑王宇：</strong>房总，技术方有时会为了抢占先机而“先上车后补票”，第一您认不认同这个说法？第二，出海这件事上，作为技术类企业最容易踩的坑是什么？</p>\n  <p><strong>房海南：</strong>近十年我一直在科技企业，我的感受是：大部分领先型的技术型企业都存在这样的情况。因为有时候客观情况下，这个东西就是很新的，本身宏观环境也是鼓励创新的，创新的事物出现的时候一定会面临这样的问题，这是很正常的。</p>\n  <p>今天我们再看具身行业，从去年开始，不管是国家、工信部成立人形机器人标准委员会，其实已经开始去做很多试点的法律法规相关的标准了，我们企业也主动参与到行业标准的制定中来，共同推动整个行业的健康、可持续发展。</p>\n  <p>回到出海这件事情上，我们出海还挺早的：2019年我们去美国参加CES展会，那个时候就在拓展海外市场，2023年我们加速海外市场拓展步伐，2023年以后整个海外的增长非常快，2024年较2023年是几十倍的增长量。</p>\n  <p>如果有什么经验，我想说想要做出海这件事情，首先还是要聚焦在你想要优先去拓展的那个领域和地区，深入了解当地的法规、政策及市场需求，以便决定开拓的优先级。其次是要施行一地一策，不可完全照搬国内的模式。</p>\n  <p><strong>郑王宇：</strong>可能最难的就是先把自己脑子里那些潜意识摘掉，重新去认识新的市场，把自己掏空。樊行，从金融视角看，跨境和出海意味着更复杂的资金和合规要求，这个过程中有哪些需要前置关注的重点？</p>\n  <p><strong>樊雯雯：</strong>是的，这个过程当中有很多需要关注的。我们其实服务了很多一线的企业，他们在出海过程中往��是比较心急的，想着尽快把海外市场拿下、尽快在海外设立主体。过程当中很多事情是没有想清楚的：架构是怎么设立的，是从香港走还是从新加坡走，最终要达到什么目的，最关注哪个方面的市场，市场方面有什么合规的壁垒、有什么出口的管制等等。</p>\n  <p>这个时候就需要借助专业机构的专业建议了，比如像钟律所在的兰台律所，或者招商银行。我们的建议是：提前把所有这些方案前置，和律所、审计以及金融机构共同坐下来，把这件事讨论清楚。比如在ODI跨境直投这方面，涉及到的不仅是商务部、发改委做做的前置审批，银行也需要代外管局做后续的直投登记和资金汇出审批。各方一起做出专业的建议才能帮大家做好资金的合法合规出境。避免在后续的出境过程中出现更多的问题、或者架构上的困难，对后续海外市场的开拓形成障碍。</p>\n  <p>很多企业包括刚才分享过的企业都是有港股上市的诉求的，大家在港股上市之前也会对自己的整体架构进行梳理。我们之前就服务过一个客户，在港股上市之前忽然发现自己前期搭的架构出现了一些问题，在拆掉红筹架构的过程中就遇到了更复杂的资金的困难和壁垒，让整个上市过程出现了卡壳和延误。不瞒大家说，很多企业在这个过程中就恰恰囿于之前的37号文的登记没有合规，或者没有做合规的年检等等因此错过了很好的市场机会。所以也是跟大家建议：作为全牌照的金融机构我们招行也是非常愿意成为一个免费的7x24小时咨询台，帮大家解决前置的法律和合规的这些问题，谢谢。</p>\n  <p><strong>郑王宇：</strong>所以想问钟律，具身智能出海最绕不开的合规门槛有哪些？有哪些是可以提前做准备的？</p>\n  <p><strong>钟延红：</strong>我们现在谈论具身智能的出海，其实出去的不只是一个硬件的设备，后面还跟着软件，跟着算法，跟着知识产权，还跟着持续的服务和运营管理。要说绕不开的门槛，可以分三个部分。第一个就是市场准入：认同房总的说法，出海不是说一分为二——国内和海外。不同的国家、不同的产品型号、不同的用途差异非常大，所以在考虑市场准入的门槛上，会根据你的目的地国、根据你的产品型号和用途，对产品的安全和技术标准进行考量；出口的管制在不同的国家都不同，所以我们在做出海相关考量的时候会进行区分——欧盟是一块，北美是一块，南美是一块，东南亚是一块，这是市场准入。</p>\n  <p>第二个，知识产权。出海绕不开知识产权。大家可能会有一个误区：这个技术我是享有专利权的，应该没有问题了吧？不是的，它是两个问题。因为专利是有地域性的，你在中国获得的专利授权，在其他的国家需要挨个都得到授权，才在那个国家可以使用。所以出海的时候，知识产权从技术、从专业角度考量，不仅是企业要考虑自己的权利怎么维护，也要考虑到很重要的一点：在你要去的那个出海目的国，不要侵犯了其他人的知识产权。</p>\n  <p>第三个门槛，是数据合规。具身智能离不开数据，尤其涉及到出海的时候，数据合规真的是绕不开。</p>\n  <p>要说有什么想法和建议，同意刚才房总的想法，怎么走得快，我认为走得稳才能走得快。先找到一个目的国，找到成熟的产品型号，把各方面都磨合透了，然后再考量其他的。我们企业的出海不是有没有能力出去、是不是出去了，而是要出去了之后可持续地稳定地发展起来，这是我们的目的。</p>\n  <p><strong>郑王宇：</strong>接下来是产业链协同：落地一个新的场景不能靠某一方的单打独斗。各位觉得场景方和技术方究竟该如何配合，才能把一个潜在的新场景变成可复制的落地项目？马老师，您认为目前场景方和技术方在协同上比较典型的难点出现在哪里？</p>\n  <p><strong>马妍：</strong>其实刚才我就犯了一个常规场景方的一个错。像主持人说的，我好像是来提需求的，但其实对于场景方，现在技术方的发展、技术的落地，我们并不是很了解。我们很多天马行空，从市场角度出发，怎么把更有意思、有趣、有创新性的东西带到市场、带给大家；而对于后期的一些技术支持，它到了怎么样的位置、到了某一个程度，未来两到三年甚至更长能不能实现这个想法，其实我们是模糊的。我们没有Get到技术方现在既有的技术壁垒和发展现状——这个我觉得是场景方经常会犯的一个错。</p>\n  <p>如果说技术方的话，我也有一点点感触。在从事现在的工作之前我是建筑设计出身，在设计公司、设计院大概工作了六年左右的时间，后来也是在考虑为什么这个设计要这么做、这个场景为什么要这么规划，所以跳槽到了我现在的项目公司，从项目初期的策划到后面的运营，有了初步的调查。我记得当时刚到这个公司的时候，我的一个大领导经常骂我们的一句话就是：马妍，你不要把你的设计师思维放到我们的方案和项目当中，停止你对设计师的自我表达，你去看一看市场的需求是什么，真正在运营细节当中它需要面临的问题，怎么能够产生额外的运营成本、不会制造一些不必要的麻烦——从这个角度出发，把你的产品做起来。</p>\n  <p>其实我觉得这个，很多也是我们做技术人员可能也会犯的一个错：他喜欢停留在我们的逻辑闭环当中，希望能够把自己的想法和行为来展示给大家。所以我觉得，场景方和技术方是需要有一个互相融合的灰色地带。可能作为场景方，我们可能像宜家一样，把技术方一些大家难以理解、或者不太能够知道的应用场景，或者实打实的感触带到实际的场景当中做一个展示；而技术方可能要加入到运营场景当中，了解实际需求和问题，才能帮助产品形成更好的迭代和更新，谢谢。</p>\n  <p><strong>郑王宇：</strong>李总，如果要让一个新场景在万达酒店这样的体系里复制到第二家、第十家、第一百家，您觉得最需要技术方先做哪件事？</p>\n  <p><strong>李涛：</strong>要让场景可复制化落地，作为酒店端来讲，最需要技术方先接受的一件事情，那就是反向定义需求和迭代，而不是拿着产品来讲产品。首先我们会把会晤压力，包括多语种沟通、公区巡检的耗能，包括个性化难落地的这些真实的痛点和作业流程一并交底，让方案适配酒店的流程，然后进行试点。按照功能部署、员工试用、宾客体验、运营复盘、迭代优化，分阶段验收。指定两个硬指标：人力工时是否真实节约，宾客满意度是否正向提升——我觉得就够了，谢谢。</p>\n  <p><strong>郑王宇：</strong>房总，站在技术方，最希望场景方在协同中做出哪种改变，才能避免每个项目都要从零重新开始？</p>\n  <p><strong>房海南：</strong>这些年我们一直在想办法努力做的，就是能够把技术变成标准的场景。定制这个事情，我觉得对于供需双方来说都是很难做的事情，需要非常多的磨合，但实际上非常多的需求是有很多共性的。</p>\n  <p>我这里有一个很直白的例子：我们在2020年推出第一款商业化量产的灵巧手，第二款迭代的产品在2024年，中间隔了四年的时间，都一直是这一款产品。可以看到后续很长的时间里面，灵巧手的产品比较多用于科研的场景需求里面；从2023年开始增加了很多新的需求，包括在假肢领域，包括出现了很多人形机器人的本体，过程中我们发现��于产品有了很多新的要求。今天我们灵巧手的产品已经有八个系列、十几个型号。本质上还是需要用标准化的产品去满足更为立体的需求，同时在一些个性化的需求上，不断拉齐、调和。</p>\n  <p><strong>郑王宇：</strong>樊行，对于加强产业协同，您觉得金融机构在其中会起到什么样的作用？</p>\n  <p><strong>樊雯雯：</strong>我觉得金融机构在过程中做好各方的连接器。第一是做好信息的连接器：招行打造了招募圈和投资云的平台，把投资机构与非常优质的标的——包括像房总这样非常优质的具身智能企业——连接在一起。大家可能之前互不认识，但是通过招行的平台进行了生态对话、开展了深度合作，这是在信息上我们做了连接器。</p>\n  <p>第二是资金连接器：招行确实能为企业提供各种债权的融资资金；其次我们还可以有股权的撮合资金的提供；还有可能在某一些场景上运用到比如租赁方的租赁资金，是多场景的资金的连接器。</p>\n  <p>第三个是做资源的连接器。有一个生动的例子跟大家分享：上个月我们在宁波举办了一场战略新兴产业的投资机构对接会，本意是想让我们的企业跟招商局旗下更多优质投资机构进行连接，但这一场活动下来，我们发现几家企业互相产生了非常奇妙的化学反应：一家具身智能，一家是新材料，一家是商业航天，还有一家是脑机接口的企业，这四家企业互相都有合作的潜力以及成为上下游的潜质。所以我们也是在成为一个生态和资源的连接器。</p>\n  <p>最后也是银行和金融机构的专业领域了，我们是信任的连接器：过程中我们给企业提供包含信用证的服务，在双方不信任的过程中，以银行的信用加入进去，作为一个信用的连接器把双方连接起来。所以在四个方面，我们其实是做好一个生态连接器的作用。</p>\n  <p><strong>郑王宇：</strong>钟律，场景方和技术方如果想长期做协同，有没有可以提前搭建好的规则框架，让合作尽量不散架？</p>\n  <p><strong>钟延红：</strong>是有的。把有可能产生的矛盾和利益分化提前做好考量，亲兄弟明算账，把这件事情提前说清楚。像刚才房总提到的技术方的一些想法我特别体谅：我们给好多技术企业审合同的时候，也是首先问是不是标准化产品，标准化产品走采购、走买卖合同，这个法律端特别明确。如果一定还要进行研发的话，是不是可以走委托开发：我这边付费，你拿了钱提供技术服务，所有东西归我，这个是大家理解的。最后才是合作开发：合作开发如果技术属于双方共有，后续的执行过程当中会出现很多的想法不一样，可能每一方的诉求都是正当的、都认为自己是正确的，但是就会出现矛盾和分歧。</p>\n  <p>到具身智能这边，我认为对于我们这个产业来说，它的发展真的是跟别的不太一样，它离不开场景方和技术方双方共同的合作。简单举一个例子：酒店这边提供了相应的服务场景和意见，一个技术方案优化了，然后双方合作形成了一个新的技术方案，那李总这边说，我是一个集团，这个方案能不能用到其他项目里去？对于技术方来说，我不用到你这个酒店，我能不能用到其他的企业去？双方都会有考虑。</p>\n  <p>我的想法就是：提前说好哪些是原有技术，哪些是合作当中新的技术成果，知识产权的归属、怎么样使用、怎么样的利益分配，后续的维护以及退出的机制，把它全部说清楚，那大家才能愉快地、共同地往前走得更远。</p>\n  <p><strong>郑王宇：</strong>最后一个问题问所有嘉宾：请各位总结一下，未来您最看好的一个尚未普及的文商旅新场景是哪一个？以及真正要把这个场景跑通，产业链上下游需要补齐哪一环？</p>\n  <p><strong>马妍：</strong>我就先以一个具象场景举例，其实就是康养和文旅相结合。康养在文旅产业当中已经提出了很多年，它最重要的环节是康养和医疗的专业支持。现在市场上很多说它是康养类产品的，不管有人说它很专业，但实际上对于我们来于说，具身智能机器人的加入，以及康养产业的迭代，给了文旅产业做了很多新的想象空间。在这部分我也大概了解了一下，现在已经有机器人厂家下场做了康养相关的，比如像智慧康养港这样的项目，包括在海外有这样的布局。</p>\n  <p>所以我们希望将这样的专业技术锚定到我们的新产品当中。这可能会涉及到的产业链：一个就是牵头方，需要有一个能够帮我们把全局做总揽和部署的身份出来，带领不同的场景方、技术方，甚至医疗相关的，包括法律、政府、医方平台等等多方身份做一个整体统筹，才能把整个项目按部就班一步步推下去。第二个就像刚才钟律提到的，具体的双方的协作、或者知识产权该如何去匹配，这也是给我一个比较大的启发的、未来发展的环节当中避免不了的且很关键的一环。</p>\n  <p><strong>李涛：</strong>站在万达酒店的酒旅赛道，因为我们有不少大型文旅度假区，我最看好的就是在度假区里面，具身智能驱动的弹性现场管家的场景：在场馆、商业、温泉，包括亲子乐园这些分散场景里面动态地承接导览、预约核验，包括设施巡检、应急提醒、轻量陪伴，作为部分员工的弹性补充——客流高峰期补人手，平峰期做巡检。这块需要补齐的我觉得是中台能力：可以让运营人员不用懂代码，用可视化的拖拽就能配置机器人的路线、交付话术、录入工单，同时打通酒店的PMS、票务系统和客流系统，把具身设备变成酒店现有运营体系里面的一个终端，而不只是一套独立的孤岛系统，谢谢。</p>\n  <p><strong>房海南：</strong>我的感觉是，所有最先的落地，一定是看哪里的需求痛点最痛。如果在这三个领域里面选——文商旅——从目前跟我们的需求方的沟通来看，概率比较大的可能还是在商管领域，因为这里面涉及到很多包括当前有一些技术已经能够去提供服务的部分。</p>\n  <p><strong>樊雯雯：</strong>我这边有一个想法：这种文化浸润的城市微旅行，是尚未把流量变成留量的尚未开发的地带。我们也会在这个方面投入招商银行的智库，看看怎么在这个过程中帮助这些行业把流量真的留下来，用我们的资金成为他们整个流量闭环之中的一个重要的节点。</p>\n  <p><strong>钟延红：</strong>场景不说了，刚才四位嘉宾美好畅想的场景我都喜欢、都希望。要补上哪一环？上一轮我们说到技术方和场景方，其实不只是这两方，整个行业能够发展得越来越好，是依赖于全产业的一体化的协同：包括我们有技术、有硬件、软件、算法，我们还有文化内容，还有商业场景，还有金融，还有法律——就像今天这样，很感谢主办方，让不同的主体能够对同一个产业的未来进行碰撞和沟通，产业的发展需要大家共同的努力。所以我觉得如果这些齐发力做好了，整个产业发展最重要的那一环的规则确立了，就会越来越好，科技就会越来越好的服务于人类，我们都是幸福的人类的一员，谢谢。</p>\n  <p><strong>郑王宇：</strong>谢谢钟律，总结得非常好。让我用一句话为今天的三场对话做一个注脚：具身智能与文商旅的相遇，始于场景，长于运营，而未来属于那些敢于预见、并且愿意在规则之内去协同创新的人们。谢谢每位嘉宾非常真诚、落地又充满智慧和坦诚的分享，也感谢现场每位朋友的陪伴，我们的圆桌就到这里，谢谢大家！</p>",
-      "category": "tech",
-      "published_at": "2026-12-04T10:17:06+00:00",
-      "fetched_at": "2026-12-04T12:41:36.675282+00:00",
-      "fingerprint": "a33fff38ae48fec1"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "公测的《星布谷地》，藏着米哈游做一款成一款的秘密",
-      "url": "https://36kr.com/p/4097746027037956?f=rss",
-      "summary": "<p>今早，米哈游新作《星布谷地》正式公测。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_9eb35e62cdb546bf93653d4fddd86025@1267484143_oswg31055oswg450oswg257_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">游戏从1号开启于下周后就是iOS免费榜榜首</p>\n  <p>很多人几年前听闻这款产品时，可能不甚在意，毕竟随着动森爆火，当年想入局生活模拟赛道的厂商数不胜数。尽管米哈游产品一款比一款强劲，不少人依旧觉得《星布谷地》可能只是其旗下低调孵化的一款产品。</p>\n  <p>但随着临近公测，《星布谷地》也慢慢展现出自身独特的潜力和品质。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_d513fa6abe8148f7b47ba46df1596404@1267484143_oswg486571oswg876oswg493_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p>从背景看，它由米哈游最早的元老级成员CiCi担任制作人，且是米哈游迄今首款公测的非二次元游戏。在公测前瞻环节，米哈游CEO刘伟更是直接穿上夸张的COS服为其站台。</p>\n  <p>而从产品本身看，《星布谷地》除了有着米哈游作品一贯的扎实表现，也是他们首个开发期间就开始引入AI大模型的产品。譬如其推出的AI NPC娜洛，单在两次测试期间就收获了无数玩家的热爱，不少人都直呼「她不一样」。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_012d388c4fe3430cbe7e3c99c053b129@1267484143_oswg678965oswg1080oswg597_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p>而对《星布谷地》本身而言，在提前游玩了公测前的OB版本后，我必须承认，米哈游的游戏始终有一股特别的气质，似乎任何一个品类内容到了他们手里，都有些一股化腐朽为神奇的劲头。</p>\n  <p>所以比起讨论他们究竟在「做什么」，《星布谷地》乃至米哈游游戏更值得让人思考和讨论的可能是「怎么做」。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_60476316ba10439d8ee04138ef2bb071@1267484143_oswg6279oswg901oswg101_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p>基于前几次测试与OB体验服的经历，我认为《星布谷地》很好地解释了当下互联网的一大现象：为什么现在最火的AI视频从不是冰冷的科技内容，而是一堆小猫小狗或是萌系小人的热舞。</p>\n  <p>答案其实很简单，它没有跳出生活。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_6f37b9b6ee27464fa7bc56dd2d3a4d9f@1267484143_img_gif?x-oss-process=image/quality,q_80\" /></p>\n  <p>大众用户看小猫跳舞，并不在意AI实际究竟能赋予小猫多丰富拟人的动作，技术到底有多发达，而是觉得「小猫跳舞也别有一番风味」。</p>\n  <p>《星布谷地》也是如此。作为生活模拟向游戏，它把现实中美好、有趣的东西，全部过滤进一颗独立的星球里。换而言之，它不去找更有游戏性的东西，而是为原本就有一定乐趣的东西提供游戏性。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_6334de95e77b47059c33c9b65d3e8178@1267484143_img_gif?x-oss-process=image/quality,q_90\" /></p>\n  <p>这事做起来其实并不简单。</p>\n  <p>以种田为例。众所周知，耕种本质是一件极其耗费体力、多次反复且枯燥的事情，其最终成果还来源于延迟满足。但种田的乐趣本质来源于辛苦付出后、最终收获带来的成就感。削减付出，那成就感自然也逐级递减。</p>\n  <p>《星布谷地》最终给出的解法是，给种田赋予更多的选择。</p>\n  <p>一方面，游戏内的「种田」对玩家的收益影响比较有限，并且为了防止玩家「肝」起来，它还强制作物至少次日才能成熟——这恐怕是市面上难得一款如此直接「卡进度」的游戏。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_913bbe3978024ea59caf2393cc3abaec@1267484143_oswg684983oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p>甚至在OB服中，为了最大优化玩家体验，避免出现反复劳作的情况，他们优化了种田体验，玩家只需按住对应功能键，就可以边跑边批量完成浇水、施肥、播撒种子等基础操作。</p>\n  <p>另一方面，他们将种田的成就感放在了玩家对其的投入程度上，最终收益落在了具体的「场景」中。比如《星布谷地》的种植并不强绑收获，你大可以把他们当作星球上的一片景观，或者是直接种植喜爱的花卉。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_e641db3253d040d9b96962a9f89309e2@1267484143_img_gif?x-oss-process=image/quality,q_90\" /></p>\n  <p>在此基础上，种田还引入了杂交玩法。玩家如果处理得当，完全能通过研究培育出独特的新作物，或者是「梦幻果王作物」。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_e28c93a528a149a3ae52700ee121a0e5@1267484143_oswg573702oswg898oswg624_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">网友的成品展示</p>\n  <p>就如策划负责人Murphy所说，他们希望种田玩法能让玩家体验到，「只要有付出，就会有收获」的成就感。而从《星布谷地》的实际呈现来看，这种付出未必就一定需要是繁杂的劳动，也有可能变成一种更加有趣的体验。</p>\n  <p>另一个玩法案例则是钓鱼。和种田不同，钓鱼本身就是现实中常见一种娱乐方式，因此《星布谷地》主要做的是为钓鱼增加随机性。</p>\n  <p>在游戏里，不同的天气、时间，乃至季节，都会影响实际的鱼获，而其中除了季节，其他两者又完全与实际同步，这更强化了钓鱼所带来的乐趣感。就如策划负责人Murphy所说，「虽然你每次做着相同的事情，但这些事最终能有不同的反馈」。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_60453763e94149a2a625e61ce3979c91@1267484143_img_gif?x-oss-process=image/quality,q_80\" /></p>\n  <p>说白了，《星布谷地》的每一个设计，本质追求的都是生活中那种纯粹的快乐。而这种快乐，在游戏里没有条件。</p>\n  <p>至于这种纯粹，究竟具体到了什么程度，单从各项内容的设计深度就可见一斑。要知道，就连《星布谷地》拾取物品的方式和逻辑，开发团队都认真考虑和对比过多种方案，比如物品拾取起来如何展示，过程的动画几帧几秒，这些都有明确的设计考量在里面。</p>\n  <p>而场景方面，一个明显的区别是《星布谷地》的夜晚其实比白天更亮，为的就是营造更贴近生活、更符合游戏体验的氛围。而考虑到不同玩家的体验条件，他们已经额外加入了「气象钟」功能，玩家可根据自己喜好，调节个人最喜欢的场景光影。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_9372e2ba3f474fa1a51009c957790413@1267484143_oswg653425oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p>在此基础上，《星布谷地》也将遵循现实四季更替的变化来推出每个版本内容。譬如不久后他们会推出主题版本「沐雪季」，涵盖大量特殊季节互动玩法、新NPC、剧情和时装内容。而像后续的重大节日，比如元旦跨年，游戏也有针对性的内容储备。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_dcd5afc176514e8bad3d143c483b557d@1267484143_oswg655822oswg1080oswg524_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_2fc364dabe8245199583c89770f30e8f@1267484143_oswg6547oswg901oswg101_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p>聊到这里，很多人都会觉得《星布谷地》的强悍之处在于他们对「生活」这事想得足够清楚透彻，且愿意花钱去砸一大堆细节内容，跟米哈游本身并没有太大关系——毕竟是公司首款非二次元游戏。</p>\n  <p>但这款产品其实是米哈游十数年开发、运营经验的一次集中积累与爆发。</p>\n  <p>举一个容易被忽视的例子，在《星布谷地》中，玩家生活在一个小星球之上，每一次移动都会连带着在视觉上感受到小星球的转动。如果视觉场景没有经过多次测试、优化，或者美术技术层面缺乏经验，这种动态效果很容易让人晕3D——尤其对《星布谷地》的目标人群，即泛游戏用户群体而言。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_bb9a7721708d4c77984ebaf92beaa762@1267484143_img_gif?x-oss-process=image/quality,q_90\" /></p>\n  <p>而如果进一步聚焦，将视角放在《星布谷地》主打的社交、日常内容层面。</p>\n  <p>不可否认，米哈游过去并没有太多做社交、多人联机的经验，《星布谷地》里的很多设计可能都依赖于开发团队对社交与游戏性之间的理解。他们觉得，随着社会变得愈发原子化，所有事情大家都在通过屏幕去看，缺少体感。而构建参与感，本质就是在满足用户的「社交」需求，而并不是非要与其他人形成交流或互动。</p>\n  <p>因此，《星布谷地》玩家间的主流社交状态或许会充满静谧感，可能是偶然天空中飘过其他玩家的星球，也可能是某天不知何人悄悄放在自家门口的一份礼物。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_8936baa03ec94ebc856d44b4b4d139bf@1267484143_oswg28348oswg430oswg430_img_000?x-oss-process=image/format,jpg/format,jpg/interlace,1\" /></p>\n  <p>而玩家与游戏间的社交交互，其实本就是米哈游多年以来最擅长的部分。比如《星布谷地》的角色设计明显用到了很多过去米哈游积累的设计经验，包括角色的美术设计、个人魅力、背景故事等等。</p>\n  <p>另一方面，《星布谷地》和米哈游其他产品也存在一大根本区别——它的角色会独属于玩家。每个人眼中的NPC，可能都是独一无二的。为此，他们给每个NPC都撰写了大量的文本和分支树，并且会随着玩家的喜好和趋向持续修正后续的语言和行为。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_5269aafca8d447fa8fe065dae54309bd@1267484143_oswg475833oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p>据开发团队所说，也正是因为每个角色都要花费大量的成本和时间去雕琢，《星布谷地》里现在的NPC数量才如此有限。</p>\n  <p>当然，游戏里也存在几位特例，比如咖啡馆的娜洛，就是《星布谷地》最早出圈的AI NPC。和几位常规角色不同，团队为娜洛这类AI NPC都单独撰写了一整套人格大模型，给她一整套身份、经历、世界观。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_8363c4fbe035423e98e1c252c4ff471d@1267484143_img_gif?x-oss-process=image/quality,q_90\" /></p>\n  <p>这个大模型并不是在「扮演」娜洛这么一个角色，在它的认知中，自己就是娜洛。玩家对她说过的话，和她讲的故事，都会被她记录成自己人生经历的一部分。可以说，娜洛本质是一个能够随玩家共同成长的存在。</p>\n  <p>从这里也能看出，米哈游对「技术改变世界」的愿景从未改变。</p>\n  <p>比起新作是否二次元，选择的市场是否蓝海，《星布谷地》作为米哈游新作，更值得关注的是米哈游为什么能将原本大家可能觉得「二次元」、界限感强的内容，真正做进大众的产品当中——比如他们如何理解各类产品文化、用户之间的区别，又怎么把过往的产品经验持续复用到看似相差甚远的产品类型之中。</p>\n  <p>单从《星布谷地》来看，这势必离不开两点：足够高级的审美和思考，以及足以支撑这些想法的技术力。毕竟，一个有水平的内容创作团队，不应该只能把有趣、刺激的冒险故事写得精彩，还必须懂得如何把看似平淡的日常描绘得可贵、有趣。</p>\n  <p>而从产业角度来看，这两者最终其实都会收归为一点：在开发一款大型作品时，个人表达与产品工业化之间，如何达成一个真正一致的平衡。</p>\n  <p>如果仅仅把《星布谷地》单纯当作米哈游又一款考虑破圈的新品来看，或许还不够全面。</p>\n  <h2><strong>结语</strong></h2>\n  <p>在产品之外，《星布谷地》获得的重视程度其实也可见一斑。</p>\n  <p>在上线前后，游戏筹备了许多线下生态方面的合作。比如他们与5大品牌合作，将《星布谷地》的品牌形象覆盖到了茶饮、配送、美妆、饮用水乃至移动支付等领域，作为「生活模拟」产品高度融入到用户日常消费场景当中。</p>\n  <p>他们还联动新华网、中国天气指导，围绕角色云果做了一档围绕「二十四节气」的助农公益短片。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_79561f5fda274d02b79c267becb8caa2@1267484143_oswg700588oswg1080oswg606_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p>此外，围绕公测他们在多个城市都布置了相关快闪巡回活动。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_f40f556f8a29491fa132d88442cd919e@1267484143_oswg86252oswg1080oswg648_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p>这种公测宣发力度，说实话在米哈游迄今产品中也相当罕见。当然，我们可以将其理解成米哈游走出二次元、进一步拓展市场的决心，也能够认为米哈游正在想办法基于生活向内容拓展新的业务线，进军线上线下的更多领域。</p>\n  <p>但或许正如前面所说，《星布谷地》由001号员工CiCi带队，他们想追求的或许绝不仅仅是「扩展市场」这样一件事，反而更可能与蔡浩宇曾经的那句愿景息息相关——「在2030年打造10亿人愿意生活在其中的虚拟世界」。</p>\n  <p>而米哈游距离这个愿景，似乎不知不觉又近了一步。</p>",
-      "category": "tech",
-      "published_at": "2026-12-04T10:17:40+00:00",
-      "fetched_at": "2026-12-04T12:41:36.675278+00:00",
-      "fingerprint": "9b47eb6be761e62b"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "2026年度36氪项目推荐卓越投资人评选开启！",
-      "url": "https://36kr.com/p/4097811565167878?f=rss",
-      "summary": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_b9fff6f32d6d482da524cc8f3138fd90@5284654_oswg498264oswg1080oswg438_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">36氪项目推荐2026年度卓越投资人榜单！</p>\n  <p>2026年的创投市场，正在从规模扩张转向价值判断。随着一级市场回归理性，投资机构对项目的考察更加聚焦技术壁垒、产品能力与商业化进展，真正具备长期价值的项目，正成为资本关注的重点。</p>\n  <p>投资人、FA及产业从业者长期活跃在项目发现与推动的一线，既是优质项目的重要发现者，也是连接创业企业、资本与产业资源的关键力量。让这些项目获得更专业的市场表达，也是创投生态中不可忽视的一环。</p>\n  <p><strong>好项目需要专业的发现者，也需要有效的市场表达。</strong></p>\n  <p>基于此，<strong>36氪项目推荐正式发起「2026年度36氪项目推荐卓越投资人评选」</strong>，面向VC/PE机构投资人、产业投资人、FA、LP、GP及其他创投行业从业者开放参与。</p>\n  <p>本次评选最终评选出年度TOP10，TOP10投资人将获得「36氪特邀投资人」称号及专属人物报道等重磅权益。</p>\n  <p>&nbsp;</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_ab054548c1044ab4abd7df0e268fdad0@5284654_oswg4723oswg1080oswg162_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">01</p>\n  <p><strong>2026年的一级市场，为什么越来越需要一场“靠真项目说话”的盘点？</strong></p>\n  <p>在创投生态中，不同角色拥有不同的项目资源与业务诉求，但都离不开对优质项目的发现、判断与推动。</p>\n  <p><strong>对VC/PE投资人而言，项目传播是投后赋能的延伸。&nbsp;</strong>除资金支持外，创业企业还需要市场拓展、品牌建设和后续融资等资源。通过36氪专业报道，能够更好地呈现被投企业的技术能力、商业进展与发展潜力，帮助其触达潜在客户、产业伙伴及投资机构。</p>\n  <p><strong>对产业投资人而言，项目传播有助于拓展产业合作。</strong>&nbsp;将项目的技术优势、应用场景和商业价值传递给更广泛的市场，有助于连接产业链上下游企业、潜在客户及投资机构，推动更多合作机会。</p>\n  <p><strong>对FA而言，专业报道是项目价值表达的补充。</strong>&nbsp;第三方媒体视角能够帮助创业企业更清晰地呈现业务模式、技术特点和发展进展，为潜在投资方建立初步认知，也为后续融资沟通提供支持。</p>\n  <p><strong>对LP及其他创投从业者而言，项目推荐是资源价值的延伸。</strong>&nbsp;无论是基金出资、项目直投，还是产业孵化与资源对接，将优质项目推向更广泛的行业视野，都有助于促进资本、产业与创业项目之间的连接。</p>\n  <p>36氪希望通过本次评选，汇集创投行业不同环节的项目推荐力量，让持续发现和推动优质项目的从业者获得更多展示，也让更多创业团队获得专业媒体传播机会。</p>\n  <p>&nbsp;</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_62c8661e37474893a3416fb610e960b4@5284654_oswg6396oswg1080oswg162_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">02</p>\n  <p><strong>不拼拉票、不搞暗箱，这份TOP10榜单到底按什么标准选？</strong></p>\n  <p>本次评选不限定单一行业赛道，人工智能、机器人、半导体、新能源、消费、企业服务等领域的创业项目均可参与推荐。</p>\n  <p><strong>具体评选规则：</strong></p>\n  <p><strong>参与对象：</strong>&nbsp;VC/PE机构投资人、产业投资人、FA、LP、GP及其他创投行业从业者</p>\n  <p><strong>统计周期：</strong>&nbsp;2026年1月1日至2026年12月31日</p>\n  <p><strong>统计范围：</strong>&nbsp;2026年全年向36氪项目推荐提交的项目，均纳入本次年度统计范围</p>\n  <p><strong>排名方式：&nbsp;</strong>将综合考量年度项目推荐成果，最终评选出年度TOP10</p>\n  <p><strong>统计截止：</strong>&nbsp;2026年12月31日</p>\n  <p><strong>结果公布：</strong>&nbsp;2027年1月初，由36氪项目推荐统一统计并公布年度榜单</p>\n  <p>&nbsp;</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_3a5ef7d1dc3c47bbb39615e1fe902e9b@5284654_oswg6655oswg1080oswg162_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">03</p>\n  <p><strong>上榜之后，机构和投资人能拿到哪些实打实的商业回报？</strong></p>\n  <p>本次评选希望通过真实的项目推荐成果，记录投资人及创投行业从业者的专业积累。入选年度TOP10的投资人，将获得以下专属权益：</p>\n  <p><strong>年度荣誉认证｜36氪特邀投资人</strong></p>\n  <p>年度TOP10将获得「36氪特邀投资人」称号及「2026年度36氪项目推荐卓越投资人TOP10」专属荣誉，记录其年度项目推荐成果，为个人及机构品牌提供专业背书。</p>\n  <p><strong>专属人物报道｜展示个人背景与机构布局</strong></p>\n  <p>36氪将为TOP10投资人推出专属人物介绍文章，围绕个人从业经历、所在机构、投资方向及重点关注赛道展开内容呈现。</p>\n  <p>通过人物内容，展示投资人的专业背景、投资理念及行业关注方向，让创业者、投资机构及产业伙伴更深入地了解上榜者，提升个人及所属机构的行业曝光度。</p>\n  <p><strong>优质项目免费报道｜获得36氪媒体曝光</strong></p>\n  <p>2026年度评选期间，参与者推荐的优质创业项目可免费进入36氪项目推荐审核流程。项目通过审核并完成报道发布后，不收取报道费用。</p>\n  <p>符合内容选题及传播要求的项目，还有机会通过「36氪项目新势榜」「36氪项目开麦」等内容栏目获得进一步曝光。</p>\n  <p>&nbsp;</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_7aa68f55ed7942a5bf0cd08d52382f7b@5284654_oswg4732oswg1080oswg162_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">04</p>\n  <p><strong>把项目交给36氪，能获得怎样的内容支持？</strong></p>\n  <p>对于创业公司而言，媒体报道的价值不只是增加一次曝光，更重要的是通过专业的内容梳理，将技术能力、产品价值与商业进展转化为市场能够理解的信息。</p>\n  <p>36氪项目推荐并非简单地将项目资料整理成稿，而是根据项目所处阶段、行业特点和实际业务进展，判断适合的内容表达方式。</p>\n  <p><strong>从技术能力到商业价值，让项目表达更加清晰。</strong></p>\n  <p>对于硬科技创业公司，技术参数和研发成果固然重要���但外部市场同样关心产品解决了什么问题、具备哪些差异化优势、是否已经形成实际应用，以及商业化进展如何。</p>\n  <p>通过对项目核心业务、技术特点、产品应用和客户情况的梳理，帮助创业团队建立更加清晰的对外表达，让项目价值不止停留在技术概念层面。</p>\n  <p><strong>多元内容栏目，为不同阶段的项目提供展示机会。</strong></p>\n  <p>除基础项目报道外，符合内容选题及传播要求的项目，还有机会进入36氪相关内容栏目。</p>\n  <p><strong>「36氪项目新势榜」：&nbsp;</strong>关注创业项目的阶段性进展与成长动态，为取得重要业务突破、产品进展或商业成果的团队提供展示机会。</p>\n  <p><strong>「36氪项目开麦」：</strong>&nbsp;通过深度视频对话，呈现创始人的创业经历、产品实践与商业思考，让外部受众更直观地了解创业团队及其业务。</p>\n  <p>不同内容形式对应不同项目特点，帮助具备差异化价值的创业团队获得更合适的展示方式。</p>\n  <p>&nbsp;</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_77799e26dc394643ba5de00e985a0256@5284654_oswg6186oswg1080oswg162_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">05</p>\n  <p><strong>如何参与评选？</strong></p>\n  <p>无论此前是否向36氪推荐过项目，只要符合参与对象要求，均可联系36氪项目推荐运营人员参与本次评选。</p>\n  <p><strong>第一步：添加运营微信，登记个人信息</strong></p>\n  <p>扫描下方二维码，添加36氪项目推荐运营微信，备注「卓越投资人评选」。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_832bc821fdd842649ff40b92991f8144@5284654_oswg26322oswg326oswg314_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">扫码与我取得联系</p>\n  <p>添加后请提供个人姓名、所在机构、身份类别及重点关注赛道等基本信息，便于后续项目归属核对及榜单统计。</p>\n  <p><strong>第二步：核对历史推荐记录</strong></p>\n  <p>在2026年12月31日之前，向36氪项目推荐提交并发布过项目，可以将项目名称发送给运营人员，项目通过审核并完成报道发布后，将计入年度榜单统计。</p>\n  <p>&nbsp;</p>\n  <p><strong>让好项目更早被看见，让专业投资力量获得认可</strong></p>\n  <p>创投市场的价值，不只体现在资金流向哪里，也体现在谁能够更早发现值得关注的项目，谁能够持续帮助创业团队解决成长过程中的实际问题。</p>\n  <p>对于投资人和创投行业从业者而言，项目推荐是专业判断、行业积累与资源连接能力的体现；对于创业团队而言，一次有效的推荐，也可能为项目打开新的市场传播窗口。</p>\n  <p>36氪项目推荐发起本次年度卓越投资人评选，希望以真实的项目发布成果为依据，记录创投行业一线从业者的年度推荐成果，并依托36氪的媒体内容能力，为优质创业项目提供更多展示机会。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_9d2f93eaf4584937a395969b0f24f71a@5284654_oswg48812oswg1080oswg117_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">分隔符</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_a350a5657cdf40679480e60dd04568e2@5284654_oswg260826oswg1080oswg371_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">史宏伟</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_c8f23163612a4bae91cc6265270c60a8@5284654_oswg175847oswg1080oswg371_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">张文铎</p>\n  <p class=\"editor-note\">本文来自微信公众号<a href=\"https://mp.weixin.qq.com/s/YhJ2UD97rdQTS0FFzRNasQ\" rel=\"noopener noreferrer\" target=\"_blank\">“36氪项目推荐”</a>，36氪经授权发布。</p>",
-      "category": "tech",
-      "published_at": "2026-12-04T11:26:25+00:00",
-      "fetched_at": "2026-12-04T12:41:36.675273+00:00",
-      "fingerprint": "c95f114f27fbc452"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "五一视界EC9发布无本体采集全系列产品，启动地球克隆计划W5阶段｜最前线",
-      "url": "https://36kr.com/p/4097828190143488?f=rss",
-      "summary": "<p>作者｜黄楠</p>\n  <p>编辑｜袁斯来</p>\n  <p>12月4日，五一视界地球克隆计划9（EC9）大会在深圳举办。会上，五一视界创始人、董事长兼CEO李熠围绕物理AI基础设施建设，发布了AES 7 AI原生场景底座及AperData无本体采集全系列产品，并介绍SimOne 3、SimOne 4智驾仿真平台的最新进展，同时正式启动了地球克隆计划的W5阶段。</p>\n  <p>过去一年，物理AI从行业名词变成了资本与产业共同追逐的确定性方向，但一个底层矛盾正在快速暴露：模型的能力边界，正在被数据的供给能力卡住。在大语言模型依靠互联网沉淀的文本完成预训练、自动驾驶依靠量产车辆采集的真实路况实现迭代之后，具身智能的数据供给逻辑并不清晰。</p>\n  <p>与前者相比，具身智能涉及三维空间与物理互动，对数据的复杂度和规模要求高出一个数量级，但供给端却缺乏天然的采集渠道。李熠在演讲中提出，这种供需失衡带来的数据缺口至少在百倍以上。正是这个缺口，把“无本体数据”推到了台前，即不依赖机器人本体，通过人类第一视角采集的交互数据，正在成为具身模型预训练与后训练的重要来源。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_5bdcb81db566467aa8405cbd7cff5a77@6022551_oswg4188159oswg8000oswg5333_img_jpg?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">五一视界创始人、董事长兼CEO李熠</p>\n  <p>围绕这一需求，五一视界发布AperData无本体采集全系列硬件产品，覆盖头、腕、手三个部位，包括AperEgo 2、4、6及X系列头环、AperWrist腕部相机、AperFinger夹爪和AperGlove触觉手套。官方披露，AperData已实现每周7000台产能，3款主力产品规模量产，其余硬件计划于2027年Q1大规模量产。</p>\n  <p>但硬件只解决了“采得到”的问题，数据能否真正进入训练，取决于后续的处理与验证。</p>\n  <p>AperOS承担的是原始数据的工程化处理：采用云边端一体化架构，由采集设备、现场算力与云端数据管线协同，完成同步标定、手部与位姿解算、语义标注、质检放行及训练数据集交付。对比数据显示，在相同有效数据量条件下，AperOS方案的处理成本较客户自建降低50%。</p>\n  <p>AperLab则负责判断“这批数据到底有没有用”，用光学动捕真值比对评价解算精度，用实机复现验证动作可执行性，再用人形机器人验证训练有效性。实测结果显示，头部空间追踪误差低于2毫米，姿态追踪误差为0.4度，腕部定位误差低于1厘米。</p>\n  <p>从采集、处理到验证，再到AperOne面向真实场景的应用落地，四个环节串成一条完整的闭环。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_f0a736865b5e42368de5f099eab9e654@6022551_oswg11984521oswg5946oswg3964_img_jpg?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">AperData无本体采集全系列产品</p>\n  <p>值得注意的是，李熠在大会上明确表示“我们不卖数据”，公司希望做第三方中立的数采基础设施，而不是成为数据交易链条中的一方。</p>\n  <p>对此，五一视界正式开放了APN合作伙伴认证体系：渠道伙伴负责全球经销与区域覆盖，数采伙伴承接原厂导入的数据需求，技术伙伴围绕具身基础模型、机器人及云生态做深度集成。这套分工的本质，是让基础设施保持中立，让数据在合作伙伴的闭环中流转，而不是由平台方直接介入数据买卖。</p>\n  <p>具身数据之外，五一视界在仿真侧的迭代也在同步推进。AES 7的定位是AI原生场景底座，核心能力是将真实采集的数据快速转化为可仿真的场景。大会展示的案例中，一个覆盖约500平方米、包含2600个构件的工厂场景，此前转换成本不低于1万元、耗时272小时；使用AES 7后，成本降至400元以内，耗时压缩到1.5小时。</p>\n  <p>这一效率提升的背后，是仿真技术范式从“模拟真实”向“重建真实、泛化真实”的迁移。</p>\n  <p>同样的逻辑落在智驾仿真平台上。其中，SimOne 3面向准入需求，内置法规场景，支持可信度比对和自动生成准入报告；截至2026年11月底，51Sim实际客户覆盖率为75%。SimOne 4则面向研发迭代，将量产实采数据重建为可编辑的仿真场景，接入客户SIL/HIL闭环测试；目前，已有15家头部车企将实采数据接入SimOne 4开展闭环验证。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_7de3ea8c7fd4475e80431da7a6da7b57@6022551_oswg4403905oswg4800oswg3200_img_jpg?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">五一视界地球克隆计划9（EC9）大会</p>\n  <p>自2016年提出地球克隆计划至今，五一视界迈过了W1静态世界、W2动态世界、W3半模拟世界及W4全模拟世界四个阶段，本次EC9正式启动W5阶段，对应2027年至2030年，目标是构建“真实、完整、恒久”的数字孪生世界。</p>\n  <p>在李熠的阐述中，地球克隆与物理AI是一体两面。数字孪生构建的是物理世界的数字底座，物理AI是在这个底座之上，让机器理解世界、预测世界、与世界互动。无论是智驾仿真、具身数据，还是更远的低空、太空与深空探索，本质上都是同一套能力体系在不同场景中的延伸。</p>\n  <p>物理AI的基础设施建设，正从单点产品走向系统协同。</p>",
-      "category": "tech",
-      "published_at": "2026-12-04T12:01:57+00:00",
-      "fetched_at": "2026-12-04T12:41:36.675260+00:00",
-      "fingerprint": "37144a0f5be8dfc4"
-    },
-    {
-      "source": "少数派",
-      "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
-      "url": "https://sspai.com/post/119998",
-      "summary": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。<a href=\"https://sspai.com/post/119998\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-04T00:30:36+00:00",
-      "fetched_at": "2026-12-04T12:41:32.497587+00:00",
-      "fingerprint": "518d6d9d50074894"
-    },
-    {
-      "source": "少数派",
-      "title": "为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器",
-      "url": "https://sspai.com/post/119956",
-      "summary": "为什么阅读总是输给短视频我曾经多次在刷短视频刷到疲倦时问自己，如果今天拿一本书来读，哪怕只读一页，会怎么样。我也不止一次在社交媒体上刷到这样的帖子：一边沉迷短视频，一边又反思自己为什么不能少刷一点。短 ...<a href=\"https://sspai.com/post/119956\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-04T03:06:19+00:00",
-      "fetched_at": "2026-12-04T12:41:32.497583+00:00",
-      "fingerprint": "d12f3ef50bb7329f"
-    },
-    {
-      "source": "少数派",
-      "title": "怀旧手记｜惠普 OmniBook 900B：1999 年的美系轻薄笔记本",
-      "url": "https://sspai.com/post/119145",
-      "summary": "为什么绝大部分人，包括我对于惠普早期的笔记本印象几乎都是 Evo、NX、NC 呢？惠普自家的 OmniBook 系列在「千禧年」之后哪去了？<a href=\"https://sspai.com/post/119145\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-04T06:48:59+00:00",
-      "fetched_at": "2026-12-04T12:41:32.497579+00:00",
-      "fingerprint": "6f7fa77df31f3c15"
-    },
-    {
-      "source": "少数派",
-      "title": "本周看什么 | 最近值得一看的 9 部作品",
-      "url": "https://sspai.com/post/120038",
-      "summary": "☕️TL;DR近期佳作推荐：[电影]辩护倒数、[法剧]保罗、[动画]愚者之夜、[电影]每时每刻、[纪录片]泰森、[纪录片]马修·派瑞：老友最后的传记、🔦[纪录片]守护解放西·传承季、[真人秀]只是异性 ...<a href=\"https://sspai.com/post/120038\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-04T10:39:05+00:00",
-      "fetched_at": "2026-12-04T12:41:32.497570+00:00",
-      "fingerprint": "cae37a769d112ef9"
-    },
-    {
-      "source": "The Guardian - World",
-      "title": "Ibrahim Mahama tops annual art power list for second consecutive year",
-      "url": "https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year",
-      "summary": "<p>Ghanaian artist’s retention of top spot is only second time in list’s 25-year history anyone has done so, and first time for an artist</p><p>The Ghanaian artist Ibrahim Mahama has been named the most influential figure in the art world for the second year in a row in ArtReview magazine’s annual power list – becoming the first artist to top the list in consecutive years.</p><p>Mahama, whose work often uses found materials including textile remnants, became the first African person to top the annual ranking of people who have shaped the art world last year.</p> <a href=\"https://www.theguardian.com/artanddesign/2026/dec/03/ibrahim-mahama-tops-annual-art-power-list-for-second-consecutive-year\">Continue reading...</a>",
-      "category": "politics",
-      "published_at": "2026-12-03T00:01:35+00:00",
-      "fetched_at": "2026-12-03T23:26:44.066372+00:00",
-      "fingerprint": "b8951c73b24af364"
-    },
-    {
-      "source": "The Guardian - World",
-      "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
-      "url": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
-      "summary": "<p>System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency</p><p>In the nine presidential elections that the Gambia has held since independence in 1965, polling stations have echoed with the sound of glass marbles being dropped into metal drums. The voting system, unique to the small west African country, dates back to 1960 when the then British colony held its first election with universal suffrage. It is also used for parliamentary elections.</p><p>It was instituted to solve two practical problems: low literacy rates of about 5-10%, and logistical difficulties stemming from the division of the country into two – a coastal colony centred on Bathurst (now Banjul) that extended about 10 miles inland, and the protectorate, a hinterland stretching 180 to 250 miles along both sides of the Gambia River into rural provinces.</p> <a href=\"https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles\">Continue reading...</a>",
-      "category": "politics",
-      "published_at": "2026-12-03T05:00:42+00:00",
-      "fetched_at": "2026-12-03T23:26:44.066367+00:00",
-      "fingerprint": "0ef9ccc5ed7318a8"
-    },
-    {
-      "source": "The Guardian - World",
-      "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
-      "url": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
-      "summary": "<p>Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections</p><p>The detention under a controversial cyberstalking law of two Nigerian journalists who reported on alleged government corruption has sparked outrage in the run-up to crucial elections in January.</p><p>Daniel Ojukwu, a reporter with the Foundation for Investigative Journalism (FIJ), and his editor-in-chief, Fisayo Soyombo, were this week remanded in custody over charges related to cyberstalking and defamation. Both men pleaded not guilty.</p> <a href=\"https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo\">Continue reading...</a>",
-      "category": "politics",
-      "published_at": "2026-12-03T16:13:15+00:00",
-      "fetched_at": "2026-12-03T23:26:44.066358+00:00",
-      "fingerprint": "57159d273d102035"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-      "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
-      "category": "politics",
-      "published_at": "2026-12-03T19:10:57+00:00",
-      "fetched_at": "2026-12-03T23:26:43.987499+00:00",
-      "fingerprint": "e371d90fc56ed95e"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-      "category": "politics",
-      "published_at": "2026-12-03T22:21:29+00:00",
-      "fetched_at": "2026-12-03T23:26:43.987495+00:00",
-      "fingerprint": "8bc605da2301a014"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-      "category": "politics",
-      "published_at": "2026-12-03T22:01:10+00:00",
-      "fetched_at": "2026-12-03T23:26:43.987490+00:00",
-      "fingerprint": "9432b5d458c1ec37"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.",
-      "category": "politics",
-      "published_at": "2026-12-03T23:02:31+00:00",
-      "fetched_at": "2026-12-03T23:26:43.987480+00:00",
-      "fingerprint": "45661b8941e1b127"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "俄羅斯襲烏克蘭多處25人死亡，德國駐基輔大使館受損",
-      "url": "https://www.bbc.com/zhongwen/articles/cq8j43l3ge3xo/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "烏克蘭總統澤連斯基形容，這次的無人機攻擊是「絕對蓄意、肆無忌憚且卑劣的俄羅斯恐怖行徑」。",
-      "category": "politics",
-      "published_at": "2026-12-03T04:56:56+00:00",
-      "fetched_at": "2026-12-03T23:26:43.727954+00:00",
-      "fingerprint": "e67adf6e32ec9772"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "中國男子將一位日本女子推落東京鐵軌，將被控謀殺",
-      "url": "https://www.bbc.com/zhongwen/articles/cx7v2053zm0eo/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "該男子表示，他鎖定這名女子，是為了讓自己被判處死刑。",
-      "category": "politics",
-      "published_at": "2026-12-03T04:41:13+00:00",
-      "fetched_at": "2026-12-03T23:26:43.727949+00:00",
-      "fingerprint": "d4562188c89cac30"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "朝鮮官媒：金正恩訪問中國天津",
-      "url": "https://www.bbc.com/zhongwen/articles/c9ly4dym2p87o/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "據朝中社，金正恩參觀了天津城市規劃展覽館，聽取有關城市布局及長遠發展項目的介紹，其後到訪天津古文化街。相關照片爆光。",
-      "category": "politics",
-      "published_at": "2026-12-03T02:55:47+00:00",
-      "fetched_at": "2026-12-03T23:26:43.727945+00:00",
-      "fingerprint": "47946f880ff7232b"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "黃仁勳將公開作證　美國議員稱其證詞與英偉達首席律師不一致",
-      "url": "https://www.bbc.com/zhongwen/articles/c83vg1v73ergo/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "黃仁勳預計周四再接受美國國會議員質詢，而這次將是一場向公眾開放並進行網絡直播的聽證會。",
-      "category": "politics",
-      "published_at": "2026-12-03T04:13:37+00:00",
-      "fetched_at": "2026-12-03T23:26:43.727939+00:00",
-      "fingerprint": "effb97f9905e1241"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "中國微短劇熱潮下的監管風暴：「霸道總裁」、穿越劇等常見套路遭整治",
-      "url": "https://www.bbc.com/zhongwen/articles/cwm2my7v3j56o/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "中國當局表示，已下架約50萬部被認定為粗俗、內容重複或情節套路化的微短劇。",
-      "category": "politics",
-      "published_at": "2026-12-03T09:17:24+00:00",
-      "fetched_at": "2026-12-03T23:26:43.727931+00:00",
-      "fingerprint": "a53167ba3e07aee4"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "How Far Behind Are Open-Weight Models?",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-03T23:26:43.275623+00:00",
-      "fingerprint": "6c54eaa1795d28a1"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-03T23:26:43.275543+00:00",
-      "fingerprint": "23975f90e8151bd7"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "macOS 27.3: New \"Accessibility\" Permission Warning Is Beyond Ridiculous",
-      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-03T23:26:43.275437+00:00",
-      "fingerprint": "1b5b5018867965c5"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "NixOS 26.11",
-      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-03T23:26:43.275351+00:00",
-      "fingerprint": "c7820b9ae7551519"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Prelude 9B open European model",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-03T23:26:43.275243+00:00",
-      "fingerprint": "30db554b6557e91b"
-    },
-    {
-      "source": "The Verge",
-      "title": "Congress to Jensen: Seriously?",
-      "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
-      "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing technology. But for the first few [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-03T21:36:56+00:00",
-      "fetched_at": "2026-12-03T23:26:42.852064+00:00",
-      "fingerprint": "d3f2307ddafc899f"
-    },
-    {
-      "source": "The Verge",
-      "title": "9 big moments from Jensen Huang’s hearing",
-      "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
-      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy Alice Huang and Nvidia vice president of healthcare Kimberly Powell. He was [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-03T21:47:18+00:00",
-      "fetched_at": "2026-12-03T23:26:42.852060+00:00",
-      "fingerprint": "b93f9eeb5bbc17f7"
-    },
-    {
-      "source": "The Verge",
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-03T22:59:14+00:00",
-      "fetched_at": "2026-12-03T23:26:42.852055+00:00",
-      "fingerprint": "ab09283efa5ed0ce"
-    },
-    {
-      "source": "The Verge",
-      "title": "Silicon Valley, is this your king?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-03T23:15:00+00:00",
-      "fetched_at": "2026-12-03T23:26:42.852046+00:00",
-      "fingerprint": "1d455940003fd120"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "银河通用机器人首席战略官赵于莉：具身智能大模型 从赛场金牌到产业落地 | 36氪 2026WISE商业之王大会",
-      "url": "https://36kr.com/p/4096227081356040?f=rss",
-      "summary": "<p>机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&amp;文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。</p>\n  <p>这场分会场的与众不同之处，在于它聊的不是技术有多强，而是生意怎么成：机器人进商场，是替人还是加岗；成本能不能扛住，出了问题谁负责；当规则与资金的服务体系先于机器人到位，落地才有了前提。</p>\n  <p>接下来，36氪将以现场忠实的记录者身份，完整刻录这一天的呼唤与回应——每一个参与产业的角色，都值得被逐字记下。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261203/v2_dafe4c12b437403f91bc026f0bdb83d9@6301044_oswg47765oswg1265oswg843_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261203/v2_aa198ea914cb409aab8574c101d469e9@6301044_oswg59044oswg1265oswg843_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p><strong>演讲者：银河通用机器人 &nbsp;首席战略官 &nbsp;赵于莉</strong></p>\n  <p>非常荣幸也很激动，又一次来到36氪的WISE大会，而且文商旅是银河通用在2024年就开始布局的第一个产业落地，也非常兴奋今天能分享一下我们在文商旅行业的实践和探索。</p>\n  <p>首先跟大家一起回顾一下今年非常难以忘怀、非常自豪的：北京这边打造了机器人奥运会——世界机器人运动会。在这个运动会上面，人形机器人首次突破了人类的百米冲刺跑步世界纪录，已经被机器人打破了。但同时不可忽视的是，机器人大脑也在这个赛场上取得了非常大的突破。</p>\n  <p>这个小视频简单跟大家回顾一下银河通用机器人在今年运动会上取得的成就。我们还是秉承银河通用设立初期的初心：我们要打造的是能在真实场景里干活的机器人。银河通用机器人当时参加的是场景比赛，现在镜头上呈现的是打网球的机器人，也是世界上第一个具备全自主打网球能力的人形机器人，并且我们在现场实现了超过130个回合的连续对打。除了网球机器人，我们参加的都是真实应用场景的比赛，包括在家庭场景、餐饮场景、商超场景，我们全部取得了冠军，而且都是以最快的速度接近满分来完成。</p>\n  <p>大家知道机器人真正难的、或者刚需的是家庭场景，这个场景的复杂度在于非常多的任务组成，包括打扫房间、叠衣服、挂衣服，把衣服放到洗衣机里面清洗，整个流程完全由银河机器人大脑——银河星脑自主完成，并且过程中随时可以被语音打断：当它一听到语言播报就要响应，并且把包裹取进来，所以整个流程是模拟机器人保姆在家里面做家务的全流程。我们是在26分钟的时间完赛的。因为这个比赛特别难，所以组委会今年经过比较长时间在行业里的调研，最终还是决定参赛队伍可以选择通过遥控、也就是操作的方式来参赛。银河通用是为数不多的，所有产品赛我们报名的全部都是用自主的形式，而且完全是用我们的具身大模型来驱动的方式参赛的。</p>\n  <p>我们叠普通的衣服，除了T恤，我们还能叠牛仔裤，而且叠牛仔裤的过程当中，机器人能像人一样把裤子拎起来，然后对折。所以通过大数据训练，机器人已经习得了怎么用最优的方式，在真实生活当中去提供一些服务的能力。</p>\n  <p>当然，我们还是要承认，家庭场景还有很多复杂的任务要完成，这确实是最难的一个场景。</p>\n  <p>所以我们在现场还参加了两个离文商旅、离我们日常生活服务更近的赛场。一个是在热食、餐饮领域：当时机器人是在现场完成了把现场制作的包子、三明治放到微波炉里面加热，机器人自己实现全流程控制微波炉，把它打开，完成之后把食物拿出来。像这样一些比较柔软的食物，其实是非常难以操作的。这个视频比较长，我们也是希望让大家能够看到，因为当时我们所有人都不能进入赛场，只有参赛的两名技术人员可以进入。而且比赛的时候是在一个真实的公寓里面去比的，只有央视的摄影团队——咱们现在所看到的所有镜头都是央视摄影团队拍摄的。所以今天特地拿出来跟大家分享一下：当时在现场比赛，虽然在场内只有机器人，但其实是竞争非常激烈、技术含金量也非常高的。</p>\n  <p>刚才提到的机器人制作热食的过程，现在在很多超市里面，像7-11、罗森等等，他们其实也是有午餐、便当的，这些流程现在能不能让机器人完成？我们的答案是Yes。现在经过训练，机器人不仅可以销售上千种不同的商品，而且可以在一些食品上进行简单加工，经过这些训练，机器人已经能够在便利店里面实现全流程服务。</p>\n  <p>现在视频上展示的是当时在商超场景比赛的镜头。可以看到机器人不仅可以取货，而且可以补货，甚至可以把货架上摆放错误的物品，用两只手把它纠正过来——这个是非常重要的功能，也是我们现在在线下很多商超实际运营过程当中的痛点，目前通过具身智能大模型已经能够通过机器人来实现。而且所有现场机器人交互的过程，都是它在进入比赛场景之前由裁判员随机指定的，这就是为什么我们今天需要具身智能的原因：传统工业机器人已经在工厂内实现了十几年的成熟落地应用，但具身智能跟传统机器人最大的不同，是它能够很好地感知环境变化，对于随意摆放的物品能够实现泛化操作。也就是我们在超市里面现在上架一款新的物品，通过机器人的视觉感知和识别，短短几分钟时间就可以完成SKU在仓库和管理系统里的更新/录入，并且完成机器人的交互和识别。</p>\n  <p>这样的一套系统就实现了我们今天能够快速打开在上千、甚至上万的商超连锁店里面，去实现快速的部署和灵活的应用，而不是说每开一家店，重新要写一遍这个流程、重新搭建一套为机器人改造的系统，这就是我们今天所打造的具身智能的一个目的。</p>\n  <p>这个是刚才视频中呈现的网球场景。当时我们非常有幸跟世界冠军郑洁女士——她现在已经是国家网球队的教练——以及明星李昀锐一起进行了现场双打对打。当然人类运动员的经验非常丰富，来了上场就给我们机器人各种吊球，非常刁钻地在各个角度吊球，可以看到我们机器人几乎都接到了，甚至它会非常奋力拼搏，接球过程当中不慎摔倒，还能够立即弹跳起身。这也是我们在银河星脑的架构体系上去实现的：在高维度上面，它能够随时感知高动态的球路变化；在低维度上面，能够实时调动全身关节，去模拟人的行动，自然地接到各种球路，并且以流畅的方式把球接回去。</p>\n  <p>我们的目标就是：十年前，大家记得AlphaGo第一次在围棋上面打败了李世石，突破了人工智能真的能达到人类的水平、甚至打败人类的水平；那么十年后我们的梦想，就是中国的具身智能技术，能够在物理世界里面达到接近人甚至部分领域超过人的水平。</p>\n  <p>这是当时我们在运动会现场，三万人在现场见证我们的网球机器人能够连续对打130个回合。这个局限已经不是我们的算法了，已经是电池的电量了。告诉大家，我们这个技术最近又有了进一步的迭代：我们第一个版本是今年3月份发布的，当时发布的时候只能来回打十来个回合；今年8月份，在8月份第一次在运动会上线下展示的时候，已经达到了130多个回合对打的世界纪录，也是我们第一家机器人，打破自己的纪录，实现了超百个回合的全自动对打。这个确实是把中国的技术第一次搬到了世界级舞台上，证明了中国在具身智能技术上，现在已经在全球实现领先。</p>\n  <p>看一下当时我们的网球赛在海外推特上面——我们没有做任何海外市场的投放——达到了震惊世界朋友圈的、让我们出乎意料的结果：包括Elon Musk直接评论“不可思议”；知名科技评论员评论，“这就是具身智能的AlphaGo”。</p>\n  <p>回到机器人具体干活这件事。刚才演示的网球机器人，我们更多的初心是希望把我们的技术通过一个更加通俗的方式，并且通过最复杂的运动，把我们的技术拉到最大的极限。但同时我们还是要回到初心，我们要让机器人在真实的场景里面落地应用。那么真实应用离不开三个层面。</p>\n  <p>第一就是刚才跟大家分享的：具身智能一定要实现的是机器人的泛化能力，也就是它区别于传统工业机器人最大的区别——能够应对不同的环境、不同的商品、不同的品类、不同的物品的泛化操作。</p>\n  <p>但同时，在超强大脑以外，我们还要有一个非常强健的体魄，也就是离不开硬件，需要有高可靠性。在这一点上面，其实银河通用很少去对外宣传，但实际上除了我们在行业打造的最强大脑以外，我们的硬件在行业已经累积了十多年的经验——虽然这家公司才成立三年半，但是核心团队在一起共事已经超过十余年的时间。我们第一个落地的应用当时是跟美团一起合作的，在即时零售前置仓里面进行药品的库存管理、自动抓药、自动打包这样的全流程。第一个这样的药仓是2024年9月份开始运营，到今天为止已经连续7×24不间断工作超过26个月的时间——这是我们从来没有宣传过的、行业里的另外一个世界纪录。目前全球范围内，我们没有看到另外的人形机器人有超过这么长时间连续不间断工作的记录，这个是目前我们始终在保持着的纪录。</p>\n  <p>第三就是硬件规模化之后的一致性和稳定性。手搓一台机器人相对容易，但是可能大家不知道的是，我们从一台机器人变到百台机器人，而且要让它的硬件品质保持一致，这个实际上是另一个维度的要求。到今天为止，我们在这三个层面上都用最高的标准在要求自己。这样的情况下，我们公司的解决方案，是用一个高度面向和贴近用户需求的角度来要求解决方案和产品设计，从需求出发锚定真实痛点。比如刚才提到的，在药房里面、在仓库里面，实际上就是在解决一些人类在夜间不愿意持续工作、或者疲劳工作的情况下的痛点，来定制开发这样的解决方案。</p>\n  <p>同时银河通用也是在行业里率先推出了一个超百亿级别的具身智能的数据集，在连续两年的国家数博会上面，我们都被评选成为高质量数据集的典型代表。我们通过打造这样的数据闭环，不断迭代模型能力，驱动机器人具身智能的能力，进一步满足和提供更多更高维度的服务。</p>\n  <p>最终第三层面我们开放了生态。去年开始我们推出了银河通用开发者平台，也就是不仅依赖我们自己的技术，我们同时面向全球，现在已经累计了超过1000个不同的开发者，面向不同维度的应用场景，包括文旅场景、工业场景，可以给开发者进一步开发、围绕一些垂直应用领域的开发应用的技术。但他们不需要从零开始，他们可以把银河通用已经预训练的算法，通过我们平台进行调度。</p>\n  <p>接下来，给大家更多看一些干活场景的案例。</p>\n  <p>这个是今年8月份新推出的双足的人形。这里面我们有两个核心技术优势跟大家分享一下：这款银河星仔机器人是全球第一个原生智能体机器人，它实现了两个层面的突破。第一，能够边看边学，银河星仔所有的动作，都是通过快速的感知、识别来训练完成的。过去，我们训练这样的一支舞蹈需要半天的时间，现在通过了新的技术，它可以看到面前一个人跟它跳这个舞蹈，它就能学会。</p>\n  <p>第二个重大突破就是银河星仔具备了学习能力，也就是说我今天比如说训练这个机器人跳十支民族风的舞蹈，当我放一个新的民族风音乐的时候，它能够在已经训练好的基本动作基础上，自己再去思考，并且创作出一支新的舞蹈——也就是这是一个会即兴的机器人，这是我们区别于以往其他双足机器人最大的不同。我们这款机器人现在已经在包括杭州万象城等等线下的一些文旅商超的场景落地应用。大家可以看到，它在具身大模型的赋能下，有高拟人的交互能力，同时还有极强的学习能力。</p>\n  <p>这是我们背后的数据体系，这个也不展开多说了。</p>\n  <p>我们的合作伙伴目前已经覆盖了全球领先的制造业企业，也包括来自国内外的零售、商超、商业服务等领域的合作伙伴，以及我们已经累计了包括从欧洲、日韩、东南亚等地区的超过一千多位开发者，他们都在围绕我们这个平台，为各种不一样的应用领域在打造应用落地的场景。</p>\n  <p>值得一提的是，银河通用也是目前为数不多的、已经在我们国家多个传统的中华文化瑰宝里面落地的机器人：目前已经在颐和园、圆明园、八达岭长城、杭州西湖、景德镇、敦煌、鸣沙山等等这些场景里实现了落地。应该说目前在这些顶级的、世界顶流的文旅场景当中，目前应该算这样的一个纪录，也是银河通用机器人在保持着。</p>\n  <p>其实刚才前面听到了几位嘉宾的分享，我也非常有感触：在今天，我们要实现的是让传统文化和未来科技文明去融合，通过这样的场景让更多的消费者，尤其是年轻的家庭、带着孩子的亲子家庭，能够让孩子在体验这些消费的同时，也感知到来自未来科技的力量。</p>\n  <p>这个就是今年5月份，当时美国特朗普总统访华期间，他的随团媒体——美国唯一跟他随团的媒体，Fox News 主播 Bret Baier先生——他当时在中国只拜访了一家机器人公司，就是我们。他来到我们在中关村的一家全家超市，用英文下单点了一根烤肠，然后我们机器人用中文回复他：烤肠8.8元一根。当时这个视频在海外推特上面超过500万的播放量，连我在伦敦时装周的朋友都发来了贺信，说“我看到你们家机器人在福克斯新闻上面”。当时这个主播在推特上有一千万的粉丝，他自己非常激动，连发了四条推特，非常非常激动。因为他们在国外从来没有见过一个真正在商场里面能工作的机器人，从来没有在实验室以外见到过在动的机器人，所以他感受非常深、非常强烈。</p>\n  <p>然后很多人问我，为什么你们是用中文、拼音来回答这个老外的？我说这是我们的文化自信。当然，机器人所说的所有话都是我们模型自主输出的，英文说和听的能力都非常强，但是那天确实在这个氛围下，我们机器人是用汉语回复的对方，这个也是不在我们预想范围之内的。</p>\n  <p>目前我们已经在全国超过50个城市，落地了200个机器人完全自主经营的零售店。在这个零售店里面，我们会提供多种服务，包括即时制作的食品，包括我们在颐和园一起推出的海淀文创周边，包括我们还可以提供全套的机器人表演服务，作为一整套解决方案。</p>\n  <p>这个是我们现在已经落地的一些实际案例的图片。在敦煌，我们一起联合敦煌文博会进行机器人导览，介绍敦煌历史。在八达岭长城——刚才我们提到教育是这里非常重要的环节——我们今年联合八达岭长城研学部，带着上百名师生一起在长城脚下来分享具身智能技术的发展，以及具身智能如何给大家提供零距离的服务，让小朋友们也能够通过跟我们机器人的现场互动，体会到来自科技的温暖和力量。</p>\n  <p>右边是双足机器人在敦煌夜市里面，带着大家到所有摊位上去做了一遍网红直播带货。</p>\n  <p>这个是我们今年跟青岛市在今年5月份一起打造的青岛国际啤酒节。在这个啤酒节上面，我们机器人自主完成了开酒瓶、打啤酒，现场包括三只小鸭，也是啤酒鸭，是我们跟青岛啤酒联合开发的、围绕青岛啤酒形象制作的机器人，全部都是自主在进行表演。我们背后的整套技术是一脑多体，全部都是基于咱们银河通用的具身大脑——银河星脑驱动的。中间可以看到我们在鸣沙山进行的、依托西北文旅打造的具身智能全套服务。我们在一些IP联动方面，今年也开始跟一些知名IP进行联动，把我们的太空舱打造成更受小朋友们、消费者们喜欢的形态，落地到了各地的商业商场等等场景。</p>\n  <p>以及我们在一些重要的会议现场——包括在国家速滑馆、贵阳数博会、宜宾的世界动力电池大会上面，我们也扮演着重要角色，包括给现场来宾递上一杯咖啡，介绍当地的一些科技特色，这种融合科技的沉浸式的介绍，会给现场来宾一个更加直观的感受。</p>\n  <p>这是刚才提到的智慧药房，也是目前为止我们已经在全国33个城市落地了将近100个具身智能的即时零售仓服务。目前我们已经跟多个城市的连锁药店形成了合作，并且我们已经拿到了药品类的特许经营许可证，是全球第一个真正持证上岗的机器人。</p>\n  <p>除了刚才看到的轻量级的机器人以外，我们还有面向工业场景的重载机器人，也是银河通用在今年年初推出的全球第一个负载能力达到50公斤量级的人形机器人。目前这款机器人已经在全球知名的工厂——西门子的工厂里面，实现了真实围绕不同的实验室进行转运的功能。可以看到机器人跟人在同一个空间里面已经能非常好地协作，同时通过机器人也释放了工程师的双手：原来工程师需要每天搬几十来回，需要在不同实验室来回走上百米、接近一两公里的路径，现在这些繁琐的工作都可以用机器人完成。</p>\n  <p>并且机器人能够实现自主的识别感知，不需要在地上或者天花板上贴任何标识，能够自主地在空间里面进行导航，包括对一些料箱进行拆垛、堆垛等等，这些通过我们的模型已经能够非常好地赋能现在的制造业。在德国西门子内部，他们也把我们这个落地案例打造成了一个经典案例，面向他们的全球下游工业用户进行进一步的推广。</p>\n  <p>这个是我们在宁德时代目前已经实现的规模化应用布局，已经实现近百台规模，包括在上下料、电芯的搬运，以及线缆、包括电池包的打螺丝的方式来组装电池包等等领域，我们机器人都在实际应用干活，也是目前宁德时代智慧产线上，唯一实现规模化、常态化自主工作的人形机器人。</p>\n  <p>这里面值得一提的，宁德时代是对安全生产要求非常高的企业，他们对于所有机器人的完成度要求100%，所以在此前，他们在行业里做了非常审慎的调研，最终通过宁德时代验收、并且实现规模化、常态化、自动化工作的机器人，只有银河通用一家。</p>\n  <p>简单跟大家分享这些，非常期待与现场的各位嘉宾未来进一步开拓在文商旅、甚至更多领域的合作，谢谢大家！</p>",
-      "category": "tech",
-      "published_at": "2026-12-03T08:37:06+00:00",
-      "fetched_at": "2026-12-03T23:26:42.733874+00:00",
-      "fingerprint": "80f1e2e2ccbf648c"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "周大福「做空黄金」赚了13亿",
-      "url": "https://36kr.com/p/4096250000261889?f=rss",
-      "summary": "<p><strong>作者 |&nbsp;谢芸子</strong></p>\n  <p><strong>编辑 | 张帆</strong></p>\n  <p>跌了将近一年后，金价又涨了。</p>\n  <p>11月27日，伦敦现货黄金单日反弹近2.5%；11月30日，金价盘中再涨1.38%，一度站上3700美元/盎司。当然，把镜头拉远，国内金价一个月内仍跌去8.5%，较年初约5600美元/盎司的历史高点，仍低出三分之一。</p>\n  <p>价格的反复，直接体现在金店的柜台上。</p>\n  <p>过去几周，北京老字号金店菜百的投资金条热销，<strong>有顾客一次性买下两根100克，花了15.63万元。</strong>消费者的逻辑很好懂：金价跌了，金条便宜了，先买一些，等以后再涨价。</p>\n  <p>在周大福刚刚公布的财报里，也有一笔与金价直接相关的收益。只不过方向相反——它是靠“借”黄金赚钱，而非买入。</p>\n  <p>截至2026年9月30日的六个月，周大福营业额442.63亿港元，同比增长13.5%；股东应占溢利50.34亿港元，同比增长98.7%，接近翻倍。<strong>其中，“黄金借贷”带来的收益达到13.36亿港元；上年同期，这一项目还亏损31.43亿港元。</strong></p>\n  <p>但同一份财报也显示，经营溢利同比下降18.2%，少了12.44亿港元。</p>\n  <p>金条柜台热火朝天，金店净利润接近翻倍，主营盈利却在下滑。三个看似矛盾的现象，指向同一个问题：金店到底靠什么赚钱？</p>\n  <p>要回答这个问题，先得拆开周大福这份半年报。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261203/v2_0f84c7583b0743dfbc3d12f47bc9b12c@6100851_oswg66969oswg837oswg399_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图片截自周大福财报</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261203/v2_8dd6aa71e85f49ffb9a1b6ddaf661311@6100851_oswg50702oswg1047oswg575_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">伦敦金现价格走势；图片截自Wind</p>\n  <h2><strong>01</strong></h2>\n  <h2><strong>利润暴增，与生意无关</strong></h2>\n  <p>单看营收和净利润，周大福这份半年报足够亮眼。但真正推高净利润的，是黄金借贷收益。一直以来，周大福在黄金市场中都有双重身份。</p>\n  <p>一方面，周大福向银行借入黄金，到期再归还等量黄金。金价下跌时，同样重量的黄金对应的价值下降，“借金还金”便可能产生收益；金价上涨时则相反。周大福在财报中将其称为“黄金淡仓”。<strong>用更直白的话说，就是黄金空头。</strong></p>\n  <p>另一方面，为了生产和销售金饰、源源不断地给加盟商供货，周大福必须持有大量黄金库存，相当于黄金多头。</p>\n  <p>金价上涨时，低成本库存可能带来额外毛利；金价下跌时，空头收益则能在一定程度上形成对冲。这套“一多一空”的机制可以管理成本价格风险，却不能代表主营业务。</p>\n  <p>2027财年上半年，周大福经营溢利同比下降18.2%至55.79亿港元，与接近翻倍的净利润走向相反。</p>\n  <p>压力首先体现在毛利上。</p>\n  <p>报告期内，公司毛利率由30.5%降至25.6%，少了4.9个百分点。<strong>影响毛利率下滑的主要原因有二：产品结构和成本。</strong></p>\n  <p>先说结构。2027上半财年，周大福计价黄金首饰收入增长18.7%至298.12亿港元；定价首饰收入仅增长6.1%至120.83亿港元；钟表收入下降6.8%。</p>\n  <p><strong>毛利薄的产品增长更快，财报显示，“产品组合变动”一项拖累毛利率0.7个百分点；“按产品划分的毛利率变动”使毛利率下降5.3%。</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261203/v2_c1236db3a099414698b82eb12c87cec3@6100851_oswg41663oswg834oswg354_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图片截自周大福财报</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261203/v2_2240150f43864f4e917e32235ac53638@6100851_oswg51048oswg879oswg351_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图片截自周大福财报</p>\n  <p>更重的一头是成本。上半财年，公司销售成本同比上涨21.7%，比营收增速高8.2个百分点。</p>\n  <p><strong>金价回落，成本为什么还在涨？这里存在一段时间差：终端售价随市场下调，而此前的高成本库存仍需消化，毛利空间因此受到挤压。</strong>财报的另一个口径可以佐证：毛利中包含的“金价波动收益”，上年同期占收入7.9%，今年只剩2.9%。</p>\n  <p>所以，这份财报不能简单归纳成“金价下跌、成本上升”。真实的过程是——黄金借贷收益推高了净利，但高毛利的产品卖得慢，消费者更喜欢买“金”而非买“饰”；成本端，库存与售价调整之间还存在时差。</p>\n  <p><strong>中国内地的同店销售数据，进一步佐证了公司经营质量的下滑。</strong></p>\n  <p>单看第二财季，周大福在中国内地的同店销售增长，直营门店从一季度的19.6%降到2.2%；加盟店则直接转负，为-2.9%。尽管周大福在不断关闭低效门店，但在4800余家内地门店中，加盟店占比仍约68%。加盟店的掉队，直接让“增长”打了折扣。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261203/v2_cfacf37a80f148379307a0eac60552c0@6100851_oswg115937oswg1080oswg620_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图片截自周大福财报</p>\n  <h2><strong>02</strong></h2>\n  <h2><strong>“成为奢侈品”，未必是答案</strong></h2>\n  <p>反观整个行业，始终标榜自身“奢侈品属性”的老铺黄金，是以周大福为代表的传统金店的最常见对照。</p>\n  <p>传统金店本身就是库存与差价的生意。品牌方需要先准备黄金库存，再把原料加工成首饰，按照当日金价和工费出售。库存越重、周转越慢，金价波动对经营的影响越大。</p>\n  <p>老铺黄金则完全把顺序反过来。其产品全部为“一口价”，门店全自营、走高端路线。<strong>没有海量加盟商，老铺黄金也似乎不用依靠金融工具平衡金价，而是更多通过提价和品牌溢价管理库存成本。</strong></p>\n  <p>2026年上半年，老铺黄金收入198.08亿元人民币，同比增长60.3%；归母净利润42.67亿元，同比增长88.2%；毛利率由38.1%提升至41.3%。公司将利润率提升归因于2025年末较充分的低成本存货、2026年2月末的调价，以及收入增长带来的规模效应。</p>\n  <p>这套打法一度极其有效，故事也足够性感。</p>\n  <p>弗若斯特沙利文数据显示，2026年上半年，老铺黄金的单店销售额力压同商场的一众欧美大牌；其消费者与五家国际奢侈品牌客群的平均重合率，已从2025年7月的77.3%升至2026年8月的84.6%。</p>\n  <p>2025年9月，LVMH集团董事长在上海巡店期间，专程走进老铺黄金的门店参观；开云集团干脆亲自下场，推出以足金为核心材质、同样“一口价”的独立品牌QeelinGOLD。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261203/v2_8831f7e31e484ebc9dec21115ae0a1ef@6100851_oswg82182oswg1080oswg720_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图片截自官方微博</p>\n  <p><strong>但问题在于，2026年末，“成为奢侈品”也未必是好的答案——整个奢侈品行业，正在经历下行周期。</strong></p>\n  <p>贝恩公司统计，2022年以来，全球奢侈品行业流失约7000万名消费者。</p>\n  <p>财报方面，2026年第三季度，爱马仕营收按固定汇率仅增长4.3%，创2020年初以来最慢的单季增速；中国所在的亚太市场（除日本）增速归零；股价年内跌去近四成。LVMH的股价年内同样跌去约37%。</p>\n  <p>也就是说，老铺黄金撞上的是一场双重压力测试——金价回落时，“一口价”与按克计价的产品价差变得醒目，消费者是否愿意为品牌溢价买单，需要重新验证；而它苦心经营、与顶奢重合度超过八成的那批客群，或许仍有很大一部分在寒冬中捂紧了钱包。</p>\n  <p><strong>更微妙的是，老铺的价格体系也在松动。</strong></p>\n  <p>据《新京报》报道，七夕前后，北京SKP、上海国金等门店出现了罕见优惠，柜台标价虽未直接下调，但叠加商场满减、会员权益后，多数商品实际到手价约8.5折。有消费者对媒体直言，刚买一周就“亏”了5000元，感觉被“背刺”。</p>\n  <p>好的方面是，老铺黄金自身也在调整。</p>\n  <p><strong>摩根大通11月报告显示，老铺黄金2026年内暂不打算进行第二次提价。其公司管理层称，当前经营重点以消化库存为主，并正在推出克重更低、价格更低的产品。</strong></p>\n  <p>而另一边的周大福，则在套保的同时推进品牌转型。</p>\n  <p>产品上，周大福试图将传统文化与当代设计结合，用“万相、传颂”等标志性系列吸��消费者为设计付费。其中，“万相系列”今年4月发布后不到两个月，零售值就超过5亿港元；渠道上，周大福也不断增加臻选精品店，以零售体验配合高端化转型。</p>\n  <p>上半财年，周大福标志性产品系列零售值同比增长44.5%，占集团零售值的比例由6.9%升至9.4%；臻选精品店的销售额约为平均同店销售额的8-10倍。<strong>不过，标志性系列占集团零售值的比例仍不足一成。</strong></p>\n  <p><strong>高端化能为周大福带来增量，但想要改变整体产品结构还有距离。</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261203/v2_14c0925d075f47fb9716c4b82c6147ae@6100851_oswg110573oswg1080oswg723_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">周大福万相系列;图片来自官方微博</p>\n  <h2><strong>03</strong></h2>\n  <h2><strong>写在尾声：金店回归“金店”</strong></h2>\n  <p>金价回调后，买金饰自用及黄金投资的人可能“抄底”，“越跌越买”；金价回升，把黄金当资产的人也可能“追涨”，但当金价上涨到一定阈值，人们也会观望，从而影响黄金消费的整体景气度。</p>\n  <p>所以对金店来说，金价起伏从来不是单向利好，套期保值可以对冲成本变动，却无法精准狙击消费需求的变化，且“一口价”与金价的价差始终被人们拿来对比。</p>\n  <p><strong>而在柜台之外，投资者也在给“金店”重新定价。</strong></p>\n  <p><strong>2026年金价回调后，老铺黄金股价大幅下跌，市值从峰值超1800亿港元缩水至487亿港元；周大福则凭借黄金借贷和加盟模式对冲压力，市值相对稳定，两家公司也重新拉开差距。</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261203/v2_4f18eaff91e547be846e640b4cfc1919@6100851_oswg78094oswg1047oswg584_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图片截自Wind</p>\n  <p>但从近期表现看，两家公司都没能换回投资者的信心。</p>\n  <p>周大福财报后的首个交易日，股价盘中一度跌逾4%。老铺黄金面临的抛压更重：7月27日晚，公司发布上半年盈喜，次日股价却收跌23.76%，一天蒸发超过160亿港元。花旗则以三季度销售复苏不及预期为由，将其目标价下调至400港元。</p>\n  <p><strong>这些至少说明，投资者正把更多注意力放在利润之外——商品卖得快不快，库存占用了多少资金，现金有没有真正收回来。</strong></p>\n  <p>实际上，在这些财报科目上，两家企业都不轻松。</p>\n  <p>老铺黄金创始人徐高明多次公开强调“做对冲即放弃品牌战略”。但截至6月底，公司存货由2025年底的160.44亿元升至190.18亿元；一批黄金从进货到卖出，平均要压271天，比2025年底的216天慢了近两个月。</p>\n  <p>在这一过程中，囤金的钱越来越多地来自外部。报告期内，老铺黄金的计息银行借款增至67.62亿元，利息支出同比翻了一倍多；总负债也从2024年底的24.1亿元膨胀到104.8亿元。</p>\n  <p>另一边的周大福，截至9月底，存货则由3月底的637.16亿港元升至746.7亿港元，半年增加17.2%；银行借款也由47.6亿港元升至139.09亿港元。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261203/v2_fd059dd5b1db46cfb9a2eead2191ff6a@6100851_oswg98618oswg1080oswg550_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图片来自周大福财报</p>\n  <p>可以肯定的是，无论是金融工具还是品牌溢价，最终决定生意成不成立的，仍是消费者。</p>\n  <p>金价可以跌去三分之一再涨回来，奢侈品的溢价门槛也可以降低再抬高，周期总会循环。当“潮水”不再帮忙，无论是金店还是金饰，都需要依靠产品本身获得更稳定，也更可持续的利润回报。</p>\n  <p>周大福和老铺黄金，都还在回答这个问题。</p>\n  <p>*免责声明：</p>\n  <p>��文内容仅代表作者看法。</p>\n  <p>市场有风险，投资需谨慎。在任何情况下，本文中的信息或所表述的意见均不构成对任何人的投资建议。在决定投资前，如有需要，投资者务必向专业人士咨询并谨慎决策。我们无意为交易各方提供承销服务或任何需持有特定资质或牌照方可从事的服务。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261203/v2_2c52ddeab05d40e38aedb6e599716104@6100851_oswg179222oswg900oswg280_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">&nbsp;</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261203/v2_9880b076cc134646a6f71786a0c5eecc@6100851_oswg123821oswg900oswg280_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">&nbsp;</p>\n  <p class=\"editor-note\">本文来自微信公众号<a href=\"https://mp.weixin.qq.com/s/V_l1XZLmbspV3SX4AFKE0Q\" rel=\"noopener noreferrer\" target=\"_blank\">“36氪财经”</a>，作者：谢芸子&nbsp;张帆，36氪经授权发布。</p>",
-      "category": "tech",
-      "published_at": "2026-12-03T08:49:03+00:00",
-      "fetched_at": "2026-12-03T23:26:42.733869+00:00",
-      "fingerprint": "865724ede71e94e6"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "圆桌对话：场景为王——具身智能落地文商旅的机遇与困境 | 36氪 2026WISE商业之王大会",
-      "url": "https://36kr.com/p/4096278396961281?f=rss",
-      "summary": "<p>机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&amp;文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。</p>\n  <p>这场分会场的与众不同之处，在于它聊的不是技术有多强，而是生意怎么成：机器人进商场，是替人还是加岗；成本能不能扛住，出了问题谁负责；当规则与资金的服务体系先于机器人到位，落地才有了前提。</p>\n  <p>接下来，36氪将以现场忠实的记录者身份，完整刻录这一天的呼唤与回应——每一个参与产业的角色，都值得被逐字记下。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261203/v2_731250540e98412caf4326bb885797f7@6301044_oswg118132oswg1265oswg841_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p><strong>帮主（乔建龙） | 《AI局内人》主编（主持）</strong></p>\n  <p><strong>刘理 | 千丁智能CEO</strong></p>\n  <p><strong>马靓婧 | 智平方智魔方总经理</strong></p>\n  <p><strong>闵海波 | 爱宾果集团创始人、董事长</strong></p>\n  <p><strong>郑佳 | 中银律所合伙人</strong></p>\n  <p><strong>主持人/乔建龙：</strong>我直接请上今天的几位嘉宾，他们分别是千丁智能的CEO刘理，智魔方总经理马靓婧，爱宾果集团创始人闵海波，中银律所郑佳。</p>\n  <p>先跟大家厘清一些背景：前面几位嘉宾分享得特别好，我们看到具身和大模型现在把整个行业智能的高度拔到哪了，比如说春节每年都能看见机器人翻跟头，运动能力特别强。但更多更广泛的问题是，我们该怎么赚钱，以及在线下落地的过程中，规模化到底该怎么做。咱们这一场圆桌就把这个事聊清楚。第一个环节，先用30秒的时间快速介绍一下自己以及公司做的事，让台下的专家和线上的观众朋友们快速了解咱们是做什么的，先从刘总开始。</p>\n  <p><strong>刘理：</strong>大家好，很高兴有机会在36氪这个会场跟大家做讨论和分享。我来自千丁智能，我们公司主要在做不动产和空间的智能化运营，面向整个行业服务了很多地产、物业、金融相关的客户。</p>\n  <p><strong>主持人/乔建龙：</strong>所以咱们产品不光服务龙湖自有的地产物业，你们也是一个比较独立的产品，可以服务其他的，不介意是不是同行用你们的产品？</p>\n  <p><strong>刘理：</strong>现在有非常多的同行在用我们的产品。</p>\n  <p><strong>主持人/乔建龙：</strong>这个一会儿可以展开聊一聊。</p>\n  <p><strong>马靓婧：</strong>各位大家好，今天非常荣幸受邀参加这个活动。我来自智平方，公司是以具身大模型驱动智能机器人，让技术成为真实场景中的生产力，将自研模型、机器人本体与场景应用相结合，已在汽车、半导体、生物制造及公共服务等领域开展应用，我负责的是智平方新零售平台智魔方，目前智平方智魔方在全国十多个省市部署了几百台机器人，在各种文商旅场景服务大家。</p>\n  <p><strong>主持人/乔建龙：</strong>感谢您的介绍。我如果没记错，我可能在上海人工智能大会喝过你们机器人做的咖啡。我看你们官网的介绍，更像是一个通用机器人，为什么你们推出的时候是以这个方向来当案例？比如我看朝阳公园还落地了一个做咖啡的机器人？</p>\n  <p><strong>马靓婧：帮主</strong>对我们非常了解。智平方智魔方在深圳的人才公园、北京的朝阳公园、上海的张园，还有香港都有很多典型案例的落地。我们做的生产力型通用智能机器人，更多是在工厂和公共服务。工厂的话因为大众看不到，感受不到机器人的魅力，所以我们整体推出了零售的模块，让大家在生活中能近距离感受机器人的魅力：它都在做什么，它是怎么样赋能大家的生活的，是以这样的初衷做的智平方智魔方。</p>\n  <p><strong>主持人/乔建龙：</strong>期待后续的进展。</p>\n  <p><strong>闵海波：</strong>大家好，我来自北京爱宾果科技有限公司，我们是AI+教育赛道的企业，把人工智能和具身智能技术应用到教育端，推动人工智能融入教学管理全环节、全流程、全要素，赋能教育创新发展。</p>\n  <p><strong>主持人/乔建龙：</strong>其实我还有一个个人特别想问的问题，可能脱离于咱们业务之外：咱们应该是清华系的创业公司，非常强的清华背景。你的同仁、师兄或者师弟，他们做的是更通用的场景，无论是社会关注度还是二级市场都已经拿到大结果了，有没有比较心动的时候？</p>\n  <p><strong>闵海波：</strong>我的理解是，因为我来自清华大学智能机器人研究中心，目前应该说是属于比较根正苗红做具身智能方向的这批团队。我的师兄李洪波是极智嘉的联合创始人，师弟刘培超是越疆科技的创始人，还有黄耀是阿丘科技的创始人等等。我觉得大家在各个场景里面百花齐放，这其实是很好的产业状态，毕竟就现阶段技术水平而言，还不存在一套技术方案可以通吃全部应用场景，每个细分领域，都需要针对性深耕。</p>\n  <p><strong>主持人/乔建龙：</strong>好，最后郑总介绍一下自己。</p>\n  <p><strong>郑佳：</strong>各位好，我是北京中银律师事务所合伙人郑佳。刚才主持人谈到的话题很有意思，我本人也毕业于清华大学。清华在人工智能领域，无论是产业研发还是法律服务，都有许多前沿探索。中银律师事务所成立于三十多年前，是中国较早成立的律师事务所之一，目前在全国设有40余家分所，服务网络覆盖多个城市。我们的业务既包括如诉讼仲裁、资本市场等传统领域，也正持续布局数据、人工智能等新兴前沿业务。我目前担任中银律师事务所总部数据合规部主任，在服务人工智能产业的过程中，积累了较为丰富的实务与合���经验。期待稍后与各位从产品、场景和治理的不同角度展开交流。</p>\n  <p><strong>主持人/乔建龙：</strong>我有一个小问题，再过几天应该就是ChatGPT上线四周年了，这四年以来，你发现客户的需求有没有什么变化？</p>\n  <p><strong>郑佳：</strong>我有一个比较直观的感受，尤其是最近一年：客户提出的问题正变得越来越复杂，也越来越具体。过去，通过AI工具检索，往往还能迅速获得初步答案；现在，许多客户已经能够熟练使用并交叉比较多种AI工具，完成基础信息筛选和初步判断。因此，从律师和专业服务者的角度看，客户对我们的期待，已经从“识别问题、解释规则”转向“解决问题、推动落地”，这对我们的专业研判能力和长期行业积累提出了更高要求。</p>\n  <p>真正复杂的法律问题，往往需要在法律适用、商业目标与实施路径之间寻找具有弹性的解决方案。这对律师行业既是挑战，也是专业价值进一步凸显的机会。刚才上一个环节也展示了律师AI工具带来的效率提升，但如果是高度情境化的复杂问题，我目前尚未看到一种足够稳妥、能够完全替代专业判断的AI解决方案。</p>\n  <p><strong>主持人/乔建龙：</strong>明白。AI来了之后，咱们面临的问题和场景都是特别新的，但咱们今天的主题是文商旅的场景，新的场景和技术在面临比较老的场景之下又产生哪些新的问题。接下来第一个环节我就直奔主题，跟大家探讨一下：现在在落地的过程中，就你们的视角出发，最大的一个卡点是什么？咱们依次说一下，先请刘总。</p>\n  <p><strong>刘理：</strong>因为我们自己不生产具身，我们更像一个开放的场景，跟全国可能有十来家具身企业都在一起合作，在我们自己的自有场景里面去实现具身的应用。我是觉得具身在空间场景应用不是一个新命题，过去很多年行业和企业都在探索。我们在很多场景运营过程当中有一个很新的体会：具身的能力现在对场景的理解和适配，还需要一个过程。</p>\n  <p>举个例子，我们会选择相对比较简单的场景去做——在一个建筑的地库范围做清洁，表面上看可能像大家用的家庭清洁机器人的升级版，但实际在一个开放环境里面跑的时候，会观测到数据非常大的变化。比如在一些相对低入住率的小区，一个具身正常跑，每小时能跑800平米去做清扫；如果入住率上去，车来人往多了之后，效率可能快速下降，包括它解决一些复杂问题的时候，还是会出现一些障碍。我们在地库里面出现的问题非常多，做清扫会面临快递员的车在过道里面，或者旁边有外卖袋子放在那，这个时候对具身的场景理解提出了更高的要求。从企业角度出发，我们更希望具身对场景的理解更加深入，对场景的理解和适配的能力更加专业。</p>\n  <p>我们并没有想具身有一天能够适配到所有业务环节、所有空间，这是不现实的；但如果有企业能够在一个专业场景实现一个非常高的适配度，这是有巨大空间的，因为中间存量空间非常大，所以在具身落地的前景上，我自己觉得还是非常看好的。</p>\n  <p><strong>主持人/乔建龙：</strong>您说的过程中我一直在回想脑袋里对你们的定义，说你们是物业或者传统地产肯定不合适，您聊下来，我感觉更像是一个技术方案提供者的角色。您提到很多更偏向技术问题，比如对产品数据的处理、对产品的理解，有没有更贴近用户的交互方式？可以这么说吗——除了跟产品接触之外你们还考虑什么？因为我个人觉得相对来说文旅场景更封闭、更垂直，它跟很多所谓通用具身面临的问题又不太一样。</p>\n  <p><strong>刘理：</strong>对，我们也跟很多具身企业有交流，有做通用解决方案的，也有做垂类产品解决方案的。我自己觉得这一块在行业里现在还是有一点割裂：我们真正应用端的这些知识、业务流的积累，没有完完全全转化成具身智能；可能具身的团队更多在技术上不断精进突破，这两年看到很多很优秀的具身企业做得非常好，视觉也好，避障也好，有非常大的提升。但在每一个真实业务场景里面，它是跟人和环境相关的，这个理解不是现在大家觉得靠未来大模型能够解决的，我是觉得有些时候大模型不一定能覆盖所有细节的场景。</p>\n  <p>我们自己也管了100多座空间，商业地产是巨大的空间，我们有很多这样的场景，希望跟具身的企业一块合作。但一定要真实理解它，真的把具身的产品放到这个环境当中去理解：你要面对的人、事情、环境，以及关键是中间的变化，它的核心变化是不规则的。这段时间可能大家在看FSD觉得很厉害，但大家也知道其实还是规则相对非常明确的，我们有交通规则，但是在商场里面是没有人情规则，或者说是物情规则或者其他规则的，面对变化的时候，需要产业端、企业一起再往前迈。</p>\n  <p><strong>主持人/乔建龙：</strong>这可能不是一家公司或者一个技术方案提供商能解决的问题。接下来请马总，您观察到的，企业或产品落地的过程中，最大的卡点是什么？是产品技术，还是成本方面的，还是比如咱们做零售这个场景，它跟真实的人类要打交道，还有老人小孩，可能涉及一些非产品技术之外的问题？</p>\n  <p><strong>马靓婧：</strong>帮主的问题非常专业。第一，从技术上来说我们在不断迭代，逐渐成熟。举个例子，智平方做软硬一体，整体机器人的成长可以类比成一个三岁小孩，通过模型成长变成七岁，未来十八岁时进入家庭，路径是非常完善的。从成本来说，随着行业的不断发展以及供应链的成熟，，成本急速下降只是时间问题。</p>\n  <p>刚刚帮主也提到了，智平方智魔方会直接面对消费者，机器人和人的互动边界、对场景的打磨，都需要思考怎么样能够让它更好地融入，智平方智魔方业务做了一年多，机器人也是一个非常新的品类，如何让大家在更多文商旅的场景，或者更多生活中的场景去接受它，也是一个非常考验创新的事情。</p>\n  <p>我们做得相对还不错，我们在各种顶级地标场景中融入了机器人，稳定地为大家服务。未来我们想要解锁更多不同的场景，包括公园、商超、写字楼区，不过每个场景还存在一些细微的运营区别。在技术到达飞跃的程度之上，更多是如何设计和人的交互边界，让大家更能接受它，把它变成我们生活中的一部分，这个也是非常重要的。</p>\n  <p><strong>主持人/乔建龙：</strong>感谢。也把这个问题给到闵总。您一来我其实也很好奇，教育场景跟文商旅本身这两个场景怎么结合？以及咱们在落地过程中碰到了什么问题？</p>\n  <p><strong>闵海波：</strong>过去11年，我们一直聚焦教育领域。教育赛道本身有它的特殊性，所以今天在这个场景下，我想谈得宽泛一点。您这个问题提得很好，在我看来，当下遇到的卡点或者难点，来源于几个矛盾。</p>\n  <p>第一个矛盾点是目前技术突破的根本问题：相比于三年、五年之前，目前整个具身智能虽然取得了长远的发展，但泛化能力依旧远远不足，这就导致各个行业落地应用非常“磨人”。因为每进入一个新领域、新场景，都需要组建团队专门去做优化、做适配，无论是对做本体的、还是做大脑的厂商来说，都是一个非常煎熬的事。而想要实现规模化效应，最好是有标准体，但目前的标准体还不足以适配各种场景，这也是行业里一个突出的问题。</p>\n  <p>第二矛盾点是来自国内市场的业态环境高度内卷：在刚才讲的大基础问题没有解决的前提下，大家就算切入一个细分领域，也容易一窝蜂涌上，但细分领域里其实有很多问题不是靠扎推上就能解决的，这样到最后只会出现本体利润持续压缩，而大脑端却不能适配需求的局面。所以我们经常讲，现在行业状态是有点“高不成低不就”，看起来场面很热闹，唱歌跳舞讲故事、前空翻后空翻这些演示效果大家都做得很好，但本体的发达不代表机器人的“智能大脑”真正成熟<strong>。</strong>我的判断是，在还没有出现具备突破性、可泛化的具身大脑能力的阶段&nbsp;，当然或许三到五年内有可能实现，大家确实需要高度专注在一个细分领域。比如刚才讲到我们在教育行业，其实拼的既不是机器人本体硬件性能，也不是单纯的大模型软件能力。AI+教育领域本身有极强的专业壁垒，比如课程权威性、课堂里面教育理论的交互专业性，都是很深的门槛。这些能力，并不是一个做本体的公司或者一个其他领域切进来的公司能快速做好的，有非常多很磨人的点，需要我们在垂直领域持续打磨、啃下一个个细碎复杂的实际问题。</p>\n  <p>还有一个矛盾点，就是现在整个行业太焦虑、或者说太功利了，觉得好像这个事情需要一日千里地做。但无论是底层技术突破，还是行业落地渗透，客观节奏本就很难这么快。我想问在场各位：有几个人真正深度上手体验过Claude、切身感受过它能力的，有多少人？我之前做过调研，其实并不多。大家日常接触到的豆包、Kimi和DeepSeek，其实并不能代表当前 AI 能力的全貌。所以从这个角度看，整个行业，还是有些操之过急了。</p>\n  <p><strong>郑佳：</strong>如果从个人使用体验看，我遇到的卡点可能更接近普通消费者的感受：我们往往对大模型抱有较高期待，希望它能够像宣传中那样“足够智能”。但在实际使用中，任务描述是否清晰、应用场景是否细化、背景信息是否完整，都会直接影响输出质量。缺乏充分事实和语境补充时，模型给出的信息就很难具备稳定的参考价值。</p>\n  <p>从我服务的数据类和人工智能企业来看，一个越来越明显的趋势是：许多企业的技术和产品仍在持续打磨，但与之相关的潜在纠纷、责任争议以及行政监管，已经逐步前移并进入实际业务过程。尽管我国目前尚未出台统一、系统的人工智能专门立法，但在数据合规、具身智能出海以及具体落地场景中的责任认定等方面，已经出现了大量值得企业高度关注的规则讨论与实践问题。</p>\n  <p>目前，数据与人工智能融合产业普遍关注的第一类问题，是责任配置。具身智能产品通常不是由单一企业覆盖从研发到交付的全部链条，而是上游供应链、底层模型提供方、技术运维方、产品厂商、下游客户和场景运营方共同参与的生态。各方共同支撑面向消费者的服务，一旦发生人身损害，或出现违法违规的操作与使用，责任应由哪个主体、在何种范围内承担，就需要结合具体角色和行为进行判断：是具身智能厂商，是提供底层模型的基座模型方，是中间技术运维或服务提供方，还是酒店、餐厅等具体场景的管理者？这不是可以简单“一刀切”的问题，而需要结合合同安排、技术控制能力和实际管理职责，作出精细化划分。</p>\n  <p>第二类是数据合规问题，也是我们长期深耕的专业领域。模型与具身智能产业的发展离不开数据，尤其需要持续积累场景数据并开展训练和学习。但企业必须回答几个基础问题：数据来源于何处？公开可见是否就意味着可以用于训练？未被明确禁止，是否就等于取得了充分授权？数据收集、使用和共享的边界在哪里？实践中，一些企业存在“先把模型跑出来，再回头处理数据来源”的误区。等到数据已经大规模进入模型、难以过滤，甚至无法追溯源头时，合规缺陷往往已经沉淀在底层，整改成本和潜在风险都会显著上升。因此，数据合规不能是产品完成后的补充动作，而应当前置到数据治理和模型设计阶段。</p>\n  <p>第三类是证据问题。责任认定需要证据，数据合规同样需要证据。企业能否在业务流程中形成完整、可回溯的记录，并在争议或监管检查中证明自身已履行相应义务，是非常关键的一环。换言之，合规不仅要落实到制度和操作层面，也要落实到证据留存和举证能力上。</p>\n  <p><strong>主持人/乔建龙：</strong>刚才提到的所谓信息数据，这些都是以前互联网或者移动互联网已经有的问题，今天人工智能来了，把它放大。比如众所周知，有一些AI应用企业特别聪明的创业者，在出海过程中公司面临非常复杂的情况，本质上这一块没有预料到，也不能说创业者做错了，只不过之前没有先例而已。</p>\n  <p><strong>郑佳：</strong>这正是当前AI和具身智能企业普遍面临的现实课题。市场竞争激烈，从我观察到的情况看，许多企业一旦形成相对成熟或成型的商业计划，出海几乎就会成为必选项。但进入海外市场后，企业面对的就不再只是中国境内的规则体系，还需要同时应对目的地国家在数据、人工智能等方面的本地监管，以及跨境经营所涉及的数据安全、国家安全等更复���的议题。因此，法律工作者为企业设计出海方案时，不能仅停留在单一法律技术或条文适用层面，而要把业务路径、数据流向、主体架构和不同法域的监管要求放在一起统筹评估。去年一些企业出海事件已经提示我们：传统技术出海所沿用的路径，在AI与具身智能语境下可能面临新的挑战。这也要求企业在产品设计之初，就把跨区域合规与风险应对纳入整体战略，而不是等产品出海后再被动补救。</p>\n  <p><strong>主持人/乔建龙：</strong>咱们刚才这一轮聊的是落地时候最大的卡点，只是聊了Demo的问题，还有一个问题非常关键，就是如何规模化，比如从Demo走到日常运营，包括像银河通用讲的可以几十小时，这个非常关键。还有一个泛化，它可能是重要的问题之一，导致具身没有在各个场景里真正落地，或者落地的深度有限。所以我想换一个问法，从闵总开始：您觉得具身智能的ChatGPT时刻来了吗？刚才前面有一个PPT上，我看到有这么一行字。</p>\n  <p><strong>闵海波：</strong>我个人判断远远没有到来。从目前各个行业的应用来看，每个行业有自己的切入点，不过 GPT 近期的一些相关工作确实让人眼前一亮。原来我们认为，在空间状态下这些数据很难像语言大模型一样，具备一定的泛化能力，但实际上GPT的相关研究成果，打破了这类固有认知。目前这还停留在学术探讨阶段，它究竟能够泛化到哪些程度，还需要产业实践进一步验证。</p>\n  <p>我觉得这件事情对行业来说有利有弊：利好在于，它从方法论上打破了原来的一些认知障碍；但挑战同样客观存在：比如说对于纯粹做具身大脑的大模型企业来说，原来投入了大量的资金，到最后某一天却发现被降维打击了，那前期投入的价值将会面临拷问。当然爱宾果并不主做大脑端，我们有相关布局，而且聚焦在教育领域的落地应用，前面也提到，教育具身智能赛道不会轻易被单一技术迭代直接替代。我相信，这也是深耕具身智能大脑类的公司，包括银河通用等等一些企业，正在思考的点。</p>\n  <p><strong>主持人/乔建龙：</strong>那像咱们公司，在日常运营的时候，怎么把一个Demo落到一个可以交付的、并且可以被用户信赖的长期使用的产品？你们做了哪些工作？</p>\n  <p><strong>闵海波：</strong>我们场景非常聚焦，核心是教学场景，重点围绕机器人助教、人类老师和学生三者之间的协同交互展开。我们要解决的根本问题，是怎么样把课程融入，机器人该在什么时候介入——是讲授知识点、答疑解惑、组织讨论，还是感知识别学生的课堂状态。我们并不大量关注精细化操作问题，重心更多放在人和人的交互与察言观色上，它处理这些问题很聚焦。当然不是说我们做得足够好，但我认为一旦把场景和问题相对聚焦化、相对垂类化，是有机会做出一款还不错的、扎实体验的产品。</p>\n  <p>回到前面聊到的泛化能力，客观来讲，我们这套能力是为教学场景量身打造的；在商超等其他场景，就需要重新适配调校。我们面向C端的智慧光、小时光系列产品，目前正在和各大文商旅做结合落地布局。</p>\n  <p><strong>主持人/乔建龙：</strong>非常实诚的回答。我也问一下马总，咱们在落地的过程中，从Demo到真实的运营，有没有哪一个时刻让你印象特别深刻，好像它真的跨越了Demo阶段，能够放心把它交给消费者使用？</p>\n  <p><strong>马靓婧：</strong>这是非常深入的问题。从2024年开始，非常多的机器人在帮助引流方面做一些表演的内容，效果都还是不错的，大家不管是在春晚还是各种场景上都看到了。像我们现在做的智魔方的解决方案是为消费者提供真实服务，从做咖啡、啤酒等等很多品类，来服务大家的日常生活。让我印象比较深刻的是，智平方智魔方是在2025年底的时候发布的，在这之前，我们一直都是一个在展会上的Demo，给大家体验机器人怎么做长程任务的、它的泛化能力怎么样。现在来看，我们其实在智平方智魔方诞生的时刻，就已经完全跨越了从Demo到量产的阶段：第一是我们自己自研模型，第二硬件也是我们自己的，硬件的稳定性加上模型的不断学习能力，再配合智平方智魔方的服务场景落地，三者从机器人领域来看是缺一不可的。</p>\n  <p>也可以做一个比喻：我们以前有PC、有智能手机、有智能汽车，智能终端发展到现在的智能机器人，未来所有机器人企业的目标一定是机器人进入家庭，来融入万亿级的市场。手机和汽车的量产是对数以万亿的普通消费者，机器人未来也是这样的。硬件的稳定性是未来规模化铺设到不同场景的核心，再协同我们自己更聪明的模型，在各种真实场景中，不管是文商旅、工业制造、公共服务，都能转化成真实生产力，持续去创造价值。</p>\n  <p><strong>主持人/乔建龙：</strong>我也问一下刘总。刚才两位创业者在聊的过程中，我感觉他们更像是AI Native的科技创业公司，可能时刻面临着巨头环伺的黑暗森林的环境，比如刚才提到的GPT的一个模型，还有隔壁的Claude，据说他们在训练过程中也混入大量的真实世界的语料，有一种危机感。但好像你们是最不怕的，因为技术越成熟，你们越可以直接拿来用。所以我想问问，你们有一个非常重的活在哪，就是在线下运营这一块，这也是非常重要的问题，我想看看您从技术的Demo到最后运营有哪些卡点，你们怎么解决的？</p>\n  <p><strong>刘理：</strong>帮主问了一个非常好的问题。刚刚闵总也提到了，在座的比如用Claude，为什么没有那么多人用？当然一方面因为有人在封路，但另外一方面，其实现在我们的AI产品也好、具身也好，门槛还是比较高的。我们虽然不做机器人和具身，但我们做一些空间解决方案，我们想怎么能够低门槛地帮助客户去实现他想要的解决方案和效果。</p>\n  <p>举个例子，我们在做空间视觉这块。视觉其实是很老的命题，这么多年很多人都在做，但真正到了一栋楼宇、一个园区，去做智能化管理的时候，要么去重新更换一批AI摄像头，派一个团队去实施和部署，实现想要的效果，但这个成本会非常高，也不是大多数现在存量空间的客户能够承担的。所以后来我们选择了一套边缘算法的解决方案，可以通过很轻量化的成本部署，去整合现有所有摄像头的信号���在里边做算法计算。如果所有信号你都上大模型，让大模型帮你做，那Token是烧不起的，成本太高，所以一定要有边缘端的快捷轻量化的算力实现，这是边云结合的。</p>\n  <p>再往下一步做这个东西之后，可能大家最近也看到一个小视频：一个商场的喷淋对着一个烧烤店的广告牌去喷，广告牌上面有火焰，因为广告牌又有一点温度，温感加视觉，它一看就开始往那喷。这个东西在千丁做的视觉上肯定不会出现，因为就是经过非常多的实景训练。所以回到我们讲的规模化应用一个技术，我觉得最重要的是实现一个低门槛：很低的成本，而且即使是小白，通过快速部署上手，可以不懂AI、不懂视觉、不懂具身，一上手就可以弄得很好，这是从Demo走向未来的一个最关键的要素。</p>\n  <p><strong>主持人/乔建龙：</strong>问一个更细的问题：咱们在面对模型和解决方案选型的时候，比较关注什么？因为我感觉你们有一个非常大的优势——龙湖的比如商业集有大量成熟的数据，理论上不一定需要一个大参数的模型，可以用比较小的模型就可以解决，这个天然在成本上、应用上有优势。但是你们选的过程中会看重什么？成本优势，还是模型只要过了咱们开玩笑说DeepSeek画的一条斩杀线就可以了？</p>\n  <p><strong>刘理：</strong>这是很好的问题。实际我们运营过程当中会发现，针对不同的场景，模型选型还是有很大差异的。我们自己还有一条业务线是做空间研发，生图、生成施工图效果图这一块。这块我们跑下来之后，还是发现得用一些国外的闭源模型才能实现我们想要的效果；但是刚刚说的云端的图像识别处理，用一些开源的国内的模型就完全够用。所以我觉得企业在真正选用AI解决方案的时候也要思考：不见得一定要用功能最强大的、或者最TOP的模型去实现你的功能，其实有些很好用的开源本地化的部署，可以解决大多数企业70%、80%的问题。</p>\n  <p><strong>主持人/乔建龙：</strong>这个问题收个尾：咱们在法律层面上，有没有看到因为法律问题导致很多挺好的产品，没有办法从技术或者产品的Demo跑到现实中？您有没有遇到过这种？</p>\n  <p><strong>郑佳：</strong>有遇到过。以酒店送餐机器人为例，在Demo或早期试用阶段，产品功能相对单一，可能只承担简单导览、物品取送等任务，从功能适配上看似没有明显问题。但一旦进入量产和规模化部署阶段，厂商通常会提出更高的数据需求：希望汇总设备数据并进行云端处理，让机器人承担更多角色，例如实时采集消费者信息、大堂音视频与对话内容，记录服务轨迹、评估送餐品质等。随着这些数据不断汇聚并形成用户或服务画像，供应商还可能希望将其用于其他商业化场景。</p>\n  <p>但很显然，这与产品最初Demo阶段设定的功能目的、数据处理范围及授权场景已经不再匹配，企业需要承担的合规义务也会随之显著增加。早期试用场景中，产品的部署条件、用户授权和功能边界相对简单；一旦应用范围扩大，企业基于商业目的收集更多信息的动力也会增强，相应的告知同意、数据安全、权限控制等合规要求必须同步升级。市场影响越大、部署规模越广，社会责任与合规责任也越高。与此同时，我国相关规则还会根据用户数量、应用场景及其风险特征设置差异化义务，多项要求可能层层叠加。因此，一个Demo要成长为规模化、现象级产品，过程中必然会面对政策和合规门槛。真正需要解决的，不是等产品做大后再补合规，而是让数据治理能力与商业扩张目标同步成长。</p>\n  <p><strong>主持人/乔建龙：</strong>就是你的信息合规的匹配度要满足你对未来的野心。如果你想做一个全球化的企业，你应该从现在就要考虑好信息的合规、数据的安全。</p>\n  <p><strong>郑佳：</strong>所以，合规意识应当在产品设计阶段就被嵌入，而不是等到规模化落地后再补做。企业需要在功能、数据和商业目标设计之初，为后续扩展预留合规空间。</p>\n  <p><strong>主持人/乔建龙：</strong>最后一个问题主要给到三位创业者，我换一个角度：假如现在有一些企业是你们的潜在客户，他们想用你们的产品或者技术解决方案的时候，应该做好哪些心理准备？比如说最简单的，咱们对自己产品特别有信心——你们拿着钱来就行，我全帮你搞定了；或者咱们也要挑一挑，你们和我们的产品可能暂时不合适。你们会怎么跟客户解决这个问题？</p>\n  <p><strong>刘理：</strong>我们的客户多数都是比较大的国央企的企业，包括一些地产的企业。这个行业比较有意思，我们行业经常开玩笑，说它其实在上一个互联网时代、上一个移动互联网时代都没有赶上，我们现在叫“老登”的一个行业。但“老登”的行业其实现在也有很大的AI和智能化的焦虑，因为进入到存量的时代，所有的精细化运营都要去做，这对于很多企业来讲，确实需要一步步去实现。</p>\n  <p>我们针对不同客户会有不一样的解决方案，有一些确实是从比较基础的开始：最早的数据治理、主数据的搭建、整个管理系统的改造，再到前端用户界面，到空间智能这一套，是一个循序渐进的过程。所以尽管我们的客户可能也不缺钱——我们经常也跟客户讲，很少在价钱上有这样的问题——但我们会告诉客户，可能你需要先做好什么，再做好下一步，我们也不希望做一个空中楼阁式的演示，或者一个飘在空中的解决方案。所以我自己有一个说法：凡是不能产生ROI的解决方案都是耍流氓。一句话总结就是这样。</p>\n  <p>我们针对不同客户会有不一样的解决方案，有一些确实是从比较基础的开始：最早的数据治理、主数据的搭建、整个管理系统的改造，再到前端用户界面，到空间智能这一套，是一个循序渐进的过程。我们也不希望做一个空中楼阁式的演示，或者一个飘在空中的解决方案。凡是不能产生 ROI 的解决方案都是耍流氓。</p>\n  <p><strong>主持人/乔建龙：</strong>马总，你们的客户，希望他带着什么预期，或者摆正什么样的心态来面对？</p>\n  <p><strong>马靓婧：</strong>我们本来就是一个交钥匙工程的解决方案。首先补充一下整体稳定性，因为大家会担心机器人是不是稳定。我刚从深圳回来，参加完APEC全球非正式领导人会议，我们有大概20多个点位，在深圳不同的地点服务来自全球各地的客人；还在新闻中心有7台机器人连续7天稳定运行，服务近5000名中外记者，累计出品上万杯饮品。包揽本届APEC生产力型通用智能机器人服务场景覆盖种类最多、实际部署数量最多、服务人次最多三项“第一”。</p>\n  <p>之前我们一直会说，交钥匙工程，客户只要给我电，我都能做适配。很多客户其实还会有疑虑，但这次我们是经受过了国家级的安全网络考验，包括国家顶会的考验，我们入场的时候是端到端的设备和产品，稳定性和整体实力都有所体现。</p>\n  <p>实际上大家会有想知道：你整体的解决方案放到场景中，需不需要人？智魔方其实是无人店铺，，但我们把这个东西做得非常轻量化，目前可以一键开机使用。我们所有的远程团队，非常轻量化地做一些支持，所以现在我们的店铺里面没有工程师，都是机器人自己在不断稳定地自主运营，跟我们在新闻中心、在这些国家的大型会议中是一样的服务内容。</p>\n  <p><strong>主持人/乔建龙：</strong>闵总您的答案是什么？因为我发现我们做了很多公益的，免费给教育学校使用，咱们呢？</p>\n  <p><strong>闵海波：</strong>我们对这部分的看法跟您理解是一样的，最好做成标品和交钥匙工程。我们总结有三个关键词：炫酷、实用、减负。针对教育场景，如果没有特色、没有炫酷的特性，很难打动客户。在建立第一印象之后，实用和减负才最重要。实用就是一定要有非常真实的价值，不能纯粹就是唱歌跳舞讲故事，没有实际的用途；要深度贴合课堂教学实际需求，切实赋能教学环节。还有一点就是产品真正给老师减负，为一线教师降低工作压力。教学工作本身很繁琐，如果增加了使用者的负担，即便产品本身再好，也很难真正走进校园大规模落地。这既是我们行业实践下来的切身感受，也是我们对自身产品的核心要求。</p>\n  <p><strong>主持人/乔建龙：</strong>好，感谢各位的分享。时间有限，跟你们几位聊下来之后，刚才咱们提到一个词——特卷，整个行业，这个没有办法，这就是现实情况。但我发现每一个企业，还有咱们律所接触到的这些客户，都搭了一个特别独特的场景，这是过去新的技术来的时候好像不太一样的地方。比如移动互联网只有第一名，吃得撑，第二名苟活，没有第三名；但是AI来了之后，好像每个人都能找到独属于自己的机会，这个时代特别让人激动，非常值得期待一个明天。我们这一场的圆桌就聊到这，感谢各位！</p>",
-      "category": "tech",
-      "published_at": "2026-12-03T09:52:09+00:00",
-      "fetched_at": "2026-12-03T23:26:42.733864+00:00",
-      "fingerprint": "fe0464a2fddf474c"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "平台红利见顶，出海DTC品牌如何拿回品牌主权？｜超级会氪厅嘉宾金句",
-      "url": "https://36kr.com/p/4096166005146375?f=rss",
-      "summary": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261203/v2_c37fcfc47a9f4c1481876c051052c144@6385117_oswg971236oswg1080oswg640_img_jpg?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p>当平台红利见顶，独立站的价值加速凸显：客单价更高、毛利更厚，更关键的是，用户数据、品牌认知和复购关系第一次沉淀在品牌自己手里。越来越多出海企业意识到，<strong>DTC不再只是一条渠道的取舍，而是品牌主权的重新确立。行业的底层逻辑，正从“借船出海”转向“造船出海”。</strong></p>\n  <p>2026年11月24日，36氪「深水规则」·出海系列超级会氪厅第四场落地杭州。围绕“出海DTC品牌——全球增长新范式”这一主题，赛文思SEVENS创意合伙人王柏林、乐歌股份跨境平台经理钱安东等一线出海实战操盘手，分别从DTC全渠道增长、独立站渠道分配与复购机制等视角，与台下数十位出海企业代表展开深入探讨。&nbsp;</p>\n  <p>这场关于DTC与品牌主权的深度碰撞，值得更多出海从业者关注。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261203/v2_245bccd43e984ba7856da34709b361c2@6385117_oswg8473794oswg2251oswg5250_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p>&nbsp;</p>\n  <p>&nbsp;</p>\n  <p>以下为本场嘉宾的金句分享。</p>",
-      "category": "tech",
-      "published_at": "2026-12-03T10:12:00+00:00",
-      "fetched_at": "2026-12-03T23:26:42.733857+00:00",
-      "fingerprint": "43e58486553e891e"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "独家｜字节Seed首次分享大模型技术思考和路线",
-      "url": "https://36kr.com/p/4096279477109254?f=rss",
-      "summary": "<p><strong>文｜邓咏仪 张雨忻</strong></p>\n  <p><strong>编辑｜张雨忻</strong></p>\n  <p>今年7月的Seed内部会议上，字节跳动高层明确“不蒸馏”引发关注。但他们怎样做出这个决定，有哪些考虑，并没有太多公开信息。</p>\n  <p>《智能涌现》了解到，字节跳动Seed管理层朱文佳今天在2026字节跳动奖学金活动的现场进一步回应了Seed为什么不蒸馏：一方面是难以持续，价值越来越低；另一方面在于，蒸馏会让团队无法获得连贯、完整的方法论和经验，很难做出创新成果。</p>\n  <p>朱文佳说，坚持自研也有风险，如果技术掉队或做不到领先，公司也可能陷入非常被动的境地，或者付出沉重的代价，但“AGI发展还在序幕阶段，如果现在选择走捷径拿结果，很难接近智能上限。”</p>\n  <p>“无论如何，我们希望字节是一家有信念和勇气的公司。”他说。</p>\n  <p>在这次分享中，朱文佳还解释了字节为何不投资外部通用大模型公司、全力押注Scaling，怎么探索AI的下一步发展，以及怎样打造适合AGI的组织环境等。</p>\n  <p>这是Seed成立以来，第一次有管理层对外系统分享大模型技术思考和路线。</p>\n  <p>在他们看来，AGI是不同以往的创造，未来的发展空间可能会超出所有人的想象，包括但不限于治愈疾病、发现新材料、揭示新的物理规律、探索宇宙更多的奥秘......创造的价值难以估量，让他们“坚定地选择投身AGI浪潮，追求智能上限。”</p>\n  <p>这解释了字节为什么持续加大AI方面的投入。据彭博社5月报道，字节管理层考虑将今年资本开支提高到700亿美元，2027年进一步上调到1000亿美元——相当于2025年的4倍。</p>\n  <p>资金只是字节在AI方面的一部分投入。朱文佳说，他们还在组织层面投入大量精力，“什么样的组织环境有利于让AGI涌现，就朝什么方向努力。”</p>\n  <p>Seed从成立以来就是独立建制，负责人直接向最高管理层汇报，团队成员还拥有独立的“豆包股”激励机制。</p>\n  <p>2025年初，Seed专门设立前沿AI探索部门Seed Edge，并取消该部门OKR和绩效考核。朱文佳说，“就是希望长期探索可以被充分地保护”。到现在，Seed Edge已孵化出多项有影响力的成果，进一步拓宽字节AI研究的深度和广度。</p>\n  <p>比如2025年10月，Seed Edge研究员开源预训练模型Ouro，用Loop Transformer反复调用同一组网络层，增加计算深度提升模型能力。近一年后，有报道称GPT-6 Astra采用类似架构，这条路线受到更多关注。数月前，Seed还发布超长程评测集EdgeBench，发现了Agent在真实环境中学习的新Scaling Law。</p>\n  <p>朱文佳坦言，字节目前与Frontier Lab（如OpenAI、Anthropic）仍有比较明显的差距，但就算没有十足把握能做到全球领先的水平，字节也愿意付出很多努力和行动，“如果希望摸到智能上限，无论技术还是组织层面，都必须要求自己逼近一家公司的极限。”</p>\n  <p>以下是我们整理的朱文佳今天分享的25条要点。</p>\n  <h3><strong>内部讨论过蒸馏，最终决定不做</strong></h3>\n  <ul>\n   <li>Seed内部讨论过蒸馏：如果想在几个月内快速发布能力比较强的模型，蒸馏是最容易的选择；但AGI的发展还在序幕阶段，如果选择走捷径拿结果，会带来长期问题，最终决定不做。</li>\n   <li>蒸馏难以持续。未来模型thinking过程的可读性会下降，模型的思考可能更多都在潜空间里完成，能拿到的thinking数据会比较古怪，蒸馏的价值越来越低。</li>\n   <li>蒸馏会掩盖模型研发中的反馈信号。在post-train加入大量高质量的蒸馏数据，pre-train相关工作质量就难以分辨和归因。加几个T的蒸馏数据，模型能力会快速提升，但在不知道这些数据具体如何构造的情况下，也就失去了技术上的探索机会，无法积累经验和方法论。</li>\n  </ul>\n  <h3><strong>不投其他模型公司，集中资源押注Scaling</strong></h3>\n  <ul>\n   <li>算力和数据不断Scaling，是打开智能上限的必要条件。整个过程需要大量资源投入，只有把有限的资源集中，才有可能看到最大规模的Scaling带来的智能涌现。所以字节没有分散资源去投资任何一家通用大模型公司。</li>\n   <li>Seed下一代模型参数规模要显著做到更大，让模型有更强的学习能力，捕获训练数据中稀疏的高价值信号，算力、数据规模、稳定性、训练效率都要跨上一个台阶。</li>\n   <li>大规模的模型训练，需要大幅增加高质量数据才有意义。为了支撑、匹配模型尺寸的Scaling，Seed在自建数据管线、合规采买数据方面投入大量资源，积累数据构造、筛选上的经验，为长期自研打基础。</li>\n   <li>国产卡未来会为大规模训练提供关键支撑。字节很早就在国产卡上完整跑通了预训练。2025年开源的Seed-OSS，预训练工作就是在国产卡上完成的，这个过程积累了大量经验，后面也会用国产卡训练更大的模型。</li>\n  </ul>\n  <h3><strong>资源不够充沛，提高计算效率才可能有机会</strong></h3>\n  <ul>\n   <li>字节相信Bitter lesson，相信用计算换智能是大模型发展的底层逻辑。</li>\n   <li>据行业推测，目前Frontier Labs的预训练数据量是国内公司的数倍，可能接近200T，至少一半是合成数据，需要大量资源（包括但不限于算力）才能做出来。比如如果想有100T的合成数据，实际上可能需要1000T的推理资源来做。</li>\n   <li>资源不够充沛，提高计算效率才可能有摸到上限的机会。这是Seed研发的一条主线。</li>\n   <li>为了提高计算效率，Seed做过不少原创性技术探索，很多也在推动行业向前发展：2024年开源VeRL框架，现在是大模型RL训练的主流开源基础设施之一；2024年底提出Hyper-Connections，将单一残差流扩展为多流并行架构，催生了DeepSeek的mHC等方案。</li>\n   <li>今年，Seed在计算效率方面的重要工作，是持续探索训练更大规模的模型，积累相关工程经验，进一步提升训练稳定性，同时不断优化低精度训练。</li>\n  </ul>\n  <h3><strong>下一代智能，要迈入真实世界</strong></h3>\n  <ul>\n   <li>AI的下一发展阶段，会走向真实世界，探索尚无标准答案的未知领域，从与真实世界的交互反馈中获得更多信息和智能。字节正从加速科学发现、探索持续学习、Physical AI等方向，探索下一代智能。</li>\n   <li>近期Seed可能会公布生物领域最新成果：通用模型可以驱动专业的科研工作流，完成多个目标蛋白质分子的设计，不仅是数字模拟，也成功通过了外部的CRO验证，其中部分工作建立在Seed之前开源的Protenix之上。</li>\n   <li>字节正在试水AI for Science的产业化：AI制药团队正在主导负责Anew Labs，以独立公司的形式运作。目前他们正在推进4条临床前阶段的自研药物管线。</li>\n   <li>字节也在探索通用机器人VLM，路线类似OpenAI：目前已有未披露的阶段性进展，直接基于Seed通用基座模型训练，不做类似增加action expert的模型架构修改，让基座模型能直接认知环境，输出机器人可执行的动作指令，而且保持了VLA的低时延优势。</li>\n  </ul>\n  <h3><strong>组织也要为AGI的涌现做好准备</strong></h3>\n  <ul>\n   <li>AI进展日新月异的节奏下，如果还希望摸到智能上限，无论技术还是组织层面，都必须不断逼近一家公司的极限。</li>\n   <li>组织层面，Seed在不断思考和迭代，努力为AGI的涌现创造一个合适的组织环境。宗旨是什么样的组织环境有利于AGI涌现，就朝什么方向努力。</li>\n   <li>适合AGI涌现的组织环境，大概率具备几个特点：好的想法能被激发、有价值的信号能被快速复现和规模化、长期探索能够被充分支持和保护等。</li>\n   <li>去年，Seed专门设立前沿AI探索部门Seed Edge，取消OKR和绩效考核，希望长期探索可以被充分地保护。为了让信息尽可能流动，激发好的想法，建立通畅的反馈链路，Seed还做了更多尝试。</li>\n   <li>比如定期举办全员Catch-up，进行充分的内部交流；发起“Sharp Eye”，直接指出业务或流程问题，推动问题解决；组织Seed Talk，邀请技术同学分享各自的研究和经验，激发更多想法。</li>\n  </ul>\n  <h3><strong>投身AGI浪潮，需要信念和勇气</strong></h3>\n  <ul>\n   <li>字节刚成立时，创始团队自学写了第一版个性化推荐引擎，成为全球最早把推荐算法应用于主要产品的公司之一，通过技术创新解决了移动端信息分发效率低的痛点。</li>\n   <li>技术驱动在今天更重要，如果AGI能够实现，可以帮助人们治愈疾病、发现新材料、揭示新的物理规律、探索宇宙更多的奥秘....创造的价值难以估量。因此字节坚定地选择投身AGI浪潮，追求智能上限。</li>\n   <li>AI发展的另一面，是更快的变化和更大的不确定性，字节没有十足把握能做到全球领先的水平。坚持自研，如果掉队或者做不到领先，公司也可能要陷入非常被动的境地，或者付出沉重的代价。</li>\n   <li>但无论如何，还是希望字节是一家有信念和勇气的公司。在这次人类历史上重要的技术浪潮里，敢于坚持自己的初心，保有信念和勇气。</li>\n  </ul>\n  <p>&nbsp;</p>",
-      "category": "tech",
-      "published_at": "2026-12-03T10:15:22+00:00",
-      "fetched_at": "2026-12-03T23:26:42.733844+00:00",
-      "fingerprint": "134d12169f64b43c"
-    },
-    {
-      "source": "少数派",
-      "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
-      "url": "https://sspai.com/post/119930",
-      "summary": "OpenAI 推出 GPT-6.2 Cyber 网络安全模型、Wine 原生支持 Apple Silicon 等。<a href=\"https://sspai.com/post/119930\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-02T23:35:33+00:00",
-      "fetched_at": "2026-12-03T23:26:40.913939+00:00",
-      "fingerprint": "8e56f34475beaa58"
-    },
-    {
-      "source": "少数派",
-      "title": "Oura Ring 5 体验：一枚替代不了手表的戒指",
-      "url": "https://sspai.com/post/119957",
-      "summary": "设备换了一代又一代，真正决定生活走向的，始终还是屏幕之外的我自己。<a href=\"https://sspai.com/post/119957\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-03T04:01:31+00:00",
-      "fetched_at": "2026-12-03T23:26:40.913934+00:00",
-      "fingerprint": "5f2cdb62bb045f9d"
-    },
-    {
-      "source": "少数派",
-      "title": "新玩意 257｜少数派的编辑们最近买了啥？",
-      "url": "https://sspai.com/post/119988",
-      "summary": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ...<a href=\"https://sspai.com/post/119988\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-03T12:14:00+00:00",
-      "fetched_at": "2026-12-03T23:26:40.913928+00:00",
-      "fingerprint": "110257a36192c8d2"
-    },
-    {
-      "source": "少数派",
-      "title": "又一年 App Store Awards 年度应用揭晓，我们和获奖开发者聊了聊",
-      "url": "https://sspai.com/post/119984",
-      "summary": "又到年末，一年一度的2026年AppStoreAwards年度应用大奖如期而至。今年，中国大陆地区的AppStore编辑从19款入围作品中选出了五款，四个app奖项分属iPhone、iPad、Mac和 ...<a href=\"https://sspai.com/post/119984\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-03T14:05:35+00:00",
-      "fetched_at": "2026-12-03T23:26:40.913919+00:00",
-      "fingerprint": "821a7110081478b7"
-    },
-    {
-      "source": "澳元兑人民币 (AUD/CNY)",
-      "title": "1 AUD = 4.4059 CNY ↓-0.15%",
-      "url": "https://www.frankfurter.app/2026-12-03?from=AUD&to=CNY",
-      "summary": "<div>参考日期: <b>2026-12-03</b></div><div style=\"font-size:24px;margin:6px 0;\"><b>1 AUD = 4.4059 CNY</b> <span style=\"color:#5cb85c;font-size:14px;\">↓ -0.0068 (-0.15%) 贬值</span></div><div style=\"color:#888;font-size:12px;\">数据源: 欧洲央行 (frankfurter.app)</div>",
-      "category": "rate",
-      "published_at": null,
-      "fetched_at": "2026-12-03T23:26:38.959116+00:00",
-      "fingerprint": "e40edc375260caeb"
     }
   ]
 }
