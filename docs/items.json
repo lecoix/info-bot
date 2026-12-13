@@ -1,7 +1,207 @@
 {
-  "updated_at": "2026-12-12T13:28:31.083635+00:00",
-  "count": 187,
+  "updated_at": "2026-12-13T11:24:42.722175+00:00",
+  "count": 185,
   "items": [
+    {
+      "source": "BBC World News",
+      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
+      "category": "politics",
+      "published_at": "2026-12-13T03:36:30+00:00",
+      "fetched_at": "2026-12-13T11:24:42.492840+00:00",
+      "fingerprint": "854566d146b42003"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "category": "politics",
+      "published_at": "2026-12-13T00:13:23+00:00",
+      "fetched_at": "2026-12-13T11:24:42.492836+00:00",
+      "fingerprint": "19bc150115308551"
+    },
+    {
+      "source": "BBC World News",
+      "title": "What we know about the deadly Serbia factory blast",
+      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
+      "category": "politics",
+      "published_at": "2026-12-13T06:34:05+00:00",
+      "fetched_at": "2026-12-13T11:24:42.492830+00:00",
+      "fingerprint": "f8d4a15620189699"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+      "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+      "category": "politics",
+      "published_at": "2026-12-13T10:38:08+00:00",
+      "fetched_at": "2026-12-13T11:24:42.492820+00:00",
+      "fingerprint": "38fbe20c5917b4c1"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "為何擁抱獨處有助改善心理健康",
+      "url": "https://www.bbc.com/zhongwen/articles/c920xj07mp13o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "「孤獨網紅」推崇獨處時與思緒相伴的時光。科學顯示，他們的觀點或許有其道理——前提是你抱持著正確的心態。",
+      "category": "politics",
+      "published_at": "2026-12-13T10:07:17+00:00",
+      "fetched_at": "2026-12-13T11:24:42.340476+00:00",
+      "fingerprint": "3922d6515993c319"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "中國汽車正在全球取代日本車嗎？相似的劇本，迥異的時代",
+      "url": "https://www.bbc.com/zhongwen/articles/cvn0d7n64djwo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "中國車的全球化，看似在重複四十多年前日本車的劇本，但面對的已是另一個時代。12月9日，美國眾議院通過法案，擬禁止中國汽車在美國進口、銷售甚至生產，禁令至少持續至2042年。一邊是市場份額的歷史性易位，一邊是愈加密集的政策壁壘。中國車企會複製日本的成功路徑嗎？",
+      "category": "politics",
+      "published_at": "2026-12-13T05:02:29+00:00",
+      "fetched_at": "2026-12-13T11:24:42.340471+00:00",
+      "fingerprint": "f5e9ee89b8100306"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "投了500份求職申請仍沒回音：中國頂尖大學優異生的求職之戰",
+      "url": "https://www.bbc.com/zhongwen/articles/cmz6q44729exo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "隨着中國經濟增長放緩，對大學畢業生來說，學歷能帶來更好生活的信念正逐漸瓦解。",
+      "category": "politics",
+      "published_at": "2026-12-13T10:23:03+00:00",
+      "fetched_at": "2026-12-13T11:24:42.340466+00:00",
+      "fingerprint": "3e4989c61450645b"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "美國多地舉行悼念集會，遇害廚師梁傑財的家人呼籲團結",
+      "url": "https://www.bbc.com/zhongwen/articles/c60md77jgkwlo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "至少84個城市在週六（12月12日）舉行了集會，共超過100場，示威者要求追究殺害梁傑財的責任，並改善公共安全。",
+      "category": "politics",
+      "published_at": "2026-12-13T03:35:22+00:00",
+      "fetched_at": "2026-12-13T11:24:42.340461+00:00",
+      "fingerprint": "4688d2089495cec9"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "習近平赴美出席G20峰會：接機規格、貿易、AI、能源等四大看點",
+      "url": "https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "中國國家主席習近平週日（12月13日）上午乘專機離開北京，赴美國邁阿密出席二十國集團（G20）領導人第二十一次峰會。這是習近平今年第二次訪美，也是中美元首今年的第四次會晤。",
+      "category": "politics",
+      "published_at": "2026-12-13T03:08:13+00:00",
+      "fetched_at": "2026-12-13T11:24:42.340450+00:00",
+      "fingerprint": "a4d02b2a5eb390fc"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "The extended Riemann hypothesis",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-13T11:24:41.840440+00:00",
+      "fingerprint": "ec696392d802cf5e"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Ace Music V1 Flash: Local open weight text to song",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-13T11:24:41.840333+00:00",
+      "fingerprint": "912f2cf91e3efce4"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-13T11:24:41.840219+00:00",
+      "fingerprint": "3e80f8f72468b186"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Ask HN: What are you optimistic about?",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-13T11:24:41.840115+00:00",
+      "fingerprint": "625b4eef8d28f76d"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-13T11:24:41.839986+00:00",
+      "fingerprint": "15fe50c743be82b5"
+    },
+    {
+      "source": "The Verge",
+      "title": "Ledger tells Taproot users to move funds",
+      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+      "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-12T17:20:14+00:00",
+      "fetched_at": "2026-12-13T11:24:41.511215+00:00",
+      "fingerprint": "7fd62c39afadbcc3"
+    },
+    {
+      "source": "The Verge",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-12T17:24:57+00:00",
+      "fetched_at": "2026-12-13T11:24:41.511211+00:00",
+      "fingerprint": "145f5dd3b2f3ae57"
+    },
+    {
+      "source": "The Verge",
+      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-12T18:00:00+00:00",
+      "fetched_at": "2026-12-13T11:24:41.511205+00:00",
+      "fingerprint": "a9bb80f03bcf5614"
+    },
+    {
+      "source": "The Verge",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-12T19:13:02+00:00",
+      "fetched_at": "2026-12-13T11:24:41.511196+00:00",
+      "fingerprint": "6cdfccfe5e211bc7"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "雅诗兰黛集团将抗老竞争推进医美前后场景｜最前线",
+      "url": "https://36kr.com/p/4110266226705920?f=rss",
+      "summary": "<p>高端护肤品的科学竞争，正在从单一成分和功效概念，转向更复杂的皮肤生物学机制，以及更接近临床实践的功效验证。</p>\n  <p>12月12日，在第二十一届中国医师协会皮肤科医师年会（CDA）上，雅诗兰黛集团集中展示了旗下雅诗兰黛、海蓝之谜和倩碧三个品牌的科研进展。此次集团带来了27项学术壁报和一项大会口头报告，涉及胶原与多蛋白网络、海洋生物科技、医美联合护理以及肤色管理等方向。此外，集团还披露了一项AI辅助真实世界研究，分析覆盖中国大陆337个城市、约200万条中国女性皮肤评估记录的数据。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_f53110157f4740b38b48ce4c5efd13eb@5922386_oswg483550oswg781oswg520_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">倩碧展台</p>\n  <p>三条研究线索背后，是集团对高端护肤竞争方式的重新理解：产品不仅需要说明使用了什么成分，还需要解释成分作用于皮肤的哪些机制，以及如何通过临床研究证明最终效果。</p>\n  <p>雅诗兰黛品牌的研究方向，是从传统胶原科学进一步拓展至多蛋白网络。集团称，在超过30年的胶原蛋白研究基础上，目前已将研究范围扩展至17种关键皮肤蛋白，其中包括10种胶原蛋白。与此同时，品牌引入人工智能辅助设计的重组弹性蛋白Pro-Elastin，并提出涵盖提拉紧致、淡纹抗皱、弹润饱满三个维度的“90支点建模”评估框架。</p>\n  <p>这些研究计划应用于即将升级的雅诗兰黛智妍胶原霜。与过去围绕胶原蛋白这一单一靶点展开的产品叙事相比，多蛋白网络试图从更完整的皮肤结构出发，解释老化过程中不同蛋白之间的变化。不过，这套评估框架能否形成消费者可感知、可复现的功效差异，仍需后续产品和临床数据验证。</p>\n  <p>海蓝之谜则将研究延伸至医美场景。围绕核心成分神奇活性精萃，集团披露了其在细胞能量、线粒体状态和胶原结构维护等领域的研究进展，并展示了与热玛吉联合使用的临床研究。按照集团披露，在接受相同能量的热玛吉治疗后，联合使用海蓝之谜奇迹晚霜的受试者，在多项面部皱纹和松弛指标上的改善优于对照组。</p>\n  <p>集团还披露了奇迹晚霜、奇迹眼霜与热玛吉分别进行的对比临床研究，并称两款产品在部分皱纹和松弛指标上表现出与相关医美项目相当的效果。</p>\n  <p>倩碧的研究则从传统美白转向更复杂的肤色问题。集团披露，品牌专研成分UP302的研究正在从色素沉着延伸至肌肤黯黄机制，并与医美项目联合应用。集团与上海市皮肤病医院开展的研究，重点观察长波紫外线引发的肌肤黯黄，分别从黑色素、脂褐素和糖化三个维度分析其形成机制。临床应用方面，研究涉及光子嫩肤联合UP302及重组Ⅲ型胶原蛋白的围治疗期管理。</p>\n  <p>从市场环境看，这些研究并非孤立的技术展示。<strong>国家统计局数据显示，2026年1至10月，全国限额以上单位化妆品零售额同比增长5.6%，高于同期社会消费品零售总额1%的增幅。</strong>但增长并不意味着高端品牌可以继续依赖既有品牌认知获得溢价。消费者对功效的要求越来越具体，成分、机制和临床证据正在成为产品竞争的重要组成部分。</p>\n  <p><strong>中国市场对雅诗兰黛集团仍然重要。</strong>集团2026财年在中国大陆实现净销售额30.58亿美元，有机销售额同比增长9%；截至2026年9月30日的2027财年第一季度，中国大陆净销售额同比增长9%（有机口径）。同期，集团全球护肤品类有机销售额增长4%，主要由海蓝之谜和The Ordinary等品牌带动。集团在财报中也将中国市场增长归因于新品创新、既有产品表现及消费者触达投入。</p>\n  <p>因此，CDA上的科研发布，更适合被看作集团产品研发和市场策略的一部分，而不是短期销售增长的直接解释。对雅诗兰黛而言，下一阶段的关键，是将实验室里的蛋白研究、成分技术和临床合作转化为真正具备差异化功效的产品，并通过持续的消费者反馈建立信任。</p>\n  <p>当高端护肤市场逐渐从品牌故事转向功效证据，科研投入本身不再足以构成壁垒。能够形成可重复验证的技术、稳定的产品效果，以及清晰的商业转化路径，才是品牌真正需要回答的问题。</p>",
+      "category": "tech",
+      "published_at": "2026-12-13T06:33:46+00:00",
+      "fetched_at": "2026-12-13T11:24:41.361277+00:00",
+      "fingerprint": "8454f0f5bbad11de"
+    },
+    {
+      "source": "少数派",
+      "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
+      "url": "https://sspai.com/post/118271",
+      "summary": "如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？<a href=\"https://sspai.com/post/118271\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-13T02:48:46+00:00",
+      "fetched_at": "2026-12-13T11:24:39.556865+00:00",
+      "fingerprint": "ded02c6f915d2d4f"
+    },
     {
       "source": "BBC World News",
       "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
@@ -1651,226 +1851,6 @@
       "published_at": "2026-12-07T02:32:45+00:00",
       "fetched_at": "2026-12-07T05:54:35.048654+00:00",
       "fingerprint": "fa937eb4fb0dcc8d"
-    },
-    {
-      "source": "BBC World News",
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-      "category": "politics",
-      "published_at": "2026-12-05T10:04:08+00:00",
-      "fetched_at": "2026-12-06T05:32:02.977450+00:00",
-      "fingerprint": "4148ddd94ea90e07"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "category": "politics",
-      "published_at": "2026-12-06T03:21:21+00:00",
-      "fetched_at": "2026-12-06T05:32:02.977446+00:00",
-      "fingerprint": "29736c0cc5db0efa"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
-      "category": "politics",
-      "published_at": "2026-12-06T03:04:45+00:00",
-      "fetched_at": "2026-12-06T05:32:02.977443+00:00",
-      "fingerprint": "9d250f0c64fef8b3"
-    },
-    {
-      "source": "BBC World News",
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "category": "politics",
-      "published_at": "2026-12-05T21:48:29+00:00",
-      "fetched_at": "2026-12-06T05:32:02.977436+00:00",
-      "fingerprint": "b957c5cd42e58a3e"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "AI人工智慧能破解數學界最大謎團，但誰有資格獲得100萬美元獎金呢？",
-      "url": "https://www.bbc.com/zhongwen/articles/crpdw62973w3o/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "數學家與AI合作破解了數學屆中歷史最悠久的難題之一——黎曼猜想，但功勞歸誰呢？",
-      "category": "politics",
-      "published_at": "2026-12-06T02:18:53+00:00",
-      "fetched_at": "2026-12-06T05:32:02.875060+00:00",
-      "fingerprint": "22b8f2b8956f75de"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "OpenAI與Anthropic表示，其研究發現促使美國發布加密技術警告",
-      "url": "https://www.bbc.com/zhongwen/articles/cr5y14z96pgeo/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "這兩家公司表示，他們發現了安全系統中的漏洞，並已將此情況揭露給美國國家安全局。",
-      "category": "politics",
-      "published_at": "2026-12-06T04:35:43+00:00",
-      "fetched_at": "2026-12-06T05:32:02.875052+00:00",
-      "fingerprint": "ef6cf0b78de1ad1a"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "巴基斯坦礦井遭武裝份子攻擊 八人死亡，包括三名外國人",
-      "url": "https://www.bbc.com/zhongwen/articles/c5n4e8rjner8o/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "位於巴基斯坦俾路支省（Balochistan）的礦區遭到攻擊，死者包含外國人，另有數十人被劫持為人質。",
-      "category": "politics",
-      "published_at": "2026-12-06T04:21:30+00:00",
-      "fetched_at": "2026-12-06T05:32:02.875044+00:00",
-      "fingerprint": "653e995cfaeee2e1"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Open Music Theory",
-      "url": "https://viva.pressbooks.pub/openmusictheory/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-06T05:32:02.483636+00:00",
-      "fingerprint": "ffaa0bcc13aff0eb"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-06T05:32:02.483575+00:00",
-      "fingerprint": "0125f82617943e2f"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "The bitter lesson for agent memory",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-06T05:32:02.483503+00:00",
-      "fingerprint": "9d0b38f897316284"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-06T05:32:02.483438+00:00",
-      "fingerprint": "4dc1b7a8c0508de0"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-06T05:32:02.483354+00:00",
-      "fingerprint": "6f962f2646f30c06"
-    },
-    {
-      "source": "The Verge",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-05T19:49:32+00:00",
-      "fetched_at": "2026-12-06T05:32:02.159052+00:00",
-      "fingerprint": "5eba77a44ffc04eb"
-    },
-    {
-      "source": "The Verge",
-      "title": "Fortnite launches its ‘next era’ with a new way to play",
-      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-      "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-05T20:33:04+00:00",
-      "fetched_at": "2026-12-06T05:32:02.159048+00:00",
-      "fingerprint": "46f61d842503b95b"
-    },
-    {
-      "source": "The Verge",
-      "title": "Yo, one of the most pointless apps ever, is back",
-      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-      "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-05T20:55:57+00:00",
-      "fetched_at": "2026-12-06T05:32:02.159044+00:00",
-      "fingerprint": "3579eb256111758c"
-    },
-    {
-      "source": "The Verge",
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-05T22:46:47+00:00",
-      "fetched_at": "2026-12-06T05:32:02.159033+00:00",
-      "fingerprint": "ea1ea82aff364a7e"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "半年股价大涨40%，国产「中女」品牌都想活成它",
-      "url": "https://36kr.com/p/4096018274468613?f=rss",
-      "summary": "<p>作者｜贺哲馨</p>\n  <p>编辑｜乔芊</p>\n  <h2>寒潮中的另类</h2>\n  <p>2026年行到尾声，时尚奢侈行业的融资气候和股价表现平平，但有一个品牌绝非并非其中之一。</p>\n  <p>Reformation在今年7月上市，这家主打美式复古时尚的女装品牌至今股价上涨了约40%，最新市值约为12亿美元。</p>\n  <p>相比科技公司，这一点市值显然不够看，但对比一下仅五年前排队上市的华尔街时尚宠儿们——Allbirds如今出售资产并转型AI、Farfetch退市，创始人至今还在应付和投资者的官司、Poshmark在持续亏损后被韩国科技巨头Naver收购。仍在上市的时尚公司，多数市值远低于上市时的估值。据麦肯锡统计，2018年以后上市的服装、时尚和奢侈品公司，上市一年后股价平均下跌40%。</p>\n  <p>时尚公司为了上市多多少少会讲一些科技故事，但Reformation不走这一条路（除非你认为试衣间里那台辅助点单的屏幕是什么高科技）。投资者看好它，一部分原因是Reformation完美切中了一部分曾经奢侈品顾客的需求。按照管理层的说法，<strong>品牌的典型客户是年收入10万美元（约合人民币67万元）以上、25-50岁之间的中产女性。</strong></p>\n  <p>另一部分原因是，Reformation证明了一个靠着卖出300美元连衣裙、200美元牛仔裤的快时尚品牌（是的，它的官网每周上新两次），可以不过分追求潮流、不依赖频繁的深度折扣和明星代言，同时保持利润和收入的同步增长，还能把新店不断开到本土市场之外——至少现在看来是这样。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261203/v2_e9fb0f5c62de4574a98da0aedeb548fd@5922386_oswg75758oswg430oswg430_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">试衣间内的“神秘衣橱“——顾客在试衣间里的电子屏幕上完成挑选之后，产品会通过这个衣橱送到顾客手中｜作者摄</p>\n  <p>Reformation诞生在洛杉矶破旧、灰尘弥漫的运河街（Canal Street）。创始人雅艾尔·阿弗拉罗（Yael Aflalo）的父母在这里做服装批发的生意。年幼的阿弗拉罗从小便和堆积如山的服装打交道。Reformation最初售卖的就是库存里最常见的格纹法兰绒衬衫。</p>\n  <p>2009年，在吸取了批发创业失败的教训之后，阿弗拉罗决定以自营的形式做品牌。一开始Reformation的启动资金只有7000美元，很快这些翻新的复古连衣裙便大受欢迎。Reformation的第二家店开在纽约，接着是第三家、第四家。2019年，Reformation第一次把店开到了美国之外。</p>\n  <p>阿弗拉罗一直掌握着对品牌的控制，她曾一度动用个人资金为Reformation造血，即使当时已有不少投资者伸出橄榄枝。直到2019年，Reformation被私募资金Permira收购，2020年，阿弗拉罗因争议言论下台，品牌总裁Hali Borenstein接任CEO，这期间Reformation也没有停止增长。</p>\n  <p>如今，Reformation有九成营收来自于直营，包括线下零售和品牌独立站。这往往意味着更高的利润和更充分的定价权。阿弗拉罗曾坦言，“开出第一家、第二家店的时候是最艰难的，之后就轻松得多”。</p>\n  <p>Reformation因此保持着优秀的赚钱能力：60%的毛利率，以及直营收入80%的全价销售率。其余指标还包括：90%的收入留存率、419美元的平均客单价，以及新直营客户中有75%都来自自然流量。</p>\n  <p>之所以达成这一切的原因是近地生产。Reformation在洛杉矶本地建有工厂，从打版设计到生产只需要45天。而普通女装快时尚品牌因为物流周期往往需要提前12个月乃至更长的时间押注款式和版型，这往往意味着更巨大的库存和更深的折扣。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261203/v2_83baedd9f23c467d8d64c8c55392d296@5922386_oswg1777674oswg1900oswg1114_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">Reformation的洛杉矶工厂曾经组织过不少媒体参观行程</p>\n  <p>近年Reformation也开始扩大海外生产规模，将生产外包给了中国、土耳其、印度、意大利、摩洛哥和葡萄牙的工厂。如今，Reformation大约有半数产能来自中国——在整个行业，这仍然是一个较低的水平。在最新的财报季电话会上，管理层透露品牌有半数产品生产周期在60天以内，追单补货只要15到45天，目前北美生产的比例维持在三成左右。</p>\n  <p>Reformation如今在全球运营约77家门店，多数位于北美，欧洲门店开在英国和法国。包括中国在内的150个国家和地区可以通过官网直邮的服务购买产品。</p>\n  <h2>谁是酷女孩</h2>\n  <p>商学院的故事讲完了，时尚评论家眼里的Reformation是另一套故事。</p>\n  <p>在他们看来，Reformation一开始的成功在于它塑造了一种全新的都市女性：她们独身，但依然热衷参加婚礼和约会、年入六位数但仍旧租房——因为她们希望住在最热闹的街区；她们关心环保，对任何购物行为似乎都怀有一些愧疚，但这份愧疚不妨碍她们热爱穿着紧身、开衩到大腿根部的低胸礼裙。</p>\n  <p>她们被称为酷女孩，<strong>“性感、漫不经心，幽默，最重要的是，他们追求品味和品质”</strong>。而正如lululemon创始人Chip Wilson理想中的超级女孩一样，酷女孩是不存在的，但又是人人都想成为的。</p>\n  <p>酷女孩关心地球，Reformation也是最早为自己贴上环保标签的时尚品牌之一，这也是它的最大卖点。当然，初期的Reformation绝对堪称一个人道的品牌：除了在每一件衣服上标注碳排放含量，它在洛杉矶工厂里的工人甚至有学外语和享受按摩的福利。</p>\n  <p>Reformation的IG主页什么都放：性感的模特，被狗仔拍到穿着Reformation的明星，关于约会、分手和一夜情的俏皮话截图，中间穿插着一条裙子比普通裙子省了多少水，以及如何在品牌官方网站上购买碳足迹的步骤指南。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261203/v2_0638830c68dc49648a7ecc65b143e438@5922386_oswg642034oswg1632oswg1312_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">Reformation似乎很擅长将俏皮话和上新、促销等内容联系在一起｜图片来源：Instagram</p>\n  <p>最环保的做法当然是什么都不买。Reformation 用它最擅长的俏皮话绕开了这个问题（或者说避重就轻），它在官网上写道：裸体是保护地球的第一选择，我们排第二。</p>\n  <p>阿弗拉罗的解释听起来也像是诡辩：“目前流行的可持续理念——‘少买、少用’——不是一种能做大的策略。你买衣服，是因为你真的想要它们。至于可持续……它意味着严格管理并抵消那些不可避免的损害，这是我们自己需要解决的问题。”</p>\n  <p>阿弗拉罗本人崇尚精简、高效的供应链，直到今天她认为直营仍是最佳的卖货方式。她在离开Reformation后创办的个人品牌Aflalo，俨然是一个更精致、复杂，也更贵的Reformation。很显然，后者更有希望实现阿弗拉罗对可持续时尚的憧憬。</p>\n  <p>Reformation则在Borenstein手里加快了扩张。2021年，Reformation推出了运动服和鞋履品类，重启后的鞋改在巴西生产，之前是在中国和葡萄牙生产。包袋也从从最初的派对场景，转向通勤包和大容量托特包——顾客用包的场合从周末变成了每个工作日。</p>\n  <p>2024年10月，它请刚出任优衣库创意总监的Clare Waight Keller设计了第一个珠宝胶囊系列；2025年秋天，珠宝成了常设品类。Reformation卖的东西已经从约会穿的裙子扩展到了一个女人从早到晚的全部行头，连衣裙占直营收入的比例已从约六成降到三分之一出头。</p>\n  <p>随之而来的是无法控制的碳排放量。在公司最新发布的年度报告中，Reformation宣布实现了71,500吨碳抵消，也坦承因门店高速扩张造成Scope 1（自有运营直接排放）和Scope 2（外购电力等间接排放）的温室气体上升——因为公司已经开始与百货公司和买手店合作。减排目标未能完成，且未能完全淘汰原生真丝。</p>\n  <p>即便如此，Reformation仍可能是最环保的快时尚品牌。而这全靠同行衬托——在独立第三方可持续时尚评估机构的评级中，Reformation长期获得“Good（良好）”（4/5 分），而 Zara、H&amp;M通常仅获“It's a Start（刚起步，3/5 分）”，Shein则处于最低档“We Avoid（不建议购买，1/5 分）”。</p>\n  <p>《纽约客》的一篇文章曾尖刻指出，虽然Reformation当初引以为豪的库存面料和古着改制在产品里的占比越来越低，<strong>但只要它还能替顾客卸下道德负罪感，它就仍然算得上一个成功的“可持续时尚品牌”</strong>，顾客也照样可以觉得自己“既随性又酷”。</p>\n  <p>接下来的问题似乎只剩下一个：Reformation的亚洲（或者更确切的说，中国）顾客们是不是“酷女孩”，或者说，这还重要吗？</p>\n  <p>早在2019年接受《时尚商业评论》采访时，阿弗拉罗便认为亚洲是品牌的下一个目的地，但因为“文化和习惯不同”，亚洲的生意将会是一个更长期的过程。</p>\n  <p>2023年5月，Reformation在韩国首尔的新世界百货江南店开出第一家店中店，随即在釜山开出第二家。在中国，Reformation还没有任何实体店面。但在小红书上有不少素人博主晒出穿搭和开箱视频。欧阳娜娜、虞书欣等人的明星种草内容也有曝光。第三方电商平台上，一家专做Reformation的代购店铺已经积累了2.8万粉丝。一篇笔记这样写道：“Reformation的试衣间绝对会成为下一个打卡热门地”。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261203/v2_fcad0e0a6cb64b67aca73c8cc3628248@5922386_oswg414344oswg1476oswg1969_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">顾客群体与Reformation高度重叠的品牌realisation par，曾在上海永源路开快闪店，就在Pane的隔壁</p>\n  <p>这些初期的社交媒体曝光和反馈将是Reformation拟定中国市场推广策略的依据。以当下的消费环境，它不太可能打“可持续”这张牌。上海可持续时尚咨询机构 R.I.S.E.的报告发现，中国消费者对可持续的认知度不低，但真到买的时候，优先考虑的还是价格和款式。Statista的调查显示，约35%的中国受访者把可持续列为重要的购买因素，但所有品类里排在第一的都是质量；买衣服时，舒适度和质量同样重要。</p>\n  <p>Reformation的另一张牌是性感，这张牌在中国同样难打。维密在中国卖过性感，后来花了好几年才把\"舒适才是性感\"这套新说法讲通：2022年，它把中国业���近一半的股权卖给代工厂维珍妮，产品和宣传随之转向舒适；到2026财年，维密中国营收27.9亿港元，同比增长42.4%。</p>\n  <p>但它等不起了。Fabrique、之禾、山下有松等中国品牌正在加速抢占这块市场。英敏特（Mintel）《2025 中国消费者时尚态度报告》的一个结论是：高收入女性和年轻一代，正在主动寻找本土品牌。这些品牌从没公开过自己的客群画像，但投资方和行业观察者普遍认为，它们承接的是从奢侈品流失出来的那批顾客。之禾的一位店员曾告诉我：“我们的围巾用的是爱马仕专供的面料。”</p>\n  <p>“现在是新一代消费者用脚投票、和上一辈的品味划清界限的最好时机，”一位时尚行业的观察人士告诉我，“没有人想穿得和自己父母一样。”</p>",
-      "category": "tech",
-      "published_at": "2026-12-05T12:20:02+00:00",
-      "fetched_at": "2026-12-06T05:32:01.994383+00:00",
-      "fingerprint": "6f789619928a4b05"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "昂跑想把LightSpray从精英跑鞋做成规模生意｜最前线",
-      "url": "https://36kr.com/p/4099304593163523?f=rss",
-      "summary": "<p>12月3日，昂跑（On）在上海世博展览馆举办的2026上海体博会上展示了LightSpray技术，并推出两款上海限定配色产品：LightSpray Cloudboom Strike 2和LightSpray Cloudmonster 3 Hyper。前者面向马拉松竞速，后者针对长距离训练。两款产品均采用纯白鞋面与樱桃木红外底，在12月3日至5日展期内开放试穿和销售。</p>\n  <p>相比推出限定配色，昂跑更值得关注的动作是扩大LightSpray的商业化规模。</p>\n  <p>LightSpray是昂跑近年来重点投入的鞋面制造技术。与传统鞋面需要经过裁剪、缝合、粘合等多道工序不同，这项技术通过机械臂喷织纱线，在约3分钟内完成一体式鞋面制造。按照昂跑披露的数据，机械臂能够喷织长达1.5公里的纱线，最终形成无缝、无胶水、无需鞋带的鞋面结构。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261205/v2_62bab8e96f7c49b5afcf9dddacd79626@5922386_oswg236673oswg1280oswg1920_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">上海马拉松限定配色的Strike2 和Cloudmonster 3 Hyper</p>\n  <p>这不仅是一次材料和设计上的创新，也涉及生产方式的改变。昂跑表示，与品牌其他竞速跑鞋的制造工艺相比，LightSpray能把生产过程中的废料降至最低。昂跑还请第三方机构Vaayu验证其内部的生命周期评估，这项前瞻性评估显示，LightSpray鞋面相较昂跑其他竞速鞋款的鞋面，碳排放潜在降幅约为75%。</p>\n  <p>但技术创新能否成为商业优势，最终仍取决于生产效率、供应能力和消费者接受程度。</p>\n  <p>2025年7月，昂跑在瑞士苏黎世启用首座LightSpray生产设施，配置4台机器人。2026���2月，品牌在韩国釜山附近启用第二座生产设施，配置32台全自动机器人，首款产品是LightSpray Cloudmonster 3 Hyper；苏黎世工厂此后继续承担研发和试产。这意味着LightSpray正在从小规模创新项目，向具备更大产能的制造体系过渡。</p>\n  <p>产能是LightSpray此前最直接的约束。2024年LightSpray Cloudboom Strike首次在上海亮相时，昂跑全球只有两台自主开发的喷织设备，因此没有急于将这双鞋推向市场。釜山工厂投产后，昂跑计划在2026年把全球LightSpray产能提高到原来的30倍，该工厂每天可生产约1000双跑鞋。不过，LightSpray鞋款目前仍以限量形式发售，昂跑官网将LightSpray Cloudboom Strike 2标注为限量款。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261205/v2_c8633cf5ec8a43608d2c45df0f61ad7d@5922386_oswg85106oswg1440oswg960_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">昂跑在本次体博会展区</p>\n  <p>Cloudboom Strike 2本身也并非简单地将新鞋面技术移植到旧款产品上。根据昂跑公布的产品资料，新鞋搭载了升级后的Helion HF泡棉中底，材料重量较上一代减轻15%，并配备新的弧形碳纤维Speedboard和CloudTec Sphere缓震结构，整鞋重量为158克。LightSpray鞋面与中底、碳板共同构成了这款竞速产品的技术卖点。</p>\n  <p>渠道变化同样值得关注。</p>\n  <p>据渠道信息，接近昂跑人士向36氪透露，除了品牌自营渠道之外，两款新跑鞋也将在经销商门店有售。这些经销商主营业态是潮流运动鞋零售，而非传统跑步专业零售。这意味着，昂跑并不只希望通过跑步门店触达专业马拉松人群，也在尝试借助潮流运动鞋零售网络扩大产品覆盖面。</p>\n  <p>这与昂跑近年来在中国市场的品牌定位变化相吻合。<strong>品牌早期依靠专业跑步产品建立口碑，随后逐渐将产品线延伸至户外、网球、健身和运动生活方式。</strong>其鞋款的高辨识度设计和相对高昂的定价，也使其具备了进入潮流运动消费市场的条件。</p>\n  <p>从财务表现来看，中国所在的亚太市场已经成为昂跑增长的重要引擎。2026年前三季度，昂跑实现净销售额26.14亿瑞士法郎，同比增长15.1%，按固定汇率计算增长21.8%；亚太地区收入达到5.35亿瑞士法郎，同比增长39%，按固定汇率计算增幅为48.2%。其中第三季度单季，亚太收入同比增长31.1%。同期，集团直营渠道收入增长22.7%，明显快于批发渠道的10.2%。第三季度，直营渠道收入占比进一步达到42.2%。</p>\n  <p>这组数据说明，昂跑仍在强化直营渠道和品牌溢价，但批发渠道依然承担着重要的市场覆盖任务。对于LightSpray这样的高端技术产品而言，如何在直营体验与第三方零售之间找到平衡，将直接影响其商业化效率。</p>\n  <p>昂跑面临的挑战也在这里：一项制造技术的领先，并不自动等于消费者愿意持续支付更高价格。尤其是在国内跑鞋市场，碳板、超临界泡棉等技术已经相当普及，消费者对参数的敏感度越来越高，单纯依靠技术概念很难长期维持溢价。</p>\n  <p>因此，LightSpray真正需要验证的，不只是它能否帮助精英运动员跑得更快，还包括能否在规模化生产后保持产品性能、控制成本，并获得足够广泛的消费者认可。</p>\n  <p>从苏黎世的首座生产设施，到韩国釜山的第二座工厂，再到此次上海体博会上的限定配色，昂跑正在尝试把LightSpray从一项实验室技术，变成能够支撑品牌增长的产品平台。技术能否走出精英跑者的小圈层，将成为这项创新下一阶段的商业考题。</p>",
-      "category": "tech",
-      "published_at": "2026-12-05T12:32:23+00:00",
-      "fetched_at": "2026-12-06T05:32:01.994380+00:00",
-      "fingerprint": "734329b7e59a7165"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "清华系具身智能公司完成数亿元A+轮融资，加速机器人技能走向规模化生产｜硬氪首发",
-      "url": "https://36kr.com/p/4097714827166729?f=rss",
-      "summary": "<p>作者｜黄楠</p>\n  <p>编辑｜袁斯来</p>\n  <p>硬氪获悉，具身智能公司「鹿明机器人」近日完成数亿元A+轮融资，本轮由中泰资本、锡洲国际、柯力传感、盛堃投资、雄安未来产业基金等投资方联合投资。资金将主要用于机器人技能生产系统研发、机器人本体量产与新产品开发，以及高价值产业场景的规模化拓展。</p>\n  <p>从本轮投资方结构来看，当中涵盖了金融机构、产业资本以及“国家队”基金等不同类型机构。除资金支持外，这些机构在产业资源、资本市场专业能力、供应链和技术协同等方面的积累，有望为鹿明后续的产品落地与场景拓展提供协同空间，以及在未来为公司走向资本市场做提前筹备。</p>\n  <p>鹿明机器人成立于2024年，公司瞄准真实产业场景中的作业任务，搭建起覆盖数据、模型、技能、机器人本体的全栈体系，并以自研的Lumos NexCore为核心，推动机器人技能摆脱单点定制开发的模式，走向标准化生产、持续迭代进化与规模化落地。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_9b1ddf0928d14b1581e63d5f4541b5c0@6022551_oswg890603oswg2082oswg1270_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">Lumos NexCore，面向产业具身的机器人技能进化引擎（图源/企业）</p>\n  <p>近两年，基础大模型、机器人本体与运动控制技术快速迭代，具身智能在任务理解、自主决策、复杂操作上取得明显进展。但进入真实生产场景，机器人持续面临成功率波动、环境适应差、作业效率不足、部署成本偏高的一系列难题。</p>\n  <p>对产业客户来说，单次演示成功并不代表具备生产价值，能不能长期稳定作业、产出可核算的经济效益，才是决定具身智能规模化落地的核心标尺。</p>\n  <p>在鹿明机器人创始人喻超看来，基础模型能力持续提升之下，行业竞争重心已经转向：不再单纯比拼模型通用能力，而是落地真实物理任务的能力，以及这套能力的开发、部署与复用效率。在需要力觉交互的工业操作中，机器人既要感知环境，更要稳定和物理世界交互，在实操中持续迭代。</p>\n  <p>这套判断，也构成团队研发路线的起点。“具身智能的价值在于，让机器人完成了多少真实产业任务，创造了多少有效生产力，以及这些能力能否以越来越低的成本被复制。因此，鹿明不是先定义机器人形态，再为它寻找应用场景，而是从一开始就选择以产业任务定义技术与产品。”。喻超说。</p>\n  <p>围绕制造、商业服务等场景，鹿明搭建了一套从现场数据采集、模型学习，到技能执行与数据回流的闭环体系。</p>\n  <p>传统自动化长期走项目定制路线，每换一条产线或一类工况，都要投入大量人力重新编程与调试，能力高度依赖工程师个体的项目经验，很难被规模化复制。即便有了具身模型作为新的技术基座，如何把通用模型能力转化为可靠、可复用的实操技能，依然是产业化落地中最难跨越的一环。</p>\n  <p>鹿明自研的Lumos NexCore技能进化引擎，本质上是提供了解决这个环节的基础设施问题：把数据治理、模型后训练、策略优化、技能评测、真机部署与运行反馈串联成一套标准化的流程，让机器人技能不局限于依附一个个具体的工程项目，而是逐步沉淀为可批量复用的能力资产。</p>\n  <p>为了让这套流程得以运转，鹿明机器人还搭建了配套的硬件与模型底座，包括Ego Vue、NexUMI等数据采集设备、自动化数据管线、Prime系列具身模型，以及多款自研机器人本体。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_6c5ca83465304881955e8e7aa6916349@6022551_oswg1348560oswg1710oswg1124_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">鹿明Prime R0.5模型自主完成金字塔堆叠任务（图源/企业）</p>\n  <p>数据是具身智能走向产业化的隐形门槛。与语言模型可以直接汲取互联网数据不同，涉及力觉反馈与复杂操作的真实作业数据，只能通过人在真实场景中的物理交互来采集。</p>\n  <p>通过多设备、多任务、多环境的数据采集，配合自研管线完成清洗与对齐，官方数据显示，鹿明已沉淀了百万小时级别的真实作业数据，可以为模型训练提供不脱离物理常识的“燃料”。</p>\n  <p>在模型层，NexCore支持接入主流VLA与世界模型并进行二次训练，同时引入标准化评测机制来控制试错成本。验证完成的技能可以下发到多种机器人设备，除了原生适配MOS轮臂机器人、Lumos Station Lite桌面工站外，第三方机型也能在一周内完成适配。</p>\n  <p>随着机器人上线后，其运行状态、任务结果与异常数据会持续回传至平台，用于后续的模型微调与技能库更新。</p>\n  <p>这套体系的长期价值，在于改变自动化产业的经济模型。长期以来，自动化产业多围绕单个工程项目展开的：每进入一个新的产线或场景，都需要重新进行定制化开发，能力与特定设备深度绑定。NexCore试图实现的是，把经过验证的技能沉淀下来，使其在持续迭代中具备跨设备流转的可能。</p>\n  <p>NexCore负责技能的生产、验证与迭代，机器人本体承担智能向物理操作的转化，真实产业场景则为技能优化提供经验与价值反馈。随着技能资产的积累，机器人承接新任务的边际开发成本会逐步下降，单份技能也能覆盖更多的产业场景，进而在一定程度上改变机器人能力的复用逻辑与成本结构。</p>\n  <p>喻超表示，“我们希望机器人能够真正成为生产系统的一部分。机器人在产业现场完成的每一次作业，不仅应该创造当下的价值，也应该成为下一次能力提升的基础。”</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261204/v2_e44296605eaf406dba710b4422622c9c@6022551_oswg1533779oswg1970oswg1094_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">鹿明MOS 2轮臂式机器人开展工业产线任务验证（图源/企业）</p>\n  <p>围绕工业制造领域的实际需求，鹿明机器人已与三菱电机开展合作，针对料箱搬运、柔性质检、螺丝锁付等任务进行具身智能技术验证，并依托MOS 2轮臂机器人与NexCore引擎，探索从任务开发、真机作业到技能持续优化的完整闭环。在相关验证中，经过持续训练与优化，部分任务的成功率达到99%。</p>\n  <p>工业制造之外，鹿明也在向商业服务、文娱文旅等场景延伸，尝试将机器人本体、技能系统与场景集成能力结合，推动机器人从单一设备走向能够完成完整作业任务的生产与服务单元。</p>\n  <p>按照规划，鹿明未来将聚焦高价值物理操作任务，持续沉淀具备产业复用价值的核心技能，并通过标准化机器人产品与场景解决方案，加快技能的规模化部署。</p>\n  <p><strong>以下为硬氪与鹿明机器人创始人喻超的访谈节选（略经编辑）：</strong></p>\n  <p><strong>硬氪：传统自动化以项目定制开发为主，你们通过NexCore引擎构建了“真机作业 — 数据回流 — 技能迭代”的闭环，这套闭环在工业现场实际运行过程中，最大的现实约束是什么？</strong></p>\n  <p><strong>喻超：</strong>核心约束，是在工业生产的严苛限制下，让现场数据稳定转化为可靠的机器人能力，同时不能牺牲生产稳定性。</p>\n  <p>传统自动化面向确定场景开发，工装、物料、流程提前固定，调试完成后按既定流程运行。但具身智能要面对动态变化的物理环境，物料姿态、工况条件随时会发生波动。</p>\n  <p>现场采集的数据本身参差不齐，生产节拍、安全和质量规范又不允许随意试错。我们既要从中筛选出高价值数据，还要保障产线连续运转。同时任务失败的成因很复杂，感知、策略、运动控制、硬件、环境都有可能是诱因，精准定位问题并不容易。</p>\n  <p>这也是NexCore打通数据治理、模型训练、技能评测、真机回流的原因。数据闭环不等于简单回灌数据，需要建立问题定位、优化、验证的完整链路。而且技能迭代后，新版本必须经过离线与真机验证，确认不会干扰原有稳定任务，才能灰度上线。整套体系的难点，就是平衡持续进化能力和工业场景对稳定、安全的硬性要求。</p>\n  <p><strong>硬氪：鹿明提出把机器人技能作为可复用资产进行规模化生产，这套模式具体要解决行业的哪些核心痛点？</strong></p>\n  <p><strong>喻超：</strong>&nbsp;我们想改变机器人行业以项目为单位交付能力的模式。</p>\n  <p>在传统自动化项目中，机器人解决具体任务往往需要重新进行方案设计、程序开发、现场调试和系统集成。即便两个客户的任务非常相似，也可能产生大量重复的工程工作。这种模式能解决具体问题，却很难沉淀为持续积累的技术资产，也难以随着项目数量增长显著降低边际交付成本。</p>\n  <p>具身智能为改变这一模式提供了可能。我们希望把机器人完成任务所需的感知、决策、操作和控制能力沉淀为标准化技能。经过训练和验证后，一个技能可以在不同设备、不同工位和不同客户现场进行适配部署。这样，企业积累的将不再是独立项目，而是可持续迭代、不断复用的技能资产。</p>\n  <p>这套模式主要解决三点。一是避免重复开发，成熟任务不用从零启动；二是分离通用能力和现场参数，依靠标准化接口降低适配调试成本；三是形成能力复利，现场作业和异常处理的经验持续沉淀，让机器人能力越用越强。</p>\n  <p><strong>硬氪：实际落地中，把一个产线已验证的任务迁移到另一个产线，主要的难点在哪里？</strong></p>\n  <p><strong>喻超：</strong>技能复用不意味着可以直接把一个技能复制到所有产线。真正的难点在于，如何识别不同场景之间哪些能力可以复用，哪些部分必须重新适配。</p>\n  <p>比如同样是料箱搬运，不同产线的料箱尺寸、重量、堆叠方式、物料表面状态、空间布局和上下料位置可能完全不同。即使任务名称相同，机器人实际面对的物理交互条件也可能存在很大差异。尤其是涉及接触、抓取、施力和精细操作的任务，环境中的细微变化都可能影响执行结果。此外，不同机器人本体的自由度、运动学结构、末端执行器和控制接口也不完全一致。</p>\n  <p>因此，我们不会把技能迁移简单理解为模型权重的复制，而是结合任务特点、机器人本体和现场环境进行适配与验证。</p>\n  <p>我们的目标，是逐步建立一套标准化的技能生产和迁移机制：把已经验证的能力沉淀下来，在新场景中尽可能复用已有成果，再针对差异进行必要的优化。最终让每进入一个新场景时，需要重新开发的内容越来越少，部署效率越来越高。</p>\n  <p><strong>硬氪：从技能开发完成，到在真实产线拿到可衡量的作业成功率，团队内部如何评估一项技能的产业化成熟度？</strong></p>\n  <p><strong>喻超： </strong>我们会从任务成功率、环境适应力、运行稳定性和部署经济性四个维度综合评估。</p>\n  <p>首先看的不是偶尔能成功，而是在明确验收条件下经过多轮连续测试，能否保持稳定的完成率。其次，真实工业现场物料姿态、光照、周边设备随时变化，机器人必须在一定的环境扰动下依然能完成任务，遇到异常能识别、调整或安全退出。第三，工业客户看重生产节拍和连续作业，一个任务如果成功率高但执行太慢、频繁需要人工介入，也不具备生产价值。最后是部署的可复制性；不仅要看它在一个工位跑得通，还要看迁移到其他产线需要投入多少调试时间、已有资产能复用多少。</p>\n  <p>验证环节我们会将其分为四个阶段。先在受控环境确认基本逻辑，再进真实工位观察环境与物料差异带来的影响，然后是长时间连续作业，最后跨产线验证复用的成本。</p>\n  <p>不同任务的量化标准也不一样。搬运看重抓取率和节拍，质检看重漏检率，螺丝锁付看重精度和异常处理，我们会结合具体任务制定指标。</p>\n  <p>说到底，判断一项技能是否成熟，核心就看三件事：能不能稳定干活，能不能在环境变化中持续干活，以及能不能用客户可接受的成本复制到更多场景。这三个问题都验证了，才算真正具备从技术走向产业交付的基础。</p>",
-      "category": "tech",
-      "published_at": "2026-12-06T01:00:00+00:00",
-      "fetched_at": "2026-12-06T05:32:01.994374+00:00",
-      "fingerprint": "26557044750f6d24"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "36氪首发丨前LV高管做智能穿戴饰品品牌，获希扬资本投资",
-      "url": "https://36kr.com/p/4099771664581636?f=rss",
-      "summary": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261206/v2_f1f13d65c9234a2c9ee4533c0a8c15b4@6221844_oswg359378oswg1267oswg710_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图源/企业</p>\n  <blockquote>\n   <p>本文约<strong>2100</strong>字，建议阅读<strong>5</strong>分钟</p>\n  </blockquote>\n  <p>作者丨欧雪</p>\n  <p>编辑丨袁斯来</p>\n  <p>硬氪获悉，智能穿戴公司蓝戒科技（品牌Riingvo）近期已完成千万级别天使轮融资，投资方为希扬资本。本轮资金将主要用于产品研发、产能升级，以及AI能力的持续打磨和品牌建设。</p>\n  <p>Riingvo是一家面向女性的新一代智能饰品品牌，以“贴身饰品的智能化升级”为定位，将珠宝工艺、设计审美与智能科技相融合，已于今年9月率先推出智能情绪戒指系列产品。</p>\n  <p>创始人徐嫣云（Irene）拥有文理兼修的复合背景，曾先后任职于头部咨询公司、独角兽电商及LVMH集团，并带领数百人团队，积累了多年的高端消费趋势洞察与品牌创新管理经验。</p>\n  <p>Irene向硬氪表示，Riingvo的市场其实不在目前的“智能戒指赛道”，而在于大众消费市场，如何为更多追求美的人群带来科技价值。</p>\n  <p>这一定位也决定了产品形态的难度。珠宝手工艺追求质感与非标，智能工业追求精度与标准化，两者天然存在冲突。</p>\n  <p>Riingvo做法是将二者融成一件精简而优雅的日常作品：用户手上可佩戴的位置有限，日常穿戴也不必在饰品的美学价值与智能设备的功能性之间做出取舍。</p>\n  <p>团队观察到，市面上多数智能穿戴产品普遍只讲究功能，珠宝首饰则只讲美观，而对女性而言，贴身佩戴的东西首先要悦目、有装饰性，才愿意长期戴，在此之上功能与陪伴才有意义。</p>\n  <p>品牌首款产品形态为智能情绪戒指，目前已推出星芒、云朵两个系列产品设计，未来将研发更多戒指形态，以及手链、耳环、项链等完整智能珠宝体系。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261206/v2_7ae89fcf04f3401eb2c66f1ab36ad260@6221844_oswg1215637oswg1080oswg1215_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">星芒、云朵系列产品（图源/企业）</p>\n  <p>为支撑产品形态，品牌在主板和壳料两端都做了不少努力。主板配置上，采用全球顶级芯片与传感器，对标海外一线智能穿戴品牌，包括美国阿波罗主控芯片等。</p>\n  <p>壳料端则与锔瓷非遗代表性传承人合作，将传统工艺用于高精度外壳制作：从戒胚成型、高精度设备精雕、多轮人工打磨，到精挑细选的晶石镶嵌材料，只选货头。</p>\n  <p>总装与质检环节，与供应链头部制造商达成合作，由专属团队把控组装、灌胶与全功能检测，确保珠宝级外观与精密硬件的稳定交付。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261206/v2_b5171deeaff64052ac7cdb68452be323@6221844_oswg417066oswg963oswg723_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">Riingvo云朵系列产品圣诞新品（图源/企业）</p>\n  <p>Irene表示，公司接下来还将重点投入在AI agent的塑造上。Riingvo不只是有AI功能，而是以实时且长期佩戴的数据为入口，搭配自研个人情绪算法及agent，打造从生理数据导入到个人成长陪伴的个性化体验。</p>\n  <p>这些规划背后也是Riingvo的一条核心商业逻辑：用好看的硬件把用户带进来，用懂你的AI把用户留下来，与此同时，不断推成出新的产品设计款式也能让用户长期愿意换戴。</p>\n  <p><strong>以下为硬氪与Riingvo创始人徐嫣云(Irene)的对话节选（经编辑）：</strong></p>\n  <p><strong>硬氪：智能戒指这个品类过去几年一直不温不火，你认为这个品类真正放量的瓶颈是什么？Riingvo的解法有什么不同？</strong></p>\n  <p><strong>Irene：</strong>瓶颈不在技术，而在产品定义。过去智能戒指本质上是“为了功能而戴在手指上的电子产品”，用户买它是因为部分功能，戴它却需要忍受它的突兀。而且哪怕仅作为电子产品，一直没有被打下来的价格带，对比其他成熟的手环手表等穿戴产品，也没有明显的性价比。我觉得对女性而言，贴身佩戴的东西首先要足够悦目、有装饰性，才愿意长期戴在身上，在此之上功能性才有意义，而且真的别太贵。</p>\n  <p>所以我们其实不是在做智能戒指，而是在做饰品的智能化升级，并且通过我对成本极致的“扣”，为用户提供一个本身购买饰品的舒服的价格。</p>\n  <p><strong>硬氪：你把硬件定位为流量入口、AI定位为护城河，但智能穿戴行业里“硬件引流、软件留存”的故事并不新鲜。Riingvo的AI壁垒具体建立在什么之上？</strong></p>\n  <p><strong>Irene：</strong>我觉得<strong>AI</strong>时代唯一值钱的护城河，就是两件事，一是<strong>“</strong>用户长期信任的品牌心智<strong>”</strong>，二是<strong>“</strong>别人拿不到的独家用户上下文<strong>”</strong>。而我们在做的，就是这两件事情。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261206/v2_2ae7683f14e545fe90bc2bc05e9f7832@6221844_oswg896449oswg1055oswg639_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">Riingvo Club女性社群活动，用户体验产品（图源/企业）</p>\n  <p><strong>硬氪：你把珠宝工艺和智能硬件揉在一起，供应链上最难说服别人的是什么？</strong></p>\n  <p><strong>Irene：</strong>从创业第一天起，供应链端反对的声音其实就没停过。我们要把外观设计做到足够好看，还要能上工业量产线的精度，几乎所有供应商、厂家一开始都反对，都建议做安全简单的光面标准款。很多人我其实一开始也没说服，我只能一遍一遍找不同的厂家来实验，最终通过实验结果说服了更多厂家愿意一起支持我们。当然过程里，还要在供应链各方之间做大量协调，推动各方在工艺标准上再进一步。</p>\n  <p><strong>投资方观点：</strong></p>\n  <p><strong>希扬资本投资副总裁余开达表示：</strong></p>\n  <p>AI与消费硬件的深度融合，是希扬资本持续关注的重要投资方向。我们认为，智能穿戴的未来竞争，将不再局限于硬件参数与单一功能，而是品牌与时尚属性、用户体验，以及基于持续数据感知和<strong>AI</strong>能力所构建的个性化服务体系的综合竞争。</p>\n  <p>Riingvo从年轻女性真实、多元的消费需求出发，以饰品化设计切入智能戒指市场，在兼顾美学表达与日常佩戴体验的同时，通过对用户身心状态的持续感知和<strong>AI</strong>交互，探索智能穿戴产品从功能工具向个性化健康与生活方式伴侣的进化路径。</p>\n  <p>我们看好团队在女性消费洞察、品牌运营和产品定义方面形成的综合优势，这种跨越消费品与科技硬件的复合能力非常难得。同时，希扬资本在上游光电传感技术领域积累的产业资源与生态优势，也将为<strong>Riingvo</strong>后续的核心硬件技术迭代和产品创新提供支持。我们期待<strong>Riingvo</strong>以智能戒指为起点，持续深化<strong>AI</strong>、时尚与消费硬件的融合，成长为具有品牌影响力和平台化发展潜力的新一代智能穿戴企业。</p>",
-      "category": "tech",
-      "published_at": "2026-12-06T01:00:00+00:00",
-      "fetched_at": "2026-12-06T05:32:01.994362+00:00",
-      "fingerprint": "a55f5c90837db09a"
-    },
-    {
-      "source": "少数派",
-      "title": "浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款",
-      "url": "https://sspai.com/post/120053",
-      "summary": "我们又为你搜集了 7 款值得一试的浏览器扩展，其中既有派友自荐和社区分享的小工具，也有最近冒头的新面孔。<a href=\"https://sspai.com/post/120053\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-05T07:57:37+00:00",
-      "fetched_at": "2026-12-06T05:31:59.435185+00:00",
-      "fingerprint": "0c5d74b258fa69e6"
-    },
-    {
-      "source": "少数派",
-      "title": "具透 Plus：向后量子密码学的提前迁移；Android 生态推进侧载应用身份验证",
-      "url": "https://sspai.com/prime/story/inside-release-notes-261205",
-      "summary": "<p>[......]</p><a href=\"https://sspai.com/prime/story/inside-release-notes-261205\" target=\"_blank\">查看全文</a><p>本文为会员文章，出自<a href=\"https://sspai.com/prime/precog/single\" target=\"_blank\">《单篇文章》</a>，订阅后可阅读全文。</p>",
-      "category": "tech",
-      "published_at": "2026-12-05T09:01:11+00:00",
-      "fetched_at": "2026-12-06T05:31:59.435176+00:00",
-      "fingerprint": "b20f7f88feac06d7"
     }
   ]
 }
