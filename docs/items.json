@@ -1,7 +1,257 @@
 {
-  "updated_at": "2026-12-15T18:01:56.594408+00:00",
-  "count": 190,
+  "updated_at": "2026-12-16T10:53:04.688657+00:00",
+  "count": 185,
   "items": [
+    {
+      "source": "BBC World News",
+      "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+      "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+      "category": "politics",
+      "published_at": "2026-12-15T18:02:43+00:00",
+      "fetched_at": "2026-12-16T10:53:04.626604+00:00",
+      "fingerprint": "3911d3ab548b4af6"
+    },
+    {
+      "source": "BBC World News",
+      "title": "G20 exposes rifts between Trump and allies on Russia",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "category": "politics",
+      "published_at": "2026-12-16T01:44:27+00:00",
+      "fetched_at": "2026-12-16T10:53:04.626597+00:00",
+      "fingerprint": "2186d160e5c36550"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+      "category": "politics",
+      "published_at": "2026-12-16T10:02:36+00:00",
+      "fetched_at": "2026-12-16T10:53:04.626588+00:00",
+      "fingerprint": "751a9a2c623a52f9"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "Anthropic：人類無法再跟上AI發展的時代已經來臨",
+      "url": "https://www.bbc.com/zhongwen/articles/cm930zv221dyo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "Anthropic共同創辦人克拉克表示，人工智能界多名領軍人物長期預言的所謂「奇點」，如今已開始出現。",
+      "category": "politics",
+      "published_at": "2026-12-16T04:48:17+00:00",
+      "fetched_at": "2026-12-16T10:53:04.602769+00:00",
+      "fingerprint": "e2a9c1435d4f6067"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "唐寧街調查英國大使特朗普簡報如何外洩",
+      "url": "https://www.bbc.com/zhongwen/articles/cqlym31n3n1ko/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "《泰晤士報》詳細披露了披露了英國駐美大使向首相貝安德提交的一份備忘錄。",
+      "category": "politics",
+      "published_at": "2026-12-16T03:50:25+00:00",
+      "fetched_at": "2026-12-16T10:53:04.602765+00:00",
+      "fingerprint": "e5b06b0327c4fa5e"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "特朗普警告古巴「可能有事發生」，美國會發動入侵嗎？",
+      "url": "https://www.bbc.com/zhongwen/articles/ckz74xyy5202o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "美國總統特朗普宣布，古巴政權「即將」倒台。專家接受BBC國際部訪問時表示，未來三週對哈瓦那來說將是「一個特別危險的時刻」。",
+      "category": "politics",
+      "published_at": "2026-12-16T06:00:13+00:00",
+      "fetched_at": "2026-12-16T10:53:04.602761+00:00",
+      "fingerprint": "3fbbd09101c71d9e"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "Nvidia醜聞會否讓競爭對手得利？",
+      "url": "https://www.bbc.com/zhongwen/articles/cm0ev0gz9vvdo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "Nvidia（輝達／英偉達）行政總裁捲入醜聞，競爭對手晶片製造商能否趁機蠶食其市場份額？",
+      "category": "politics",
+      "published_at": "2026-12-16T00:16:16+00:00",
+      "fetched_at": "2026-12-16T10:53:04.602757+00:00",
+      "fingerprint": "fb80113b0b52c502"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "G20峰會落幕：俄烏戰爭、黃仁勳、高市早苗對華表態與AI監管等六大看點",
+      "url": "https://www.bbc.com/zhongwen/articles/cm5y1nvp0l9go/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "在特朗普位於邁阿密的高爾夫球度假村舉行的為期兩天G20峰會落幕，烏克蘭戰爭與美中關係成為討論焦點，而人工智能監管方面則進展有限。",
+      "category": "politics",
+      "published_at": "2026-12-16T06:17:12+00:00",
+      "fetched_at": "2026-12-16T10:53:04.602747+00:00",
+      "fingerprint": "1e0419eed7a27e21"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-16T10:53:04.468934+00:00",
+      "fingerprint": "11a94563aec9dbf1"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-16T10:53:04.468853+00:00",
+      "fingerprint": "9f8fa196a1f04f68"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Fiat EV for €9990",
+      "url": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-16T10:53:04.468755+00:00",
+      "fingerprint": "a462d4d5189e65ff"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-16T10:53:04.468563+00:00",
+      "fingerprint": "1331141b491dc772"
+    },
+    {
+      "source": "The Verge",
+      "title": "Skylight’s latest smart calendars have returned to their best price of the year",
+      "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+      "summary": "Whether you&#8217;re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, the 15-inch model has returned to its all-time low of $269.99 ($50 off) at Amazon, Walmart, and Best Buy. You can also buy it [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-15T20:30:00+00:00",
+      "fetched_at": "2026-12-16T10:53:03.800023+00:00",
+      "fingerprint": "f34c6f03dd84ceb4"
+    },
+    {
+      "source": "The Verge",
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-15T21:09:49+00:00",
+      "fetched_at": "2026-12-16T10:53:03.800019+00:00",
+      "fingerprint": "ab546075fe29a37c"
+    },
+    {
+      "source": "The Verge",
+      "title": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-15T21:45:14+00:00",
+      "fetched_at": "2026-12-16T10:53:03.800014+00:00",
+      "fingerprint": "cb54ba7291cbad39"
+    },
+    {
+      "source": "The Verge",
+      "title": "Sky blue is the future of LG’s RGB LED TVs",
+      "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+      "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-16T01:00:00+00:00",
+      "fetched_at": "2026-12-16T10:53:03.800004+00:00",
+      "fingerprint": "a6ff971a36aeffdb"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "36氪首发丨前智源具身模型中心负责人创业物理AI，高瓴创投领投，红杉、光源跟投",
+      "url": "https://36kr.com/p/4113246622615299?f=rss",
+      "summary": "<p>硬氪获悉，通用物理AI公司子午线光年（下称“子午线”）近日完成亿元级种子轮融资。公司首轮融资由高瓴创投领投，红杉中国、L2F光源创业者基金跟投，光源资本担任独家财务顾问。本轮融资将主要用于技术迭代、团队建设与商业化落地。</p>\n  <p>与融资同步亮相的，是一支从智源研究院走出的成建制创业团队。子午线创始团队曾主导多项具有国际影响力的具身智能及世界模型研究，核心成员拥有AAAI最佳论文奖、CVPR最佳学生论文荣誉提名等国际顶级学术荣誉。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261215/v2_e1c2b6da9d8e485b880d6c34bc2e1b55@6310669_oswg968829oswg1268oswg845_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">子午线创始团队合照</p>\n  <p>子午线成立于2026年6月，面向具身智能、空间智能、自动驾驶等真实物理场景，研发能够理解世界状态、预测状态变化、支撑行动决策的通用物理AI基座模型。</p>\n  <p>其创始人兼CEO王鹏伟曾任北京智源人工智能研究院具身模型研究中心负责人，受聘担任中国人民大学、上海交通大学及中国科学院自动化研究所博士生联合培养导师。他曾主导研发智源·悟界RoboBrain具身模型、RoboOS跨本体系统及具身数据集RoboCOIN，以及快手多模态理解大模型；此前任职于阿里巴巴达摩院、快手大模型中心，是国际上较早实现大规模语音预训练并推动产业化落地的核心研究者之一。</p>\n  <p>在创始团队之外，研究团队密度也较高。核心科学家曾主导VLA-Adapter、RoboBrain等代表性具身智能研究，相关项目GitHub Star数曾居国内VLA方向第一、系列模型及数据在Hugging Face累计下载量超过60万。同时，研发团队中超过20人来自清华、北大，包括4位高考状元、5位ACM及奥林匹克竞赛等顶级算法竞赛金牌获得者，以及蚂蚁星、小米未来星等顶尖人才计划入选者和智谱、蚂蚁InTech奖学金获得者。团队研究成果曾入选CVPR官方研究趋势评论，并获得WWW时间检验奖等国际学术荣誉。工程核心成员则来自阿里达摩院、快手、字节跳动等头部科技企业，拥有千亿参数级大模型训练及千万台规模AI硬件产品交付经验，覆盖大规模预训练、数据自动化、仿真平台及真实物理设备部署等关键环节。</p>\n  <p>当前，物理AI的发展长期受制于数据供给瓶颈。行业所依赖的带动作标签的数据存量仅处于百万小时量级，且采集成本高、质量参差，不同硬件与场景之间的数据也难以复用。子午线选择从规模高出数个数量级的互联网视频中学习物理世界，试图为物理AI建立一条不依赖大规模动作数据的预训练路径。</p>\n  <p>不同于以像素生成为核心的世界模型路线，子午线选择表征学习，在潜在空间中直接建模物理世界的状态变化与因果演化，不再以还原每一处纹理和背景为主要目标，而是关注物理世界如何变化，以及不同决策可能带来的结果。王鹏伟将这一技术范式概括为：从Next Token、Next Frame、Next Action，走向Next State Prediction。</p>\n  <p>早在2025年底，王鹏伟便在团队内部提出，跳出对真机动作数据的依赖，利用规模高出数个数量级的互联网视频训练物理AI基座模型。“世界本来就在那，人类不需要每件事情都经过手把手的示教，为什么机器人需要？”Orca技术负责人回忆。这一判断很快成为团队共识：互联网视频不仅有望突破物理AI的数据规模瓶颈，也更接近人类通过观察和思考学习新技能的方式。</p>\n  <p>2026年7月，团队发布第一代通用物理AI基座模型Orca1.0，在预训练阶段完全使用互联网视频，未使用带动作标签的真机轨迹数据，但在真实机器人泛化测试中取得了与使用大量真机数据训练的专用模型可比的结果。</p>\n  <p>“这里面真正令人兴奋的不是某一项实验指标的领先，而是模型能够从海量互联网视频中学习可迁移至真实物理操作的知识，这为物理AI打开了全新的数据空间。”王鹏伟表示。</p>\n  <p>更重要的是，团队初步观察到，随着预训练视频数据量和模型参数规模的增长，Orca在文本理解、图像生成及具身操作等不同下游任务上的能力均呈现提升趋势，为物理AI探索新的Scaling路径提供了初步验证。</p>\n  <p>Orca发布后很快获得全球AI研究社区关注，一经发布登顶Hugging Face论文日榜、周榜及月榜，并连续多日位居Hugging Face论文月榜和AlphaXiv热度榜榜首。</p>\n  <p>在商业化层面，子午线希望改变当前物理AI高度依赖定制化交付的模式。传统方案每接入一种新硬件、进入一个非标准化场景，往往都需要重新采集数据、训练模型并投入定制开发，业务规模的扩大伴随着交付人力和成本的同步增长。</p>\n  <p>Orca的成本优势正是源自其路线，Orca能够快速适配不同本体，并在部分新场景中以zero-shot方式完成复杂任务，无需针对这些场景额外采集真机动作数据。这意味着，随着基座模型通用能力的持续提升，新场景的部署周期与边际交付成本有望显著下降，为物理AI跨硬件、跨场景的规模化应用提供基础。</p>\n  <p>目前，子午线正优先探索业务需求量大、任务价值较高的场景，并已启动与场景品牌方及本体合作伙伴的真实环境验证。</p>\n  <p>王鹏伟透露，子午线计划于2027年春节前发布新一代通用物理AI基座模型Orca2.0，在更大规模的数据和模型参数上持续探索物理智能的Scaling路径。</p>\n  <p>以下是硬氪与子午线创始人兼CEO王鹏伟的访谈节选：</p>\n  <p><strong>硬氪：表征学习路线怎么判断什么是重要的、什么是不重要的？</strong></p>\n  <p><strong>王鹏伟：</strong>本质上和训练时的数据量有关。比如开抽屉，有横拉的，有侧开的，有的从左边开，有的从右边开，合页可能在不同的地方。人不会说训练过一次，下一次还要重新试验、探索几遍。抽屉长什么样子，本身没有任何意义。</p>\n  <p>Orca基座模型的预训练数据全部来自互联网视频，表征学习到的是共享的行为语义和物理规律。经过大量视频数据训练之后，模型知道抽屉长什么样已经不重要了，它更关心的是合页在什么地方，是推拉的还是侧开的。比如把手在正中央，大概率是平拉的；在左边，就是从左边开。如果是通过采集数据的方式，见到的数据有限，模型就会类似于死记硬背，换一个物体、换一个任务就不会了。</p>\n  <p><strong>硬氪：您认为数据是子午线最有特色的一点，为什么不选择行业主流的动作数据？</strong></p>\n  <p><strong>王鹏伟：</strong>我非常相信scaling law，但我觉得它在物理AI、在世界模型上并没有发挥出本该有的威力。我们选择的数据必须要有scaling up的想象力，不能说我们的scaling up要取决于另外一个数据行业的崛起。</p>\n  <p>现在行业主流的动作数据有几个问题。第一是量，存量也就10万到100万小时，若以GPT-3的训练数据规模作为参照，现有动作数据距离支撑通用基座模型的规模化训练仍有很大差距。第二是质量，Vision Pro这类设备采集的准确率高，但成本很贵；手套能解决遮挡问题，但成本同样会变大。普通摄像头采得最多，但遮挡不好解决，精度没那么高。</p>\n  <p>第三个问题更严重，就是这类数据和人的学习范式完全不一样。它特别像手把手教你做事，但人什么时候需要手把手？可能只有刚出生的时候，或者要学一项特别复杂、高精尖的竞技类技能，需要请教练。除此之外，比如滑雪、打球、组装家具，我们都是从互联网上看一段视频，而且大概率是第三人称的视频。两个体型差别很大的人看同一段视频，学到的东西是一样的，学到的是能够共享的行为语义和物理规律。</p>\n  <p>我自己有一次在酒店，淋浴的开关特别复杂，我自己像强化学习一样试了半天也没打开，后来服务员上来当着我的面演示了一遍，我就会了。世界模型学习未来如何演化，也可以遵循类似方式：给模型一段第三人称视频，它就有机会学到其中的状态变化，而不必重新摸索。</p>\n  <p><strong>硬氪：Orca选择开源，您当时的考量是什么？</strong></p>\n  <p><strong>王鹏伟：</strong>首先，物理AI的未来市场很大。其次，物理AI的技术路线尚未收敛，行业还处于非常早期。这个时候闭源不会形成任何门槛，有可能被颠覆，也有可能颠覆别人。所以我们最先考虑的是怎么去影响这个行业。我们想做的是把不确定的技术路线尽量确定下来，传达我们的insight，让更多人接受我们的想法，按照我们提出的方案去做下一步的探索，再慢慢形成壁垒。</p>\n  <p>这和我们的公司名字是一致的。子午线取自本初子午线，它是经度为零的一套基准，我们想在物理AI的模型上定义一套行业的基准，不管是模型基准、数据基准，还是测试基准。另外，子午线遍布全球，开源之后才能吸引全球的优秀人才关注我们的工作。</p>\n  <p><strong>硬氪：物理AI要突破到下一个阶段，最关键的是什么？</strong></p>\n  <p><strong>王鹏伟：</strong>首先要很清楚地回答，从数字世界到物理世界的挑战是什么。第一是物理因果，气球之前是扁的，不可能突然变成鼓的，一瓶水之前是开的，不可能突然就盖上盖子，这在数字世界里随时可能发生，但不满足因果规律的东西放到物理世界里会非常危险。第二是不可逆，在物理环境里很多东西不能试来试去，比如让机器人倒杯水，它一直在试，可能把水洒得满桌子都是，旁边如果有电源，还可能触电。第三是速度，数字世界对延时的忍耐度比较高，物理世界对延迟的忍耐度非常低。</p>\n  <p>此外，还有数据供给怎么革新，以及场景的问题。今天的大模型API，用户替换的成本非常低，今天用A，明天就可以换B，仅靠这样的API调用，还很难形成稳固的基础设施地位。我觉得未来的核心思路是要成为物理AI的基础设施，一旦成为基础设施，这个市场会无比的大。</p>\n  <p>子午线的长期目标并非局限于某一种机器人本体或特定应用场景，而是打造面向真实物理世界的通用智能基座，成为物理世界智能化的基础设施。</p>",
+      "category": "tech",
+      "published_at": "2026-12-16T01:30:07+00:00",
+      "fetched_at": "2026-12-16T10:53:03.771116+00:00",
+      "fingerprint": "1bf2348567f47adf"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "硬氪独家丨字节芯片业务核心高管施云峰即将离职创业，押注AF分离架构的AI推理芯片",
+      "url": "https://36kr.com/p/4114288714925576?f=rss",
+      "summary": "<p>作者&nbsp;|&nbsp;邱晓芬、邓咏仪</p>\n  <p>编辑&nbsp;|&nbsp;袁斯来、杨轩</p>\n  <p>硬氪独家获悉，字节跳动芯片业务核心高管施云峰将于2027年1月正式离职，该消息已于今年9月在内部宣布。</p>\n  <p>多位知情人士告诉硬氪，施云峰正在筹备创业，<strong>方向为基于AF分离架构的AI推理芯片，产品形态或为CPU，瞄准大规模Agent任务。近期，施云峰正在与投资人接洽。</strong></p>\n  <p>施云峰是字节自研芯片业务的核心参与者之一。据知情人士透露，施云峰于2009年从北京大学毕业，2018年加入字节跳动，早期负责芯片方向的研究，此后负责AI芯片、DPU两大方向，在字节期间管理的团队规模超过500人。</p>\n  <p>对此，字节方面暂无回复。</p>\n  <p>值得关注的是，施云峰此次创业所锚定的AF分离（Attention-FFN Disaggregation），正是近期全球AI芯片行业密集探索的技术方向。</p>\n  <p>简单来说，大模型生成答案时，主要涉及两类计算：一类是Attention（注意力机制），负责从上下文中提取相关信息；另一类是FFN（前馈神经网络），负责利用模型参数对信息进行进一步加工。</p>\n  <p>过去，这两类计算通常由同一套GPU完成，但二者对硬件资源的需求并不相同。在大模型解码阶段，Attention对存储容量和带宽较为敏感，而FFN在高并发场景下更依赖计算吞吐能力。由同一套硬件承担两类计算，容易造成部分资源闲置。</p>\n  <p><strong>AF分离则试图打破这种捆绑关系——将两类计算拆开，分别交给更适合的硬件处理，从而提高硬件利用率、降低推理成本。</strong></p>\n  <p>有行业人士向硬氪分析，随着Agent应用兴起，AI需要更频繁地调用模型、处理更长的上下文、执行更多并发任务，现有推理架构面临的效率和成本问题将进一步放大。</p>\n  <p>不过，过去行业对AF分离架构的探索更多集中在软件和系统层面，而如今，这一变化正在向芯片设计层面延伸。</p>\n  <p>字节跳动本身就是这一方向的早期探索者。去年4月，字节跳动已联合北京大学公布MegaScale-Infer推理系统，将MoE大模型中的Attention与FFN模块拆分至不同GPU节点，并通过优化资源调度和通信机制，提高GPU利用率。</p>\n  <p>当时施云峰仍然是字节自研芯片业务的核心参与者之一。今年以来，字节未再对外公布更多与AF分离架构相关的信息。目前，尚无法确认施云峰离职的具体原因，以及其创业项目与字节此前技术探索之间的关系。</p>\n  <p>而全球范围内，越来越多芯片厂商正在布局这一方向。</p>\n  <p>今年3月，英伟达在GTC 2026上展示了GPU与Groq LPU协同的AF分离架构；今年10月，美国AI芯片公司d-Matrix也推出了类似方案。</p>\n  <p>国内方面，云天励飞、东方算芯、天数智芯等芯片厂商，以及商汤大装置等算力基础设施玩家，今年也纷纷展开相关研究。一名存储行业资深从业者向硬氪表示，“目前国内大部分新型存储厂商基本都在适配AF分离方向”。</p>\n  <p>当然，AF分离并非简单地拆分计算任务，如何解决不同计算节点之间的高频通信、负载匹配等问题，仍是技术挑战。</p>\n  <p>但对于国内AI芯片创业公司而言，这一架构变化意味着新的机会——过去数年，国内AI芯片行业主要沿着GPU的技术路线追赶英伟达。而随着AI需求向推理侧倾斜，行业开始重新审视一个问题：哪些AI计算任务，其实不必在GPU上完成？</p>\n  <p>在外部算力资源受限、内部推理需求不断膨胀的当下，跳出传统GPU架构寻找效率增量，或许将成为国内AI芯片创业的新方向。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261216/v2_86a5ea834c8e4662a8eabb653e786db3@1199336245_oswg79490oswg1280oswg399_img_jpeg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">end</p>\n  <p>&nbsp;</p>",
+      "category": "tech",
+      "published_at": "2026-12-16T02:31:58+00:00",
+      "fetched_at": "2026-12-16T10:53:03.771112+00:00",
+      "fingerprint": "7e2fe2ff2aedc538"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "创业项目如何获得36氪曝光？36氪项目推荐平台使用指南",
+      "url": "https://36kr.com/p/4114281175533321?f=rss",
+      "summary": "<p><strong>让好项目，更早被看见。</strong></p>\n  <p>项目如何获得更多展示机会？如何让更多投资人、产业资源和行业用户了解自己的项目？</p>\n  <p>36氪项目推荐面向创业项目开放，提供项目提交、审核及展示渠道。项目方可以自主提交项目信息，通过审核后，有机会获得36氪内容报道、项目展示及相关传播资源，让项目获得更多曝光机会，进一步触达潜在投资人与行业资源。</p>\n  <p>为了帮助创业者更好地使用平台，我们整理了这份项目方使用指南，围绕项目提交、资料准备、审核进度、信息修改及项目展示等常见问题，介绍平台功能与操作流程。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q1：什么是36氪项目推荐？</strong></h3>\n  <p>36氪项目推荐是面向创业项目开放的项目征集与展示平台。</p>\n  <p>项目方可以通过平台自主提交项目信息，经过审核后，符合要求的项目有机会获得36氪内容报道、项目展示及相关传播资源，让更多投资人、产业资源和行业用户了解自己的项目。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q2：哪些项目可以提交？</strong></h3>\n  <p>平台面向具有创新价值和成长潜力的创业项目开放，不限于特定融资阶段或行业。</p>\n  <p>重点关注但不限于以下领域：</p>\n  <p>人工智能与机器人</p>\n  <p>半导体与先进制造</p>\n  <p>新能源与新材料</p>\n  <p>智能汽车与交通</p>\n  <p>企业服务</p>\n  <p>医疗健康</p>\n  <p>消费与零售</p>\n  <p>其他具有创新价值和商业潜力的新兴领域</p>\n  <p>项目应具备相对清晰的业务方向、产品形态或商业模式，并能够提供真实、有效的项目信息。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q3：如何提交自己的项目？</strong></h3>\n  <p>项目方可以通过以下步骤完成项目提交：</p>\n  <p>进入36氪项目推荐平台。</p>\n  <p>找到「提交项目」入口。</p>\n  <p>按照页面提示填写项目基本信息。</p>\n  <p>补充项目介绍、核心产品、团队背景、商业进展及融资情况等资料。</p>\n  <p>确认信息无误后，提交审核。</p>\n  <p><strong>提交入口：</strong><a href=\"https://36kr.com/seek-report-new\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>36氪项目推荐</strong></a></p>\n  <p>&nbsp;</p>\n  <h3><strong>Q4：提交项目需要准备哪些资料？</strong></h3>\n  <p>为了让平台审核人员和投资人更全面地了解项目，建议提前准备以下信息：</p>\n  <p><strong>项目基本信息：</strong> 项目名称、所属行业、成立时间、所在地区。</p>\n  <p><strong>产品及业务介绍：</strong> 核心产品、解决的问题、目标用户及商业模式。</p>\n  <p><strong>项目进展：</strong> 当前发展阶段、产品落地情况、市场表现及业务数据。</p>\n  <p><strong>团队介绍：</strong> 创始人背景、核心团队成员及相关行业经验。</p>\n  <p><strong>融资信息：</strong> 当前融资阶段、融资需求及历史融资情况（如有）。</p>\n  <p><strong>其他资料：</strong> BP、产品介绍、官方网站及相关证明材料。</p>\n  <p>信息越完整，越有助于平台了解项目的真实情况，也能帮助投资人快速判断项目价值。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q5：提交项目需要收费吗？</strong></h3>\n  <p><strong>项目推荐基础提交及平台审核暂不收取费用。</strong></p>\n  <p>符合平台内容及展示要求的项目，有机会获得36氪报道及相关展示资源。</p>\n  <p>目前，平台「项目新势榜」和「项目开麦」栏目均免费参与。具体活动及参与要求以各栏目实际规则为准。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q6：提交项目后，如何查看审核进度？</strong></h3>\n  <p>项目提交成功后，可以进入36氪项目推荐平台的「个人中心」，查看已提交项目及相关审核状态。</p>\n  <p>建议定期关注项目状态，如项目需要补充资料或进行其他操作，请根据平台提示及时处理。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q7：项目审核需要多长时间？</strong></h3>\n  <p>项目审核时间会根据项目资料完整度、项目数量及实际审核情况有所不同，一般不超过5个工作日。</p>\n  <p>如果资料存在缺失或需要进一步核实，审核时间可能相应延长。建议提交前尽可能完善项目资料，并留意平台后续的审核状态及相关通知。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q8：项目审核未通过怎么办？可以重新提交吗？</strong></h3>\n  <p>可以。</p>\n  <p>���果项目未通过审核，可以根据平台反馈了解具体原因，完善项目介绍、业务信息或相关资料后，重新提交审核。</p>\n  <p>建议重点检查项目介绍是否完整、产品及业务信息是否准确、核心竞争优势是否明确，以及团队和商业进展是否有充分的信息支撑。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q9：已经提交的项目信息还能修改吗？</strong></h3>\n  <p>可以修改，但目前暂不支持项目方自行修改已提交的项目信息。</p>\n  <p>如果需要修改项目名称、项目介绍、融资情况、联系方式等内容，可以联系36氪项目推荐官方运营团队，说明需要修改的信息，由工作人员协助处理。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q10：项目提交后，是否一定能够获得36氪报道？</strong></h3>\n  <p>不是。</p>\n  <p>项目提交不等于获得报道资格。平台将结合项目所属行业、创新程度、商业进展、团队背景及内容价值等维度进行综合评估。</p>\n  <p>通过审核并符合报道要求的项目，有机会获得36氪报道及相关展示资源。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q11：项目通过审核后，会在哪里展示？</strong></h3>\n  <p>符合展示条件的项目，有机会通过36氪项目推荐平台及相关内容渠道获得展示。</p>\n  <p>目前平台重点打造以下内容栏目：</p>\n  <p><strong>项目新势榜：</strong> 定期发掘和展示值得关注的优质创业项目。</p>\n  <p><strong>项目开麦：</strong> 通过项目展示及相关内容，让创业团队有机会进一步介绍自身产品、业务与发展方向。</p>\n  <p><strong>项目展示专区：</strong> 按照行业分类等维度呈现项目，帮助投资人及行业用户发现感兴趣的项目。</p>\n  <p>目前项目新势榜、项目开麦均为免费栏目，具体展示及入选规则以各栏目实际安排为准。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q12：如何提高项目被关注的机会？</strong></h3>\n  <p>建议重点做好三个方面：</p>\n  <p><strong>完整呈现项目价值：</strong> 不仅介绍产品是什么，更要说明解决了什么问题、具备哪些竞争优势。</p>\n  <p><strong>提供真实业务进展：</strong> 尽可能用产品落地、客户情况、业务数据等信息支撑项目价值。</p>\n  <p><strong>持续更新项目动态：</strong> 项目取得新进展、获得新融资或推出新产品时，及时联系平台运营团队更新相关信息。</p>\n  <p>项目资料的完整度和真实性，是投资人了解项目的重要基础。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q13：项目方如何获得投资人关注？</strong></h3>\n  <p>项目通过平台审核并完成展示后，可以借助项目详情、行业分类、榜单及相关内容传播增加曝光机会。</p>\n  <p>建议项目方完善项目介绍、融资阶段、核心优势及联系方式等信息，让投资人能够更快判断项目是否符合自身投资方向。</p>\n  <p>&nbsp;</p>\n  <p>📌&nbsp;<strong>免费提交项目：</strong><br /><a href=\"https://36kr.com/seek-report-new\" rel=\"noopener noreferrer\" target=\"_blank\">https://36kr.com/seek-report-new</a></p>\n  <p>📮&nbsp;<strong>项目推荐联系邮箱：</strong><br /><a href=\"mailto:aireport@36kr.com\">aireport@36kr.com</a></p>\n  <p><strong>客服可以扫描下方二维码联系～</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261216/v2_0a63cd0f16f347f6b828a5dff7fb9a66@5284654_oswg31593oswg243oswg234_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">扫码添加</p>",
+      "category": "tech",
+      "published_at": "2026-12-16T03:19:40+00:00",
+      "fetched_at": "2026-12-16T10:53:03.771107+00:00",
+      "fingerprint": "bdf8dfa08c387682"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "如何发现并推荐优质创业项目？36氪项目推荐投资人使用指南",
+      "url": "https://36kr.com/p/4114341211768323?f=rss",
+      "summary": "<p><strong>发现优质项目，让好项目更早被看见。</strong></p>\n  <p>如何持续发现值得关注的创业项目？发现优质项目后，如何向36氪推荐？已经推荐的项目又该如何查看审核进度？</p>\n  <p>对于投资人而言，优质项目的发现不仅来自主动寻找，也来自行业交流、资源积累和持续的信息获取。如何让有潜力的创业项目进入更广泛的行业视野，同样是投资生态中重要的一环。</p>\n  <p>36氪项目推荐面向VC/PE、天使投资人、产业投资人、FA等投资生态参与者开放。投资人既可以通过平台浏览不同行业的创业项目，关注项目新势榜、项目开麦等内容栏目，也可以向36氪推荐自己发现和关注的优质项目，帮助更多有价值的创业项目获得展示机会。</p>\n  <p>为了帮助投资人快速了解平台功能及参与方式，我们整理了这份投资人使用指南，围绕项目发现、项目推荐、推荐记录查询及项目建联等常见问题，介绍平台的主要功能与操作流程。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q1：36氪项目推荐适合哪些投资人？</strong></h3>\n  <p>平台面向关注创业创新项目的投资从业者开放，包括：</p>\n  <p>VC/PE投资机构及投资经理</p>\n  <p>天使投资人及个人投资者</p>\n  <p>产业投资人及企业战略投资部门</p>\n  <p>FA及财务顾问</p>\n  <p>GP、LP及其他投资生态参与者</p>\n  <p>无论你关注早期创业项目，还是希望持续跟踪细分行业的新兴企业，都可以通过平台发现更多项目。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q2：投资人如何入驻平台？</strong></h3>\n  <p>目前平台暂未开放独立的投资人注册及认证申���入口。</p>\n  <p>有意向参与平台项目推荐、与创业项目建立联系的投资人，可以通过36氪项目推荐官方运营团队进行沟通。</p>\n  <p>后续平台将逐步开放投资人专区，支持投资人展示个人及机构背景、投资方向和相关项目推荐记录，进一步提升投资人与项目方之间的连接效率。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q3：投资人需要认证吗？</strong></h3>\n  <p>目前平台暂未开放独立的投资人认证流程。</p>\n  <p>后续随着投资人专区上线，平台将逐步完善投资人信息展示及身份认证机制，具体申请方式和认证规则以正式上线公告为准。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q4：投资人展示主页是什么？</strong></h3>\n  <p>投资人专区是平台后续规划的重要功能。</p>\n  <p>开放后，投资人可以通过个人主页展示：</p>\n  <p>机构背景及个人职务</p>\n  <p>个人介绍及从业经历</p>\n  <p>主要投资领域</p>\n  <p>关注的融资阶段</p>\n  <p>历史推荐项目</p>\n  <p>项目方可以通过投资人专区了解投资人的专业背景和投资偏好，帮助双方更高效地建立联系。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q5：投资人如何发现优质项目？</strong></h3>\n  <p>投资人可以通过以下方式发现创业项目：</p>\n  <p><strong>项目展示：</strong> 浏览平台收录的创业项目，了解项目基本信息及发展情况。</p>\n  <p><strong>行业分类：</strong> 根据人工智能、机器人、半导体、新能源、医疗健康等领域筛选感兴趣的项目。</p>\n  <p><strong>项目新势榜：</strong> 关注每周更新的项目榜单，发现近期值得关注的创业项目。</p>\n  <p><strong>项目开麦：</strong> 通过项目展示及相关内容，进一步了解创业团队和项目进展。</p>\n  <p>投资人可以结合自身关注的行业、投资阶段及项目特点，寻找符合投资方向的创业项目。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q6：如何向36氪推荐项目？</strong></h3>\n  <p>如果你发现了值得关注的创业项目，或手里有可以曝光的项目，也可以通过平台向36氪推荐。</p>\n  <p>基本流程如下：</p>\n  <p>· 进入36氪项目推荐平台。</p>\n  <p>· 点击提报项目</p>\n  <p>· 填写被推荐项目的基本信息，补充推荐理由及项目亮点。</p>\n  <p>· 提交后等待平台审核。</p>\n  <p>或直接联系项目推荐运营团队。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q7：投资人可以推荐哪些项目？</strong></h3>\n  <p>投资人可以推荐自己关注或认为具有发展潜力的创业项目。</p>\n  <p>建议优先推荐具备明确业务方向、产品创新能力、团队优势或商业进展的项目。</p>\n  <p>推荐前请尽可能确认项目资料的真实性，并与项目方做好必要沟通，确保所提交的信息准确、有效。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q8：如何查看已经推荐的项目？</strong></h3>\n  <p>投资人可以进入36氪项目推荐平台的「个人中心」，查看自己已经提交的项目推荐记录及相关审核状态。</p>\n  <p>通过个人中心，可以了解推荐项目的提交情况和审核进展，方便持续跟进项目推荐情况。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q9：什么样的项目算成功推荐？</strong></h3>\n  <p>投资人提交项目后，并不意味着项目已经完成审核或成功发布。</p>\n  <p>平台将对推荐项目进行审核和评估。按照年度项目推荐活动等相关规则，项目经36氪审核并成功发布后，才计入相应的有效推荐成果。</p>\n  <p>如参与年度卓越投资人评选，应以当期活动公布的项目统计口径、有效推荐标准及截止时间为准。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q10：投资人推荐项目有什么价值？</strong></h3>\n  <p>投资人推荐不仅是帮助优质项目进入36氪的内容视野，也是投资人展示行业判断力和项目发现能力的一种方式。</p>\n  <p>投资人可以通过持续推荐优质项目，积累平台影响力，获得更多行业曝光与合作机会。</p>\n  <p>平台也将通过年度卓越投资人评选等活动，发掘和展示积极参与优质项目推荐的投资人。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q11：投资人如何与项目方建立联系？</strong></h3>\n  <p>目前平台暂未开放投资人与项目方的站内直接建联功能。</p>\n  <p>如果投资人对某个项目感兴趣，可以通过36氪项目推荐官方运营团队提出建联需求，由运营团队协助双方建立联系。</p>\n  <p>建议投资人在沟通时提供个人或机构背景、关注项目及具体合作意向，方便运营团队进行对接。</p>\n  <p>&nbsp;</p>\n  <h3><strong>Q12：投资人可以主动联系项目方吗？</strong></h3>\n  <p>需联系36氪项目推荐官方运营团队，由运营团队协助对接。</p>\n  <p>&nbsp;</p>\n  <p>📌&nbsp;<strong>免费提交项目：</strong><br /><a href=\"https://36kr.com/seek-report-new\" rel=\"noopener noreferrer\" target=\"_blank\">https://36kr.com/seek-report-new</a></p>\n  <p>📮&nbsp;<strong>项目推荐联系邮箱：</strong><br /><a href=\"mailto:aireport@36kr.com\">aireport@36kr.com</a></p>\n  <p><strong>客服可以扫描下方二维码联系～</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261216/v2_0a63cd0f16f347f6b828a5dff7fb9a66@5284654_oswg31593oswg243oswg234_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">扫码添加</p>",
+      "category": "tech",
+      "published_at": "2026-12-16T03:25:36+00:00",
+      "fetched_at": "2026-12-16T10:53:03.771101+00:00",
+      "fingerprint": "ea54cd2f8526960d"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "「玮航科技」完成超亿元B轮融资，百米高度持续喷水量超30L/s，要做“空中消防车”｜融资首发",
+      "url": "https://36kr.com/p/4114385090119173?f=rss",
+      "summary": "<p>文&nbsp;|&nbsp;阿至</p>\n  <p>载人eVTOL的主流叙事之外，一条更快的落地路径正在被验证。</p>\n  <p>36氪获悉，<strong>涵道风扇及eVTOL方案提供商北京玮航科技有限公司（以下简称“玮航科技”）已完成超亿元B轮融资，由盛世投资领投，清控银杏、雅榕创投等机构跟投。</strong>本轮资金将主要用于既有产品的性能迭代与附加功能升级、实战战术战法的持续优化、飞行器自动灭火智能化系统开发、批量交付产能与售后服务体系建设，以及面向狭窄巷道、石油化工等细分场景的新型号产品研发。</p>\n  <p>玮航科技成立于2018年，创始团队来自清华大学车辆与运载学院，以电动涵道风扇推进技术为核心，目标是为行业提供高安全、低噪声、高效率、尺寸紧凑的飞行平台方案。</p>\n  <p>现阶段，团队重点聚焦在消防、应急等能够更快落地应用的场景，<strong>其拳头产品“敖钦”是一款主战灭火无人机系统，飞行平台部分采用8涵道风扇设计，搭载在10米级定制消防车之上，通过系留供电供水实现持续作业，</strong>最大起飞重量可达到900公斤，有效载荷为500公斤，纯水作业覆盖0—150米、泡沫覆盖0—200米，可在8级风下安全飞行、7级风下安全作业。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261216/v2_924768359d0d45539b69ae827c8690d5@577536001_oswg324644oswg684oswg385_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">“敖钦”灭火无人机</p>\n  <p>据玮航科技 CEO李也介绍，今年5月，敖钦第一次实现系留 长时间持续作业 状态 下 在 100米高度喷水流量达到30.9升/秒，具备主战灭火能力。<strong>目前，敖钦已获得自贡市应急管理局正式采购订单，其首台套产品计划在年内完成交付。</strong>作为新型灭火装备，敖钦即将进入实际应用阶段。</p>\n  <h2><strong>技术路线的换道超车</strong></h2>\n  <p>过去几年，一级市场的主流叙事集中在载人eVTOL创业，玮航科技选择的路线方向不算显眼。这个脱胎于清华的创业团队，自2015年起就在从事涵道风扇推进技术的研发和产业化应用，创业之初的2018年，正值无人机市场高速发展阶段，玮航科技最先选择切入的方向其实是末端物流配送。</p>\n  <p><strong>从涵道风扇的技术路线特点来看，相比开放式旋翼，桨叶被涵道体包覆后安全性更高、噪声更低，在同等尺寸下推力更大，飞行器也可以做得更紧凑。</strong>玮航团队曾经的设想是，无需快递员完成最后一步交货，借助涵道风扇无人机的安全性优势把货物直接送到用户手上。</p>\n  <p>但很快，他们发现即便产品在实际测试中表现良好，但末端配送无人机市场的商业化并不容易。核心在于成本，当时的电池循环寿命决定了无人机配送在收益上难以跑通，产品应用场景受限，尤其是在物流这样一个低利润率行业。</p>\n  <p>李也从不回避这段经历，“它让我们真正理解了什么是商业化，不是有一个噱头、一个概念就能成立，核心要看这个场景里用户真正在乎的因素是什么。”</p>\n  <p>随后，通过几个月的系统性调研和论证，2021年团队迅速把业务方向先收敛到一个具体的场景，城市高层建筑灭火。团队的判断逻辑是：<strong>在电池动力技术尚不足以支撑载人或大规模载物运输的阶段，高层灭火恰好是一个可以系留的场景，无人机通过线缆与水带和地面消防车连接，供电供水都由地面完成，直接绕开了动力瓶颈。</strong></p>\n  <p>高层建筑灭火本身是一个行业性难题，过去国内高端消防装备主要依靠进口，成本高昂，超高层举高消防车解决方案更加稀缺，芬兰博浪涛的百米级举高消防车售价就超过2500万元。</p>\n  <p>可以这样简单理解，过去传统的举高消防车主要使用云梯，是在用一套相对笨重的机械结构去对抗物理约束，液压臂想要在百米高空维持平衡，要依靠更重的底盘、更大的功率去维持一个“不稳定平衡”，能力每上一个台阶，装备成本也会大幅提升。而现有的消防无人机多采用旋翼结构，动力瓶颈依旧存在，且单台无人机载荷能力较低，喷水量小、灭火能力非常有限，更多是作为辅助装备或现场侦查来使用。</p>\n  <p>涵道风扇具备大推力优势，能够提高无人机载荷能力，用系留解决动力瓶颈，相当于“用飞机拎着水带”，核心解决的是飞行控制问题，且不需要为举升结构付出太多冗余的代价，降本空间大，装备尺寸更小、部署更灵活。</p>\n  <p>玮航科技正式推出的首款产品敖钦，就是专门针对消防领域推出的解决方案，团队定义其为一款“涵道风扇高空系留主战灭火无人机系统”，<strong>将8涵道风扇飞行平台与10米级消防车底盘结合，灭火能力可达到与传统举高消防车同一量级，但整车尺寸更小，部署展开不到2分钟，百米举升时间小于1分钟。</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261216/v2_26f9b7261efd4f488e469b376cdb0bcd@577536001_oswg81667oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">“敖钦”参与高层灭火演习</p>\n  <p>换句话说，玮航想做的不是一台带灭火剂的无人机，更像一台会飞的消防车。而从场景应用的视角来看，“主战灭火”这四个字是核心落地竞争力。</p>\n  <p>李也提到，“<strong>今年5月12号，我们第一次实现</strong>系留长时间持续作业状态下在100米高度喷水流量<strong>达到30.9升/秒（百米级举高消防车约30升/秒），超越了原来的消防车。</strong>在那之后，消防客户的沟通就非常顺利了。”</p>\n  <p>今年7月，四川省自贡市应急管理局发布公告，正式采购敖钦，首台套计划在年内完成交付，单套采购价格为1200万元，基本能做到同类型进口产品价格的二分之一。</p>\n  <p>从整个消防体系来看，过去举高消防车按高度采购，从18米到100米要买5台车，如果今天一套系统能够解决过去5台车的问题，采购成本从5000万变成1200万，就降低近80%，而成本降低的核心是技术路线的换道超车。</p>\n  <p>李也透露，敖钦已完成“车机双证齐全”，自贡采购项目本身具备一定示范效应，目前公司正在与多个省市洽谈采购方案，敖钦也已进入多地区联合消防部门开展演习和测试，<strong>截至目前，敖钦在城市高楼环境中实际飞行接近200架次，持续积累真实飞行数据。</strong></p>\n  <p>在李也看来，城市内的真实飞行数据，是现阶段任何一家（载人）eVTOL企业都没法积累的。玮航之所以选择先从应急消防领域切入，一是技术能够在这个方向快速验证，二是产品卖得出去，才能积累真实飞行数据。“飞行器不是靠仿真就能完全算明白的，一定要靠飞行积累，通过数据迭代飞行器部件、系统的升级，这是最核心的。<strong>短期来看，能在城市高楼间频繁飞行的，可能只有我们。</strong>”</p>\n  <h2><strong>不透支现有资源讲故事</strong></h2>\n  <p>虽然首款产品是从城市高层建筑灭火为主要切入点，但在李也看来，高度并不是最核心的问题，高层灭火也只是复杂火灾场景中的一类问题。</p>\n  <p>今年以来，玮航科技陆续和多个消防总队、支队，包括中国消防救援学院合作开发面向真实灭火场景的战术战法，就是希望能够发挥飞行器机动性强、效率高等优势，解决更多复杂场景问题。</p>\n  <p>因此在敖钦之外，围绕现有飞行平台，以不同消防场景需求为牵引，玮航产品线也在逐步延展。</p>\n  <p><strong>一是敖闰，主要面向城中村、胡同等狭窄巷道场景。</strong>敖闰将8涵道缩减为4涵道、复用同一涵道单元，飞行器部分研发难度不大，下方配套车辆是与东风合作开发的6米增程底盘。性能指标上，狭窄巷道旁极少有高层，飞行高度降至40—50米，喷水量20升/秒以上，整体车机体量更小、单车成本更低，基层微型消防站也可部署。</p>\n  <p><strong>二是敖顺，主要面向石化场景。</strong>敖顺沿用现有飞行平台，以泡沫喷射灭火为主，考虑到石化火灾现场温度超1000度且易爆炸，不只飞机无人化，车辆也要实现无人化自动驾驶，通过远程遥控作业。</p>\n  <p>商业化方面，目前玮航科技产品仍处于首台套交付和密集验证阶段，在手订单的收入释放存在时间差，公司今年营收在两三千万量级，2027年预计会实现数倍增长。</p>\n  <p>此外，李也还提到，<strong>在消防主线之外，玮航下一步要推进的产品方向是脱开系留装置，在应急及其他领域开展短距离运输应用</strong>，无需单独起降坪，飞行器直接在车顶起降，车辆即移动机库，可灵活进入作业区域。</p>\n  <p>从低空消防的第一阶段，到低空应急的第二阶段，玮航团队的产品规划和市场拓展并没有走高举高打的路线，在行业载人eVTOL频繁涌现的几年看起来也不够性感。但和很多低空创业公司一样，玮航的终极愿景瞄准的也是万亿级空中交通市场，但团队对节奏的判断和达成路径的规划略有不同。</p>\n  <p>李也认为，载人出行的核心瓶颈不在适航本身，而在动力技术的突破，这本身是一个行业性问题，现有的电池续航能力不足以支撑eVTOL大规模的商业落地，“如果实验室技术都不能满足场景需求，现在做就是纯粹浪费资源。我们要从技术可实现的角度，判断什么时候切入市场。”</p>\n  <p>对创业公司来说，生存是第一命题。不论载人还是载物，低空经济赛道已然挤满了玩家，而资本的叙事正在走向分化，钱更多投向可验证、可落地的方向。</p>\n  <p>接下来，玮航要通过消防、应急两个市场跑通商业闭环。一方面验证技术、落地产品，另一方面积累大量真实飞行数据、迭代平台，这也是其未来切入载人市场的核心竞争力。</p>\n  <p>“曾经有投资人建议我们转做载人方向，只要做了对方就可以给更高的估值。但当时我们还是选择了自己认为更合适的路线。不是pass掉载人，而是找一条更扎实的路线最终走向载人，这才是我们的发展逻辑。”李也说。</p>\n  <p class=\"editor-note\">本文来自微信公众号<a href=\"https://mp.weixin.qq.com/s/UOc3XOLWEEurnsMA5f58lw\" rel=\"noopener noreferrer\" target=\"_blank\">“36氪未来产业”</a>，作者：阿至，36氪经授权发布。</p>",
+      "category": "tech",
+      "published_at": "2026-12-16T04:10:41+00:00",
+      "fetched_at": "2026-12-16T10:53:03.771087+00:00",
+      "fingerprint": "0b4bd9ce47d7fa0a"
+    },
+    {
+      "source": "少数派",
+      "title": "派早报：问界新 M7 上市、DeepSeek V4.1 Flash-1214 发布等",
+      "url": "https://sspai.com/post/120800",
+      "summary": "Google 发布 Lyria 4 音乐模型，iPhone 国行上线地震预警通知等。<a href=\"https://sspai.com/post/120800\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-16T01:30:35+00:00",
+      "fetched_at": "2026-12-16T10:53:01.281506+00:00",
+      "fingerprint": "6eafdae1dab40448"
+    },
+    {
+      "source": "少数派",
+      "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+      "url": "https://sspai.com/post/118379",
+      "summary": "用任何 AI 工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。<a href=\"https://sspai.com/post/118379\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-16T03:08:23+00:00",
+      "fetched_at": "2026-12-16T10:53:01.281502+00:00",
+      "fingerprint": "536af9dac69ece07"
+    },
+    {
+      "source": "少数派",
+      "title": "在寒冷的冬天，来一碗热乎乎的汤面吧",
+      "url": "https://sspai.com/post/94969",
+      "summary": "希望每一个忙碌的人，都能在这碗朴素的味道中找到一丝慰藉，找到属于自己的幸福滋味。<a href=\"https://sspai.com/post/94969\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-16T06:47:30+00:00",
+      "fetched_at": "2026-12-16T10:53:01.281497+00:00",
+      "fingerprint": "4a875be7cdd2cf68"
+    },
+    {
+      "source": "少数派",
+      "title": "有关后量子加密，你值得了解的这些事",
+      "url": "https://sspai.com/prime/story/post-quantum-migration-under-the-hood",
+      "summary": "在此前的《向后量子密码学的提前迁移》中，我们介绍了最近AI在数学研究上的进展，如何打乱了密码学界原本为应对量子计算而制定的迁移计划。本文中，我们继续这个话题，从一次具体的上网经历出发，聊聊这些变化和你 ...<a href=\"https://sspai.com/prime/story/post-quantum-migration-under-the-hood\" target=\"_blank\">查看全文</a><p>本文为会员文章，出自<a href=\"https://sspai.com/prime/precog/single\" target=\"_blank\">《单篇文章》</a>，订阅后可阅读全文。</p>",
+      "category": "tech",
+      "published_at": "2026-12-16T07:23:01+00:00",
+      "fetched_at": "2026-12-16T10:53:01.281487+00:00",
+      "fingerprint": "4c4bf9ebb39dac8b"
+    },
     {
       "source": "The Guardian - World",
       "title": "Morocco appoints first ambassador to Israel to deepen ties",
@@ -1601,306 +1851,6 @@
       "published_at": null,
       "fetched_at": "2026-12-10T12:42:30.052175+00:00",
       "fingerprint": "c2eae2b291d0ed53"
-    },
-    {
-      "source": "The Guardian - World",
-      "title": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
-      "url": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
-      "summary": "<p>Firehiwot, 20, found dead at home in Addis Ababa is latest in string of murders involving east African female runners</p><p>The Ethiopian athlete Firehiwot Gesese has been found dead at her home and her husband has been named as a suspect in the case.</p><p>Firehiwot, a 20-year-old steeplechaser, was found at her house in the capital, Addis Ababa, on Sunday. Her husband, Getahun Eshetu, had taken his own life and was a suspect in her death, a senior police official told Reuters.</p><p><em>Reuters contributed to this report</em></p> <a href=\"https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese\">Continue reading...</a>",
-      "category": "politics",
-      "published_at": "2026-12-08T12:40:52+00:00",
-      "fetched_at": "2026-12-09T09:17:19.493058+00:00",
-      "fingerprint": "f934b09935786220"
-    },
-    {
-      "source": "The Guardian - World",
-      "title": "‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa",
-      "url": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
-      "summary": "<p>As it opens an office in Tanzania, Ordo Iuris has issued a ‘hitlist’ survey asking for names of rights organisations across 32 African countries</p><p>An “extremist” legal organisation from Europe has registered a branch in Tanzania, joining a growing movement of religious conservative groups from the west looking to influence lawmakers across the African continent.</p><p>As one of its first activities, Ordo Iuris, a Polish thinktank that campaigns against abortion, same-sex relationships and divorce, sent out a questionnaire to contacts in at least 32 African nations asking people to name the “most active” organisations in LGBTQ+, abortion and sexual and reproductive rights advocacy, or those that “harm the family’s wellbeing in a broad sense”. One question asked for the surnames of those associated with any legal framework related to abortion.</p> <a href=\"https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights\">Continue reading...</a>",
-      "category": "politics",
-      "published_at": "2026-12-09T06:00:03+00:00",
-      "fetched_at": "2026-12-09T09:17:19.493047+00:00",
-      "fingerprint": "fa00fcf664da5a2e"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian attack in Ukraine",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mrgmmyw8o?at_medium=RSS&at_campaign=rss",
-      "summary": "A month on from the strikes in Komyshuvakha, the BBC has spoken to friends and relatives of the dead.",
-      "category": "politics",
-      "published_at": "2026-12-09T05:54:58+00:00",
-      "fetched_at": "2026-12-09T09:17:19.416553+00:00",
-      "fingerprint": "f415deb6a9ac9647"
-    },
-    {
-      "source": "BBC World News",
-      "title": "World on borrowed time with AI safety, Microsoft warns",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-      "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-      "category": "politics",
-      "published_at": "2026-12-08T17:47:05+00:00",
-      "fetched_at": "2026-12-09T09:17:19.416548+00:00",
-      "fingerprint": "a108088d9a5d68a9"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-      "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-      "category": "politics",
-      "published_at": "2026-12-09T08:23:34+00:00",
-      "fetched_at": "2026-12-09T09:17:19.416542+00:00",
-      "fingerprint": "168b07007d8d5ae1"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Iran in public shutdown over flu outbreak and gas shortages",
-      "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-      "summary": "This comes ahead of a winter Iran says will be worse because of attacks on its gas infrastructure.",
-      "category": "politics",
-      "published_at": "2026-12-09T07:55:55+00:00",
-      "fetched_at": "2026-12-09T09:17:19.416531+00:00",
-      "fingerprint": "b6f7d6d4d5f93ecb"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "二戰以來德國首次選出極右翼州政府",
-      "url": "https://www.bbc.com/zhongwen/articles/cxq6ep023944o/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "德國薩克森—安哈特州選出極右翼另類選擇黨（AfD）州長，主流政黨防火牆破裂，總理默茨（梅爾茨）警告該國面臨深刻的轉折。",
-      "category": "politics",
-      "published_at": "2026-12-09T07:57:27+00:00",
-      "fetched_at": "2026-12-09T09:17:19.195698+00:00",
-      "fingerprint": "d958ef58350e278d"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "美國起訴 Megaspeed 關聯人士 涉對華轉運巨額輝達芯片",
-      "url": "https://www.bbc.com/zhongwen/articles/cm5y1xl2l641o/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "新加坡公司超速國際（Megaspeed）因 Nvidia 與黃仁勳的持續醜聞而被推到風口浪尖上。",
-      "category": "politics",
-      "published_at": "2026-12-09T03:40:19+00:00",
-      "fetched_at": "2026-12-09T09:17:19.195692+00:00",
-      "fingerprint": "208af209ce01a669"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "家屬指ChatGPT致兒子死亡　醫生警告使用人工智能有風險",
-      "url": "https://www.bbc.com/zhongwen/articles/cwm2mpej25zzo/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "資深醫師警告民眾，勿用AI當醫生或心理師。兩名青少年家屬指控ChatGPT鼓勵危險用藥與自殺念頭，導致兒子死亡，並已對OpenAI提告。",
-      "category": "politics",
-      "published_at": "2026-12-09T08:53:14+00:00",
-      "fetched_at": "2026-12-09T09:17:19.195685+00:00",
-      "fingerprint": "661485f94a2bd5ef"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "為何兩名被控謀殺梁傑財的紐約青少年，命運可能截然不同？",
-      "url": "https://www.bbc.com/zhongwen/articles/cm868d77yldlo/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "被控猛踩死者頸部的男童，可能會比與他同案被告提早許多重獲自由。",
-      "category": "politics",
-      "published_at": "2026-12-09T04:25:15+00:00",
-      "fetched_at": "2026-12-09T09:17:19.195678+00:00",
-      "fingerprint": "a785760ca34bb8d2"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "陳吉寧落馬後，為何派副總理張國清赴上海「救火」？",
-      "url": "https://www.bbc.com/zhongwen/articles/cx30g211574zo/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "專家判斷，這次任命等於為張國清蓋上了乾淨的「政治印章」：除非他將在「二十一大」進入政治局常委會，否則不會有這樣的安排。他的下一站，可能是常務副總理。",
-      "category": "politics",
-      "published_at": "2026-12-09T08:03:08+00:00",
-      "fetched_at": "2026-12-09T09:17:19.195667+00:00",
-      "fingerprint": "a619865b2f6e7887"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
-      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-09T09:17:18.785596+00:00",
-      "fingerprint": "2bcf8e9d28859ebb"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "The Intel 8087 chip: logarithm algorithms",
-      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-09T09:17:18.785499+00:00",
-      "fingerprint": "11733bba3803af12"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-09T09:17:18.785370+00:00",
-      "fingerprint": "faa08e50f8a386e2"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-09T09:17:18.785260+00:00",
-      "fingerprint": "27ce1697ffd873f2"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Anneal – Formal verification for Rust programs in Lean 4",
-      "url": "https://github.com/google/anneal",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-09T09:17:18.785124+00:00",
-      "fingerprint": "b8c78fa40310b20a"
-    },
-    {
-      "source": "The Verge",
-      "title": "Brand-new PS5 games can ship on disc in 2028",
-      "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
-      "summary": "Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027, Game File reports. The deadline gives publishers a date to work against for their disc orders, though [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-08T20:34:50+00:00",
-      "fetched_at": "2026-12-09T09:17:18.419044+00:00",
-      "fingerprint": "d46ccd141a93c5b7"
-    },
-    {
-      "source": "The Verge",
-      "title": "Apple’s robot HomeView may launch next year",
-      "url": "https://www.theverge.com/tech/1052352/apple-robot-homeview",
-      "summary": "Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share \"design elements\" with the currently-available HomeView, but it has a rectangular 9-inch screen attached to a moveable robot arm and the base of the gadget can rotate. The [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-08T21:25:51+00:00",
-      "fetched_at": "2026-12-09T09:17:18.419038+00:00",
-      "fingerprint": "12ada3f80b49ab02"
-    },
-    {
-      "source": "The Verge",
-      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-08T21:31:00+00:00",
-      "fetched_at": "2026-12-09T09:17:18.419032+00:00",
-      "fingerprint": "d52ecee2b6c8055a"
-    },
-    {
-      "source": "The Verge",
-      "title": "Skydance&#8217;s co-CEO thinks it could be as big as YouTube",
-      "url": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
-      "summary": "Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, \"We believe we can compete with YouTube in terms of eyeballs,\" as reported earlier by The Hollywood Reporter. Kreiz added that Skydance, which [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-08T22:37:20+00:00",
-      "fetched_at": "2026-12-09T09:17:18.419020+00:00",
-      "fingerprint": "4f9b28b0b20d9953"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "消费级扫雪机器人获近2亿元融资，年营收数亿，商用款产品2027年上市｜硬氪首发",
-      "url": "https://36kr.com/p/4102356522059265?f=rss",
-      "summary": "<p>作者｜黄楠</p>\n  <p>编辑｜袁斯来</p>\n  <p>硬氪获悉，消费级扫雪机器人公司「汉阳科技Yarbo」近日完成近2亿元新一轮融资，本轮投资方为孚腾资本、元禾璞华、张科垚坤、谷雨嘉禾。资金将主要用于扫雪等核心模组与算法体系迭代、消费级及商用扫雪全矩阵产品研发落地，同步完善特种供应链体系与产能扩建，并持续推进全球市场渠道的深度布局。庚辛资本担任长期财务顾问。</p>\n  <p>汉阳科技自2015年成立以来，长期深耕扫雪机器人赛道，面向北美、欧洲、日本等高降雪地区用户，率先跑通消费级扫雪机器人的规模化量产与商业闭环。</p>\n  <p>围绕扫雪这一极寒重载刚需，公司以“1+N”模块化架构为核心，基于通用重载主机底座，在做好核心清雪作业的同时，可通过更换模块向下兼容割草、吹叶等四季庭院需求。公司现阶段以北美为核心市场，业务版图正持续向欧洲、日本等降雪区域延伸，年营收达数亿元。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_3a19041ccbc5488da77b632f15ae486f@6022551_oswg900827oswg1280oswg532_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">“1+N”模块化架构（图源/企业）</p>\n  <p>围绕扫雪品类的纵深扩张，汉阳科技正加速完善从家庭到商用的全场景扫雪产品矩阵：旗舰Y系列主打大面积、大雪量及复杂坡度地形的重载清雪工况；今年发布的M系列采用更紧凑机身，精准切入中小型家庭入门级扫雪市场，Kickstarter众筹金额超360万美金；面向社区道路、商业园区及二级、三级道路等大面积清雪场景的重型商用扫雪机型，目前也已进入测试阶段，进一步打开扫雪机器人的商用增长空间。</p>\n  <p>汉阳科技创始人黄阳告诉硬氪，今年公司的核心动作，是围绕扫雪主航道，将产品矩阵从单一高客单价旗舰机，向上下两端纵深延伸。“过去我们只有旗舰款扫雪机，价格带偏高，不少中小型家庭和观望用户门槛较高。今年入门级与商用级扫雪产品补齐之后，SKU结构更完整，扫雪品类覆盖的用户群体与作业场景也相应大幅扩大。”</p>\n  <p>扫雪机器人之所以具备向上下两端延伸的产业基础，源于海外高降雪市场庞大而长期未被充分满足的刚需。</p>\n  <p>在北美中北部、加拿大、北欧、阿尔卑斯周边及日本等高纬度地区，冬季清雪并非改善型消费，而是关乎日常出行安全与社区法规要求的硬需求；传统手推或油动扫雪机操作繁重，雇佣人工清雪单季支出动辄上千美元，而社区道路与商业园区又普遍存在“大型清雪车进不去、人工效率低”的作业盲区，全球清雪自动化渗透率仍处于极早期。</p>\n  <p>面对庞大的差异化市场，汉阳科技对全球扫雪需求分层做了一次系统性梳理。在黄阳看来，消费级扫雪机器人正从前几年的“尝鲜型设备”走向“按降雪量与作业场景分层配置”的成熟刚需品类：不同降雪带、不同清雪面积、不同降雪频次，对应的是截然不同的抛雪性能阈值与价格敏感度。</p>\n  <p>具体到海外核心降雪市场，不同区域的清雪工况差异明显：北美家庭车道与庭院普遍面积更大、坡度起伏更多、单次降雪量大，对扫雪机器人的重载推雪能力、抛雪距离与续航要求极高；欧洲与日本等区域的庭院及道路相对紧凑，其中北欧、阿尔卑斯周边及日本雪国地区冬季雪量大、积雪湿重、清雪频次高，既考验重载性能，也对机身灵活性提出更高要求。</p>\n  <p>与此同时，冬季扫雪本身属于高客单价、强刚需的季节性重载作业，许多用户在选购扫雪机器人时，往往也会权衡设备在非雪季的利用率问题——如果一台高价值设备只在冬季使用、其余三季闲置，用户决策周期就会明显拉长。</p>\n  <p>汉阳科技给出的解法，是以扫雪重载主机为“1”，延伸出“1+N”模块化架构：扫雪对底盘动力、防滑越障和可靠性的要求远高于其他庭院作业，先把最难的扫雪主机底座打穿，再通过快速换装模组向下兼容非雪季的割草、吹叶等作业，让用户买一台扫雪机器人就能全年不闲置。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20260324/v2_0fcd08d0b05a41239dc5dfc8c43e37d6@6022551_oswg5661166oswg2560oswg1440_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">Yarbo M系列集叶模块（图源/企业）</p>\n  <p>这套以扫雪为核心的模块化模式已在Yarbo Y系列上完成市场验证，今年新推出的M系列与商用机型，进一步把这套重载扫雪底座的适用边界，从大庭院家庭延伸至中小家庭及社区道路、商业园区等大面积清雪场景。</p>\n  <p>Yarbo M系列的众筹数据，也直接印证了“扫雪主机+四季扩展”产品定义的吸引力。官方数据显示，M系列单机定价虽低于旗舰Y系列，但众筹平均客单价反而更高：相比于Y系列平均众筹客单价为3000多美元，M系列可达到4000美元以上，多数扫雪用户在入手主机后，更倾向于顺带选配多款四季功能模组。</p>\n  <p>黄阳向硬氪解释，更低门槛的扫雪主机，并没有拉低用户的投入，反而显著降低了首次尝试扫雪机器人的心理门槛，同时释放了配套模组的选配意愿。当用户确认扫雪主机不仅能解决冬季清雪痛点，还能覆盖全年作业时，决策重心就会从“值不值得为冬季买一台机器”，转向“一套系统覆盖全年的综合性价比”。“他们算的不再是一台季节性设备的账，而是覆盖全年的综合使用成本。扫雪打穿刚需，模块化抬高单次购买的价值密度，用户的决策链条也随之缩短。”</p>\n  <p>具体到硬件层面，扫雪机器人对零部件的工况要求，和普通消费电子存在量级上的差异。冬季清雪属于典型的极寒户外重载工况，整机不仅要持续应对暴雪、湿雪、结冰路面和高湿度环境，还要承受大扭矩推进与高负载抛雪冲击，核心零部件需满足工业级乃至车规级的宽温域与高可靠性要求。市场上现成的消费级供应链，很难满足这类特种需求。</p>\n  <p>汉阳科技的选择是，围绕扫雪这一极寒重载场景，对电机、传动、驱动控制等核心部件做深度自研，并搭建起一套户外重载特种供应链体系。这套体系的价值体现在两方面：一是支撑入门级M系列与重型商用扫雪机型快速落地，保证新品在清雪性能与可靠性上的交付节奏；二是通过核心部件自研与供应链深度协同，有效对冲外部元器件波动冲击，依托规模化量产持续提升供应韧性与交付稳定性。</p>\n  <p>经过多轮雪季实测与量产迭代，产品的可靠性已得到显著改善，单台产品实现正向收益。与此同时，公司在北美落地了百余个独立售后网点，补齐极寒季节海外本地化服务的短板，进一步降低售后综合成本。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_0cd3b76aed1c4811b8c4f8464e2a5664@6022551_oswg2215426oswg1786oswg1048_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">Yarbo Y系列扫雪机器人作业中（图源/企业）</p>\n  <p>从行业发展阶段来看，扫雪机器人赛道本身具有鲜明的细分特征。由于极寒环境、重载结构与户外特种供应链的技术与工程门槛极高，扫雪机器人很难简单复用常规消费电子的成熟供应链，仍处于以产品可靠性、规模化量产与全链路交付能力见长的高壁垒阶段。</p>\n  <p>黄阳向硬氪表示，随着扫雪机器人市场需求持续放量，公司目前正处于业务快速扩张阶段，后续M系列与商用扫雪机型的放量，对特种供应链的需求还会持续增加。</p>\n  <p>“我们希望和更多具备特种制造能力的供应链伙伴建立长期合作，把核心部件的自研优势和外部供应链的规模化能力结合起来。”黄阳认为，未来的竞争不再是单一的参数比拼，而是涵盖供应链交付韧性、品质控制以及本土化售后网络的全链路较量。</p>\n  <p>将消费级扫雪验证过的重载技术体系进一步放大，汉阳科技正顺势切入更大体量的商用清雪市场。重型商用款扫雪机器人，是公司在更极端积雪与大面积道路工况下的一次能力跃升。</p>\n  <p>据介绍，Yarbo商用款产品面向二级道路、三级道路、社区道路及商业园区等大面积清雪场景，承担过去高度依赖大型专用设备与高昂人工才能完成的重型清雪作业。硬件配置上，该机型搭载8度电大容量电池，续航约为旗舰款的6到7倍；整机采用四驱结构，每个轮子可独立旋转转向，在狭窄路段或复杂积雪地形中依然保持高机动性；同时延续模块化重载底盘思路，非雪季亦可搭配内置数千瓦级刀盘，兼容商业场景的宽幅割草等配套维护需求。</p>\n  <p>黄阳向硬氪透露，商用款扫雪产品主要面向清雪及园林服务商、商业物业与大型市政服务机构，目前已在欧洲、美国、中国、日本等主要降雪市场送样测试，初步反馈良好，产品将于2027年正式上市。</p>\n  <p><strong>以下为硬氪与汉阳科技Yarbo创始人黄阳的访谈节选（略经编辑）：</strong></p>\n  <p><strong>硬氪：在国内不少人的印象里，扫雪像是偏小众、强季节性的细分场景，你如何看待全球扫雪机器人真实的盘子和长期应用空间？</strong></p>\n  <p><strong>黄阳：</strong>这种印象很大程度上源于地域认知差。放在全球视角看，北美中北部、加拿大、北欧、中欧以及日本雪国分布着数千万高降雪区域的独栋家庭，冬季清雪既关乎家庭出行安全，在北美许多地区还直接涉及社区规定与责任义务。</p>\n  <p>长期以来，家庭用户要么顶着严寒自己反复铲雪、操作笨重的传统燃油设备，要么每年花高价请清雪服务，痛点极其刚性，用户对高客单价自动化设备的接受度远比外界想象的扎实。</p>\n  <p>更重要的是，扫雪的应用边界绝不止于家庭庭院。走出家门，商业园区、写字楼外围、医院学校、社区道路和市政人行辅道同样面临严重的冬季清雪人力短缺，这些高频、复杂的中小型清雪场景恰恰是智能扫雪机器人的天然主场。</p>\n  <p>随着消费级向入门家庭普及、重型商用款落地，扫雪机器人正从“家庭刚需单品”成长为覆盖个人与商业基础设施的规模化户外重载品类，目前全球渗透率才刚刚起步。</p>\n  <p><strong>硬氪：在聚焦扫雪机器人主业的同时，注意到Yarbo此前上线了HDK硬件开发套件与SDK软件开发套件，对外开放平台接口的考虑是什么？</strong></p>\n  <p><strong>黄阳</strong>：核心原因正是为了让我们自己更加聚焦。很多用户买完扫雪机器人后，在非雪季还会提出除草、喷灌、施肥等各种高度碎片化的长尾需求。如果全部依靠公司内部团队去逐一开发所有长尾模组，就会严重分散研发资源，拖慢我们在核心扫雪产品和主航道上的迭代节奏。</p>\n  <p>我们的战略逻辑非常清晰，就是把绝大部分研发精力聚焦在“1+N”里面的核心底座“1”和扫雪主业上——把极寒重载主机的硬件底盘、暴雪及复杂工况下的导航感知、运动控制、安全保护以及核心清雪能力做到极致，这是团队内部雷打不动的核心攻坚方向。</p>\n  <p>而扫雪之外那些高度分散的长尾模组“N”，没必要全部由公司闭环包办。我们通过HDK/SDK对外开放主机电气接口、控制协议与软件能力，把外围长尾模组的开发能力释放给外部生态。</p>\n  <p>目前，这套开放套件面向创业者、同行业合作者、高校科研团队、极客开发者及行业配套厂商等各类生态伙伴，他们可以基于Yarbo已经验证成熟的户外重载底盘快速开发适配模组，不需要从零攻克极寒重载移动机器人的底层难题。</p>\n  <p>商业层面，我们同样不追求所有长尾模组都由汉阳自研生产。对于创业者、同行业合作者及各类外部开发者产出、经过验证具备商业化潜力的模组方案，公司可以采用技术合作、联合开发、方案买断等多种模式共同落地量产。借助开放生态去满足用户的非雪季长尾需求，既不消耗公司主航道的研发人力，又能进一步放大扫雪主机底座的平台价值。</p>\n  <p>当然开放不等于无约束，主机本身的极寒重载安全逻辑、环境感知与运动保护内核仍然由我们牢牢把控。对用户而言，他们买到的是一台扫雪能力做到极致、同时在非雪季依然可生长的户外重载机器人平台，也为用户持续创造超越单一雪季的长期使用价值。</p>\n  <p><strong>硬氪：当前扫雪机器人出海，量产品控和海外售后是公认的难关，核心难点在哪里？自研核心部件在这个过程中发挥了什么作用？</strong></p>\n  <p><strong>黄阳：</strong>扫雪这类户外重载机器人，真正的难关不在做出一台样机，而在雪季大规模交付后的长期稳定性与海外售后响应。冬季大雪一来，用户对设备的可靠性几乎是零容忍的，低温、湿雪、结冰路面叠加高负载冲击，对结构、电子和三电系统都是极限考验，这决定了它从一开始就不能按常规消费电子的逻辑来做。</p>\n  <p>设备一旦进入雪季批量出货阶段，任何微小的可靠性隐患都会在极端低温下被成倍放大。我们之所以从早期就坚持核心部件深度自研，并与特种供应链深度协同，就是为了从源头把控一致性与抗波动能力；同时通过多个雪季的量产迭代，逐年压减故障率，配合北美上百个独立售后网点大幅缩短冬季响应周期、降低售后成本，跑通了单台硬件转正的商业闭环。</p>\n  <p>对扫雪机器人这类出海重载硬件企业来说，核心技术自研与特种供应链体系，最终决定的是产品能不能扛住严苛工况、能不能稳定规模化交付，以及能否给海外用户提供长期可靠的售后体验——这才是真正难以逾越的底层底座。</p>",
-      "category": "tech",
-      "published_at": "2026-12-09T01:30:00+00:00",
-      "fetched_at": "2026-12-09T09:17:18.367639+00:00",
-      "fingerprint": "b3aff4871aeda766"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "张雪机车投资人出手了一家消费级水上动力运动公司，曾获李泽湘投资｜硬氪首发",
-      "url": "https://36kr.com/p/4101829185946625?f=rss",
-      "summary": "<p>作者｜黄楠</p>\n  <p>编辑｜袁斯来</p>\n  <p>硬氪获悉，消费级水上动力运动企业「安澜动力」近期完成数千万元Pre-A轮融资，本轮投资方为浙创投，该机构此前已布局陆上动力运动品牌张雪机车。资金将主要用于持续技术研发投入与Beta样机测试验证、系统的小批量试产落地，加快推进海外合规认证，并启动种子用户小批量预售。</p>\n  <p>此前，公司已获得南山战新投、香港X科技基金（HKX）、清水湾二期基金、韧行投资等多轮融资。</p>\n  <p>安澜动力成立于2025年，公司以消费级电动摩托艇为切入点，面向私人爱好者与水上俱乐部运营方，提供电动智能、易操作、低维护的新一代水上动力运动载具。核心创始成员来自头部船艇电动推进设备企业逸动科技，公司研发团队汇集了船艇、新能源汽车和机器人领域的工程人员，成员曾任职于小鹏汽车、比亚迪等企业。目前，团队正围绕动力系统匹配、整艇座舱系统和实船测试开展研发，为首款电动摩托艇的小批量试制做准备。</p>\n  <p>水上动力运动正在迎来结构性机会的节点。过去数十年里，燃油摩托艇的产品形态与操控逻辑始终少有突破性革新。发动机、油箱等核心部件带来的物理限制，约束着船体设计方案与重心布局；液压、机械转向结构，则固化了传统的人机交互方式。同时，燃油机型维护链路繁琐，机油更换、火花塞检修、越冬封存等一系列操作，持续拉高用户持有成本，也劝退了大量潜在爱好者。</p>\n  <p>变革的契机，来自陆上新能源产业的技术外溢。三电、环境感知、车载软件等领域人才与供应链体系逐步成熟，并开始向水上装备场景延伸，为水上动力产品的形态重构、交互方式升级打下新的技术基础。</p>\n  <p>不过在安澜动力创始人李安看来，陆地技术向水上迁移，不能简单直接照搬。“水体流体环境复杂、温差变化大、盐雾腐蚀风险高，整机可靠性、密封防护、热管理的要求，远高于普通消费硬件。陆地动力硬件的算法与技术能力虽有复用空间，但必须完成深度的场景化适配。”</p>\n  <p>技术底座的切换或将直接影响到水上动力品类的用户结构。李安向硬氪表示，电动水上动力产品有望打开一个此前未被充分覆盖的增量市场，很多新用户此前并没有船艇使用经验，但这并不意味着他们没有水上休闲的需求。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_043c1cdf02a941c6b933ca7c9edc492c@6022551_oswg1573120oswg3021oswg2034_img_jpg?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">安澜动力创始人李安进行beta样机内测（图源/企业）</p>\n  <p>过去，传统燃油船艇偏高的操作门槛与繁重的维保压力，把这部分需求压制在了水面之下。电动化正在让这道门槛下探，原本处于观望状态的潜在用户，开始转化为真实的购买需求。</p>\n  <p>具体到日常使用过程中，依托一体化架构，运维流程被大幅简化，常规使用仅需基础清洁、做好盐水防护，燃油动力大量繁琐的周期性机械维保工作都被省去。</p>\n  <p>赛道的竞争逻辑也随之发生变化。行业早期比拼的重点集中在极限航速、动力性能这类硬核参数；而面向新增用户群体，安全能力、易用性、低运维负担、自定义设置等综合体验指标，权重正在持续提升。</p>\n  <p>李安认为，由电动化驱动用户规模增长的路径，有望在水上动力赛道重现。“这意味着，水上动力运动产品的竞争维度也在发生变化，不再只是比拼最高航速等极限参数，而是要在安全性、易上手、低维护与个性化定义设置之间找到综合平衡。”</p>\n  <p>此前安澜动力已完成Alpha阶段的功能样机验证，包括船体可靠性、基础操控与外观设计。进入Beta阶段，核心目标是收敛工程问题，为量产做准备。实机计划于明年上海游艇展期间正式发布，敬请行业与用户期待。</p>\n  <p>在核心的工程与交互层面，Beta样机完成了多项针对水上真实场景的收敛。交互端的变化最为直观。整机支持智能网联，并具备航行影像记录与手机互联功能。用户在水上拍摄的素材可以快速剪辑并回传；新增的避碰提醒功能，则直接提升了驾驶过程中的主动安全能力。在此基础上，产品引入了实体自定义按键，用户可以根据自己的习惯设定快捷操作，以规避误操作带来的风险。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_e203674b5c174ec3888bd822c4a5b07a@6022551_oswg3765251oswg3840oswg2400_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">水上智能驾驶交互系统（图源/企业）</p>\n  <p>供应链策略上，安澜动力采用了“核心自研+外部协同”的模式。团队自主研发动力与控制体系，这是整机的核心技术底座，直接决定动力输出、热管理水平以及复杂工况下的运行可靠性。</p>\n  <p>船体结构件、成型模具、传感器和制造工艺等环节，则采用协同开发模式。一方面复用国内成熟新能源供应链在精密加工、规模化量产上的优势；另一方面联合供应商，针对水上场景的密封防护、抗盐雾腐蚀等特殊要求做定制化工艺适配。</p>\n  <p>从供应链现状来看，国内上层三电技术储备已经比较完善，但船体大规模半自动化量产工艺，仍是行业需要持续突破的环节。海外成熟船企已较多应用半自动化船体产线，国内相关制造更多偏向小批量定制模式。想要走向大规模消费级产品落地，船体量产工艺是行业共同需要攻克的课题。安澜动力希望携手产业链伙伴，共同推进相关工艺的迭代落地。</p>\n  <p>这样分层的研发策略，既有助于团队守住核心技术壁垒，又依托外部制造资源，加快样机走向量产的工程落地节奏。</p>\n  <p>据安澜动力透露，公司计划产出数十台Beta样机，覆盖个人水上运动发烧友与商业运营机构，在不同水域、不同气候条件下完成实测，把真实反馈反向输入研发，持续收敛产品问题。待Beta样机充分测试和小批量量产工程化方案收敛定稿后，公司计划于2027年上海游艇展期间启动小定预售。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261208/v2_60605617fb5245c8912d40acef91cebc@6022551_oswg3783875oswg4032oswg3024_img_jpg?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">Beta样机下水测试（图源/企业）</p>\n  <p>从行业视角看，水上动力运动的电动化进程仍处在早期阶段。越野摩托、全地形车、雪地摩托等陆地动力运动品类的电动化已经走完早期尝鲜阶段，进入快速渗透区间；而水上动力运动例如摩托艇、滑水艇、尾波艇等标准化产品的创新尚处于更早期的阶段，海外不同区域的水域环境与法规要求各不相同，出海前期需要完成大量认证工作。</p>\n  <p>照规划，安澜动力短期将在国内优先落地种子用户验证与小批量预订，其数十台Beta样机即将投入多水域、多气候场景实测；随着后续小批量预售推进，将持续释放联合开发与订单机会。海外市场则先面向合作渠道伙伴推进样机送测与验证工作，并加快规模化市场动作。</p>\n  <p>长远来看，团队聚焦水上动力运动领域，聚焦大单品的产品研发。公司也将持续扩充研发工程、辅助驾驶、制造和装配工艺、海外商业化等核心岗位，加速优质人才引入。</p>\n  <p><strong>以下为硬氪与安澜动力创始人李安的访谈节选（略经编辑）：</strong></p>\n  <p><strong>硬氪：水上电动装备大量借鉴陆地新能源的供应链与技术积累，但又不能直接照搬，水上场景和陆地载具的核心矛盾体现在哪些地方？</strong></p>\n  <p><strong>李安：</strong>陆地新能源产业成熟的人才储备、三电供应链，确实给水上动力运动创造了历史性的发展窗口，但技术栈只能参考，无法简单平移复用。</p>\n  <p>陆地车辆只需要面对空气单一介质，而水上摩托艇需要同时跨越空气与水体两套介质，流体动力学环境时刻动态变化，叠加高盐雾腐蚀、昼夜巨大温差、水面冲击振动，整机对于密封防护、热管理、抗冲击可靠性的标准，远高于绝大多数陆地消费硬件。</p>\n  <p>硬件迭代过程中我们对此有非常直观的体会。早期状态的电机、电控、电池包，在台架测试和整机联调测试中各项指标都达标，但进入真实水域后，在持续高速、高负载运行时仍会出现电池高温告警，部分动态工况下的电机控制也需要进一步标定。进入Beta阶段，我们结合实船测试，优化热管理架构与整机控制策略，才彻底解决这类极限工况风险。</p>\n  <p>从供应链现状来看，国内上层三电技术储备已经比较完善，但船体的大规模半自动化制造工艺，仍然是国内行业需要持续突破的环节。海外传统船企已经普遍应用半自动化船体产线，国内相关制造更多偏向小批量定制模式，想要实现消费级产品规模化量产，船体工艺是必须攻克的一关。</p>\n  <p>这也是水上硬件创业和陆地最大的不同，不仅要搞定动力控制，船体本身的工程化就是一道很高门槛。</p>\n  <p><strong>硬氪：从海外渠道反馈来看，不少采购电动水上设备的用户完全没有船艇拥有经验。这一用户画像特性，反映出水上动力运动市场正在发生怎样的结构性变化？</strong></p>\n  <p><strong>李安</strong>：我们在与海外多个渠道伙伴沟通时了解到，渠道经手的电动船设备，接近一半的购买者属于船艇零经验用户，而这部分人群大多已经是电动车使用者，已经建立起电动产品的使用认知。</p>\n  <p>这部分群体不是没有水上休闲的消费欲望，而是被传统燃油摩托艇的综合使用门槛长期压制。燃油摩托艇不只是购置成本高，后续的隐性持有成本非常重：日常要维护发动机、更换机油火花塞，到了冬季还要做整机越冬封存，整套流程既消耗金钱，也需要用户具备机械维护知识，要投入大量时间精力，很多普通爱好者直接被挡在门外。</p>\n  <p>电动化重构了整套持有逻辑。电动架构下70%-80%传统周期性机械维护工作被直接消除，日常使用后，只需要用淡水冲洗、排净舱内残留盐水即可，大幅降低维护的时间与技术门槛。这带来的结果不只是存量燃油用户的替换，更是开辟出一块增量市场，会把一大批原本不会考虑船艇的新用户拉入赛道。</p>\n  <p>类比国内乘用车电动化的历程，电动化不只是动力形式的迭代，更是品类的用户普及，水上动力运动的整体市场规模存在成倍扩张的可能性。</p>\n  <p>当然我们也要客观看到，C端水上电动产品目前渗透率依旧很低。现阶段水上电动化的落地更多集中在B端，比如观光船、保洁船、公务作业艇；面向个人消费市场，依旧处在市场教育的早期阶段。</p>",
-      "category": "tech",
-      "published_at": "2026-12-09T02:30:00+00:00",
-      "fetched_at": "2026-12-09T09:17:18.367633+00:00",
-      "fingerprint": "320e52b63e616ea2"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "字节组织巨震，一切都指向“在AI上必须要赢”",
-      "url": "https://36kr.com/p/4104383594759937?f=rss",
-      "summary": "<p><strong>文｜张雨忻 邓咏仪</strong></p>\n  <p><strong>编辑｜张雨忻</strong></p>\n  <p>昨晚，字节完成了近几年来最大的一次组织架构调整，具体为：&nbsp;</p>\n  <p>设置「产品战略」部门，统筹信息平台的产品工作，由支颖负责，向梁汝波汇报。</p>\n  <p>其中，抖音产品团队和TikTok产品团队，分别向张利东和周受资汇报，虚线汇报支颖。张超负责番茄、短剧和头条业务，向支颖汇报。剪映CapCut团队转向支颖汇报。张楠转为管理顾问，参与公司管理与文化相关工作。</p>\n  <p>韩尚佑转为负责AI新业务孵化，向周畅汇报。</p>\n  <p>谭待负责创造力服务平台，实线汇报给梁汝波，虚线汇报给张利东和周受资。</p>\n  <p>梁汝波兼任Seed Model部门负责人，原Seed部门负责人吴永辉转而向梁汝波汇报，原吴永辉-1也转向梁汝波汇报。</p>\n  <h2><strong>组织进一步聚焦，AI重要性再提升</strong></h2>\n  <p>这次调整最值得关注的一个点是，Seed部门的负责人由吴永辉转为了CEO梁汝波。CEO直接管大模型部门，无疑意味着AI业务的重要性和优先级进一步提升。&nbsp;</p>\n  <p>CEO作为大模型部门的负责人，最直接影响的是那些需要跨部门权衡的重要决策，比如：当算力有限，多少给下一代模型训练，多少给豆包等产品当前的推理需求，多少给抖音这种现金牛业务？诸如此类的问题，未来将进一步缩短决策链路，并且能有足够全局的视角。&nbsp;</p>\n  <p>同时，整个Seed的架构在这次调整中被拉平：原Seed负责人吴永辉、Infra负责人项亮、Pretrain Data负责人李成刚、Horizon RL负责人唐晟宇、Product Posttrain-Work负责人秦禹嘉、Product Posttrain-Chat负责人朱文佳、原多模态负责人周畅、AI数据与安全部门负责人王赢磊，均直接向梁汝波汇报。&nbsp;</p>\n  <p>从去年开始，Seed内部就一直在不断进行组织调整，调整的方向就是：分散的部门和职能一步步集中，减少组织层级。&nbsp;</p>\n  <p>2025年，字节把分散的AI研究力量悉数归入Seed：AI Lab下的视频生成、NLP、Robotics、AI for Science、Responsible AI等团队都陆续并入Seed。&nbsp;</p>\n  <p>2026年8月，字节先是将分散在公司不同业务下的数据团队被合并为了一个AI数据与安全部门——宣布不蒸馏的字节要集中力量搞训练数据；后又将Seed基模团队重组为四条线，分别是Pretrain Data，整合各模态的预训练数据团队；Horizon RL，集中强化学习；Product Posttrain-Work，面向办公和任务型Agent的后训练；Product Posttrain-Chat，面向C端对话类产品的后训练——这是进一步合并同类项。&nbsp;</p>\n  <p>Seed朱文佳在此前的公开分享中提到，“组织也要为AGI的涌现做好准备”。而让组织聚焦、减少层级，对能创新、能做出有价值的成果的人来说无疑是有利的——比如Seedance负责人曾妍在过去一年的快速上升就是很好的例子。&nbsp;</p>\n  <p>另一个值得注意的变化是，原火山引擎负责人谭待，在接手飞书的市场销售团队后，虽然保持向梁汝波汇报不变，但也增加了一条虚线汇报线——张利东，而张利东是字节在商业化历史上的元老和最大功臣。&nbsp;</p>\n  <p>可能的考虑是，把模型、AI办公这些AI生意更好地嫁接到抖音、TikTok等信息平台业务上积累的客户中去。比如，已经在抖音投广告、做电商的品牌，如果火山的销售能了解到他们是不是想用Seedance做广告物料、是不是需要智能客服、是不是想尝试豆包工作来做企业提效等等AI需求，就能更快地把相应的AI产品卖出去。&nbsp;</p>\n  <p>而此前一度被传离职的周畅，也出现在了这次调整中——原抖音负责人韩尚佑成为他的-1，负责AI新业务孵化。从这个业务的名字来看，与原Flow团队的部分职责较为相近，尚不清楚这里的“新业务”是产品/应用层的，还是技术层的。&nbsp;</p>\n  <p>不仅是AI相关的组织更聚焦了，字节也大刀阔斧地调整了原来以事业部为主的架构，将不同业务按照产品战略、工程研发、算法、安全隐私合规等职能聚拢。这其中，支颖直接接管了剪映系，并以产品战略的角色接管了几乎所有重要的产品。&nbsp;</p>\n  <p>我们之前分析过，支颖接管剪映系，最直接的目的就是加大AI视频创作工具在海外市场的开拓。现在看来，或许用抖音的内容生态来拉动即梦也很快会提上日程。字节拥有全世界最好的视频生成模型，但在AI视频应用层却打不过LibLib等创业公司。如今这一调整可能会改变这一现状。&nbsp;</p>\n  <p>归根结底，字节对AI这件事的态度很明确：不允许自己输——无论是模型赢，还是业务赢，都可以。即便Seedance如今在国内视频生成领域已近乎统治级，但大模型赛道的残酷之处在于，没有哪一款顶尖模型能够长久领先。&nbsp;</p>\n  <p>字节必须在手握筹码的此刻，把产品和商业化迅速铺向全球——无论是加大抖音和TikTok对AI内容的消耗，还是培养出下一个Higgsfield，核心都指向同一件事：尽快把模型迭代的红利，沉淀为新的业务增量。&nbsp;</p>\n  <p>而整体看这次成熟业务的调整，核心的目的就是：修剪枝干，聚焦主干，减少不同BU之间的资源重复投入。&nbsp;</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261209/v2_cc5a5847b60448038a1685ca23985a66@2057308263_oswg140121oswg1080oswg427_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">来源：智能涌现制图</p>\n  <p>“粗主干”是字节今年反复提及的一个业务战略原则。目前，字节最粗的主干，无疑是AI。&nbsp;</p>\n  <p>朱文佳在公开分享中提到，字节没有投资过任何外部大模型公司，主要的考虑就是把所有能用的资源都聚焦到自身的模型训练上。&nbsp;</p>\n  <p>据彭博社，2027年字节Capex支出计划最高可能会到1000亿美元，比起2026年增长超40%，其中可能相当比例用于AI算力投入。而据行业推测，Anthropic 2027年的算力投入大约在900亿美元。&nbsp;</p>\n  <p>这次组织调整，也是服务相同的目标——聚焦资源，既然要花这么多钱，就必须开始精打细算地过日子。&nbsp;</p>\n  <h2><strong>让AI的飞轮转起来</strong></h2>\n  <p>字节到底希望通过AI讲多大的故事？在我们和一众字节员工交流的过程中，很少有字节员工能够回答这个问题。&nbsp;</p>\n  <p>过去，ChatGPT一度是最成功的AI叙事。字节也确实通过豆包迅猛跟进，并且赢下了超级应用的第一场仗。但DAU冲到近3亿的水平，却没跑通商业化闭环。&nbsp;</p>\n  <p>字节一直被认为是中国最会赚钱的互联网公司之一。它的商业化飞轮一直是：抖音/TikTok等是超级应用，推荐引擎决定了它们的商业化模式，巨量引擎提供客户，完成商业化闭环。&nbsp;</p>\n  <p>多位火山人士曾对我们说，字节如今希望逐步建立起新一代的AI飞轮：大模型生产token，豆包以及收归到支颖手中的不同业务把token通过产品消耗掉；火山则是大模型更直接的商业化出口。&nbsp;</p>\n  <p>字节之所以在此刻乾坤挪移，是这个新的商业闭环已经被证明：顶尖的旗舰模型能够赚钱，而且商业化速度比以前还能更快。&nbsp;</p>\n  <p>年初，Seedance的爆发迅速渗透覆盖国内90%以上的影视从业者；更早的Claude Code引发的Coding浪潮同样如此，单单是Anthropic一家，今年预计就可狂揽约520亿美金收入。&nbsp;</p>\n  <p>生产力市场的大盘随之迅速起势。据Menlo Ventures估计，到2026年9月，全球企业在使用AI上的支出达到1768亿美元。这已相当于全球公有云收入的30%以上；一年前，这个数字仅为6%。&nbsp;</p>\n  <p>在国内不同大厂喊出了高达百亿、千亿美金的全球AI商业化目标时，我们曾拿这些目标问过一位字节高层，得到的回答是：他们把市场想太小了。&nbsp;</p>\n  <p>AI能够讲更大的故事，而国内的商业化市场又比较有限，这是字节在模型和产品层都要开始冲向全球的原因。&nbsp;</p>\n  <p>在海外，一批切中垂类痛点的AI应用已跑出规模化收入。比如企业服务场景的Databricks、办公场景的Granola、视频领域的Higgsfield等等。&nbsp;</p>\n  <p>但字节与纯应用创业公司不同的点在于，模型的投入和突破，始终排在优先级的第一位。应用层的红利固然诱人，但只有把底层模型做到全球SOTA，才能在MaaS上拿到高毛利和定价权。&nbsp;</p>\n  <p>我们也独家了解到，字节为火山引擎定下的2027年业务目标中，海外收入占比要超过60%。而一些主力AI产品，也有高达10倍的增长目标。&nbsp;</p>\n  <p>上个时代，字节赢得的从来不只是技术的先手，更是技术走向成熟后，将其变成亿万人日常产品，以及产品很好商业化的能力。十年过去，大模型正步入相似的周期，字节重新站回最熟悉的赛场——这一次，它想用更大的投入、更重的决心，再赢一次。&nbsp;</p>\n  <p><strong>图片来源｜AI生成</strong></p>\n  <p>本文来自微信公众号<a href=\"https://mp.weixin.qq.com/s/XwyUr9fylSnw25gbd-770w\" rel=\"noopener noreferrer\" target=\"_blank\">“智能涌现”</a>，作者：张雨忻&nbsp;邓咏仪，36氪经授权发布。</p>",
-      "category": "tech",
-      "published_at": "2026-12-09T02:36:07+00:00",
-      "fetched_at": "2026-12-09T09:17:18.367626+00:00",
-      "fingerprint": "5d3ca991cc5710db"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "科氪 | ROG玩家国度携手电影《流浪地球3》：逐梦同行 探索无限",
-      "url": "https://36kr.com/p/4104640124061191?f=rss",
-      "summary": "<p>12月9日，ROG玩家国度正式官宣，成为电影《流浪地球3》电脑行业战略合作伙伴。这也是继电影《流浪地球2》之后，双方的再次深度合作。作为彼此前行路上的“挚友”，此次合作不仅延续了双方的深度联结，也进一步展现了ROG玩家国度硬核算力装备对专业电影创作的支持。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261209/v2_c791720b4ec746f5bb6cc81906e1c2be@517825446_oswg4047569oswg2666oswg1866_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">官方图片</p>\n  <p><strong>以“逐梦同行者”身份，让科幻想象落地</strong></p>\n  <p>科幻，让未来成为可被讨论、可被看见的场景，而硬核装备，则能拓展想象抵达现实的路径。此次ROG玩家国度以“逐梦同行者”的身份，与电影《流浪地球3》延续合作，既源于双方不断探索、突破、与超越的一致态度，也呼应了《流浪地球》电影系列，在推进科幻电影表达与工业化方面的实践。同时，ROG也将持续挑战技术与体验的边界，以可靠的硬件、AI算力与生产力支持服务电影创作，让创作者的想象更高效地转化为银幕上的真实场景。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261209/v2_b979c967cde04831a253504765efa23e@517825446_oswg740487oswg866oswg606_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">官方图片</p>\n  <p><strong>从大银幕到创作视角，“老朋友”一路同行</strong></p>\n  <p>ROG与电影《流浪地球》系列的合作，始于对科幻创作与硬核技术的共同关注。在电影《流浪地球2》中，ROG双屏笔记本电脑便扮演过重要“角色”，成为剧情中连接水下根服务器的关键道具。ROG后续又与电影美术组展开全面合作，成为电影《流浪地球3》官方拍摄期创作算力先锋，为电影创作团队提供可靠的硬件、AI算力与生产力支持。从大银幕到幕后创作支持与算力生产力保障，ROG已深入到电影创作的不同环节。而由此体现的，更是中国电影工业顶尖制作团队，对ROG玩家国度在产品力、创新力等多方面的高度认可。</p>\n  <p><strong>全新故事，在电影《流浪地球3》继续</strong></p>\n  <p>从电影《流浪地球2》的初次携手，到电影《流浪地球3》的深度合作，双方的合作在一次次创作实践中不断深化。如今，老朋友正在共同展开新故事。未来，ROG期待与电影《流浪地球3》一起，共同传递探索、突破与超越的精神，把更多天马行空的科幻想象带给观众。</p>\n  <p>&nbsp;</p>\n  <p><strong>关于ROG</strong></p>\n  <p>ROG (Republic of Gamers)玩家国度作为华硕旗下的高端电竞品牌，始创于2006年，秉承“只为超越”的理念，致力于为全球玩家提供极致、硬核的电竞装备。如今ROG已是全球首屈一指的电竞品牌，产品线覆盖主板、显卡、笔记本电脑、台式电脑、掌机、游戏手机、显示器、网络设备、音频设备、Slash潮品以及电竞周边产品。ROG产品已刷新数百项超频世界纪录，不断引领顶尖硬件的发展方向，并成为骨灰玩家与发烧极客的首选装备，让“超越”永不止步。ROG积极布局电竞领域，参与并赞助各种大型国际游戏赛事，将品牌理念与电子竞技精神相融合，持续推动电竞产业发展。同时，为构建多元化电竞新潮流，推出ROG Slash系列潮品，并邀请全球不同领域影响力人物组成All Star代言人，展现了ROG品牌特有的创新力与凝聚力，无论是电竞玩家还是新潮达人，都可与ROG一同追逐梦想，致敬热爱，超越极限。</p>\n  <p>&nbsp;</p>",
-      "category": "tech",
-      "published_at": "2026-12-09T06:55:57+00:00",
-      "fetched_at": "2026-12-09T09:17:18.367617+00:00",
-      "fingerprint": "0afa7328607fa0c3"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "36氪首发丨华科系柔性触觉企业融资数亿元，车规级电子皮肤出货数百万片",
-      "url": "https://36kr.com/p/4104648524465669?f=rss",
-      "summary": "<p>硬氪获悉，柔性触觉（电子皮肤）企业「华威科」近日完成数亿元B轮融资，由国科投资领投，农银资本、中兵顺景、基石资本、申万创新跟投，老股东因时机器人、光谷产投追加投资。本轮融资将主要用于核心技术研发、扩充IDM制造平台产能，以及建设TIP触觉智能平台，打通触觉硬件、数据与模型的闭环。</p>\n  <p>此前，华威科已获光谷产投、长江资本、华工科技、顺为资本、叁道资本等机构投资，2026年7月获慕思股份战略投资。下游灵巧手企业因时机器人也是其股东。</p>\n  <p>华威科成立于2011年，由中国科学院院士熊有伦发起创立，总部位于武汉。公司主要产品是柔性触觉传感器，也被称为“电子皮肤”。它贴附在机器人手指、手掌或汽车座椅、枕头、床垫等物体表面，把接触压力的大小和分布转换为电信号，让机器和设备“感知”接触。</p>\n  <p>CEO朱晓辉毕业于华中科技大学机械学院，获硕士学位，连续创业者。CTO刘海锋本硕博均毕业于中国科学技术大学，曾任京东技术副总裁、首席架构师及OPPO互联网CTO、数智工程事业部总裁，近年聚焦机器人与具身智能，曾任安克机器人平台CTO、逐际动力具身系统负责人。</p>\n  <p>视觉和听觉之外，触觉是机器人与物理世界交互的入口。机器人要抓取、装配、搬运物体，就需要感知接触力和滑移；汽车座舱、智能床垫等场景，也需要感知人体压力分布。刘海锋表示，触觉已经成为高端人形机器人的标配或准标配，指尖触觉在灵巧操作中从可选变为刚需，全身大面积电子皮肤仍处于发展初期。</p>\n  <p>据高工机器人产业研究所（GGII）预测，到2030年，人形机器人领域对柔性触觉传感器的需求将达152.5万平方米，市场规模约274亿元。行业参与者也在快速增加。</p>\n  <p>柔性电子行业的难点在于量产。刘海锋解释，柔性电子没有成熟的代工体系，材料、工艺、装备与器件原理之间存在较强的耦合，实验室做出几个样品容易，做出大批量一致性达标的产品难。华威科采用IDM模式，从装备、材料、器件到算法自主完成。</p>\n  <p>基于这一制造体系，华威科在人形机器人、智能汽车和智慧家居三个领域实现了量产交付。</p>\n  <p>人形机器人领域，公司推出龙鳞、灵犀、万象系列产品，覆盖器件、模组、灵巧手电子皮肤、触觉手套和全身皮肤。据华威科介绍，其人形机器人电子皮肤市场占有率领先，累计配套灵巧手超过4万台。</p>\n  <p>智能汽车领域，灵舒系列电子皮肤于2025年4月在东风日产N7上量产上车，用于智能座舱。2025年，华威科车规级电子皮肤累计交付超百万片，目前已定点车型超过10款，覆盖新势力、国有和合资品牌。朱晓辉透露，公司预计2026年车规级电子皮肤出货量达到300万至500万片量级。</p>\n  <p>智慧家居领域，华威科与慕思股份等多家企业达成合作，搭载其FILM-TEX混合基柔性触觉传感器的慕思潮汐追姿枕已经上市、对外售卖。</p>\n  <p>这三类场景的工程约束不同。刘海锋告诉硬氪，汽车座舱对高低温、湿热振动、电磁兼容和长周期车规耐久要求极严；枕头、床垫需要满足家庭场景的无感、安全与舒适要求；机器人尤其是灵巧手，则对空间紧凑性、高频响应与抗过载要求极高，且客户更愿意与供应商共同迭代。“汽车和家居帮我们跑出规模，强化工程约束；机器人帮我们拉升技术上限。”器件层面的能力可以复用，但传感器产品、算法和软件都要针对不同载体做适配。</p>\n  <p>2026年起，华威科提出“IDM创新制造平台+TIP触觉智能平台”双引擎战略。IDM解决传感器“怎么造”，TIP解决传感器“怎么用”。TIP平台分为三层：底层是传感器以及数据手套、数采夹爪等数据采集载体；中间是数据层与仿真层，公司已开源TipSim触觉仿真平台；上层是模型层TipDex，已发布TipDex-VTLA灵巧操作模型。刘海锋表示，公司接下来还将陆续推出面向不同场景的模型新动作。</p>\n  <p>刘海锋表示，硬件销售仍是华威科的主要收入来源，在软件和算法上公司将坚持开源开放，降低客户使用触觉的门槛。</p>\n  <p>谈及未来规划，朱晓辉表示，本轮融资将用于加大TIP平台投入，推动公司向触觉智能企业的战略升维，同时补强IDM制造能力。业务上，公司将继续深耕机器人、汽车、家居三大领域，并向康养护理、农业采摘、工业精密装配等场景延展。</p>\n  <p><strong>以下是硬氪与华威科CEO朱晓辉、CTO刘海锋的访谈节选：</strong></p>\n  <p><strong>硬氪：同行企业越来越多，华威科的核心竞争力是什么？</strong></p>\n  <p><strong>刘海锋：</strong>同行中有很多优秀的公司，大家更多是互相学习。我们最核心的竞争力，是不仅能在实验室做出好的器件，还跨越了从实验室样品到规模化量产的工程鸿沟。</p>\n  <p>具体来说有三点。第一是全链条自主可控的IDM制造能力，这是公司的根技术。柔性电子行业没有“台积电”，材料、工艺、装备和器件原理强耦合，我们在这个方向上有十多年的积累。第二是交付能力和与客户的深度共创。很多业务不是卖标准品，需要和客户一起研发，同时要保证大规模交付。第三是器件和算法的紧密配合。行业出现了软件定义硬件的趋势，可以用算法需求牵引器件的发展。</p>\n  <p><strong>朱晓辉：</strong>这个行业迭代速度非常快。电子皮肤应该长什么样，目前没有标准答案，技术路线还没有收敛。我们的团队和技术战略，都是为了实现快速迭代，尽快找到收敛的那个点。</p>\n  <p><strong>硬氪：作为一家硬件公司，为什么要投入数据和模型？</strong></p>\n  <p><strong>刘海锋：</strong>触觉不仅要感知世界，最终还要操作世界。如果我们只卖器件，客户买走元器件，行业的很多痛点并没有解决。IDM解决触觉怎么造的问题，但还要通过数据和算法，让客户知道触觉怎么用，比如在机器人上怎么用触觉改进灵巧操作。</p>\n  <p>可以类比英伟达。它卖的是GPU，但大量人员在做CUDA软件生态和开源模型，目的是让各行各业知道怎么用GPU。我认为科技公司最后都会走向软硬件结合、器件与模型共同驱动。我们做TIP、做AI，是为了满足客户需求。</p>\n  <p><strong>硬氪：华威科选择落地行业的标准是什么？</strong></p>\n  <p><strong>刘海锋：</strong>标准有两个。第一，物理接触是不是刚需；第二，市场有没有足够大的规模。家居、汽车、机器人三个基本盘都符合这两个标准，足够我们深耕。</p>\n  <p><strong>朱晓辉：</strong>我们最初的判断是，传感器要做大，必须足够通用、面向海量市场，就像视觉和听觉传感器那样。AI从虚拟世界走向物理世界，第一步就是接触，我们假设触觉会成为继视觉、听觉之后的第三大模态。机器人要改变物理世界需要触觉，人与汽车、床这类智能终端之间也有大量接触和交互。</p>\n  <p>人形机器人目前还不成熟，几乎所有零部件都在迭代。今年上半年开发的产品，下半年需求可能就变了，这迫使我们持续创新；同时整机厂也愿意尝试新的技术。我们在机器人上做的创新，可以外延到汽车、家居和其他传统产业。</p>\n  <p><strong>硬氪：触觉技术未来会如何演进？</strong></p>\n  <p><strong>刘海锋：</strong>触觉在灵巧操作上已经从可选变为刚需，但离类人的触觉还有很长的路。比如握手，它不只是礼貌，还能传递情感。未来在家庭、酒店等与人共处空间工作的机器人，需要全身触觉来保证安全，也作为情感表达的媒介。这件事才刚刚开始。</p>\n  <p>我们有三个判断。第一，后面一定会拼交付、拼量产。第二，技术路线会分层共存，不会单一路线通吃。身体皮肤和指尖触觉在原理上就不一致，大面积区域以柔性压阻等电子皮肤为主，指尖则存在压阻、光触觉/视触觉等多种方案，乃至走向光电融合，有的部位强调成本，有的强调精细，有的强调耐用，关键是能否做深做透、做到规模。第三，行业会从卖器件走向器件与算法的融合。</p>",
-      "category": "tech",
-      "published_at": "2026-12-09T07:04:48+00:00",
-      "fetched_at": "2026-12-09T09:17:18.367600+00:00",
-      "fingerprint": "8b4ff485da5f424d"
-    },
-    {
-      "source": "少数派",
-      "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
-      "url": "https://sspai.com/post/120201",
-      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=\"https://sspai.com/post/120201\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-08T09:00:00+00:00",
-      "fetched_at": "2026-12-09T09:17:16.868351+00:00",
-      "fingerprint": "b5a09f0d68ce3283"
-    },
-    {
-      "source": "少数派",
-      "title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
-      "url": "https://sspai.com/post/120249",
-      "summary": "北京试点智驾专属车险，魅族发布魅蓝 30 等。<a href=\"https://sspai.com/post/120249\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-09T00:30:59+00:00",
-      "fetched_at": "2026-12-09T09:17:16.868344+00:00",
-      "fingerprint": "06748bc16b95aa5c"
-    },
-    {
-      "source": "少数派",
-      "title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
-      "url": "https://sspai.com/post/120073",
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/120073\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-09T02:41:01+00:00",
-      "fetched_at": "2026-12-09T09:17:16.868337+00:00",
-      "fingerprint": "b4a4ac1c4a47bf9f"
-    },
-    {
-      "source": "少数派",
-      "title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
-      "url": "https://sspai.com/post/120224",
-      "summary": "12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样一件事连续两年搬上大众文艺晚会的舞台，本 ...<a href=\"https://sspai.com/post/120224\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-09T07:00:00+00:00",
-      "fetched_at": "2026-12-09T09:17:16.868325+00:00",
-      "fingerprint": "f7b727a5a62fc2e1"
-    },
-    {
-      "source": "澳元兑人民币 (AUD/CNY)",
-      "title": "1 AUD = 4.3899 CNY ↓-0.10%",
-      "url": "https://www.frankfurter.app/2026-12-08?from=AUD&to=CNY",
-      "summary": "<div>参考日期: <b>2026-12-08</b></div><div style=\"font-size:24px;margin:6px 0;\"><b>1 AUD = 4.3899 CNY</b> <span style=\"color:#5cb85c;font-size:14px;\">↓ -0.0042 (-0.10%) 贬值</span></div><div style=\"color:#888;font-size:12px;\">数据源: 欧洲央行 (frankfurter.app)</div>",
-      "category": "rate",
-      "published_at": null,
-      "fetched_at": "2026-12-09T09:17:15.388523+00:00",
-      "fingerprint": "3f4364a81f4a8a30"
     }
   ]
 }
