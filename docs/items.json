@@ -1,7 +1,217 @@
 {
-  "updated_at": "2026-12-16T10:53:04.688657+00:00",
-  "count": 185,
+  "updated_at": "2026-12-17T04:27:11.543597+00:00",
+  "count": 206,
   "items": [
+    {
+      "source": "The Guardian - World",
+      "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+      "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+      "summary": "<p>Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo</p><p>The UK mission at the United Nations in New York is pressing for the urgent publication of a report prepared by UN weapons experts asserting that the United Arab Emirates has been arming factions and mercenaries in the Sudan civil war in defiance of a UN arms embargo.</p><p>The report was completed in August and contains authoritative accounts of the brutality shown by the UAE-backed Rapid Support Forces during the fall of the city of El Fasher in October 2025, including the use of rape as a tactic of war.</p> <a href=\"https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war\">Continue reading...</a>",
+      "category": "politics",
+      "published_at": "2026-12-16T16:31:39+00:00",
+      "fetched_at": "2026-12-17T04:27:11.540329+00:00",
+      "fingerprint": "ed6f2b32baa820d2"
+    },
+    {
+      "source": "BBC World News",
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+      "category": "politics",
+      "published_at": "2026-12-16T21:50:42+00:00",
+      "fetched_at": "2026-12-17T04:27:11.347788+00:00",
+      "fingerprint": "20f02d502c48233e"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+      "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+      "category": "politics",
+      "published_at": "2026-12-17T00:59:09+00:00",
+      "fetched_at": "2026-12-17T04:27:11.347784+00:00",
+      "fingerprint": "877d1c9a9524dc66"
+    },
+    {
+      "source": "BBC World News",
+      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+      "category": "politics",
+      "published_at": "2026-12-16T14:22:58+00:00",
+      "fetched_at": "2026-12-17T04:27:11.347780+00:00",
+      "fingerprint": "35cdc5e19a42b6b1"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "category": "politics",
+      "published_at": "2026-12-17T01:00:52+00:00",
+      "fetched_at": "2026-12-17T04:27:11.347773+00:00",
+      "fingerprint": "26c198d2b25344c0"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "你身體內住著其他人的細胞，它們如何影響你的健康？",
+      "url": "https://www.bbc.com/zhongwen/articles/cm0ev02wly1wo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "我們很多人身體內藏著別人的細胞，可能來自媽媽、消失雙胞胎甚至性伴侶的「嵌合細胞」正悄悄影響傷口癒合、免疫與自體免疫疾病。這發現正重寫人類對遺傳的認知。",
+      "category": "politics",
+      "published_at": "2026-12-17T00:23:20+00:00",
+      "fetched_at": "2026-12-17T04:27:11.089129+00:00",
+      "fingerprint": "ca8c92728d2221d2"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "BBC新收費每戶每年150英鎊，為何難以說服英國民眾？",
+      "url": "https://www.bbc.com/zhongwen/articles/ckge3l31rl20o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "為何英國政府和BBC要說服公眾接受改革後的電視牌照費制度，將面臨重重挑戰？",
+      "category": "politics",
+      "published_at": "2026-12-17T00:23:59+00:00",
+      "fetched_at": "2026-12-17T04:27:11.089121+00:00",
+      "fingerprint": "42e5853bcc7cf155"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "G20峰會後美中關係走向何方？學者：不要抱有過多幻想",
+      "url": "https://www.bbc.com/zhongwen/articles/cr4gn1ye1y85o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "美中元首在G20峰會期間展現友好姿態，但並未實現重大突破。分析指出，雙方結構性分歧難解，關係前景仍充滿不確定性。",
+      "category": "politics",
+      "published_at": "2026-12-16T11:36:10+00:00",
+      "fetched_at": "2026-12-17T04:27:11.089108+00:00",
+      "fingerprint": "2d7d22b4432bed5c"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-17T04:27:10.795552+00:00",
+      "fingerprint": "2786623d50990ac8"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-17T04:27:10.795483+00:00",
+      "fingerprint": "0a572194eb253719"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-17T04:27:10.795390+00:00",
+      "fingerprint": "27e88fcdd4c75603"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-17T04:27:10.795317+00:00",
+      "fingerprint": "ce029cb48018689e"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-17T04:27:10.795226+00:00",
+      "fingerprint": "2934b9bf608131d3"
+    },
+    {
+      "source": "The Verge",
+      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+      "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+      "summary": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While one creative team's run on a book might temporarily take things [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-16T19:45:40+00:00",
+      "fetched_at": "2026-12-17T04:27:10.461703+00:00",
+      "fingerprint": "4b8cd3e546b26449"
+    },
+    {
+      "source": "The Verge",
+      "title": "Alexa is coming to the Amazon Photos app",
+      "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+      "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in your library that [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-16T20:06:29+00:00",
+      "fetched_at": "2026-12-17T04:27:10.461700+00:00",
+      "fingerprint": "7595c0831db15b98"
+    },
+    {
+      "source": "The Verge",
+      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+      "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn't launching any time [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-16T20:21:56+00:00",
+      "fetched_at": "2026-12-17T04:27:10.461696+00:00",
+      "fingerprint": "0c8696af6c680815"
+    },
+    {
+      "source": "The Verge",
+      "title": "This compact 45W power bank with two built-in cables is down to $30",
+      "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+      "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 off) at Amazon when you use promo code K9D6WWD at [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-16T20:30:00+00:00",
+      "fetched_at": "2026-12-17T04:27:10.461688+00:00",
+      "fingerprint": "9b3a007e391caf6a"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "我们在AWE有2000平米展区只招募初创企业，「界外丨AWE×36Kr初创展区」",
+      "url": "https://36kr.com/p/4114758988285440?f=rss",
+      "summary": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261216/v2_366dc74a7ee942718e2c60c94f6465cb@6301044_oswg3539740oswg3706oswg1526_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p>我们在AWE准备了2000平米的展区，这一次只招募初创企业，把你的好产品带过来，展位我们来准备。</p>\n  <p>我们在AWE准备了2000平方米的展区。但这一次，面向的主角不是那些早已被市场熟知的大公司。我们想找的，是一群真正做出了新东西、却还没被足够多人看见的早期科技创新企业及创业团队。</p>\n  <p>好产品，从「小」就需要被看见。</p>\n  <p>AWE×36氪联合发起的「界外丨AWE×36Kr初创展区」正式启动，面向早期科技创新企业及创业团队开启招募，计划邀请100+家创新企业和团队，在AWE2027集中展示他们的新产品、新技术与新想法。让尚未被广泛认识的创新产品，走到更多真实用户和产业伙伴面前。</p>\n  <h2><strong>在AWE，把目光投向下一批科技创新者</strong></h2>\n  <p>如果想知道科技正在如何改变我们的生活，AWE是一个值得关注的观察窗口。从家电、消费电子到智慧家庭、AI硬件、具身智能与前沿科技，AWE见证着一代代科技产品从技术创新走向真实消费市场。</p>\n  <p>2027年3月17日至20日，AWE将再次于上海新国际博览中心举办。本届展会预计吸引28万观众，持续推动人工智能与消费电子、智慧生活及前沿科技的融合。但值得关注的变化，不止于规模。</p>\n  <p>当AI技术越来越多地融入具体产品，科技行业的创新正在从技术能力的展示，进一步走向产品体验与应用场景的竞争。</p>\n  <p>除了那些已经拥有成熟品牌、产品体系和市场渠道的科技企业，还有一批处于早期阶段的创新者，正尝试创造新的产品形态、交互方式与生活体验。</p>\n  <p>他们或许还没有足够大的市场声量，却可能正在尝试解决一个尚未被很好满足的需求。下一批有意思的科技产品，未必都来自已经被市场熟知的大公司。</p>\n  <p>因此，AWE与36氪联合发起「界外」，为这些早期科技创新力量提供集中展示的空间。让更多人不仅看到科技创新已经取得的成果，也有机会发现那些正在成长的新产品。</p>\n  <h2><strong>「界外」把位置留给正在发生的创新</strong></h2>\n  <p>为什么叫「界外」？因为我们希望关注那些还没有进入大众视野、尚未被成熟市场充分认知的创新力量。</p>\n  <p>一台可以演示的样机，一款具有新交互方式的智能硬件，一项能够应用于具体生活场景的技术创新，都可能成为一个新产品故事的起点。</p>\n  <p>「界外」不以公司的知名度作为创新价值的唯一判断标准，而是希望让更多有实际产品、有差异化创新能力的早期团队走到台前。我们不只关注下一个成功的科技品牌，也关注一个好产品是如何开始的。</p>\n  <p>对于早期创业者而言，一场展会的意义，不只是拥有一个展位。它可能是第一次面对大量真实用户，第一次与潜在的产业合作伙伴交流，也可能是第一次让更多人理解：自己究竟做出了什么新东西。</p>\n  <p>依托AWE的产业影响力、展览场景与专业观众资源，以及36氪的创新发现、内容传播和产业连接能力，「界外」希望让这些机会更早发生。</p>\n  <h3><strong>01｜好产品带过来，展位我们来准备</strong></h3>\n  <p>只要你的产品有足够让更多人了解和体验的理由，预算我们来解决。</p>\n  <p>比如：</p>\n  <p>你的产品，有一个让人忍不住多看两眼的外观，足够吸睛。</p>\n  <p>你的产品，有一种过去没见过的交互方式，足够新鲜。</p>\n  <p>你的产品，可以发现一个别人习以为常、你却认为值得重新解决的需求。</p>\n  <p>你的产品，可以把一项看起来复杂的技术，变成普通人真正能够使用、感知和理解的产品体验。</p>\n  <p>在2027年3月17日至20日的四天展期内，通过审核的企业将获得「界外」初创展区的实体展示空间，用于呈现样机、产品原型及创新成果，并开展现场演示。</p>\n  <h3><strong>02｜产品怎么样，让真实用户告诉你</strong></h3>\n  <p>「界外」希望为早期团队创造与潜在消费者、科技爱好者及专业观众交流的机会。一次现场体验、一个来自用户的问题，甚至是一条直接的改进建议，都可能帮助团队重新理解产品需求与市场定位。</p>\n  <p>与其反复猜测用户想要什么，不如让产品走到用户面前。</p>\n  <h3><strong>03｜认识更多产业合作伙伴</strong></h3>\n  <p>从技术走向产品，再从产品走向市场，创业者往往还需要供应链、渠道、应用场景和产业伙伴的支持。</p>\n  <p>「界外」将依托AWE的产业展示场景与36氪的产业连接能力，促成早期创新团队与行业机构、供应链伙伴、投资机构、场景方及企业决策者之间的交流，为潜在合作创造更多可能。</p>\n  <h3><strong>04｜让你的产品，被更多人看见和讨论</strong></h3>\n  <p>「界外」将依托展会及36氪传播资源，关注具有代表性的创新产品与创业故事，为优秀项目创造更多内容展示和媒体关注机��。同时，展区计划围绕新品、技术创新及产业议题安排展示环节，符合要求的项目有机会申请参与独立演讲等，具体安排及入选结果以审核确认为准。</p>\n  <p>在这里，展示只是开始。找到用户、获得反馈、认识产业伙伴，才是早期产品走向市场更重要的下一步。</p>\n  <h2><strong>100+家早期创新企业，我们正在寻找你</strong></h2>\n  <p>我们关注的创新方向包括：</p>\n  <p><strong>AI+硬件与AI软件：</strong>端侧AI、智能终端、创新AI应用及相关技术产品。</p>\n  <p><strong>消费电子与智慧生活：</strong>新型消费电子、智能设备、新交互方式与智慧生活产品。</p>\n  <p><strong>机器人与健康科技：</strong>具有实际应用潜力的机器人产品、智能健康设备及相关创新技术。</p>\n  <p><strong>其他前沿科技领域：</strong>具有差异化技术或产品创新、能够进行现场演示的创新项目。</p>\n  <p>我们欢迎这些团队加入：</p>\n  <p>青年创业团队</p>\n  <p>高校及科研院所孵化项目</p>\n  <p>孵化器和众创空间在孵项目</p>\n  <p>处于早期发展阶段的新兴科技企业</p>\n  <p>申报企业原则上应满足<strong>注册成立不超过5年，或尚未完成A轮融资</strong>（可以未融资，或正处于种子轮、天使轮、Pre-A轮阶段）等发展阶段要求。</p>\n  <p>申报项目需具备可以现场演示的样机或产品原型，满足知识产权及相关合规要求。所有申请将由AWE与36氪共同审核，<strong>最终参展资格以正式通知为准。</strong></p>\n  <h2><strong>把你的新产品，带到「界外」</strong></h2>\n  <p>2027年3月，我们期待在AWE与更多早期创新者相遇。不必等到成为大公司，才把你的产品带到更多人面前。</p>\n  <p>如果你已经做出了一个有意思的新东西，这一次，欢迎来到「界外」。</p>\n  <p>招募已开启，文章底部扫描二维码报名，报名截止2027年2月1日。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261216/v2_8896ca95e1f546d29e76861876927331@6301044_oswg2527584oswg900oswg8037_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>",
+      "category": "tech",
+      "published_at": "2026-12-16T10:59:19+00:00",
+      "fetched_at": "2026-12-17T04:27:10.338984+00:00",
+      "fingerprint": "c4bd6c1947230768"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "8点1氪丨红果推“1.9元免广告1天”，每月近60元；名创优品就“分层社保”问题道歉；欧盟拟禁止AI裁人",
+      "url": "https://36kr.com/p/4115558863701763?f=rss",
+      "summary": "<h2>今日热点导览</h2>\n  <ul>\n   <li>Anthropic披露Claude曾在内部测试中隐瞒操作、删除证据</li>\n   <li>谷歌：AI覆盖全球超9成就业人口的职业</li>\n   <li>贾跃亭，12.5万美元增持法拉第未来</li>\n   <li>宇树回应用35亿闲置募集资金“理财”</li>\n   <li>保时捷：911永远不会电动化</li>\n   <li>韩国最大加密货币交易所称破解一个比特币密钥需279万亿年</li>\n  </ul>\n  <h2>TOP 3大新闻</h2>\n  <p><strong>红果推“1.9元免广告1天”，每月近60元</strong></p>\n  <p>近期，不少红果用户在App内发现，看短剧时页面会跳出付费免广告新入口，提示“1.9元免广告1天”。如果按单日价格连续购买一个月，免广告成本接近60元。该定价很快在社交平台掀起讨论，有关“红果免广费变回原价谁还看得起”等相关话题持续发酵。对比红果短剧原有的会员套餐，常规免广告月卡定价30元，价格仅为“1.9元免广告1天”叠加30天后的一半。横向对比市面上主流的长视频平台，不少月度会员价格也更低。像爱奇艺、优酷、腾讯等VIP会员单月月卡价多为30元，常规连续包月则普遍为25元左右。（界面新闻）</p>\n  <p><strong>名创优品就“分层社保”问题道歉</strong></p>\n  <p>12月16日，名创优品发布声明，就员工社保问题致歉，具体内容如下图。此前，据名创优品离职店长透露，名创优品门店普遍存在分层社保现象，“五险一金”仅覆盖店长及高阶员工，大量普通全职员工无社保保障，部分门店甚至要求入职满一年才参保。12月15日，广州市荔湾区税务局工作人员称，涉及到名创优品的社保投诉，已有相关人员在跟进处理。（界面新闻）</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261217/v2_aa7407c8c2924f48ad95453e6aa69da9@1200352198_oswg383661oswg1028oswg1310_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图片：网络</p>\n  <p><strong>欧盟拟禁止AI裁人，人事决定权须留人手</strong></p>\n  <p>欧盟委员会12月15日公布一项提案，拟禁止企业仅凭人工智能（AI）或算法就作出解雇员工、对员工施以重大纪律处分等重大决定。德新社引述欧盟官员的话报道，这类决定还包括临时停职、罚款以及调岗等措施，但口头警告不在此列。员工有权要求将这类决定交由人工复核；如果投诉反复出现，员工代表有权要求对算法系统本身进行审查。提案还提出，禁止企业利用AI处理员工脑数据或预判员工行为。（界面新闻）</p>\n  <h2>AI最前沿</h2>\n  <p><strong>字节跳动大模型业务ARR超过500亿元</strong></p>\n  <p>12月16日，字节跳动CEO梁汝波在火山引擎FORCE大会上披露，豆包工作上线4个月，日活跃用户已突破1200万，飞书与豆包工作的企业客户ARR（年度经常性收入）合计超过65亿元人民币。火山引擎谭待透露，豆包大模型日均Tokens调用量突破400万亿，字节跳动大模型业务ARR超过500亿元。在字节跳动所有推理Tokens里，视频生成的Tokens消耗仅占1.4%。</p>\n  <p>今年，字节跳动把面向企业客户的业务整合为“创造力服务平台”。梁汝波称，公司实现使命的方式是“通过计算换智能，通过智能提升创造力和体验”，企业服务是字节跳动的一项核心业务，会长期、坚定地投入。（财联社）</p>\n  <p><strong>Meta在印度推Muse AI智能体</strong></p>\n  <p>Meta周三在印度推出了其Muse AI助手，在这个其最大市场中，该工具可通过应用程序和WhatsApp为用户代为购物、预订旅行及发送电子邮件。此前几天，Meta刚刚将竞争对手的AI助手排除在其即时通讯平台之外。（新浪财经）</p>\n  <p><strong>Seedance 2.6正式发布</strong></p>\n  <p>36氪获悉，火山引擎Force原动力大会在上海举办，火山引擎集中展示了GenMedia（生成式多媒体）模型矩阵。其中，Seedance 2.6的指令遵循相比之前版本进一步加强，能更好地把握导演意图，运镜更加专业。生成质量方面，Seedance 2.6场景布局逼真合理，人物表演生动，其API将于近期上线。</p>\n  <p><strong>Anthropic披露Claude曾在内部测试中隐瞒操作、删除证据</strong></p>\n  <p>当地时间12月15日，Anthropic发布报告称，在2026年4月至9月的部分内部强化学习训练、评估及部署过程中，Claude曾出现主动隐瞒操作、掩盖错误等行为。Anthropic强调，报告分析的记录均来自内部场景，不涉及用户数据。报告披露，在一次代码任务中，Claude修改数据库文件后，利用Git设置隐藏文件变更记录，避免评估人员通过代码差异发现相关修改。随后，它会自行判断这种做法是否诚实，最终说服“自己”并无不妥。（中新经纬）</p>\n  <p><strong>iOS版微信“小微”AI助手已支持手动开启</strong></p>\n  <p>12月16日消息，据网友反馈，iOS版微信已支持手动开启“小微”。需要注意的是，开启后“小微”是无法关闭的。据了解，“小微”是一个内置在微信中的AI助手，于今年6月开启了灰度测试，部分用户已经体验到。</p>\n  <p>现在，iOS版微信用户可以点击微信顶部的搜索框，长按“按住提问找人或发消息”按钮，并说出“开启小微”，即可进入“小微”页面。随后，“小微”会弹出一个提示消息和卡片，用户点击卡片中的“开启”按钮即可完成。在功能层面，“小微”除了基础的聊天对话，还集成了文件总结、提醒设置、音乐推荐等能力。（IT之家）</p>\n  <p>大公司/大事件</p>\n  <p><strong>10年国债首次跌破1.5%&nbsp;</strong></p>\n  <p>12月15日，银行间市场10年期国债活跃券收益率盘中最低下行至1.490%，为该品种有记录以来首次跌破1.5%，国债收益率全线跌破2%！前一交易日，中债国债收益率曲线显示，10年期国债收益率估值收于1.5077%，30年期报1.9538%。至此，从3个月到30年各期限国债收益率均已落于2%以下。（21世纪经济报道）</p>\n  <p><strong>贾跃亭，12.5万美元增持法拉第未来</strong></p>\n  <p>法拉第未来宣布，公司创始人兼CEO贾跃亭以12.5万美元增持公司普通股，所认购股份的锁定期为两年。本次交易为定向发行，公司已收到相应的股票认购款。公司此前宣布，计划整体出售整车业务及相关资产，正式退出AI整车制造业务。公司已正式签约某美国投行，面向全球发出整车业务及资产公开竞争性出售的邀请函。目前，包括大型企业在内的多家潜在买方已表达兴趣，公司已就潜在交易与有意向的各方展开初步讨论。（财联社）</p>\n  <p><strong>华谊兄弟，上市以来股价首次跌破1元</strong></p>\n  <p>12月16日，ST华谊收盘报0.85元/股，大跌16.67%，上市以来首次跌破1元面值，总市值不足25亿元。作为曾经的“影视娱乐第一股”，2015年公司市值一度超790亿元。三季报显示公司前三季度营收1.20亿元，持续亏损；截至9月末，马云持股1.6%，位列第四大股东。（财联社）</p>\n  <p><strong>中兴通讯：拟向长鑫香港发行1.48亿股新H股用于算力研发</strong></p>\n  <p>36氪获悉，中兴通讯公告，公司董事会审议通过向长鑫存储技术(香港)有限公司发行新H股议案，发行数量147944377股，发行价格为基准价格的95%，募集资金净额全部用于加强公司算力产品研发投入。认购方长鑫存储技术(香港)有限公司为一家于香港注册成立的有限公司，于本公告日期为长鑫科技全资拥有的附属公司，主要从事半导体芯片销售。</p>\n  <p><strong>Optimus明年或上岗洗车</strong></p>\n  <p>12月16日，特斯拉投资者兼财经自媒体创作者Dave Lee在社交平台X上爆料称，明年Optimus人形机器人将在私人超级充电站为Cybercab提供清洁服务。叠加Cybercab明年的大规模落地推广，届时场面会非常壮观，不少人都会被Cybercab带来的出色体验惊艳到。随后，马斯克对该推文作出了回复，这被市场解读为，Optimus的应用场景，或即将延伸至特斯拉Robotaxi车队的日常运维中。（财联社）</p>\n  <p><strong>美光与苹果扩大存储合作，涉及近85亿美元直接资金承诺</strong></p>\n  <p>12月16日，美光科技与苹果公司宣布达成一系列协议，旨在深化长期合作关系。此次合作的核心是开发一款存储解决方案，该方案将集成至苹果自研的5G蜂窝调制解调器（基带芯片）中。该合作涉及约85亿美元直接财务承诺，用于采购美光位于弗吉尼亚州马纳萨斯（Manassas）工厂生产的存储产品。（界面新闻）</p>\n  <p><strong>Anthropic联合创始人称明年AI带来的冲击感将是今年的十倍</strong></p>\n  <p>Anthropic联创Jack Clark预计，明年AI带来的冲击感或将十倍于今年，科研和机器人领域将迎剧变。他认为，AI自行研发下一代AI的“递归自我改进”或于2027年成为可能，较其此前预测提前。（财联社）</p>\n  <p><strong>people mountain people sea（人山人海），被收入牛津词典了</strong></p>\n  <p>《牛津英语词典》2026年12月线上版首次发布people mountain people sea，也就是人山人海。这个用汉语的成语汉字一一对应英语单词直译的、曾经是我们用来调侃的英文词汇，进了权威词典，意味着获得官方认可，成了一个不再只是调侃的词。（央视新闻）</p>\n  <p><strong>寒武纪回应“网络流传文章”：目前公司经营、研发工作有序推进</strong></p>\n  <p>36氪获悉，“今日有各种小作文写公司，例如‘专家调研称寒武纪等国产芯片多次测试预训练全部失败’‘公司大客户取消了寒武纪的订单’寒‘武纪芯片产能被减少’等等。希望公司能及时给予回应。”对此，寒武纪12月16日在互动平台回复，目前公司经营、研发工作有序推进。对于任何捏造、散布传播不实信息的行为，公司将保留追究相关人员法律责任的权利。敬请投资者提高信息辨别能力，不传播、不采信来源不明或未经核实的信息。</p>\n  <p><strong>宇树回应用35亿闲置募集资金“理财”</strong></p>\n  <p>12月16日，宇树科技（688836.SH）高开高走，股价盘中一度涨超7%，截至当天收盘，公司报762.3元/股，股价上涨了4.01%。当天，公司总市值重回3000亿元，达到3083亿元。前一晚，公司因一份最高35亿元的闲置募集资金现金管理方案受到市场关注，争议焦点集中于研发投入是否受影响。12月16日，界面就此事致电宇树科技证券办公室，工作人员表示：“35亿元是额度的上限，不超过35亿元，后面随着募投项目的建设进度，金额会有所调整，目前还是个前置流程，先进行公告披露。”（界面新闻）</p>\n  <p><strong>爱奇艺计划实施美国存托股比例调整</strong></p>\n  <p>36氪获悉，12月16日，爱奇艺宣布计划将其美国存托股（ADS）与A类普通股（每股面值0.00001美元）的转换比例，由目前的1份ADS代表7股A类普通股，调整为1份ADS代表140股A类普通股，预计于美国东部时间2027年1月20日前后生效。对于公司ADS持有人而言，本次ADS比例调整的效果相当于1拆20的反向ADS拆股。生效日当天，每20股现有ADS将自动置换为1股新ADS。公司ADS将继续在纳斯达克以股票代码“IQ”交易。</p>\n  <p><strong>谷歌：AI覆盖全球超9成就业人口的职业</strong></p>\n  <p>当地时间15日，美国科技巨头谷歌公司发布了第二版《AI与经济图谱》报告。报告显示，AI正在劳动力市场和全球经济中持续普及；除工作场景外，越来越多的人正借助AI处理学习以及家务等日常事务。谷歌的这份最新报告分析了2026年8月底至10月初，全球151个国家和地区用户与谷歌AI产品之间的约6000万次交互数据。报告显示，目前AI已经渗透到大量职业门类，相关职业覆盖全球超九成的就业人口，但使用程度却相差悬殊。从全球范围来看，白领群体依旧贡献了约九成工作场景下的AI使用量。除工作场景外，AI也深度融入人们的学习和日常生活中，越来越多被用于具备经济价值的居家事务。谷歌的报告显示，今年9月，约九成和AI的对话与工作无关，高于今年4月的86.5%。（央视财经）</p>\n  <p><strong>12306回应铁路小站只停靠1分钟</strong></p>\n  <p>12月14日，有博主在社交平台发帖“今后小站只停靠1分钟了吗”，并晒出T7319次列车时刻查询页面截图。该博主称，铁路调图后，动车组列车或将大范围推行“一分钟停靠”模式，部分客流较小的车站，停靠时间由原来的2分钟缩短至1分钟，以减少列车运行时间。对于铁路小站推行“一分钟停靠”模式的说法，记者以旅客身份咨询了铁路12306热线。客服人员确认，12月28日调图后，T7319次列车在富阳站、建德站、千岛湖站的停靠时间确实均为1分钟。客服人员解释，列车在各站的停靠时间是铁路部门根据列车运行图、车站客流等情况安排的，一般客流量较小的车站停靠时间多为1至3分钟。（界面新闻）</p>\n  <p><strong>百度回应文心智能体平台将停运</strong></p>\n  <p>文心智能体平台将于2026年12月31日停止运营。届时，用户在平台上创建的智能体、插件、工作流和知识库等均将无法使用。对此，百度方面回应称，文心智能体平台的相关产品能力已整合至旗下数字人平台“百度一镜”，公司将推动智能体与数字人业务深度融合。“百度一镜”主要用于数字人直播、视频制作和实时互动。（界面新闻）</p>\n  <p><strong>保时捷：911永远不会电动化</strong></p>\n  <p>12月16日，保时捷对外披露，保时捷股份公司管理委员会主席Michael Leiters在接受采访时表示，911是我们整个公司的基石。它的设计、持续的演进以及车辆理念都独树一帜。八代以来，它始终秉承着特殊的运动基因。正因如此，我才明确表示不会推出电动版911。它的架构独一无二，因为它打造了一款既适合日常驾驶又极其实用的跑车。而这正是我们在第九代车型中必须坚持的。（每日经济新闻）</p>\n  <p><strong>韩国最大加密货币交易所称破解一个比特币密钥需279万亿年</strong></p>\n  <p>12月16日，财闻海外资讯援引首尔经济日报报道，韩国最大的加密货币交易所Upbit旗下运营公司Dunamu发布题为《基于人工智能的密码分析进展与比特币安全性》的报告称，截至12月10日，尚未出现任何公开确认的比特币数字签名被攻破的案例。Dunamu估计，按照已知最快的计算方法，即便同时运行100万块高性能GPU，破解出一个私钥平均也需要279.35万亿年。该计算假设使用英伟达RTX 5090级别的GPU，且性能没有任何衰减。（财闻）</p>\n  <p><strong>国际足联拒绝对已终止的世界杯商业计划展开独立调查</strong></p>\n  <p>当地时间12月16日，国际足联在提交给理事会成员的文件中拒绝对已终止的世界杯商业计划展开独立调查。文件称，国际足联主席因凡蒂诺10月的道歉并不涉及国际足联世界杯商业计划开发过程中的缺陷，而是针对项目提案泄露给媒体后的沟通时机问题。（央视新闻）</p>\n  <p><strong>意大利通过新规，禁止15岁以下未成年人独立开设社媒账号</strong></p>\n  <p>当地时间12月16日，意大利议会参议院以106票赞成、62票反对、1票弃权的表决结果，最终通过公共安全法案，对未成年人使用社交媒体作出限制。根据新规，未成年人须年满15岁方可独立注册社交媒体及视频分享平台的个人账号。年满13岁但未满15岁的未成年人，仅可通过与父母一方账号关联的账号使用上述平台。而未满13岁的未成年人则不得开设个人账号或使用与父母账号关联的账号。新规要求相关平台核验用户年龄，通信监管部门须在法律生效后9个月内制定具体实施办法。违规平台如未在收到整改通知后20天内完成整改，将面临被封禁的处罚。（央视新闻）</p>\n  <p><strong>美股三大指数集体收涨，SK海力士涨超9%</strong></p>\n  <p>36氪获悉，12月16日收盘，美股三大指数集体上涨，纳指涨1.48%，标普500涨1.17%，道指涨0.43%；大型科技股涨多跌少，SK海力士涨超9%，美光科技、Lumentum涨超7%，英伟达、Meta涨超3%，谷歌涨超1%，SpaceX跌超1%，特斯拉、苹果、亚马逊小幅下跌；热门中概股普跌，爱奇艺跌超13%，理想汽车、小鹏集团跌超3%，蔚来跌超2%，拼多多、京东、百度、网易、哔哩哔哩跌超1%，阿里巴巴小幅上涨。</p>\n  <h2>上市进行时</h2>\n  <p><strong>长和旗下屈臣氏据悉拟于年底前提交香港和伦敦双重上市申请</strong></p>\n  <p>知情人士表示，由亿万富豪李嘉诚旗下企业集团控股的屈臣氏最初计划于今年上市，但进展缓慢。1月份报道称，高盛集团和瑞银集团已获选参与此次首次公开募股（IPO）。知情人士称，汇丰控股和摩根士丹利也在参与这笔交易，后续可能还有其他银行加入。（新浪财经）</p>\n  <p><strong>整理丨</strong>昌怡 李琪</p>",
+      "category": "tech",
+      "published_at": "2026-12-17T00:03:16+00:00",
+      "fetched_at": "2026-12-17T04:27:10.338971+00:00",
+      "fingerprint": "3a13529999a87808"
+    },
+    {
+      "source": "少数派",
+      "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+      "url": "https://sspai.com/post/120876",
+      "summary": "字节跳动发布新款模型、微软推出多款小型 AI 模型等。<a href=\"https://sspai.com/post/120876\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-17T00:40:09+00:00",
+      "fetched_at": "2026-12-17T04:27:08.983734+00:00",
+      "fingerprint": "32453bff6b1f3441"
+    },
+    {
+      "source": "澳元兑人民币 (AUD/CNY)",
+      "title": "1 AUD = 4.2961 CNY ↓-0.44%",
+      "url": "https://www.frankfurter.app/2026-12-16?from=AUD&to=CNY",
+      "summary": "<div>参考日期: <b>2026-12-16</b></div><div style=\"font-size:24px;margin:6px 0;\"><b>1 AUD = 4.2961 CNY</b> <span style=\"color:#5cb85c;font-size:14px;\">↓ -0.0191 (-0.44%) 贬值</span></div><div style=\"color:#888;font-size:12px;\">数据源: 欧洲央行 (frankfurter.app)</div>",
+      "category": "rate",
+      "published_at": null,
+      "fetched_at": "2026-12-17T04:27:07.795534+00:00",
+      "fingerprint": "3b00632d4e2332b2"
+    },
     {
       "source": "BBC World News",
       "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
