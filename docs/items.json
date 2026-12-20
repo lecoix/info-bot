@@ -1,7 +1,187 @@
 {
-  "updated_at": "2026-12-19T03:40:32.417922+00:00",
+  "updated_at": "2026-12-20T03:25:57.479354+00:00",
   "count": 202,
   "items": [
+    {
+      "source": "BBC World News",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "category": "politics",
+      "published_at": "2026-12-19T19:07:20+00:00",
+      "fetched_at": "2026-12-20T03:25:57.248803+00:00",
+      "fingerprint": "2e74b245d747babd"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "category": "politics",
+      "published_at": "2026-12-19T15:59:59+00:00",
+      "fetched_at": "2026-12-20T03:25:57.248800+00:00",
+      "fingerprint": "64173852d5ae617c"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "category": "politics",
+      "published_at": "2026-12-19T19:12:38+00:00",
+      "fetched_at": "2026-12-20T03:25:57.248796+00:00",
+      "fingerprint": "863b5ae581e82e8f"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "category": "politics",
+      "published_at": "2026-12-19T17:22:40+00:00",
+      "fetched_at": "2026-12-20T03:25:57.248789+00:00",
+      "fingerprint": "d4d299a5fe2315f5"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "梁傑財紐約舉殯，數百人出席悼念",
+      "url": "https://www.bbc.com/zhongwen/articles/cq62p2533lw4o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "「我們今天站在這裏，不是因為仇恨，而是因為愛。」梁傑財的表弟向出席追悼會的民眾說。在場人士包括移民，以及許多與梁傑財素未謀面的人。",
+      "category": "politics",
+      "published_at": "2026-12-19T09:25:34+00:00",
+      "fetched_at": "2026-12-20T03:25:57.133546+00:00",
+      "fingerprint": "c0582229c18fac7e"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "亞馬遜對決沃爾瑪：一場送貨速度的競賽",
+      "url": "https://www.bbc.com/zhongwen/articles/cr4gngd440vlo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "這兩家零售巨頭正投入數十億美元，以加快送貨速度。到底誰勝誰負？",
+      "category": "politics",
+      "published_at": "2026-12-20T02:01:47+00:00",
+      "fetched_at": "2026-12-20T03:25:57.133538+00:00",
+      "fingerprint": "ce4a95222e97c210"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "City Wikis could make the internet kinda fun again",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-20T03:25:56.640584+00:00",
+      "fingerprint": "e8a093997a19ac91"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-20T03:25:56.640523+00:00",
+      "fingerprint": "652ec890b5badd90"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-20T03:25:56.640446+00:00",
+      "fingerprint": "74ceec1c306f237a"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-20T03:25:56.640375+00:00",
+      "fingerprint": "a41e053d6ca03161"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-20T03:25:56.640289+00:00",
+      "fingerprint": "c26f7d3e6897d4dc"
+    },
+    {
+      "source": "The Verge",
+      "title": "Of course AI can’t make GTA VI",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-19T14:00:00+00:00",
+      "fetched_at": "2026-12-20T03:25:56.430738+00:00",
+      "fingerprint": "b17f2fbfd07a386d"
+    },
+    {
+      "source": "The Verge",
+      "title": "The year AI got better, and the backlash got worse",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-19T15:00:00+00:00",
+      "fetched_at": "2026-12-20T03:25:56.430735+00:00",
+      "fingerprint": "a077186f78fc98de"
+    },
+    {
+      "source": "The Verge",
+      "title": "The Verge’s 2026 holiday gift guide for kids",
+      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-19T15:00:00+00:00",
+      "fetched_at": "2026-12-20T03:25:56.430731+00:00",
+      "fingerprint": "6646cf908f010075"
+    },
+    {
+      "source": "The Verge",
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting steep discounts right now, and some have returned to their lowest price to date, including the latest [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-19T18:00:00+00:00",
+      "fetched_at": "2026-12-20T03:25:56.430722+00:00",
+      "fingerprint": "a653e8f5d852eb30"
+    },
+    {
+      "source": "少数派",
+      "title": "中国古代寺庙认神指南",
+      "url": "https://sspai.com/post/119975",
+      "summary": "说明：本文以中国古代雕塑、艺术史与历史文化为主要讨论对象，旨在介绍佛教造像的时代背景、艺术风格及图像辨识方法。文中涉及的佛教经典、人物与宗教观念，均作为理解古代艺术作品的历史材料加以引用，不代表对相关 ...<a href=\"https://sspai.com/post/119975\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-19T07:45:30+00:00",
+      "fetched_at": "2026-12-20T03:25:54.752064+00:00",
+      "fingerprint": "559393544e563789"
+    },
+    {
+      "source": "少数派",
+      "title": "装了啥：少数派编辑部的年度应用",
+      "url": "https://sspai.com/prime/story/zhuanglesha-261219",
+      "summary": "按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ...<a href=\"https://sspai.com/prime/story/zhuanglesha-261219\" target=\"_blank\">查看全文</a><p>本文为会员文章，出自<a href=\"https://sspai.com/prime/precog/single\" target=\"_blank\">《单篇文章》</a>，订阅后可阅读全文。</p>",
+      "category": "tech",
+      "published_at": "2026-12-19T07:59:23+00:00",
+      "fetched_at": "2026-12-20T03:25:54.752060+00:00",
+      "fingerprint": "34fabfc03bf247c9"
+    },
+    {
+      "source": "少数派",
+      "title": "从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点",
+      "url": "https://sspai.com/post/121048",
+      "summary": "过去几年，围绕鸿蒙生态的讨论，大多集中在两个问题上——有多少人在使用鸿蒙，又有多少应用完成了鸿蒙适配。放在鸿蒙独立发展之初，这两个问题几乎决定了一个新兴操作系统能否站稳脚跟。用户在意的是换一部手机之后 ...<a href=\"https://sspai.com/post/121048\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-19T13:00:00+00:00",
+      "fetched_at": "2026-12-20T03:25:54.752051+00:00",
+      "fingerprint": "29e6960ed3394f5c"
+    },
     {
       "source": "The Guardian - World",
       "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
@@ -1841,186 +2021,6 @@
       "published_at": "2026-12-13T02:48:46+00:00",
       "fetched_at": "2026-12-13T11:24:39.556865+00:00",
       "fingerprint": "ded02c6f915d2d4f"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-      "category": "politics",
-      "published_at": "2026-12-12T11:14:55+00:00",
-      "fetched_at": "2026-12-12T13:28:30.955204+00:00",
-      "fingerprint": "d3d12ce9908fa365"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
-      "category": "politics",
-      "published_at": "2026-12-12T12:44:39+00:00",
-      "fetched_at": "2026-12-12T13:28:30.955201+00:00",
-      "fingerprint": "324c403773b102aa"
-    },
-    {
-      "source": "BBC World News",
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-      "category": "politics",
-      "published_at": "2026-12-12T01:25:30+00:00",
-      "fetched_at": "2026-12-12T13:28:30.955198+00:00",
-      "fingerprint": "965922785f88724e"
-    },
-    {
-      "source": "BBC World News",
-      "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-      "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-      "summary": "A number of people are dead and hundreds injured, local officials say.",
-      "category": "politics",
-      "published_at": "2026-12-12T11:33:13+00:00",
-      "fetched_at": "2026-12-12T13:28:30.955192+00:00",
-      "fingerprint": "896a178419f20f3c"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Notes on the TRACE Act",
-      "url": "https://neilmacintyre.com/posts/trace-act/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-12T13:28:30.142774+00:00",
-      "fingerprint": "fd44141e8a695609"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Show HN: Building a Peer to Peer \"Internet\"",
-      "url": "https://github.com/plainprince/pwb",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-12T13:28:30.142711+00:00",
-      "fingerprint": "1044326e96f96846"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-12T13:28:30.142634+00:00",
-      "fingerprint": "4c1706b5e9bfc1f6"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-12T13:28:30.142566+00:00",
-      "fingerprint": "1a6b30badb691c99"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-12T13:28:30.142481+00:00",
-      "fingerprint": "3162cb18ba14548e"
-    },
-    {
-      "source": "The Verge",
-      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
-      "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
-      "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster. They advertise a 4.4x increase [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-11T21:30:00+00:00",
-      "fetched_at": "2026-12-12T13:28:29.893022+00:00",
-      "fingerprint": "27f4c2a978b7c78c"
-    },
-    {
-      "source": "The Verge",
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-11T23:13:05+00:00",
-      "fetched_at": "2026-12-12T13:28:29.893018+00:00",
-      "fingerprint": "bf81f85f80fb0163"
-    },
-    {
-      "source": "The Verge",
-      "title": "AI fan films have none of their low-budget predecessors’ human charm",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-12T12:00:00+00:00",
-      "fetched_at": "2026-12-12T13:28:29.893015+00:00",
-      "fingerprint": "a9c456a3b56e835a"
-    },
-    {
-      "source": "The Verge",
-      "title": "Time to get back into Fortnite",
-      "url": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
-      "summary": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about iShowSpeed and Meta's design team and the Clicks Communicator, testing the [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-12T13:00:00+00:00",
-      "fetched_at": "2026-12-12T13:28:29.893009+00:00",
-      "fingerprint": "c52ae781e5db0379"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "9点1氪丨苹果推出托管式分期购iPhone机制，逾期未还款手机将受限；OpenAI或于2027年初IPO；B站因电诈问题被约谈",
-      "url": "https://36kr.com/p/4108550207473416?f=rss",
-      "summary": "<h2>今日热点导览</h2>\n  <ul>\n   <li>Anthropic CEO：黄仁勋、扎克伯格不懂AI</li>\n   <li>Meta宣布推出“大脑感知解码器”</li>\n   <li>羽绒服抽检充绒量不足，知名户外品牌火柴棍被消协点名</li>\n   <li>山姆回应闲鱼150元开会员：无法进店不予负责</li>\n   <li>财政部拟于12月18日续发1100亿元3年期附息国债</li>\n   <li>一年两针长效HIV预防药国内获批</li>\n  </ul>\n  <h2>TOP 3大新闻</h2>\n  <p><strong>特朗普签令：拟对严重暴力罪行未成年嫌犯按成人起诉</strong></p>\n  <p>当地时间12月10日，特朗普签署行政令，建立打击暴力犯罪国家协议，要求美国司法部起草州级立法范本，推动各州司法改革。改革方向包含对犯下严重暴力罪行的未成年人按成年人标准提起刑事诉讼，对校园暴力涉事学生予以开除；联邦将优先向落实改革的州提供资金、执法人力以及培训支持。该行政令为框架指引，相关法律落地仍需要各州议会推进立法。（央视新闻）</p>\n  <p><strong>上海市通信管理局就电信网络诈骗问题约谈哔哩哔哩平台</strong></p>\n  <p>近期，针对哔哩哔哩平台反诈主体责任落实不力、涉诈风险持续外溢的突出问题，上海市通信管理局依据《反电信网络诈骗法》《网络安全法》《数据安全法》等规定，对平台开展现场检查，并会同上海市公安局反诈中心约谈平台相关负责人，责令平台限期整改。</p>\n  <p>约谈中，上海市通信管理局向哔哩哔哩平台通报了检查发现的有关问题，要求平台：一是切实压实主体责任，坚决遏制平台生态涉诈案件上升势头；二是迅速补齐风控短板，强化对平台账号及各类业务的涉诈监测识别和处置；三是严格履行分发责任，强化对APP和小程序的功能用途及运营主体真实身份的核验；四是健全协同响应机制，对有关部门通报的涉诈线索切实做到高效核查、处置和反馈。（新华社）</p>\n  <p><strong>OpenAI据悉计划最早于2027年初IPO</strong></p>\n  <p>12月12日消息，据报道，知情人士透露继Anthropic上个月公开上市之后，公司对2027年上半年实现上市持乐观态度。包括首席财务官莎拉·弗莱尔和总裁格雷格·布罗克曼在内的公司高管曾公开表示，OpenAI很可能在2027年的某个时候上市。目前，OpenAI的IPO募资规模及目标估值尚未确定，但公司可能需要超越最近一轮融资时1.25万亿美元的估值，以满足现有投资者的预期。（界面新闻）</p>\n  <h2>AI最前沿</h2>\n  <p><strong>OpenAI发布GPT-6.3 Astra</strong></p>\n  <p>北京时间12月12日凌晨，OpenAI发布旗舰模型GPT-6.3 Astra。模型首次具备原生音视频理解能力，新增持续模式，最长可自主连续工作24小时；在编程、硬件工程、科研、专业分析等能力大幅提升，测试表现优于多款竞品。同时模型成本下降，Plus、Pro、Business用户额度提升至上一代3倍，API定价维持不变，逐步向对应用户开放。（财联社）</p>\n  <p><strong>Meta宣布推出“大脑感知解码器”</strong></p>\n  <p>Meta首席人工智能官汪滔发文宣布，Meta超级智能实验室旗下大脑与人工智能研究团队推出大脑感知解码器（Brain Perception Decoder），仅凭人们观看画面时的磁共振成像（MRI）扫描数据，即可精准重建其所看到的内容。他表示，这是一项真正的技术突破，人类正在进入由AI驱动的神经科学黄金时代。（界面新闻）</p>\n  <p><strong>马斯克：AI数据中心债务危机已至</strong></p>\n  <p>马斯克在社交平台发出警告，直言AI数据中心债务危机已经到来。他表示，就连现金流充沛的Meta都遭遇债务融资压力，无投资级评级、缺少主业收入的AI企业处境将更为艰难。英伟达支持的Nscale就因融资问题暂停美国大型数据中心建设。Meta债务规模四年增长约9倍，评级展望被下调。马斯克预判，两百多家新兴云服务商将迎来淘汰整合，仅有少数可以存活。（财联社）</p>\n  <p><strong>OpenAI测试新功能：可替用户打电话</strong></p>\n  <p>OpenAI正在测试一项新功能，允许其AI代理Dots替用户拨打电话，初期面向小范围用户。OpenAI负责Dots开发工作的Samir Ahmed表示，该AI在通话中始终会披露自己是AI助手。此前，Muse、Grok Bot和Gemini也推出了类似功能，科技公司正竞相打造能够处理任务的助手。OpenAI尚未宣布该电话通话功能何时面向更广泛用户，以及哪些订阅层级将包含该功能。（新浪财经）</p>\n  <p><strong>MiniMax内部模型MIM开启小范围内测</strong></p>\n  <p>MiniMax宣布内部模型(MIM)开启小范围内测。MiniMax表示，在研发MiniMaxM4的过程中，公司发现模型在一些前沿研究里面出现了超出内部预期的能力，比如之前披露的密码学相关研究。为此，公司采取分级发布策略:在公开的M4正式版中，限制了部分前沿能力，从源头防止技术被滥用;在内部模型(MiniMaxInternalModel，简称MIM)中，保留了部分领域最前沿能力。从今天起，MIM向受信任的机构、企业和研究人员开放小范围内测。内测期间，将持续迭代模型并完善防护措施。(界面新闻)</p>\n  <p><strong>英国首相伯纳姆拟游说特朗普支持向AI实验室派驻监管员</strong></p>\n  <p>据报道，英国首相安迪·伯纳姆（Andy Burnham）正寻求说服美国总统唐纳德·特朗普，支持制定将安全监管人员直接派驻到前沿人工智能（AI）实验室内部的相关规则，以建立全球AI安全护栏。报道指出，伯纳姆希望借助英国即将担任二十国集团（G20）轮值主席国的契机，推动建立国际AI监管标准，并计划在2027年11月的领导人峰会上达成一项“曼彻斯特契约”（Manchester compact）。伯纳姆方面认为，特朗普此前对全球AI管控的反对立场已有所软化。（财联社）</p>\n  <h2>大公司/大事件</h2>\n  <p><strong>余额宝收益率跌破0.8%</strong></p>\n  <p>12月2日天弘余额宝7日年化收益率跌至0.795%，跌破0.8%，12月10日进一步到0.765%，万元日收益约0.205元。受底层资产利率下行影响，全市场超四成货币基金收益率低于1%。平台重心转向资产配置工具，蚂蚁财富、腾讯理财通陆续上线定投、多资产配置方案。业内判断低利率环境下现金管理收益大概率继续承压。（财联社）</p>\n  <p><strong>OpenAI在华成立首家子公司，落户上海自贸区</strong></p>\n  <p>36氪获悉，天眼查App显示，近日，奥链（上海）供应链管理有限公司成立，法定代表人为Stephen Anthony Bonovich，注册资本50万元，经营范围包括供应链管理服务、软件开发、货物进出口等，注册地在中国（上海）自由贸易试验区内。天眼查股权穿透信息显示，该公司由OAI International,Inc.全资持股。</p>\n  <p><strong>苹果推出托管式分期购iPhone机制，逾期未还款手机将受限</strong></p>\n  <p>苹果近日推出了一项名为“Managed Financing”（托管式融资）的新购机方案，这套iPhone分期购机制把还款履约和设备系统权限绑定在一起。该服务现阶段仅在南非的合作经销商处落地，适用机型为iPhone 15及更新机型，系统门槛为iOS 27.2或更高版本。用户购机时需要接入Wi-Fi完成绑定流程。（新浪财经）</p>\n  <p><strong>Anthropic CEO：黄仁勋、扎克伯格不懂AI</strong></p>\n  <p>12月11日，CBS提前放出《60分钟》采访片段，Anthropic首席执行官达里奥·阿莫迪受访表态。他起初泛指芯片、普通软件行业管理者，主持人追问是否包括黄仁勋、扎克伯格后，阿莫迪回应指的就是这类人。他称这类领导者习惯传统工程思维，觉得AI安全问题和普通软件一样，找到漏洞就可以修复；但前沿AI没有单一明确漏洞，系统本身具备复杂、难以预判的特性。阿莫迪长期是AI安全风险的重要发声者，该言论迅速引发行业讨论，完整版采访定于12月13日播出。（中新经纬）</p>\n  <p><strong>贵州茅台股价创年内新高，派发现金红利320亿元</strong></p>\n  <p>12月11日午后贵州茅台拉升，收盘报1542元，上涨1.08%，收盘价刷新年内高点，总市值约1.93万亿元。自6月29日低点反弹以来，该股累计涨幅超30%。贵州茅台(600519.SH)公告称，公司实施2026年中期权益分派，以总股本12.5亿股为基数，每股派发现金红利25.6元(含税)，共计派发现金红利320.02亿元。股权登记日为2026年12月17日，除权(息)日及现金红利发放日为2026年12月18日。（财联社）</p>\n  <p><strong>山姆回应闲鱼150元开会员：无法进店不予负责</strong></p>\n  <p>12月11日，“闲鱼150元开山姆会员”登上热搜。山姆客服表示，平台从未授权闲鱼等第三方渠道售卖会员，不推荐消费者购买标价50元、100元、150元这类低价会员，这类多为副卡流转，来源无法核验。消费者自行在第三方购卡，遇到无法进店的情况，山姆不予负责，随意出借、转让会员账号本身也属于违规，官方建议通过App、线下门店等正规渠道办理。（中国蓝新闻）</p>\n  <p><strong>英伟达抹去“黄仁勋回归”以来所有涨幅</strong></p>\n  <p>英伟达周四收盘下跌5.46%，报125.57美元，盘中创年内低点，几乎全部回吐11月23日黄仁勋复职带来的上涨行情，对应约9520亿美元（约6.36万亿元人民币）市值涨幅被抹去。公司近期曝出财报内控重大缺陷，正接受美国多部门调查，叠加黄仁勋多次赴国会听证、合作云项目遇融资困境，市场担忧升温。该股较高点已累计大跌47%，市值回落至近3万亿美元，创18个月低位。（财联社）</p>\n  <p><strong>长城汽车，获超40亿海外税收补贴</strong></p>\n  <p>12月11日，长城汽车公告收到约41.74亿元海外税收补贴，拟计入2026年当期损益，金额占2025年归母净利润42.31%，约为今年前三季度归母净利润的1.1倍。业内推测补贴大概率来自俄罗斯本地化产业激励政策，公告未披露来源国。该笔属于非经常性收益，最终会计处理以年报审计为准，后续同类补贴能否持续存在不确定性。（财联社）</p>\n  <p><strong>美的集团：回购超1.48亿股，全部注销，累计支付121亿元</strong></p>\n  <p>12月11日，美的集团公告完成回购股份注销。本次注销回购A股股份1.48亿股，占注销前总股本1.95%，注销后总股本由76.31亿股降至74.82亿股；回购累计支付121.06亿元，回购均价81.52元/股。（财联社）</p>\n  <p><strong>宁德时代控股股东，拟捐赠价值3亿A股股票</strong></p>\n  <p>12月11日晚间，宁德时代公告，控股股东厦门瑞庭拟向上海交通大学教育发展基金会无偿捐赠150万股无限售流通A股，占总股本0.0324%，股份收益注入“曾毓群教育基金”用于教育事业。按当日206.34元收盘价测算，捐赠股份市值约3亿元，本次捐赠不会造成控股股东变更。（财联社）</p>\n  <p><strong>谷歌：公司将于2029年完成向后量子密码技术的迁移</strong></p>\n  <p>谷歌公司将于2029年完成向后量子密码技术的迁移。（财联社）</p>\n  <p><strong>美元创年内最大单日涨幅</strong></p>\n  <p>美元创下2025年5月以来最大单日涨幅，彭博美元指数周四上涨0.9%，收出去年4月以来最高位。此前美联储刚加息并释放偏鹰信号，美国通胀数据巩固市场对后续继续加息的预期，叠加避险资金涌入、美股等风险资产抛售，带动美元走强。日交易额9.5万亿美元的外汇市场中，其他主要货币普遍承压，机构认为利率差与经济优势将持续支撑美元。（财联社）</p>\n  <p><strong>财政部拟于12月18日续发1100亿元3年期附息国债</strong></p>\n  <p>36氪获悉，财政部拟于12月18日第一次续发行2026年记账式附息（二十二期）国债。本次续发行国债为3年期固定利率附息债，竞争性招标面值总额1100亿元，进行甲类成员追加投标，票面利率与之前发行的同期国债相同，为1.22%。</p>\n  <p><strong>A股多个指数样本进行重大调整，新经济权重抬升</strong></p>\n  <p>12月11日A股收盘后，沪深300、中证500、中证1000、中证A50、中证A100、中证A500，以及上证50、上证180、上证380、科创50、科创100等一批核心宽基指数完成样本定期调整并正式生效。本次调样覆盖大中小盘，沪深300更换30只样本，中证500更换50只，中证1000更换100只，科创50完成5只样本替换，多只半导体、先进制造标的被纳入，指数整体含科量提升，下一交易日将按照新样本运行。（财联社）</p>\n  <p><strong>中国新承担三个国际标准组织技术机构秘书处</strong></p>\n  <p>从国家标准委了解到，中国在国际标准化组织（ISO）和国际电工委员会（IEC）智慧和可持续城市和社区联合技术委员会框架下，近期成功推动设立信息通信技术与数字化、智慧和可持续城市和社区系统、社区方面3个分技术委员会，并由中国承担秘书处工作；2名中国专家当选分技术委员会主席。这是中国为国际标准组织贡献中国力量、推动全球智慧城市标准体系建设的重要成果，也意味着中国将在全球智慧城市规则制定中发挥更大作用。（央视新闻）</p>\n  <p><strong>央行：综合运用降准降息等多种货币政策工具，保持流动性充裕</strong></p>\n  <p>36氪获悉，12月11日，中国人民银行党委书记、行长潘功胜主持召开党委会议，传达学习中央经济工作会议精神，落实国务院常务会议和全国金融系统工作会议要求，研究部署贯彻落实举措。会议指出，实施好适度宽松的货币政策，加强对实体经济的金融支持。综合运用降准降息等多种货币政策工具，保持流动性充裕，使社会融资规模、货币供应量增长同经济增长、价格总水平预期目标相匹配。继续做好利率政策执行和监管，保持社会综合融资成本低位运行。坚持市场在汇率形成中发挥决定性作用，防范汇率短期超调风险，保持人民币汇率在合理均衡水平上的基本稳定。持续评估完善货币政策框架。</p>\n  <p><strong>特朗普将美国股市下跌归咎于美联储，重申美联储应该降息</strong></p>\n  <p>特朗普将美国股市下跌归咎于美联储，重申美国应该支付最低的利率。特朗普表示，美联储刚刚导致股市下跌了1500点，相当于2.3万亿美元的市值蒸发。如果美联储降息，每降低一个百分点就能为美国节省6600亿美元，还能重新激活住房市场，让美国经济开始创造大量财富，并立即将这些收入用于偿还国债。（财联社）</p>\n  <p><strong>玛莎拉蒂换帅</strong></p>\n  <p>Stellantis宣布，任命Enrico Galliera为玛莎拉蒂首席执行官，2027年1月1日正式履职。Galliera于2010—2026年担任法拉利首席营销与商务官，接替Santo Ficili；后者将继续留任阿尔法·罗密欧CEO，专注该品牌业务。（财联社）</p>\n  <p><strong>香港明年将推出AI技能提升计划</strong></p>\n  <p>香港特区政府12月11日在宪报刊登《2026年雇员再培训（修订）条例》，《修订条例》将于2027年4月1日生效，雇员再培训局（再培训局）会从当天起更名为技能提升局，并会在同月推出为期18个月的AI技能提升计划，包括针对职场应用的免费全民网上课程，修读完毕的人士可免费选修进阶课程。特区政府劳工及福利局局长孙玉菡表示，《修订条例》生效后，技能提升局将肩负推动全民持续技能提升的重要职能，并延续服务本地基层劳工的使命。该局会担当中央平台的领导角色，通过调研市场趋势及制订技能为本的培训框架，持续识别香港现时及未来发展所需的技能及课程缺口，引导培训机构发展和提供获业界认可的技能培训。（大湾区之声）</p>\n  <p><strong>万豪国际集团辟谣</strong></p>\n  <p>市场传出万豪国际曾探讨中国区业务潜在出售方案的消息。12月10日，万豪官方否认该传闻，称坚定深耕大中华区。评估全球战略机会属于常规业务动作，现阶段没有计划调整大中华区业务所有权与运营模式。（中国经营报）</p>\n  <p><strong>羽绒服抽检充绒量不足，知名户外品牌火柴棍被消协点名</strong></p>\n  <p>12月9日，北京消协羽绒服比较试验结果公布，Haglöfs 火柴棍、茵曼、BOSSSUNWEN共3款样品充绒量未达标，其中火柴棍还存在标识不规范问题。迪桑特、彪马、FILA抽检样品未见异常。火柴棍为瑞典百年户外品牌，近年加速布局国内线下门店，主打中高端户外产品，记者暂未收到品牌回应。（界面新闻）</p>\n  <p><strong>腾讯系音乐月活一年少近7000万</strong></p>\n  <p>易观千帆10月数据显示，QQ音乐、酷狗、酷我合计月活同比减少近7000万。汽水音乐、网易云、番茄音乐用户规模上涨，其中汽水音乐日活升至第二，用户时长、打开频次持续提升，依托短视频生态与免费广告模式快速抢占市场。整体移动音乐市场月活同比下滑，行业增量见顶，同时还要面对短视频、短剧分流用户时长。（第一财经）</p>\n  <p><strong>“千问大小姐”上线，网友催更豆姐、大肥鱼，千问回应：暂无相关计划</strong></p>\n  <p>12月11日，由用户共创的虚拟形象“千问大小姐”正式上线千问App，切换主题即可直接互动。不少网友呼吁豆姐、大肥鱼等热门二创AI角色同步入驻，千问官方回复称暂时没有相关安排。该IP此前已有大量二创内容在短视频平台走红。（财联社）</p>\n  <p><strong>OpenAI聘请Uber高管担任首席营销官</strong></p>\n  <p>据报道，OpenAI已聘请Uber的资深营销高管Georgie Jeffreys出任下一任首席营销官。知情人士表示，Jeffreys将向OpenAI首席企业事务官Jill Hazelbaker汇报工作。（界面新闻）</p>\n  <p><strong>美联储将敲定大型银行资本规则调整，华尔街迎来利好</strong></p>\n  <p>12月10日，美联储、美国联邦存款保险公司（FDIC）和货币监理署（OCC）将发布有关风险加权资本要求的最终规则。该规则与《巴塞尔协议》相关，并包含多项相较今年3月提案的调整。（财联社）</p>\n  <p><strong>中国首次实现全连接量子网络突破无中继网络容量界限</strong></p>\n  <p>从北京市科委、中关村管委会获悉，近日，北京量子信息科学研究院光量子通信与器件团队联合中国人民大学、中国计量科学研究院、南京大学等单位，在北京市实地光纤网络中成功构建长距离全连接相干量子通信网络，实现三个异地独立用户之间所有用户对的并行安全密钥分发，简单来说，就是三个用户之间可以“两两同时”生成安全密钥，不必再像传统通话那样“轮流切换”。该成果密钥生成速率较此前同类光纤全连接量子网络提升超过三个数量级（1000倍）——相当于从“千”的量级跃升到“兆”的量级；并进一步将用户对通信链路拓展至440公里以上，首次实现全连接量子通信网络性能超越无中继网络容量界限。（央视新闻）</p>\n  <p><strong>国际油价跌幅扩大至5%</strong></p>\n  <p>36氪获悉，国际油价持续下跌，WTI原油期货价格跌5.02%，报77.800美元/桶；布伦特原油期货价格跌4.88%，报85.783美元/桶。</p>\n  <p><strong>瑞银上调美联储2027年利率预测，预计1月和3月各加息25个基点</strong></p>\n  <p>12月11日消息，瑞银集团上调对美联储2027年利率走势的预测，预计美联储将在2027年1月和3月分别加息25个基点。瑞银经济学家表示，美联储18名非主席官员目前的讨论倾向于2027年加息两至三次，此前瑞银仅预测加息一次。瑞银预计，3月加息后美联储将暂停加息，直至2028年初。该行预计2027年底联邦基金利率目标区间将升至4.5%至4.75%。（界面新闻）</p>\n  <p><strong>报告称，AI造成初级岗位流失，每年或让美国经济损失110��美元</strong></p>\n  <p>周四发布的一份新报告指出，人工智能挤压初级岗位机会，不仅会给美国经济带来数百亿规模损失，还会连带削弱其他领域劳动力供给。经济分析公司Implan表示，应届毕业生正面临更艰难的就业环境，收入水平走低、消费能力下降。Implan测算，这类岗位流失每年可能造成美国GDP损失约110亿美元。“这个情况令人警惕，我认为经济正在发生结构性转变，”负责本次测算的Implan经济学家Nadège Ngomsi说，“我们目前还看不到全部影响。”（新浪财经）</p>\n  <p><strong>美股收盘：存储、光通信大涨，中概股走强</strong></p>\n  <p>12月11日美股收盘，三大指数分化，纳指涨1.09%，标普500小幅收涨，道指下跌。费城半导体指数反弹4.24%，存储、光通信板块走强；但AI云服务商、部分服务器标的继续承压。国际油价大幅回落，航空股大涨，能源股走弱。纳斯达克中国金龙指数收涨2.89%，爱奇艺、理想、百度等多只热门中概股走高。此外还有多则行业并购、企业增发、合作消息同步传出。（财联社）</p>\n  <p><strong>鱼油涨价，有产品涨超百元</strong></p>\n  <p>受厄尔尼诺气候、秘鲁捕捞配额收缩影响，全球鱼油原料供应收紧。山姆Member’s Mark 300粒鱼油从129元涨至229.9元，涨幅约78%，同时设置限购。金凯撒、Primalg、汤臣倍健等多个品牌也陆续调价。秘鲁鳀鱼是核心原料来源，今年当地第二捕季未开放，原料量质双降。机构预测2026年全球鱼油供应量或将创下近年低位，行业也开始关注藻油替代机会。（界面新闻）</p>\n  <p><strong>英国气象局：2027年极可能成为有记录以来最热一年</strong></p>\n  <p>当地时间12月10日，英国气象局发布预测，受超强厄尔尼诺与温室气体排放共同推动，2027年极大概率成为1850年有记录以来最热年份，全球平均气温预估较工业化前水平高出1.58℃—1.82℃，中枢值1.70℃。即便剔除厄尔尼诺短期升温效应，2027年仍将位列史上最热年份之一。哥白尼数据显示，今年11月全球单月升温首次突破2℃。（财联社）</p>\n  <p><strong>一年两针长效HIV预防药国内获批</strong></p>\n  <p>12月10日，国家药监局批准全球首创HIV-1衣壳抑制剂萨兰卡（来那帕韦钠片+来那帕韦钠注射液），用于高风险成人、体重≥35公斤青少年的HIV暴露前预防。完成初始给药后一年仅需两次皮下注射。两项Ⅲ期试验显示，来那帕韦组99.9%受试者未感染HIV。此前国内已有每日口服、一年至少6针的预防方案，这款新药有望改善用药依从性，药物普及、公众认知和可及性仍是后续重点。（第一财经）</p>\n  <h2>上市进行时</h2>\n  <p><strong>锐智智能启动北交所IPO辅导</strong></p>\n  <p>36氪获悉，证监会网站披露，青岛锐智智能装备科技股份有限公司于2026年12月10日在青岛证监局办理辅导备案登记，拟向不特定合格投资者公开发行股票并在北交所上市，辅导券商为中泰证券。</p>\n  <h2>投融资</h2>\n  <p><strong>“长缨超存”完成近亿元天使轮融资</strong></p>\n  <p>36氪获悉，二维存储平台企业“长缨超存”近日完成近亿元天使轮融资，由某顶级机构领投，石溪资本、联想创投、复容投资跟投。融资资金将主要用于技术研发及量产迭代。</p>\n  <p><strong>整理丨</strong>李琪</p>",
-      "category": "tech",
-      "published_at": "2026-12-12T01:13:35+00:00",
-      "fetched_at": "2026-12-12T13:28:29.750758+00:00",
-      "fingerprint": "6e24751bf79a2987"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "《复仇者联盟5》驰援中国电影院｜焦点分析",
-      "url": "https://36kr.com/p/4107462033982978?f=rss",
-      "summary": "<p>文｜王毓婵</p>\n  <p>编辑｜乔芊</p>\n  <p>12月10日，“钢铁侠”小罗伯特·唐尼、“美国队长”克里斯·埃文斯、“雷神”克里斯·海姆斯沃斯和漫威影业总裁凯文·费奇都来到了中国上海。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_c72d2ea073cc4210beda17e2d3db5cb0@10269314_oswg176541oswg1600oswg1066_img_jpeg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">迪士尼供图</p>\n  <p>他们带来的是《复仇者联盟5》。这部电影将于12月16日在中国内地公映，甚至比北美还早两天。中国内地观众将成为全球首批观看这部电影的人。</p>\n  <p>迪士尼如此重视中国市场不是没有原因的。七年前，《复联4》首轮上映时，在全球拿下了约 27.99 亿美元的票房。其中，中国大陆市场贡献了22.6%，仅次于北美市场的30.7%，是助力它登顶影史第一的最大海外变量。</p>\n  <p>2019年真是个好时候。那时候疫情还没有来，全国一年创造了642.66亿元总票房，而《复联4》再强，也不过占了6.6%，年度票房排在它前面的，还有《哪吒之魔童降世》和《流浪地球》。</p>\n  <p>七年过去，盛况早已风流云散。截至12月10日，今年的全国票房只有327.2亿元，差不多是当年的一半。全国影院上座率2015年为17.37%，而2026年前4个月仅为5.76%。</p>\n  <p>大银幕多半空置，影院中寂寂无人。急于自救的院线公司推出了一系列跟电影毫无关系的业务——上个月，儒意电影还启动了“城市舒压计划”，让观众进入放映厅冥想颂钵。现在，观众们已经可以在影院观看演唱会、世界杯、电竞比赛、午休、吃火锅了。</p>\n  <p>没有电影院老板不渴望天降神兵，给垂死的院线市场来一剂强心针。《复联5》会是那剂强心针吗？</p>\n  <h3>运去英雄不自由</h3>\n  <p>好消息是，预售成绩很不错。猫眼专业版数据显示，《复联5》内地预售已经超过1.7亿元，猫眼上有超过140万人点了“想看”，位列2026年想看榜第一。</p>\n  <p>12月4日开启预售的当天，《复联5》2.5 小时破 2000 万，首日破 5000 万，创下了进口片预售首日影史最高的记录，更胜前作。这是一个不错的开端。</p>\n  <p>在《复联4》中，漫威宇宙中人气最高的两位英雄——“钢铁侠”小罗伯特·唐尼和“美国队长”克里斯·埃文斯本都已光荣退役，但新作把他们又带了回来。克里斯·埃文斯饰演的史蒂夫·罗杰斯将以隐居父亲的身份重新卷入危机，而小罗伯特·唐尼将饰演站在复仇者对面的毁灭博士。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_4e4f76feebd64b2489a6add88f59d04a@10269314_oswg99283oswg1600oswg658_img_jpeg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">迪士尼供图</p>\n  <p>以及，一直未正式汇入漫威电影宇宙主线的X战警，也将在&nbsp;X教授（帕特里克·斯图尔特&nbsp;饰）与万磁王（伊恩·麦克莱恩&nbsp;饰）这对亦敌亦友的传奇变种人的领导下加入剧情。</p>\n  <p>在一部商业大片之中，我们不可能抛开商业谈艺术。对观众们来说，熟面孔确实更能号召他们走入影院——特别是对于错过了多部漫威系列电影的中国观众来说。</p>\n  <p>2019年《蜘蛛侠：英雄远征》上映之后，漫威电影隔了三年半才重新回到内地院线。2021年至2022年，《黑寡妇》《尚气与十环传奇》《永恒族》《蜘蛛侠：英雄无归》《奇异博士2：疯狂多元宇宙》《雷神4：爱与雷霆》都没有在内地院线公映。</p>\n  <p>《复仇者联盟4》之后，中国大陆观众刚刚好错过了漫威宇宙的整个“第四阶段”。在这个持续运转的“续作链条”里，缺失了如此大的一部分，迪士尼想让中国观众直接跟上“第五阶段”，难度是必然存在的。如今，尚气出现在《复联5》的阵容里，对于中国观众来说，他就是一个没在内地大银幕上做过自我介绍的角色。</p>\n  <p>重新引进之后，票房也没回到从前的节奏。《黑豹2》《惊奇队长2》各卖了一亿多元，《神奇4侠：初露锋芒》只有约4000万元。</p>\n  <p>可是今年暑期，《蜘蛛侠：崭新之日》又卖到了约15.8亿元；到了中秋，《复联4》重映还能拿档期冠军。我们很难说中国观众对漫威的感情普遍变淡了。更明显的变化是，观众开始挑着看：一部电影上画时，“漫威出品”未必还像以前那样，足以让他们买下一张票。</p>\n  <p>这也解释了“补课”为什么会变成上映前的一个话题。在B站，一条名为《复仇者联盟5》看前只需补这一期！你必须要知道的复联5前史！的视频，获得了452万播放。</p>\n  <p>导演乔·罗素给出的最短片单只有《复联4》和《洛基》，但按《泰晤士报》的算法，一部电影加两季剧集，仍然要看约13个小时。对于只是想下班看场电影的人，光听到这个数字就可能有点犹豫。</p>\n  <h3>银幕之外，有比电影更大的生意</h3>\n  <p>1957年，华特·迪士尼画下一张图，规划了迪士尼公司的商业帝国。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261211/v2_371c62a027cf44e38fa5db235ecb1793@10269314_oswg64830oswg600oswg524_img_jpeg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">华特·迪士尼绘制的图片</p>\n  <p>在迪士尼的计划中，院线电影是一切的核心。围绕着优秀的电影IP，才能衍生出电视剧、音乐、漫画、杂志、乐园、消费品授权等等一系列生意。</p>\n  <p>现在，虽然《复联5》还没上映，但消费品已经准备好了。</p>\n  <p>从11月开始，与迪士尼合作推出《复联5》相关主题活动与零售体验的品牌包括美的、沃尔玛、百事、康师傅、支付宝、赛百味、京东、吉普、玩具反斗城、儒意电影等，覆盖家电、零售、餐饮、数字支付、电商及汽车等领域。</p>\n  <p>12月1日，儒意电影开始在万达影城线上渠道预售毁灭博士爆米花桶。猫眼旗下的MmmGoods卖主题杯桶，也卖冰箱贴、斗篷毯。再往影院外走，Hot Toys在上海港汇恒隆快闪店为两款相关人偶各备了180体首批现货；据迪士尼中国提供的资料，沃尔玛一口气上了50余款主题商品，在成都和深圳做快闪。海外的乐高、孩之宝也有新品，部分迪士尼乐园还安排了毁灭博士亮相。</p>\n  <p>自《复联4》上映以来，截至 2026 年 9 月，迪士尼中国消费品部已与各大玩具授权合作伙伴推出超过1.5万款复仇者联盟主题授权玩具产品。迪士尼官方数据显示，复仇者联盟、蜘蛛侠人物故事系列每年全球零售额分别超 10 亿美元。</p>\n  <p>零售消费品之外，漫威还与社交媒体和游戏公司合作，在B站、抖音、QQ、微博、小红书推出了平台定制海报、多元数字体验及互动玩法。本月，漫威与网易合作推出的超级英雄 PVP 团队射击游戏《漫威争锋》（Marvel Rivals）新增电影联动，玩家可自由选择漫威超级英雄与超级反派，在多元宇宙中组成自己的英雄小队。</p>\n  <p>华特迪士尼（中国）有限公司董事总经理章溟表示：“《复仇者联盟》系列陪伴全球观众走过十四年。十四年，足够一个孩子长大成人。中国观众始终是这段传奇旅程里不可或缺的一部分。”</p>\n  <p>14年前，《复仇者联盟》第一部在中国内地上映时，卖了5.68亿元。当时，全中国2012年的总票房也只有170.73亿元，但是进口片能占到总票房的一半以上。但今年上半年，进口片票房占比还不到20%。</p>\n  <p>按中国社会消费品零售总额来算，2026年前10个月的成绩，是2012年同期的2.47倍。中国人的消费能力在上升，只是电影本身，特别是进口片，已经很久没有能打的选手了。</p>\n  <p>迪士尼围绕电影的商业模式还在持续运转，《复联5》很快就会验证它在新时代是否还能再一次重现魔法。</p>",
-      "category": "tech",
-      "published_at": "2026-12-12T02:30:10+00:00",
-      "fetched_at": "2026-12-12T13:28:29.750746+00:00",
-      "fingerprint": "aa57eaea1360644e"
-    },
-    {
-      "source": "少数派",
-      "title": "2026 全球主流 AI 大模型实测盘点",
-      "url": "https://sspai.com/post/120297",
-      "summary": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？<a href=\"https://sspai.com/post/120297\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-12T06:40:34+00:00",
-      "fetched_at": "2026-12-12T13:28:28.177713+00:00",
-      "fingerprint": "0b5483f273f5f5d1"
-    },
-    {
-      "source": "少数派",
-      "title": "如何看待可穿戴设备给出的健康建议？",
-      "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
-      "summary": "自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ...<a href=\"https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices\" target=\"_blank\">查看全文</a><p>本文为会员文章，出自<a href=\"https://sspai.com/prime/precog/single\" target=\"_blank\">《单篇文章》</a>，订阅后可阅读全文。</p>",
-      "category": "tech",
-      "published_at": "2026-12-12T07:53:54+00:00",
-      "fetched_at": "2026-12-12T13:28:28.177705+00:00",
-      "fingerprint": "a835f45c90a6e3a6"
-    },
-    {
-      "source": "澳元兑人民币 (AUD/CNY)",
-      "title": "1 AUD = 4.3647 CNY ↓-0.65%",
-      "url": "https://www.frankfurter.app/2026-12-11?from=AUD&to=CNY",
-      "summary": "<div>参考日期: <b>2026-12-11</b></div><div style=\"font-size:24px;margin:6px 0;\"><b>1 AUD = 4.3647 CNY</b> <span style=\"color:#5cb85c;font-size:14px;\">↓ -0.0285 (-0.65%) 贬值</span></div><div style=\"color:#888;font-size:12px;\">数据源: 欧洲央行 (frankfurter.app)</div>",
-      "category": "rate",
-      "published_at": null,
-      "fetched_at": "2026-12-12T13:28:27.035635+00:00",
-      "fingerprint": "6c86769f863ae5e5"
     }
   ]
 }
