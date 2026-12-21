@@ -1,7 +1,257 @@
 {
-  "updated_at": "2026-12-20T03:25:57.479354+00:00",
-  "count": 202,
+  "updated_at": "2026-12-21T03:45:26.487289+00:00",
+  "count": 207,
   "items": [
+    {
+      "source": "The Guardian - World",
+      "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
+      "url": "https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research",
+      "summary": "<p>The Indigenous minority has condemned researchers for publishing traditional knowledge without consent</p><p>An academic paper that drew international headlines with its accounts of elephants self-medicating has been condemned by members of Kenya’s Indigenous Ogiek minority, who say their traditional knowledge was published without their collective consent.</p><p>The study, <a href=\"https://www.nature.com/articles/s41598-026-53610-4\">published in the journal Scientific Reports</a> in September, documented observations of how African elephants are thought to use dozens of medicinal plants to treat their ailments. The research was conducted on the middle and upper slopes of Mount Elgon, on Kenya’s border with Uganda, an area its authors note is “sparsely populated, predominantly with people who identify as Ogiek”.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/20/indigenous-ogiek-minority-kenya-selfmedicating-elephants-research\">Continue reading...</a>",
+      "category": "politics",
+      "published_at": "2026-12-20T06:00:59+00:00",
+      "fetched_at": "2026-12-21T03:45:26.484001+00:00",
+      "fingerprint": "c7111e515f5f2044"
+    },
+    {
+      "source": "BBC World News",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+      "category": "politics",
+      "published_at": "2026-12-21T02:09:25+00:00",
+      "fetched_at": "2026-12-21T03:45:26.379250+00:00",
+      "fingerprint": "7897fa763b3e6ea7"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
+      "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+      "category": "politics",
+      "published_at": "2026-12-21T02:48:47+00:00",
+      "fetched_at": "2026-12-21T03:45:26.379246+00:00",
+      "fingerprint": "4a3bd1a27d734686"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "category": "politics",
+      "published_at": "2026-12-21T03:20:39+00:00",
+      "fetched_at": "2026-12-21T03:45:26.379242+00:00",
+      "fingerprint": "399748b67a3cac3a"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "category": "politics",
+      "published_at": "2026-12-20T22:19:15+00:00",
+      "fetched_at": "2026-12-21T03:45:26.379234+00:00",
+      "fingerprint": "c6dcc552771270a9"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "我讓AI替我打電話，發現了什麼？",
+      "url": "https://www.bbc.com/zhongwen/articles/c6m223ykzmn7o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "數以百萬計的AI機械人正在代替人類打電話，但背後潛藏風險。",
+      "category": "politics",
+      "published_at": "2026-12-21T00:20:43+00:00",
+      "fetched_at": "2026-12-21T03:45:26.255566+00:00",
+      "fingerprint": "20515b3fa0d8785d"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "電影《沙丘3》中國首映禮取消",
+      "url": "https://www.bbc.com/zhongwen/articles/c64gngz5l0d3o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "首映禮取消的原因據報可能與電影服裝設計師近日的一次訪問有關。這設計師曾說，男主角在片中的一套服裝以達賴喇嘛為設計靈感。中國發行方強調，有關言論不代表片方立場，電影本身亦不涉及現實政治議題。",
+      "category": "politics",
+      "published_at": "2026-12-20T04:22:20+00:00",
+      "fetched_at": "2026-12-21T03:45:26.255562+00:00",
+      "fingerprint": "19017badf3e011ae"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "日本批准大幅增加防衛開支　稱面臨「強烈危機感」",
+      "url": "https://www.bbc.com/zhongwen/articles/c69vv88dxwj9o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "該計畫稱中國是日本「最大的戰略挑戰」，引發北京指責東京威脅區域和平。",
+      "category": "politics",
+      "published_at": "2026-12-20T08:30:36+00:00",
+      "fetched_at": "2026-12-21T03:45:26.255559+00:00",
+      "fingerprint": "1b04f282b1a75ccc"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "以色列反政府示威演變成暴力衝突  數十人受傷",
+      "url": "https://www.bbc.com/zhongwen/articles/c8r4g445ypn6o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "前總理內塔尼亞胡（Benjamin Netanyahu）呼籲示威後，數以千計民眾走上特拉維夫（Tel Aviv）街頭。",
+      "category": "politics",
+      "published_at": "2026-12-20T06:01:20+00:00",
+      "fetched_at": "2026-12-21T03:45:26.255555+00:00",
+      "fingerprint": "6e854cf88fa281f4"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "美國擴大出口管制清單  台灣實體罕見入列",
+      "url": "https://www.bbc.com/zhongwen/articles/c6pw4wwpz2e1o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "美國商務部週五（12月18日）宣佈，在其出口管制清單上新增47個企業及個人，多個台灣實體罕見入列。",
+      "category": "politics",
+      "published_at": "2026-12-20T08:14:52+00:00",
+      "fetched_at": "2026-12-21T03:45:26.255546+00:00",
+      "fingerprint": "c0a903cb371b15ea"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-21T03:45:25.679591+00:00",
+      "fingerprint": "6ef090ea0c851934"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-21T03:45:25.679521+00:00",
+      "fingerprint": "cfe41e9e26c3a777"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-21T03:45:25.679432+00:00",
+      "fingerprint": "afb2377f7f434d43"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-21T03:45:25.679350+00:00",
+      "fingerprint": "79d306b5c915147a"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-21T03:45:25.679253+00:00",
+      "fingerprint": "039676d6b71956bb"
+    },
+    {
+      "source": "The Verge",
+      "title": "The US is supercharging car dependency",
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. The Stepback is taking next Sunday off for the [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-20T13:00:00+00:00",
+      "fetched_at": "2026-12-21T03:45:25.544339+00:00",
+      "fingerprint": "f10cdb5d9781640c"
+    },
+    {
+      "source": "The Verge",
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-20T14:00:00+00:00",
+      "fetched_at": "2026-12-21T03:45:25.544335+00:00",
+      "fingerprint": "4e6206119ca855f2"
+    },
+    {
+      "source": "The Verge",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-20T18:00:00+00:00",
+      "fetched_at": "2026-12-21T03:45:25.544330+00:00",
+      "fingerprint": "b8bb9b15845ecf13"
+    },
+    {
+      "source": "The Verge",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-21T02:03:04+00:00",
+      "fetched_at": "2026-12-21T03:45:25.544321+00:00",
+      "fingerprint": "07e44abd1b4fe77c"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "36氪首发丨获深创投、华控、IDG、TCL等数亿投资，这家清华系量子计算公司已交付整机",
+      "url": "https://36kr.com/p/4121309960867848?f=rss",
+      "summary": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261221/v2_a5b02d2e6cae4ca2b75b7d45aa03e099@6221844_oswg41469oswg482oswg708_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图源/企业</p>\n  <blockquote>\n   <p>本文约<strong>2400</strong>字，建议阅读<strong>6</strong>分钟</p>\n  </blockquote>\n  <p>作者丨欧雪</p>\n  <p>编辑丨袁斯来</p>\n  <p>硬氪获悉，国内离子阱量子计算企业——华翊博奥（北京）量子科技有限公司（下称“华翊量子”）宣布完成数亿元B轮股权增资。</p>\n  <p>本轮融资由深创投、华控基金联合领投，联新资本、东方嘉富、中天汇富、海通创意、IDG资本、鼎晖创投、TCL创投、安徽省创投、苏创投、慕华资本、国科嘉和、精确资本、基石创投、敦鸿资产、广发信德、明汯投资、坚果资本跟投；君联资本、中信建投投资、长石资本、飞图创投等老股东持续追加投资。</p>\n  <p>本轮资金将重点投向新一代大规模离子阱量子计算机整机研发、量子计算核心零部件自主化、量子纠错与软硬一体化技术攻关，以及能源、通信、金融、医药等重点行业的商业化落地。</p>\n  <p>华翊量子成立于2022年1月，脱胎于清华大学量子信息中心，创始人为中国科学院院士、清华大学量子信息中心主任段路明教授，核心团队由来自清华、中科大等高校的十数名博士及博士后组成。</p>\n  <p>目前，华翊量子专注离子阱量子计算技术路线，提供离子阱量子计算整机及相关设备、量子精密测量及量子计算云服务，已形成HYQ-A37®室温离子阱量子计算机、HYQ-B100®低温离子阱量子计算机以及FOR YOU®定制化离子阱系统三条产品线。</p>\n  <p>硬氪了解到，华翊量子采用的离子阱技术路线与其他企业并不相同。Quantinuum采用“离子输运”方案，将量子比特存放在存储区，需要门操作时再移动至操作区，每次仅两个离子参与，保真度可以做得较高，但离子移动会带来较大时间开销。华翊量子则采用二维离子晶格方案，离子位置保持不动，通过激光调控对二维离子阵列进行两两比特门操作，以换取更多的量子比特数量。</p>\n  <p>据公司董事长、CEO姚麟介绍，华翊量子离子阱路线的量子比特数量达110个，相比Quantinuum等头部企业有一定领先，但保真度方面仍有差距。</p>\n  <p>在产品进度上，硬氪获悉，HYQ-A37®为2023年推出的第一代商用原型机，室温下稳定囚禁超过100离子的一维离子链，完全独立寻址37比特，寻址单比特门保真度&gt;99.9%，双比特门保真度&gt;99.7%。HYQ-B100®为低温离子阱量子计算机，可独立寻址与操控100比特，稳定囚禁超过1000离子（二维阵列），量子模拟能力达300以上可用比特，双比特门保真度&gt;99.5%。</p>\n  <p>公司第二代产品则已在中国移动研究院实现整机采购与交付，并已运行一年多时间。目前正在研发的第三代产品，目标是将量子比特数量提升至200个左右。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261221/v2_0d00c4f1a9184b8f996f4a3564123147@6221844_oswg79693oswg520oswg694_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">华翊量子计算机内部细节（图源/企业）</p>\n  <p>值得注意的是，姚麟坦言，量子计算机目前还在探索在生产环境中解决真实业务问题，仍有一定的挑战。公司开始同步探索量子传感与光电产品先行落地。</p>\n  <p>华翊量子将量子计算研发中的噪声抑制、量子态操控精度等技术复用到传感产品上，瞄准高精度、高探测灵敏度场景。其量子增强光纤传感产品可用于管道和光纤防外破监测，常规产品探测覆盖40至50千米，更优产品可达100公里以上，部分产品已实现小批量交付。</p>\n  <p>同时，公司还提供光电系列模块产品，构成从核心器件到整机系统的产品矩阵。</p>\n  <p><strong>以下为硬氪与华翊量子董事长、CEO姚麟的访谈部分（节选）：</strong></p>\n  <p><strong>硬氪：离子阱路线的比特数拓展一直被认为有挑战，华翊量子在提升比特数和保真度上有什么目标？</strong></p>\n  <p><strong>姚麟：</strong>我们的二维离子晶格架构已经经过一定程度的验证，发展潜力挺大。接下来更多是沿着这个架构做工程化改进，逐步提升保真度和量子比特数量，希望所有技术指标都按国际最好水平去对标。</p>\n  <p>保真度方面，离子阱路线本身普遍高于超导和中性原子，我们与Quantinuum的最高水平相比还有差距，但基本水平差不多，核心还是工程优化——如何更好地测量和补偿温度漂移、晶体非线性效应等噪声来源。</p>\n  <p>在囚禁规模上，我们已实现低温二维离子稳定囚禁超过1000离子，基于AI反馈控制的晶格构型稳定与恢复也在持续推进，这些是支撑大规模扩展的基础。</p>\n  <p><strong>硬氪：量子计算商业落地目前走到哪一步？哪些应用场景您比较看好？</strong></p>\n  <p><strong>姚麟：</strong>目前客户绝大部分是研究类为主，包括科研院所、高校和央国企研究院，项目多为研究探索类课题。量子计算机现在确实还很难在生产环境里解决真实业务问题，不光是我们，美国同行和国内其他同行都一样。</p>\n  <p>我们也在探索石油化工的排产优化、炼化反应、电力系统潮汐调度等方向，在催化剂性能预测、肺磨玻璃结节分类等场景做了验证，有一些成果，但真正进入生产环境需要时间。相对更看好的，是炼化反应、催化剂、材料设计这类本身属于量子体系的问题，可能找到更好的应用方式。</p>\n  <p><strong>硬氪：离子阱路线与中性原子等路线的竞争格局怎么看？</strong></p>\n  <p><strong>姚麟：</strong>离子阱和中性原子在激光交互方案上有相似之处，中性原子在原子阵列控制和排布规模上可以做得较大，不过两条路线目前能够有效操控的规模也大致在几百比特范围，接下来大家都会朝千比特乃至万比特迈进。但离子阱在保真度和相干时间上仍有明显优势，尤其面向未来大规模纠错量子计算系统。我们目前没有切入其他路线的想法，仍专注于把离子阱路线优势发挥到极致。</p>\n  <p><strong>投资方观点：</strong></p>\n  <p><strong>深创投表示：</strong>“量子科技是重构传统技术体系的颠覆性力量，具有重大国家战略意义，十五五规划将量子科技列为六大未来产业首位。华翊量子创始人段院士是全球离子阱量子计算技术路线研究领域主要的开拓者和奠基人之一，华翊团队在离子阱路线的研究成果位列国际前沿，同时拥有面向工程化、产品化落地的能力。深创投坚持‘国家需要什么，我们就投什么’，在资本层面推动国内量子计算从科研验证走向规模化应用，推动量子产业稳步向前。”</p>\n  <p><strong>华控基金表示：</strong>“量子计算是全球科技发展的战略高地。离子阱路线在量子比特保真度、全连通性和纠错编码效率上具有显著优势，已成为通用量子计算最具潜力的主流技术路径之一。华翊量子源自清华大学段路明院士团队，其离子阱技术路线具备全球领先的原创性，已形成覆盖核心零部件与整机的全栈技术能力，并实现初步商业化落地。华控基金长期深耕硬科技投资，在量子计算领域已完成全矩阵布局。未来将持续支持华翊量子在技术攻关与商业化进程中不断取得突破。”</p>",
+      "category": "tech",
+      "published_at": "2026-12-21T01:33:31+00:00",
+      "fetched_at": "2026-12-21T03:45:25.468486+00:00",
+      "fingerprint": "565372b10900746b"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "拜访完200家企业后，阿里云刘伟光预测了明年AI市场的7个趋势",
+      "url": "https://36kr.com/p/4120781099257859?f=rss",
+      "summary": "<p><strong>文｜邓咏仪</strong></p>\n  <p><strong>编辑｜张雨忻</strong></p>\n  <p>阿里云智能集团资深副总裁、公共云事业部总裁刘伟光以精力充沛、常年奔走在一线而在业界闻名。2026年，他试图寻找一个答案：AI到底在企业中落地有多快、使用深度有多高？</p>\n  <p>为此，他拜访了近200家客户——遍布金融、互联网、制造业、科技等千行百业。“2026年，一个最重要的变化是，算力变成生产力，Token变成Action。”在阿里云AI Coding大会上，刘伟光抛出这个观察。</p>\n  <p>阿里云的不少数据都在说明，Agent浪潮依然势不可挡。阿里11月19日发布的财报显示，2027财年第二季度（2026年7月至9月），AI云与算力服务收入609.73亿元，同比增长53%。同期，阿里AI相关产品收入179.18亿元，连续13个季度三位数同比增长。</p>\n  <p>MaaS爆发，是收入增长的重要原因。</p>\n  <p><strong>受Agent影响，IaaS、PaaS、存储、网络等基础云业务的增速，几乎回到了2018年以前让人欣喜的数字。</strong></p>\n  <p>在AI云这件事上，阿里云的认知曾经经历了几次变化。</p>\n  <p>2023-2024年，AI云更多是一个概念，指AI和云的结合，云提供算力，客户在上面训模型。后来，阿里云的团队发现，云能做得更多：为模型训练和推理做优化，甚至把大模型能力引入云，让AI云的基建、架构本身不断进化。</p>\n  <p>Coding带动的Agent浪潮则开启了AI云的第三阶段。2026年年初，阿里云内部已经意识到，Coding打开的Agent市场，能带动整个AI云基础设施的剧烈变化，同时也会带动传统云市场的增长。</p>\n  <p>“云的主要使用者，以后一定会从人变成Agent。”刘伟光表示。由此，阿里云开启全速冲刺——在产品侧，阿里云的产品为Agent做了大量自动化友好的改造；在销售侧，则在全球范围内帮助企业用上Agent。</p>\n  <p>这是为了抢占一个阿里不能错过的市场。11月19日的财报电话会上，阿里巴巴集团CEO吴泳铭表示，到2031财年（即2030年）阿里云外部收入目标依然会维持在1000亿美元，利润率超过20%。</p>\n  <p>不可否认，当前AI在企业侧的渗透程度依然有限。刘伟光承认，AI Coding真正渗透进企业生产、管理流程的比例仍然很比较低。单个工程师提效50%甚至80%，在整个产品周期的提升服务有限。</p>\n  <p>也就是说，AI Coding已经进入企业真实流程，提升了工程师的能力，但从编程提速到转化为企业生产力，还需要一个“放大器”，进一步打开AI Coding的价值空间。这个放大器，刘伟光将其总结为“模型＋工程化＋Agent infra＋企业转型路径”。</p>\n  <p>为此，阿里云在大会上抛出名为“433”的AI Coding研发体系：企业既要让AI激活旧资产、完成开放集成、全流程交付、自主进化；也需要先进的Coding工具、模型和基础设施支撑；还要有衡量业务价值的指标、安全治理体系，以及适应AI组织流程的落地保障。</p>\n  <p>在会后媒体交流中，刘伟光分享了他对2026年AI市场的观察和对明年2027年的预测。</p>\n  <p>以下是《智能涌现》对他观点的整理，经编辑：</p>\n  <h2><strong>RSI会成为Agent时代的工作方式</strong></h2>\n  <p>为什么年初没有AI办公这些产品？因为AI的模型能力、安全能力、跟企业内部系统的集成能力，都不具备。</p>\n  <p>2026年初“龙虾”出现的时候，Harness都还没有出现。这十个月里，模型能力，尤其是Coding方向，都有了跃迁式提升；Harness这类工程化能力也逐渐成形，给“龙虾”保驾护航。千问办公这样的企业级Agent产品，才有条件进入企业。</p>\n  <p><strong>到今天为止，真正颠覆了人类原有能力范畴的AI能力，只有AI Coding和自动驾驶。</strong></p>\n  <p>人类工程师既无法7×24不间断编程，也很难掌握全部编程语言；而AI Coding天然就是全栈，这些是人做不到的能力，本身就是巨大颠覆。</p>\n  <p><strong>AI Coding会让企业代码量激增。软件行业不会消失，但迭代速度会快很多。</strong></p>\n  <p>过去成熟软件的大版本以年为单位迭代，小版本最少半年。现在以Coding产品为例，软件每天都可以新版。这在过去不可想象。</p>\n  <p>2027年，RSI不会只是大模型公司的专利。企业要探索的，是Agent能否自我迭代，把上一次的纠错当作下一次的起点。</p>\n  <h2><strong>Agent工具厂商会成为价值链分配的源头</strong></h2>\n  <p><strong>第一批深度拥抱AI Coding的，有三类企业。</strong></p>\n  <p>第一类是AI创业公司，都是最快拥抱AI Coding的公司。</p>\n  <p>第二类是中国的软件服务行业。AI Coding到今天还是有障碍，不在编程能力，在于数据。软件公司只有让自己效率更高，客户才会继续选择它们。</p>\n  <p>第三类是拥有万人级软件工程师团队的企业，以及以数字化运行为核心竞争力的企业。</p>\n  <p>Coding目前最能体现颠覆能力，但不能只有工程师在Coding，如果不能实现全员Coding，员工就感受不到AI的能力。</p>\n  <p>今天的Agent，有点像二十年前SaaS公司和FDE公司的组合。我有种预感，明年，Agent工具厂商会成为价值链分配的第一原厂。</p>\n  <p>回看软件行业的历史，在上个时代，挣过钱的是SaaS公司和IDE公司。照这个脉络看，Agent产品会是市场的主角。Agent天然在分配Token、帮客户选模型。</p>\n  <p>软件开发速度极度提升之后，企业的Agent会越来越多，多Agent协同是必然趋势。Agent多了之后，治理、安全和底层架构会越来越重要，这里会存在创业公司的机会。</p>\n  <p>2027年，围绕Agent安全治理的工程化工具也会大规模诞生。</p>\n  <h2><strong>云的主要用户，正在从人变成Agent</strong></h2>\n  <p>年初“龙虾”发展非常快。我印象最深刻的案例是，有个客户晚上前给“龙虾”布置了任务，早上起来发现在云上开了20万核的服务器。</p>\n  <p>我当时听到这个案例感到很震惊，20万核约等于2000台高性能服务器。过去，一位熟练的云工程师要选Region、选规格，是很有技术含量的。</p>\n  <p>这件事让我们预判，模型和工程化能力提升以后，“龙虾”这类产品会越来越多。</p>\n  <p>我们针对Agent，对阿里云的全系产品做了很多自动化友好的改造。2006年云计算出现的初衷，是让人能自助使用云。某种程度上，我们又回到了起点，希望达到真的不需要人操作，由Agent自己操作。</p>\n  <p><strong>云公司看AI Coding，和纯模型公司看AI Coding，角度不一样。如果AI Coding写出的应用不在阿里云上，阿里云就输了。</strong></p>\n  <p>纯模型公司只要有云支撑就够了，它赚的是Token费用；但云公司要做的一定是全栈。</p>\n  <p><strong>这几年，我们对AI云的定义，也是逐渐演变的。</strong></p>\n  <p>AI云的底层，还是第一代云计算产品，比如IaaS、PaaS。现在被市场和技术推着长出了一个中间层，可以称为Agent Infra或者Agent云。</p>\n  <p>Agent Infra包括Agent编排、工具调用、记忆管理、Context、沙箱、可观测等，这一系列Harness工程逐渐形成Agent的运行环境。企业级Agent没有这些能力就无法运行。</p>\n  <p>Agent需要约束、边界、数据，还要防污染。底层是经典云计算和智算两列，像齿轮一样互相咬合，往上支撑Agent编排，外圈是应用适配。</p>\n  <p>这是阿里内部的实践，也是我们推荐给客户的AI云架构。在这个架构下，云计算的范畴扩大了。像Agent这类产品去年都不存在，以后会越来越多。Harness正在变成云的标准能力。</p>\n  <p><strong>我们自己的定位有三方面：第一要有自研模型；第二要做模型的超级市场，不做专卖店；第三要有足够的算力和工程化能力支撑。</strong></p>\n  <h2><strong>AI云时代，大家更多是竞合关系</strong></h2>\n  <p>今年出现了许多过去没有的增量空间。大量客户在阿里云上训练、推理，包括大模型、小模型、具身模型、世界模型、多模态模型等等，存储和网络的增长都是两位数。</p>\n  <p>阿里云上还部署了很多Agent。每个Agent部署都要自动开沙箱、建底层存储。云原生产品也实现了爆发，数据处理、数据打标等对拉动也很快。如果从远期来看，今年的Agent收入几乎可以忽略不计，明年会成为全新的增量。</p>\n  <p>明年，国产算力会成为市场的主角，不再是配角。</p>\n  <p>现在我们海外业务的增速已经超过了100%。回到十五年前，头部互联网公司创业时还在考虑用云还是自建机房。现在新的AI创业公司，没有人考虑建机房，全部在云上。</p>\n  <p>今年存储、主机、CPU都在涨价，幅度非常吓人。很多公司如果还自己买服务器、建机房、建网络，成本已经承担不了。算力的涨价潮，让很多过去看似阿里无法服务的客户，今年都搬上了阿里云。</p>\n  <p>AI驱动了整个产业供应链的变化。今天大家是竞合关系，没有永远的竞争。</p>\n  <h2><strong>算力变成生产力，Token变成Action</strong></h2>\n  <p><strong>2026年，我另一个印象深刻的感受，是算力开始转化为生产力。</strong></p>\n  <p>2024年、2025年，大部分算力用在基模训练上。行业外人士是感受不到算力和生产力的结合。</p>\n  <p>今年我看到很多企业用算力做垂直领域的后训练，产生了独立的价值。</p>\n  <p>比如，美国在用AI做航空材料、材料科学、制药，中国在制造业环节也在做同样的事。</p>\n  <p>很多企业没办法把多年积累的技术放到云上。但基于开源模型和算力，它们可以把云上的SOTA模型和自己的数据结合，后训练出自己的Agent，比如维修助手、客服助手。算力投入和业务产出就开始挂钩了。</p>\n  <p>物流行业是很典型的行业。这个行业路线规划、配货运算的数据不能共享，他们就用开源模型和算力，训出自己的模型和Agent，已经广泛应用，不只局限于客服问答。</p>\n  <p>所以，算力已经逐渐转化成生产力，不再只是大模型公司的专利。</p>\n  <p><strong>Token也正在变成Action。</strong></p>\n  <p>做一个应用，以前需要从网上爬全量数据，人做这件事非常难，Agent来做很简单。</p>\n  <p>以金融风控为例，个人、小微企业和对公借贷都需要结合企业内部、外部、行业及交易数据，形成更全面的判定模型，背后依靠的都是Token和大模型能力。</p>\n  <p>过去这需要专业人士完成，如今业务人员也能做到。MCP接上Agent，企业就实现了Action。</p>\n  <p>尤其是医学制药、制造业、金融这些领域，会让AI真正和内部有价值的业务结合。AI不会一直停留在娱乐层面，最终要和主流产业结合。</p>\n  <p><strong>所以，我认为FDE的发起方应该是客户自己。</strong></p>\n  <p>FDE（Forward Deployed Engineer）是今年特别火的岗位，但掌握企业业务和数据的，一定是客户自己。今天AI平权，业务人员都可以用AI工具编程、改造。</p>\n  <p>FDE在2027年会大行其道，但主角不一定是云公司。客户内部会诞生很多自己的FDE，完成自己垂直领域的后训练。</p>\n  <p>我们前期培养、激发市场，最后都会转化为Token、算力和云基础设施。Agent越多，我们越开心。</p>\n  <p><strong>行业龙头自己做AI，比模型公司收购行业公司更容易成功。</strong></p>\n  <p>接下来的AI市场难点在数据。比如招商银行、平安、比亚迪、美国礼来，这些有投入、有Vision的企业，做这件事成功概率会更大。它们会用数据优势碾压对手，这是大模型公司做不到的。</p>\n  <p>另一种趋势是金融、法律、医药领域里有经验的业务人员，熟练驾驭AI工具，自己做AI团队，用大模型和后训练做产品。这类公司会如春笋般涌现，谁能成功不好说，但它们有天然成功的条件。</p>\n  <h2><strong>AI落地最大的难关是度量衡</strong></h2>\n  <p><strong>企业不能完整拥抱AI，最重要的原因是难以有一个统一的度量衡，证明ROI。</strong></p>\n  <p>工程师使用AI，和CEO使用AI的出发点不一样。很多CEO说，你直接告诉我某个业务提效多少？能不能人数不变做到三倍产出？</p>\n  <p>今天很多企业只把AI当作创新，没有作为生产环境里必备的东西。一边讲技术能力，一边讲业务输出，两者之间缺乏桥梁。这是所有障碍里最大的障碍。</p>\n  <p><strong>AI转型是一把手工程，不是工程师工程，一定要进入到生产场景。</strong></p>\n  <p>6月，我们和牧原发布了合作。牧原的“度量衡”就是死亡率。这是养猪场景里很重要的指标——一头猪死了，成本就上去了。</p>\n  <p>因此，牧原就在猪舍摄像头上建垂直模型，根据历史数据模拟猪生病的状态，在视频巡检里提前诊断。兽医也都配了养猪助手，拍张图就能问AI。</p>\n  <p>如果反过来，牧原只把AI用在编程效率、客服效率上，永远看不到AI对企业的提效。企业要以终为始，围绕最核心的经营指标推进。</p>\n  <p>阿里内部团队也踩过坑。一个三十人的开发团队，每个人提升80%的效率，整个团队只提升10%。</p>\n  <p>原因之一，八小时的活一小时干完，其他时间可以不干了，对公司来说没有提升。原因之二，开发流程没变，审核、校验还是PM在做，人还是系统的核心节点。</p>\n  <p><strong>另一个感受是，很多企业报销Token的方式需要优化，Agent也要被统一管理。</strong></p>\n  <p>很多企业，批各种Agent、各种Token，最后投入产出比太低。要以Team的方式管理，不要以个人的方式报销。</p>\n  <p>先定义目标，以终为始推进，花多少代价，中间不断调试。一定要统一思想、统一标准、统一工具、统一管理。</p>\n  <h2><strong>AI的下一站是物理世界</strong></h2>\n  <p><strong>截止今天，AI改变的行业主要还集中在数字世界。</strong></p>\n  <p>各种Agent产品，改变的都是写文章、编程、线上问答、生成短剧，没有脱离电脑屏幕和手机屏幕。AI改变的也不是蓝领工人，是从事脑力劳动的人。</p>\n  <p>未来AI一定会和硬件结合，进入物理世界只是时间问题。以汽车为例，AI现在改变的是自动驾驶行业。但如果AI能加速汽车零部件的生产，那就是对物理世界的改变。</p>\n  <p><strong>具身智能今年最大的变化，是模型尺寸在变大。</strong></p>\n  <p>今年大家可能还没什么感受，具身智能尚未进入家庭和公司。但模型尺寸正在变大，能处理更多数据、完成更复杂的任务，泛化更多能力。</p>\n  <p>人能根据纸张、杯子的软硬和是否装水自动调整动作。灵巧手目前多能抓、叠衬衫，却未必拿得动羽绒服。机器要实现泛化，还需要更多数据。</p>\n  <p><strong>未来，具身行业也会有很多分化，比如会有人只做本体，有人只做具身大脑。</strong></p>\n  <p>具身智能会是车的延伸，一定是端云结合，一部分场景在云上推理，一部分在端侧推理。</p>\n  <p>不会每家公司都既做本体、又做大脑，做大脑的公司会越来越大。今天中国具身智能企业70%到80%的算力，都跑在阿里云上，我们成立了专门的团队研究这个行业。</p>\n  <p><strong>2027年，我的一个判断是，一定会看到世界模型的雏形产品。</strong></p>\n  <p>2026年是中国世界模型诞生的元年。2027年能不能爆发不好说，但一定是高速发展的状态。</p>\n  <p>世界模型对算力的消耗，远远大于今天的多模态模型和语言模型。它和具身智能结合，也会让具身智能再上一个档次。</p>\n  <p>我们与NBA合作，完成历史知识问答并不难。但如果回到1998年总决赛的现场，在乔丹准备投篮的那一刻，你如果能够站在现场拦住他，而他就站在你面前，和你一样高，这种体验与通过电视观看将完全不同。</p>\n  <p>未来，AI一定会发展成人在模型里（Human in the loop），而不是人在屏幕前看模型，前沿公司都在往这个方向走。</p>\n  <p><strong>图片来源｜AI生成</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261221/v2_f94d08bd255d4fc084d4c2c54882a30b@2057308263_oswg458921oswg1080oswg286_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">欢迎交流</p>",
+      "category": "tech",
+      "published_at": "2026-12-21T01:35:18+00:00",
+      "fetched_at": "2026-12-21T03:45:25.468482+00:00",
+      "fingerprint": "15c6526bf81f994b"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "年轻人又看上了二奢，但这门生意还没变容易",
+      "url": "https://36kr.com/p/4117763092320263?f=rss",
+      "summary": "<p label=\"正文\">文｜贺哲馨</p>\n  <p>编辑｜乔芊</p>\n  <h3 label=\"二级标题\">新去处</h3>\n  <p>二手奢侈品市场又有新气象。</p>\n  <p>两周前，超级转转上海旗舰店正式营业。门店位于位于永源路和镇宁路的交叉路口，分为上下两层，总面积超过6000平米，售卖二手奢侈品包袋配饰和服饰，也有3C数码这几年流行的潮玩、自行车。仅仅一年前，超级转转北京首店面积还只有3000平米。</p>\n  <p><strong>二奢的线下店越开越大，也离奢侈品的围城越来越近了。</strong>二奢的“前辈”只二透明仓首家店铺在2022年落地上海虹桥枢纽商圈，附近没有奢侈品业态，客流也以上班族和游客为主。而超级转转的门店落地静安区，距离奢侈品旗舰店林立的静安寺商圈不足一公里。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261218/v2_52889234b960440cb767606410b7f0f3@5922386_oswg539955oswg1920oswg1386_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">超级转转周边商业分布</p>\n  <p>这意味着，一些品牌的相同或者类似的款式，顾客走两步就可能买到低至原价三到五折左右的产品，这对本就挣扎的国内奢侈品生意来说无疑是雪上加霜。</p>\n  <p>品牌自然不愿意承认生意被分流，但在美国有先例：奢侈品电商The RealReal专挑富裕、奢侈品客流大的街区开店。它在纽约的门店开在麦迪逊大道，周围就是它寄卖的那些品牌。2018年，香奈儿起诉了The RealReal，理由是后者出售假冒的香奈儿产品，并夸大自己的鉴定能力。官司从2018年打到今天还没结束。</p>\n  <p>但在转转看来，它们地理位置的趋近更像是互补——“原有的奢侈品用户会把这里当作寄卖和回收的场所。”在试运营日上，转转官方告诉媒体，“而那些原本对全新爱马仕、香奈儿望而却步的年轻消费者，在这里降低了接触奢侈品的门槛，反而拓宽了整个奢侈品消费人群的底座。”</p>\n  <p>这意味着，如今的二手市场承接了一部分曾经属于入门级奢侈品（例如副线品牌、非皮革手袋、化妆品和香水）的消费客群，不少买二手的人也是第一次接触这个品牌。不久前，麦肯锡与《时尚商业评论》合作发布的报告就发现，相比千禧一代，Z世代更愿意在二手平台进行品牌的首次交易。</p>\n  <p>贝恩的数据显示，2025年中国内地个人奢侈品市场下滑3%至5%，二手市场却增长15%至20%，<strong>贝恩把原因归于二手货源增加、年轻消费者接受度提高和直播普及。</strong>贝恩全球合伙人杨玥的判断是：“二手市场正在逐渐成为中国奢侈品生态系统中不可或缺的一环。”</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261218/v2_47d0fa00c85d4bdc9b6409f65feb1f44@5922386_oswg219322oswg1920oswg1382_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">2020-2025年国内一、二手奢侈品增长情况</p>\n  <p>接下来的问题是，这些变化能否支撑起二奢的“第二春”？</p>\n  <p>2020年前后，二奢在国内是有过一段黄金期的。新冠疫情爆发之后，出境游停摆，贝恩统计2020年中国内地奢侈品消费额增长约48%，新包买得多，流入二手市场的旧包也多，交易也主要在线上进行。胖虎、妃鱼、红布林在2020年至2022年间接连融资，红布林一轮C轮就拿了1亿美元；2021年3月，淘宝、快手、抖音三个平台的直播GMV前50名里，有三位是二奢主播。</p>\n  <p>但增长没有持续太久，“奢侈品电商第一股”寺库在2025年被纳斯达克摘牌，融过七轮的红布林在2024年被转转全资收购。获客成本高、买家对货源和鉴定信任度低、奢侈品降温后二手下跌形成利润挤压等等，都是这些公司倒掉的原因，市场很快就进入调整期。</p>\n  <h3>这一次靠什么？</h3>\n  <p>如果说上一轮的二奢增长是由直播催熟的，这一轮的增长更接近结构性机会。</p>\n  <p>去年七月，小红书在上海一处工业园区办了线下二手古着集市，邀请到了不少博主和明星站台，也吸引了不少路过的行人和消费者排队。咨询公司Indi Brands Consultancy的创始人Gillian Gu点评道，“一些消费者，尤其是年轻一代，开始重新看待二手商品。他们可能因为出国经历、对可持续发展的关注，以及追求个性化消费，而改变了原有看法。”</p>\n  <p>中国奢侈品市场研究机构Re-Hub首席执行官Max Peiro在接受媒体采访时表示，国内二手奢侈品市场的扩张由“人口结构、宏观经济和消费者偏好”的变化共同支撑着。在此之上，越来越多的卖家在近两年进入市场，也带来了更多产品。</p>\n  <p><strong>商业地产租金的变化，也为二手店进入核心街区提供了难得的机会</strong>。2024年以后，一线奢侈品牌开店明显收缩，部分商业项目空置，地产商的态度有所松动。转转也是借静安区推进老城改造的契机，拿下了上海门店的位置。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261218/v2_b504f319dfc0405bb7e521876da8fb21@5922386_oswg256604oswg1920oswg1267_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">二手奢侈品交易额持续增长</p>\n  <p>线下的模式消除了一部分高客单价成交的顾虑。上海外企员工Danny在超级转转逛没多久，就看中了一只老花款LV Babylon。这一款式的新品初上市价高达2万，后续还多次涨价，如今她只花了5000元就买到了一只九五新。</p>\n  <p>她告诉36氪，“一些直播间的价格当然还可以更低，有的也有七天无理由可退换，但在线下门店买更省心也更放心。”</p>\n  <p>线下门店让人放心，前提是货本身可靠。上一轮行业洗牌后存活下来的平台都花了不少功夫在增强鉴定环节的可信度。转转的二奢业务来自它收购的红布林，公开报道显示，红布林的鉴定师经过专业培训和考核，公司还参与起草了多项二手奢侈品鉴定的行业标准和国家标准。只二则把商品分成“真品、存疑、确定为假”三类，存疑的直接拒收，只有鉴定为真的商品才能上架。它对配件、五金是否原装、是否更换过，也有详细的规定。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261218/v2_6b05ea683ccb455c9194d2285516cd63@5922386_oswg4051764oswg4032oswg3024_img_jpg?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">只二透明仓上海虹桥天地门店内的“马房”，陈列保值度更高的爱马仕、香奈尔等品牌｜作者摄</p>\n  <p>看上去，线下二奢也更像是一门长期生意而非短期投机。走访超级转转、只二位于上海的门店之后发现，虽然是仓储式的门店设计，但两者都在尽力提升消费者体验。</p>\n  <p>两家门店进门之前都有手套发放，给人一种严谨的感觉，无形中也增加了交易的可信度。只二在店里的货架和展台上贴着说明卡，写着成色怎么分级、鉴定怎么做、怎样扫码查看商品信息，顾客的疑问多半在店里就能找到答案。超级转转设置了宽敞的休息区域和咖啡吧台，逛累的人可以坐下歇一会儿，喝完再回货架前转一圈。顾客愿意多待一分钟，交易的可能性也就增加一分。</p>\n  <p>目前，只二在全国一共有6家透明仓，2024年之后的开业速度明显加快。转转方面虽然没有透露下一步开店计划，但按照北京店的数据，超级转转线下门店的退货率不到线上的十分之一。</p>\n  <h2>一门慢生意</h2>\n  <p>虽然成交量看涨，但线下二奢能不能成为一门好生意，眼下还没有答案。</p>\n  <p>转转联合创始人、COO胡伟琨曾说，二手奢侈品“是一个极慢、极长周期的行业，绝非互联网时代那种靠烧钱换流量、大象踩死蚂蚁的快生意”。开到线下，还要考虑货品周转周期。此外，核心商圈的租金、店员和鉴定师的工资，再加上装修和建仓，这些都是先投进去的钱。胡伟琨说，超级转转“从财务口径来看，现在仍处于投入期”，三年以内没有盈利安排，2030年以后才期望全面盈利。</p>\n  <p>海外同行勉强看到拐点。The RealReal成立15年，2025年按美国会计准则仍亏损4200万美元，直到这一年才第一次实现每个季度调整后EBITDA为正。创始人曾说，这是一个“用极大投入换极小回报”的行业。欧洲最大的二奢平台Vestiaire Collective至今没有一个盈利的完整财年。</p>\n  <p><strong>此外，一手市场假如长期低迷，可能会反过来拖累二手市场</strong>：新包买得少，几年后流进二手市场的货也会变少；品牌不再涨价，二手价格也就少了支撑。麦肯锡与《时尚商业评论》联合发布的《2027年时尚业态报告》预测，明年中国奢侈品市场的增速在0到2%之间，美国最高可达5%。</p>\n  <p>一些商家开始把货卖到海外。上海二奢平台Senza Group从2024年开始做海外业务，在美国、英国、意大利和日本设立了子公司。联合创始人梁观荣算过一笔账：一只LV Speedy 25在国内的收货价是6000到8000元，在美国能卖到1500美元左右；而在国内，一只5000元的包转手可能只赚50元。</p>\n  <p>eBay从2025年开始邀请国内二奢卖家入驻。今年3月，eBay在上海发布《eBay奢启新程——中国时尚奢侈品跨境出口指南》，启动时尚奢侈品类全国专项招商，覆盖上海、杭州、南京、苏州、北京、深圳、厦门七座城市。</p>\n  <p>活动现场，入驻不到三个月业绩就突破百万美元的Senza获颁“eBay百万领航奖”。梁观荣在台上说：“这么短的时间突破百万美元销售，超过了我们的预期。”当时的eBay大中华区销售与品类管理总经理庞涛在活动上表示：“中国已取代日本成为全球最大的二手奢侈品货源地。”而早在2020年，Vestiaire Collective就做出过类似的预测。</p>\n  <p>出海也并非是稳赚不赔的生意，关税税率变动、海关查验和国际物流涨价，都会吃掉差价。杭州盛唐奢侈品创始人江敏曾告诉媒体，有一只爱马仕包因为海关归类出错，多交了3000美元关税，150多天后才退回来。</p>\n  <p>眼下，中国二手奢侈品的交易额还不到一手市场的一成，美国、日本等成熟市场是两到三成。也就是说，国人买进的大量奢侈品还压在衣柜里，没有流进二手市场。二奢商家接下来要做的，是在国内外找到愿意为它们出价的人。</p>",
+      "category": "tech",
+      "published_at": "2026-12-21T01:39:20+00:00",
+      "fetched_at": "2026-12-21T03:45:25.468479+00:00",
+      "fingerprint": "daab3714dfa8ae8d"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "36氪首发丨清华博士做3D体感学娱机，获芯天下领投3000万天使轮融资",
+      "url": "https://36kr.com/p/4121318044684292?f=rss",
+      "summary": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261221/v2_716eb16fe86f462ca7c7672287eabd57@6221844_oswg119052oswg2276oswg1280_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图源/企业</p>\n  <blockquote>\n   <p>本文约<strong>2200</strong>字，建议阅读<strong>5</strong>分钟</p>\n  </blockquote>\n  <p>作者丨欧雪</p>\n  <p>编辑丨袁斯来</p>\n  <p>硬氪获悉，空间物理AI感知公司——深圳实感智能科技有限公司（下称\"实感智能\"）近期已完成3000万元天使轮融资，由国内代码型闪存芯片设计企业芯天下技术股份有限公司领投。本轮资金将主要用于公司第一代产品投向海内外市场的销售拓展、营销体系建设与产品研发迭代，加速产品规模化商业化落地。</p>\n  <p>实感智能成立于2026年，是一家聚焦物理AI感知基础技术的科技企业。公司创始人兼董事长王行为清华大学电子工程系博士，拥有15年3D视觉与空间AI领域技术研究经验。</p>\n  <p>当前，实感智能的核心技术是一套基于三维立体空间的物理AI系统。与AI 1.0时代以目标识别为核心不同，公司强调对完整事件的理解——不仅识别物体，还要理解人与物体的交互、物体在空间中的位置关系及其物理形态。</p>\n  <p>“只有基于三维立体空间的事件级理解，才能让机器真正理解物理世界，进而完成自主判断。”王行称。</p>\n  <p>在数据层面，王行表示，国内多数公司使用二维数据生成三维内容，缺乏真实空间AI数据，也不具备针对三维数据的AI分析能力。而实感智能的差异化不在于获取三维数据本身，而在于基于三维数据对人物行为、场景物体、空间位置关系进行完整分析，进而理解整个事件。目前，公司自研的物理AI芯片已完成设计并投入应用，核心IP均为自主设计。</p>\n  <p>当前，实感智能��形成覆盖光学模组、自研芯片、算法矩阵、SDK与云平台的四层全栈自研技术体系。</p>\n  <p>从商业模式来看，实感智能C端产品线以家庭学娱场景切入，沉淀真实物理空间数据，并针对海内外市场采取差异化策略。</p>\n  <p>海外市场以3D体感游戏机为核心产品，主攻北美主流消费渠道，覆盖运动竞技、冒险探索等多元游戏内容。国内市场则推出3D体感学娱机，以基于机器视觉的纯体感互动学习与游戏娱乐为核心交互机制，将学习内容融入互动挑战，让孩子在动作参与和实时反馈中练习，寓教于乐。</p>\n  <p>针对体感行业长期存在的痛点，公司将空间物理模型与人体运动公式融入感知算法，实现人与人、人与物、人与环境空间关系的感知与实时交互。依靠自研的空间物理AI硬件加速架构，十大核心算法均在本地运行，无需依赖云端补算力，可实现全身20个骨架点30–60帧实时输出、360°全向方向解算与实时响应。</p>\n  <p>渠道建设上，海外将深耕北美并完善本地化运营与服务体系，国内将搭建线上线下全渠道销售网络，快速建立家庭体感学娱赛道的品牌认知与市场占位。按计划，两款产品将于2027年同步发售，覆盖天猫、京东、亚马逊、独立站等海内外主流渠道。目前公司已规划游戏与教育内容100余款，为产品上线后的内容生态做好储备。</p>\n  <p>在2B领域，高精度三维空间感知同样是具身智能落地的关键。王行透露，目前公司已在研发匹配具身智能的感知模组。</p>\n  <p>“整机厂商自研全套视觉、语音和空间结构化模块成本高、周期长、研发难度大，市场对标准化可直接集成的感知模组需求持续增长，我们的目标正是创建标准化的终端感知与云端物理AI世界模型，为具身智能提供视听觉全栈能力。”王行表示。</p>\n  <p><strong>以下为访谈部分（经编辑）：</strong></p>\n  <p><strong>硬氪：传统体感设备依赖2D画面识别，实感智能的3D方案核心差异在哪里？技术壁垒如何建立？</strong></p>\n  <p><strong>王行：</strong>市面上传统体感设备依赖2D画面识别，只能捕捉平面动作，无法解算人体与空间的三维关系，当多人重叠或遮挡时体验感明显下滑。我们将空间物理模型与人体运动公式融入感知算法，实现人与人、人与物、人与环境空间关系的感知与实时交互。依靠自研的空间物理AI硬件加速架构，十大核心算法均在本地运行，无需依赖云端补算力。</p>\n  <p>对比传统2D方案，这套完整3D识别体系从动作捕捉到画面反馈丝滑流畅，角色操控精准度更高；即便玩家前后站位遮挡，系统仍能稳定锁定用户身份，不中断交互追踪。更重要的是，我们从3D空间底层芯片电路IP到上层算法实现全栈自主，这既建立起难以复刻的技术壁垒，也能在量产阶段控制好成本。</p>\n  <p><strong>硬氪：为什么选择以家庭学娱场景作为C端切入点？这个场景沉淀的数据对具身智能有何价值？</strong></p>\n  <p><strong>王行：</strong>家庭是真实物理空间数据最密集、最多元的场景之一。体感设备要稳定运行，必须实时解算人体姿态、空间位置以及人与环境的交互关系，这些正是具身智能落地所需的核心数据。</p>\n  <p>以学娱机切入，一方面是因为家庭亲子娱乐和轻运动需求已被验证——以2D骨架为核心的体感游戏机品类2025年累计销量已突破100万台；另一方面，产品进入家庭后能持续沉淀真实场景下的三维空间数据，为后续感知模组和物理AI世界模型提供数据基础。C端产品承担的是现金流和数据入口的双重角色，而具身智能是更长远的落点。</p>\n  <p><strong>硬氪：芯天下作为芯片设计企业领投，双方产投联动如何展开？公司长远定位是什么？</strong></p>\n  <p><strong>王行：</strong>芯天下是国内头部的代码型闪存芯片设计企业，拥有成熟的存储器设计与规模化量产能力。本次合作，芯天下不仅注入资金，还提供存储器等多方产业链资源为实感智能提供量产支持，实现产投联动，大大加速了市场化进展。芯天下之所以重注这一方向，背后是看好空间感知技术在物理AI爆发前夜的行业机遇。</p>\n  <p>实感智能的目标是创建标准化的终端感知与云端物理AI世界模型，打造以物理AI视听觉全栈能力为核心的生态服务平台。从一台学娱机、游戏机到一个家庭大脑，再到具身智能时代的感知基础设施。</p>\n  <p><strong>投资方观点：</strong></p>\n  <p><strong>芯天下认为：</strong>随着人工智能的渗透趋势逐步从云端蔓延到终端，未来的真实世界，会有大量的ai以类机器人的形态深度参与人类生活与工作。对真实世界的数据采集、理解以及反馈，是帮助机器人与世界互动的前提。实感团队产研经验丰富，有着多年在三维世界算法和硬件能力的积累，在物理ai应用领域有望为行业提供丰富的机器视觉解决方案，加速ai进入人类生活的趋势。</p>",
+      "category": "tech",
+      "published_at": "2026-12-21T01:41:58+00:00",
+      "fetched_at": "2026-12-21T03:45:25.468473+00:00",
+      "fingerprint": "6ff802812c3c4dd4"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "从汽车零部件到新能源，从宁波走向全球，一个典型的制造业浙企出海样本",
+      "url": "https://36kr.com/p/4121338525683716?f=rss",
+      "summary": "<p>同一家海外工厂，2025年全年亏损9868万元，2026年上半年却实现净利润1081万元。圣龙股份北美沃伦工厂（SLW）短短半年的财务反转，直观体现出这家汽车零部件企业出海的关键：让供应链靠近客户，用重资产守住质量交付，才能稳住订单和业绩。</p>\n  <p>圣龙不是一家大众熟悉的企业，但在全球汽车泵类零部件供应链上，它是一个绕不开的隐形角色。这家1996年创立于宁波的民营集团，旗下拥有五家国家高新技术企业，是福特、通用、宝马、保时捷、捷豹路虎、大众，以及吉利、比亚迪、理想、华为问界等中外整车厂的一级零部件配套商。</p>\n  <p>2017年，圣龙集团旗下的圣龙股份（603178）在上交所主板上市。圣龙集团官网显示，汽车动力系统泵类产品产品为单项冠军。</p>\n  <p>圣龙集团在海外的布局早在30年前就已开始。从1998年，圣龙通过合资引入北美先进技术，此后跟随股权转让接入海外汽零制造业体系，通过“技术引进—股权承接—资产并购—海外建厂”的重资产出海路径，成为国内头部油泵生产商与全球供应链核心企业。公司财报显示，2026年上半年境外营收3.16亿元，占总营收约四成。</p>\n  <p>汽零业务只是圣龙出海故事的A面，B面是圣龙集团旗下另一家子公司「圣龙新能源」。依托公司前身追日电气搭建起的“CE认证+经销商网络”，圣龙新能源选择轻资产出海模式，将重心放在不同海外市场的产品本地化适配上，以换取更快的拓展速度。</p>\n  <p>一边是重资产建厂，把制造能力、质量与交付底线握在自己手里；另一边是轻资产借道，把合规、渠道和项目流程交给本地伙伴。圣龙集团两家公司的出海路径看似相反，实则回答了所有企业出海必须想清楚的问题：哪些能力必须自己拥有，哪些环节借力本地网络更划算。</p>\n  <h3><strong>1.依靠合资引技与资本收购，进入全球供应链核心圈层</strong></h3>\n  <p>圣龙集团1996年创立于宁波，以仿制汽车油泵起家，但产品很快暴露出漏油、轴承易损问题，靠自身力量难以在短期内突破工艺瓶颈。1998年，圣龙选择与美国多元化动力管理公司伊顿在宁波成立合资公司，以市场换技术，引入发动机冷却系统等制造能力。</p>\n  <p><strong>这是圣龙第一次通过“引进来”解决技术问题，也为后来与跨国公司的深度合作建立了初始通道</strong>。</p>\n  <p>2000年，伊顿将旗下的热管理业务整体出售给当时全球汽车零部件巨头博格华纳，圣龙参股的合资公司中，伊顿持有的股权随之转到博格华纳，公司更名为“华纳圣龙”。圣龙集团并未在这场股权易手中退出，实际控制人罗玉龙继续担任华纳圣龙董事长。</p>\n  <p>此后近十年，华纳圣龙成为圣龙理解跨国制造标准、质量体系和海外客户需求的重要窗口。</p>\n  <p>2007年，圣龙集团将汽车零部件业务单独改制，成立圣龙股份有限公司，承担核心的汽车零部件制造业务。集团作为控股平台持有圣龙股份约52.45%的股份。</p>\n  <p>2009年金融危机之后，博格华纳希望剥离效益承压的油泵业务，圣龙集团凭借此前在华纳圣龙积累的信任关系，与博格华纳在美国合资设立SLW公司，并以SLW为主体收购、承接了原属博格华纳的泵工厂资产和人员，获得后者的变排量机油泵技术工艺和北美制造基地。</p>\n  <p>这是一次典型的“蛇吞象”收购，以仿制起家的圣龙由此进入全球油泵供应链的核心圈层。</p>\n  <p>同年，圣龙自研开发出可变排量油泵，此后泵类产品成为单项冠军。公司自研产品也逐步从机械泵拓展至电子油泵，并实现从sEOP60到sEOP300的平台化覆盖。</p>\n  <p>2026年5月，圣龙股份宣布，自主研发的国内首台套量产800V全主动液压悬架高压泵头顺利通过客户端验证并启动量产。悬架作为连接车轮与车身的系统，承担缓冲路面冲击、保持轮胎抓地力、控制车身姿态的功能。</p>\n  <p>此前，汽车悬架多为被动或半主动，主要靠改变阻尼化解路面冲击，在过弯侧倾、急刹点头等紧急情况下难以保证操控稳定性。圣龙的高压泵头依托800V平台取电驱动液压泵通过产生高压油液，输送到减震器，可以主动、独立控制每个车轮的伸缩，单轮举升力超过10000N，使汽车过弯时悬架能主动托住车身外侧，从而抑制侧倾，在急刹、遇到坑洼时也能把车身托起，避免弹簧受压过重。</p>\n  <p>这款高压泵头作为全主动悬架的核心执行部件，对高压动态密封、精密配合和耐磨性有极高要求，此前长期由少数国际巨头垄断，国内没有现成的量产方案。圣龙股份数智化和物流中心总监葛启杰表示，在国产化技术攻关过程中，最难的是解决NVH（噪声、振动与声振粗糙度）敲击异响。“月牙板与定位销间隙、内齿轮圈加工精密度等，每个变量都会影响最终传到车内的声音，部分材质或色点调整，前面验证过的就可能要从头来一遍。”</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261221/v2_e85a984a9f8a4f739ce3233f61c6b7e8@6340959_oswg707072oswg1331oswg748_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">高压泵头在做NVH测试</p>\n  <p>到了量产阶段，圣龙主动将检验收紧到GP12全检。葛启杰介绍，这是通用汽车早期提出的生产遏制程序，要求新产品量产初期对关键产品特性实施100%独立复检，作为一道临时“质量防火墙”，防止缺陷件流入整车厂装配线。只有经过规定批次的生产验证、并由客户质量工程师确认过程受控后，才可退出全检。“标准收紧后，产出来1400件有可能600件都被判定为不良品或可疑品，倒逼车间进一步提升生产工艺。”</p>\n  <p>从最初以合资形式引进先进技术，到股权承接建立信任，再到资产并购跃入全球核心供应链，2023年，圣龙股份又在美国沃伦投建新工厂，“更贴近福特、通用核心客户，就近配送对拿新项目也有优势”。葛启杰介绍，海外工厂的运营主要由本土管理团队负责，严格按照当地合规和质量要求执行生产管理。</p>\n  <p>财报显示，2026年上半年，圣龙股份实现境外营收3.16亿元，占总营收约四成。其中北美子公司SLW报告期内实现营收2.99亿元，净利润1081.32万元，成为海外业绩企稳的核心支撑。</p>\n  <p>葛启杰表示，未来2-3年，圣龙股份预计持续扩大北美沃伦工厂产能，把北美市场做成稳定的产业支点。随着国内主机厂出海愈演愈烈，圣龙股份将争取不断扩大海外市场，做到技术输出、制造本土化、服务三者匹配。</p>\n  <h3>2.&nbsp;<strong>圣龙新能源：依托海外经销商网络，做好产品本地化适配</strong></h3>\n  <p>圣龙新能源是圣龙集团旗下另一块核心业务，主要向矿区、机场、港口等场景方提供光储充系统解决方案。</p>\n  <p>公司前身是1997年在襄阳成立的追日电气，最初从事电气控制设备生产，2009年前后进入光伏新能源领域，2015年开发出集装箱式柔性充电堆，可根据需求为100多个充电终端提供交/直流电源，实现功率共享和柔性充电。</p>\n  <p>2017年，追日的充电堆和配套产品出口到冰岛，是国内首批出海的充电堆产品，也是中国充电桩企业第一次进入北欧市场。此后，追日产品逐步覆盖北欧五国，2019年前后成为丰田在华首款新能源车型的配套充电桩供应商，2020年和2022年分别供应北京大兴机场和冬奥会项目。</p>\n  <p>2023年，追日电气被博格华纳收购，更名为博格华纳新能源（襄阳）有限公司，从此与圣龙集团结缘。</p>\n  <p>2025年，圣龙集团以5.7亿元全资收购博格华纳新能源（襄阳），整合为圣龙新能源（襄阳）有限公司，从事充电桩、光储充和微电网系统业务。目前圣龙新能源业务覆盖70多个国家和地区，累计建设700多座充电站，配套充电桩超70000台，并在欧洲市场拿下CE认证。</p>\n  <p>圣龙新能源销售总监黄加波介绍，<strong>充电设施核心技术可以快速复制到海外，难点不在于渠道开拓，而是针对不同地区的当地标准和环境条件做好产品适配。</strong>因此公司采取更“轻”的业务运营模式，依托追日时代在海外搭建起的“CE认证+经销商网络”，省去自建团队，减小试错成本，将重心聚焦在产品本地化适配上。</p>\n  <p>黄加波介绍，在德国600千瓦离网酒店项目中，德国方面要求保护定值、测试报告符合当地规程，并向电网报备。“我们把技术文件包按德国规程重新整理后，由当地伙伴完成报备流程。”</p>\n  <p>越南庆铃项目中，当地气候环境使电压波动，气候的高温高湿会导致功率分配不均、设备降额，圣龙新能源重新输入了宽压范围和保护定值减少偏差，调整散热策略和降额运行曲线缓解高温，还重新分配了功率逻辑，保证车辆正常排班，最终得以在越南的气候及环境下继续运转。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261221/v2_c2726873b69f44ab9b3b2b26b3f21b60@6340959_oswg171660oswg1080oswg630_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">圣龙为越南项目提供的充电桩</p>\n  <p>2026年9月，圣龙新能源与澳洲能源基础设施开发与运营公司沙克拉集团签署独家战略合作。黄加波介绍，沙克拉在澳大利亚和巴布亚新几内亚市场拥有本地项目开发、监管合规和渠道运营能力，可以帮圣龙的产品“翻译”为符合当地电网规程、认证要求和项目流程的可交付方案，打通本地项目通道。</p>\n  <p>轻资产出海模式的好处是业务拓展速度快，但黄加波也坦承，这种模式会压缩单点项目的规模和利润贡献，需要更多项目的累积才能形成体量。</p>\n  <p>未来几年，圣龙新能源计划将在越南、澳洲等市场已跑通的模式快速复制，以越南为支点辐射东南亚更多国家及南欧、北美地区，并在非洲持续深耕矿山微电网。产品层面，公司也希望从充电桩产品出口向光储柴充微电网的系统解决方案出海升级，同时积极探索合资建站、PPA等更多合作方式。</p>",
+      "category": "tech",
+      "published_at": "2026-12-21T02:22:36+00:00",
+      "fetched_at": "2026-12-21T03:45:25.468460+00:00",
+      "fingerprint": "12aa7565ec6dbaa4"
+    },
+    {
+      "source": "少数派",
+      "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+      "url": "https://sspai.com/post/121121",
+      "summary": "<p>Anthropic 宣布扩大 Claude 安全限制</p><p>尊界制动踏板支架断裂事件通报调查结果，厂商启动召回</p><p>OpenAI 融资受阻</p><p>谷歌限制未登录用户查看前三页搜索结果</p><p>1Password 被假面试者植入恶意代码导致数据泄漏</p><p>苹果对中国大陆账号换区施加频率限制</p><p>看看就行的简讯</p><p>少数派的近期动态</p><p>你可能错过的好文章</p><a href=\"https://sspai.com/post/121121\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-20T23:11:40+00:00",
+      "fetched_at": "2026-12-21T03:45:23.955403+00:00",
+      "fingerprint": "3169128af1feba3e"
+    },
     {
       "source": "BBC World News",
       "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
@@ -1821,206 +2071,6 @@
       "published_at": "2026-12-14T09:40:50+00:00",
       "fetched_at": "2026-12-14T12:08:26.950236+00:00",
       "fingerprint": "8866c250b578a6d4"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
-      "category": "politics",
-      "published_at": "2026-12-13T03:36:30+00:00",
-      "fetched_at": "2026-12-13T11:24:42.492840+00:00",
-      "fingerprint": "854566d146b42003"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
-      "category": "politics",
-      "published_at": "2026-12-13T00:13:23+00:00",
-      "fetched_at": "2026-12-13T11:24:42.492836+00:00",
-      "fingerprint": "19bc150115308551"
-    },
-    {
-      "source": "BBC World News",
-      "title": "What we know about the deadly Serbia factory blast",
-      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-      "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
-      "category": "politics",
-      "published_at": "2026-12-13T06:34:05+00:00",
-      "fetched_at": "2026-12-13T11:24:42.492830+00:00",
-      "fingerprint": "f8d4a15620189699"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
-      "category": "politics",
-      "published_at": "2026-12-13T10:38:08+00:00",
-      "fetched_at": "2026-12-13T11:24:42.492820+00:00",
-      "fingerprint": "38fbe20c5917b4c1"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "為何擁抱獨處有助改善心理健康",
-      "url": "https://www.bbc.com/zhongwen/articles/c920xj07mp13o/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "「孤獨網紅」推崇獨處時與思緒相伴的時光。科學顯示，他們的觀點或許有其道理——前提是你抱持著正確的心態。",
-      "category": "politics",
-      "published_at": "2026-12-13T10:07:17+00:00",
-      "fetched_at": "2026-12-13T11:24:42.340476+00:00",
-      "fingerprint": "3922d6515993c319"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "中國汽車正在全球取代日本車嗎？相似的劇本，迥異的時代",
-      "url": "https://www.bbc.com/zhongwen/articles/cvn0d7n64djwo/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "中國車的全球化，看似在重複四十多年前日本車的劇本，但面對的已是另一個時代。12月9日，美國眾議院通過法案，擬禁止中國汽車在美國進口、銷售甚至生產，禁令至少持續至2042年。一邊是市場份額的歷史性易位，一邊是愈加密集的政策壁壘。中國車企會複製日本的成功路徑嗎？",
-      "category": "politics",
-      "published_at": "2026-12-13T05:02:29+00:00",
-      "fetched_at": "2026-12-13T11:24:42.340471+00:00",
-      "fingerprint": "f5e9ee89b8100306"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "投了500份求職申請仍沒回音：中國頂尖大學優異生的求職之戰",
-      "url": "https://www.bbc.com/zhongwen/articles/cmz6q44729exo/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "隨着中國經濟增長放緩，對大學畢業生來說，學歷能帶來更好生活的信念正逐漸瓦解。",
-      "category": "politics",
-      "published_at": "2026-12-13T10:23:03+00:00",
-      "fetched_at": "2026-12-13T11:24:42.340466+00:00",
-      "fingerprint": "3e4989c61450645b"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "美國多地舉行悼念集會，遇害廚師梁傑財的家人呼籲團結",
-      "url": "https://www.bbc.com/zhongwen/articles/c60md77jgkwlo/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "至少84個城市在週六（12月12日）舉行了集會，共超過100場，示威者要求追究殺害梁傑財的責任，並改善公共安全。",
-      "category": "politics",
-      "published_at": "2026-12-13T03:35:22+00:00",
-      "fetched_at": "2026-12-13T11:24:42.340461+00:00",
-      "fingerprint": "4688d2089495cec9"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "習近平赴美出席G20峰會：接機規格、貿易、AI、能源等四大看點",
-      "url": "https://www.bbc.com/zhongwen/articles/cqevrm89mlyro/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "中國國家主席習近平週日（12月13日）上午乘專機離開北京，赴美國邁阿密出席二十國集團（G20）領導人第二十一次峰會。這是習近平今年第二次訪美，也是中美元首今年的第四次會晤。",
-      "category": "politics",
-      "published_at": "2026-12-13T03:08:13+00:00",
-      "fetched_at": "2026-12-13T11:24:42.340450+00:00",
-      "fingerprint": "a4d02b2a5eb390fc"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "The extended Riemann hypothesis",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-13T11:24:41.840440+00:00",
-      "fingerprint": "ec696392d802cf5e"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Ace Music V1 Flash: Local open weight text to song",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-13T11:24:41.840333+00:00",
-      "fingerprint": "912f2cf91e3efce4"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "I found re-used images in Alzheimer's papers",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-13T11:24:41.840219+00:00",
-      "fingerprint": "3e80f8f72468b186"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Ask HN: What are you optimistic about?",
-      "url": "https://news.ycombinator.com/item?id=50872798",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-13T11:24:41.840115+00:00",
-      "fingerprint": "625b4eef8d28f76d"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Memory safe C and C++, checked at compile time",
-      "url": "https://safe-c-project.github.io/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-13T11:24:41.839986+00:00",
-      "fingerprint": "15fe50c743be82b5"
-    },
-    {
-      "source": "The Verge",
-      "title": "Ledger tells Taproot users to move funds",
-      "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
-      "summary": "Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent bitcoin from an address using a Ledger Bitcoin app older than 2.6.0, treat the whole account [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-12T17:20:14+00:00",
-      "fetched_at": "2026-12-13T11:24:41.511215+00:00",
-      "fingerprint": "7fd62c39afadbcc3"
-    },
-    {
-      "source": "The Verge",
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-12T17:24:57+00:00",
-      "fetched_at": "2026-12-13T11:24:41.511211+00:00",
-      "fingerprint": "145f5dd3b2f3ae57"
-    },
-    {
-      "source": "The Verge",
-      "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-      "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid accidental scratches. To test the candidates below, I installed and removed Switch 2 screen protectors [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-12T18:00:00+00:00",
-      "fetched_at": "2026-12-13T11:24:41.511205+00:00",
-      "fingerprint": "a9bb80f03bcf5614"
-    },
-    {
-      "source": "The Verge",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-12T19:13:02+00:00",
-      "fetched_at": "2026-12-13T11:24:41.511196+00:00",
-      "fingerprint": "6cdfccfe5e211bc7"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "雅诗兰黛集团将抗老竞争推进医美前后场景｜最前线",
-      "url": "https://36kr.com/p/4110266226705920?f=rss",
-      "summary": "<p>高端护肤品的科学竞争，正在从单一成分和功效概念，转向更复杂的皮肤生物学机制，以及更接近临床实践的功效验证。</p>\n  <p>12月12日，在第二十一届中国医师协会皮肤科医师年会（CDA）上，雅诗兰黛集团集中展示了旗下雅诗兰黛、海蓝之谜和倩碧三个品牌的科研进展。此次集团带来了27项学术壁报和一项大会口头报告，涉及胶原与多蛋白网络、海洋生物科技、医美联合护理以及肤色管理等方向。此外，集团还披露了一项AI辅助真实世界研究，分析覆盖中国大陆337个城市、约200万条中国女性皮肤评估记录的数据。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_f53110157f4740b38b48ce4c5efd13eb@5922386_oswg483550oswg781oswg520_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">倩碧展台</p>\n  <p>三条研究线索背后，是集团对高端护肤竞争方式的重新理解：产品不仅需要说明使用了什么成分，还需要解释成分作用于皮肤的哪些机制，以及如何通过临床研究证明最终效果。</p>\n  <p>雅诗兰黛品牌的研究方向，是从传统胶原科学进一步拓展至多蛋白网络。集团称，在超过30年的胶原蛋白研究基础上，目前已将研究范围扩展至17种关键皮肤蛋白，其中包括10种胶原蛋白。与此同时，品牌引入人工智能辅助设计的重组弹性蛋白Pro-Elastin，并提出涵盖提拉紧致、淡纹抗皱、弹润饱满三个维度的“90支点建模”评估框架。</p>\n  <p>这些研究计划应用于即将升级的雅诗兰黛智妍胶原霜。与过去围绕胶原蛋白这一单一靶点展开的产品叙事相比，多蛋白网络试图从更完整的皮肤结构出发，解释老化过程中不同蛋白之间的变化。不过，这套评估框架能否形成消费者可感知、可复现的功效差异，仍需后续产品和临床数据验证。</p>\n  <p>海蓝之谜则将研究延伸至医美场景。围绕核心成分神奇活性精萃，集团披露了其在细胞能量、线粒体状态和胶原结构维护等领域的研究进展，并展示了与热玛吉联合使用的临床研究。按照集团披露，在接受相同能量的热玛吉治疗后，联合使用海蓝之谜奇迹晚霜的受试者，在多项面部皱纹和松弛指标上的改善优于对照组。</p>\n  <p>集团还披露了奇迹晚霜、奇迹眼霜与热玛吉分别进行的对比临床研究，并称两款产品在部分皱纹和松弛指标上表现出与相关医美项目相当的效果。</p>\n  <p>倩碧的研究则从传统美白转向更复杂的肤色问题。集团披露，品牌专研成分UP302的研究正在从色素沉着延伸至肌肤黯黄机制，并与医美项目联合应用。集团与上海市皮肤病医院开展的研究，重点观察长波紫外线引发的肌肤黯黄，分别从黑色素、脂褐素和糖化三个维度分析其形成机制。临床应用方面，研究涉及光子嫩肤联合UP302及重组Ⅲ型胶原蛋白的围治疗期管理。</p>\n  <p>从市场环境看，这些研究并非孤立的技术展示。<strong>国家统计局数据显示，2026年1至10月，全国限额以上单位化妆品零售额同比增长5.6%，高于同期社会消费品零售总额1%的增幅。</strong>但增长并不意味着高端品牌可以继续依赖既有品牌认知获得溢价。消费者对功效的要求越来越具体，成分、机制和临床证据正在成为产品竞争的重要组成部分。</p>\n  <p><strong>中国市场对雅诗兰黛集团仍然重要。</strong>集团2026财年在中国大陆实现净销售额30.58亿美元，有机销售额同比增长9%；截至2026年9月30日的2027财年第一季度，中国大陆净销售额同比增长9%（有机口径）。同期，集团全球护肤品类有机销售额增长4%，主要由海蓝之谜和The Ordinary等品牌带动。集团在财报中也将中国市场增长归因于新品创新、既有产品表现及消费者触达投入。</p>\n  <p>因此，CDA上的科研发布，更适合被看作集团产品研发和市场策略的一部分，而不是短期销售增长的直接解释。对雅诗兰黛而言，下一阶段的关键，是将实验室里的蛋白研究、成分技术和临床合作转化为真正具备差异化功效的产品，并通过持续的消费者反馈建立信任。</p>\n  <p>当高端护肤市场逐渐从品牌故事转向功效证据，科研投入本身不再足以构成壁垒。能够形成可重复验证的技术、稳定的产品效果，以及清晰的商业转化路径，才是品牌真正需要回答的问题。</p>",
-      "category": "tech",
-      "published_at": "2026-12-13T06:33:46+00:00",
-      "fetched_at": "2026-12-13T11:24:41.361277+00:00",
-      "fingerprint": "8454f0f5bbad11de"
-    },
-    {
-      "source": "少数派",
-      "title": "我们购买的设备，真的属于我们吗？一份来自普通消费者的观察报告",
-      "url": "https://sspai.com/post/118271",
-      "summary": "如果一台设备在物理上属于你，在软件和固件层面却始终由厂商决定你能做什么，那么你究竟拥有了这台设备的多少？<a href=\"https://sspai.com/post/118271\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-13T02:48:46+00:00",
-      "fetched_at": "2026-12-13T11:24:39.556865+00:00",
-      "fingerprint": "ded02c6f915d2d4f"
     }
   ]
 }
