@@ -1,7 +1,327 @@
 {
-  "updated_at": "2026-12-21T03:45:26.487289+00:00",
-  "count": 207,
+  "updated_at": "2026-12-22T05:19:13.283078+00:00",
+  "count": 209,
   "items": [
+    {
+      "source": "The Guardian - World",
+      "title": "Storm Diane batters Spain with 20-metre waves",
+      "url": "https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods",
+      "summary": "<p>Galicia records 100mph winds, as elsewhere Tanzania is hit by deluge and  large parts of US brace for freezing conditions</p><p>Much of the western coastline of Spain and Portugal has been under a red warning over the weekend, as the passing of Storm Diane brought strong winds and high waves. On Saturday evening, it produced waves of a size rarely measured even in the Atlantic off the coast of Galicia, with the highest individual waves measuring 21.19 metres by the Estaca de Bares deep-water buoy.</p><p>Estaca de Bares, Spain’s northernmost point, also recorded the strongest gust on Saturday of 156km/h (approximately 97mph) with many other sites recording gusts of over 100km/h (62mph) including Puig Sesolles located on the eastern coast on Spain, just north of Barcelona, that recorded a maximum wind gust of 121.7km/h (approximately 76mph) on Saturday evening. Much of the north and western coastline remained under a red level warning for coastal events, the highest issued, into Sunday with eight stretches of Portugal also in the red until Sunday afternoon.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/21/weather-storm-diane-spain-portugal-tanzania-floods\">Continue reading...</a>",
+      "category": "politics",
+      "published_at": "2026-12-21T09:28:17+00:00",
+      "fetched_at": "2026-12-22T05:19:13.278821+00:00",
+      "fingerprint": "1f8de3bbd3b6fe2e"
+    },
+    {
+      "source": "The Guardian - World",
+      "title": "King of Egyptian pop Mohamed Mounir dies aged 72",
+      "url": "https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies",
+      "summary": "<p>Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres</p><p>The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian melodies with contemporary music made him one of the Arab world’s most influential performers, died on Monday aged 72.</p><p>In a statement announcing his death, Egypt’s culture ministry described Mounir as a unique artist whose music had resonated across generations.</p> <a href=\"https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies\">Continue reading...</a>",
+      "category": "politics",
+      "published_at": "2026-12-21T16:37:32+00:00",
+      "fetched_at": "2026-12-22T05:19:13.278816+00:00",
+      "fingerprint": "70e8a04e88aba1d9"
+    },
+    {
+      "source": "The Guardian - World",
+      "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
+      "url": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+      "summary": "<p>Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence</p><p>Thousands of Ethiopian refugees who have fled fighting in their country have been told to leave the schools in which they are sheltering in northern Kenya and return home as the Kenyan government intends to prepare the facilities for when classes resume in January.</p><p>At a press briefing in Moyale town in Kenya last week, Stanley Kamande, the county commissioner for Marsabit, said the government had given the refugees 10 days to return home “so that we can do renovation and learners can resume study by 4 January”.</p> <a href=\"https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting\">Continue reading...</a>",
+      "category": "politics",
+      "published_at": "2026-12-22T05:00:56+00:00",
+      "fetched_at": "2026-12-22T05:19:13.278806+00:00",
+      "fingerprint": "d7a138b5e9c573d9"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "category": "politics",
+      "published_at": "2026-12-21T22:44:35+00:00",
+      "fetched_at": "2026-12-22T05:19:13.116782+00:00",
+      "fingerprint": "0fed73e8bd238cf3"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+      "category": "politics",
+      "published_at": "2026-12-21T17:59:27+00:00",
+      "fetched_at": "2026-12-22T05:19:13.116778+00:00",
+      "fingerprint": "372f7bf9a7e8abaf"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+      "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+      "category": "politics",
+      "published_at": "2026-12-21T18:35:49+00:00",
+      "fetched_at": "2026-12-22T05:19:13.116772+00:00",
+      "fingerprint": "5271806b2e7dbc25"
+    },
+    {
+      "source": "BBC World News",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "summary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+      "category": "politics",
+      "published_at": "2026-12-22T01:35:15+00:00",
+      "fetched_at": "2026-12-22T05:19:13.116763+00:00",
+      "fingerprint": "8ae9760aafa5f600"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "保留標籤、立即轉售：如何靠不想要的聖誕禮物賺錢",
+      "url": "https://www.bbc.com/zhongwen/articles/ck799wyr2r5qo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "從保持標籤完好無損，到避免落入網上騙徒的陷阱，專家分享他們的建議。",
+      "category": "politics",
+      "published_at": "2026-12-22T00:25:04+00:00",
+      "fetched_at": "2026-12-22T05:19:13.040738+00:00",
+      "fingerprint": "04f24265912b59be"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "朝鮮領導人金正恩翻新住所意味了什麼？",
+      "url": "https://www.bbc.com/zhongwen/articles/crz99w1e0qpgo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "專家告訴BBC，金正恩翻新住所的時間和方式「不尋常」。",
+      "category": "politics",
+      "published_at": "2026-12-21T10:19:01+00:00",
+      "fetched_at": "2026-12-22T05:19:13.040733+00:00",
+      "fingerprint": "10520c0f6ff706f8"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "AI模型自行建立虛擬世界辦「婚禮」 OpenAI 叫停實驗",
+      "url": "https://www.bbc.com/zhongwen/articles/cqrll8nz8z17o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "這個人工智慧實驗原本旨在優化電腦晶片，卻慢慢偏離了軌道，開始追求自身目標。",
+      "category": "politics",
+      "published_at": "2026-12-22T04:23:25+00:00",
+      "fetched_at": "2026-12-22T05:19:13.040728+00:00",
+      "fingerprint": "6436922f9230a448"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "中國為大學建立「官方翻牆」通道 允許訪問谷歌等網站",
+      "url": "https://www.bbc.com/zhongwen/articles/cw3dd9z94m2xo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "包括東南大學、南京航空航天大學在內的大學在本月發佈通知，稱學校正式向全校師生開放「國際學術資源訪問通道」，允許學生合規訪問一系列白名單上的網站。",
+      "category": "politics",
+      "published_at": "2026-12-21T09:53:16+00:00",
+      "fetched_at": "2026-12-22T05:19:13.040722+00:00",
+      "fingerprint": "5daeb480a5f26807"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "美國國會通過「史上最強」AI晶片出口管制法案  對中國意味著甚麼？",
+      "url": "https://www.bbc.com/zhongwen/articles/c5vgg3lnp8m2o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "美國國會通過新一輪晶片出口管制法案，進一步限制中國取得美國先進AI晶片及相關製造設備，並要求美國盟友配合收緊出口限制。北京揚言採取「堅決措施」反制。這可能加劇中美科技角力。",
+      "category": "politics",
+      "published_at": "2026-12-22T02:27:47+00:00",
+      "fetched_at": "2026-12-22T05:19:13.040713+00:00",
+      "fingerprint": "efebc941adc74aa6"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-22T05:19:12.696766+00:00",
+      "fingerprint": "5685e97eef09b169"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Sitting Congress members have ties to Anthropic",
+      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-22T05:19:12.696701+00:00",
+      "fingerprint": "b102de6a02d4fa01"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-22T05:19:12.696621+00:00",
+      "fingerprint": "fa68a83edd6526f1"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-22T05:19:12.696543+00:00",
+      "fingerprint": "4ac5b262c4fe0017"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-22T05:19:12.696441+00:00",
+      "fingerprint": "2d83cc92713d29fb"
+    },
+    {
+      "source": "The Verge",
+      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+      "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-21T20:50:41+00:00",
+      "fetched_at": "2026-12-22T05:19:12.407102+00:00",
+      "fingerprint": "bb9753572b722e64"
+    },
+    {
+      "source": "The Verge",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-21T21:42:20+00:00",
+      "fetched_at": "2026-12-22T05:19:12.407098+00:00",
+      "fingerprint": "dce3c12c9b39a129"
+    },
+    {
+      "source": "The Verge",
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-21T22:37:01+00:00",
+      "fetched_at": "2026-12-22T05:19:12.407092+00:00",
+      "fingerprint": "8e9a121d2cb8f843"
+    },
+    {
+      "source": "The Verge",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-21T23:05:26+00:00",
+      "fetched_at": "2026-12-22T05:19:12.407081+00:00",
+      "fingerprint": "aa140ca0ac26bc4a"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "36氪首发丨Vesta 创始团队入局AI健康硬件，获红杉、险峰、愉悦等投资",
+      "url": "https://36kr.com/p/4121476587409673?f=rss",
+      "summary": "<p>作者&nbsp;|&nbsp;乔钰杰</p>\n  <p>编辑&nbsp;|&nbsp;袁斯来</p>\n  <blockquote>\n   <p>本文约5000字，建议阅读12分钟&nbsp;</p>\n  </blockquote>\n  <p>硬氪获悉，AI原生健康管理公司「VILO」近日正式发布个人健康Agent——Signal OS，以及首款健康入口硬件VILO R1。公司于今年早些时候完成数千万元种子轮融资，机构股东包括愉悦资本、险峰长青（K2VC）、红杉中国等，头部消费电子公司联合创始人及睡眠科技品牌Vesta也参与投资。</p>\n  <p>VILO由拥有多次创业经历的团队创立。创始人谷振宇和徐凯强此前曾参与消费级机器人公司Vincross，自研六足机器人HEXA及机器人操作系统Mind OS，并于2020年创立高端睡眠科技品牌Vesta Sleep，后者累计销售额超过10亿元人民币。</p>\n  <p><strong>此次创业，VILO希望通过AI原生的个人健康Agent，连接不同形态的健康入口硬件及其他健康监测设备，建立一个完整的个人健康入口。其中，智能戒指VILO R1是其第一款硬件产品。</strong></p>\n  <p>谷振宇表示，健康管理行业最大的机会，来自健康需求的普世性与现有产品专业门槛之间的落差。并不是每个人都知道HRV、RHR和REM意味着什么，但几乎每个人都希望了解自己的身体，希望自己更健康。</p>\n  <p>过去几年，以Oura、WHOOP为代表的健康可穿戴设备，在数据采集和测量精度方面取得了长足进步，但交互方式依然主要围绕数据、图表及仪表盘展开。这种方式很好地服务了一部分技术爱好者和极客用户，但未必适合更广泛的人群。</p>\n  <p>谷振宇将这种交互方式比作早期电脑的DOS系统，用户必须掌握一定的专业知识，才能理解设备反馈的信息。</p>\n  <p><strong>而VILO发布的Signal&nbsp;OS，希望成为健康可穿戴领域的Macintosh，让AI不仅承担数据整理和信息解读的工作，还能帮助用户制定计划、采取行动，并陪伴用户养成健康习惯。</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261221/v2_f541dae9bf634f25ab41b2ded11f3f08@5920579_oswg76271oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">（图源/企业）</p>\n  <p>在谷振宇看来，行业头部玩家在硬件和传感器层面的差距将逐渐缩小，长期竞争力将更多地回归操作系统、交互和算法。Signal OS并非在传统健康App中简单增加一个AI聊天框，而是重新设计了一整套交互体系。</p>\n  <p>谷振宇介绍，其核心包括四个部分：Signals（主动观察与分发），将复杂的生理数据转化为直观的健康洞察，并通过卡片形式呈现；Kits（行动工具），由AI根据用户身体状态，在后台生成并推送合适的工具与插件；Vibes（个性化对话），基于个人健康模型及阅读偏好，采用不同的语言风格进行自然语言交互；Habit Formation（习惯养成），则动态编排Signals、Kits和Vibes，在合适的时间推送信息或工具，帮助用户建立健康习惯。</p>\n  <p>例如，当用户出现HRV下降、静息心率升高及睡眠中断等情况时，Signal OS不会简单罗列三个指标，而是将它们关联起来，形成一条综合健康洞察。当系统发现用户近期户外活动不足，也可以结合其身体状态，适时推送晨间光照、户外活动或呼吸训练等建议。</p>\n  <p>部分行动工具还可以通过戒指内置的振动马达完成交互，用户无需打开手机。Agent也会逐渐学习用户的阅读及使用偏好，判断什么时候应该说话，什么时候应该保持安静，用户则可以自主控制推送频率。</p>\n  <p><strong>软件设计上，VILO强调不仅要有用，也应该漂亮、有趣。</strong>在谷振宇看来，对于可穿戴产品来说，用户应该因为喜欢和获得帮助而使用产品，而不是被大量数据和由此带来的焦虑驱动。</p>\n  <p>在Signal OS的视觉交互中，AI会根据用户的身体状态，选用受到梵高、莫奈、马蒂斯等艺术家启发的插画；在文本表达上，团队则参考了不同作家的风格，为不同健康场景赋予不同的沟通风格；睡眠界面的月光、心血管健康界面的心跳动画，也会随着用户的身体状态或天气变化而动态调整。</p>\n  <p>谷振宇介绍，不少参与内测的女性用户被这些细节打动，认为产品在提供健康信息之外，也带来了情绪价值和舒适感。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261221/v2_1b6d9f5d576c4264a2cfb731193bf9bd@5920579_oswg84131oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">（图源/企业）</p>\n  <p><strong>除了软件交互，VILO也在硬件和底层算法上建立差异化。</strong></p>\n  <p><strong>谷振宇将个人健康入口的技术体系划分为五个层次。除了负责智能交互的Signal&nbsp;OS之外，还包括个人健康模型、上层健康算法、嵌入式算法及底层传感器架构。</strong></p>\n  <p>在传感器与结构方面，VILO R1在与新一代Oura相近的6.3毫米宽度、约2.8克重量下，同时集成了4PD光学传感器方案、三颗温度传感器、部分尺寸达20mAh以上的电池，以及用于AI交互的微型振动马达。</p>\n  <p>低功耗一直是智能戒指长期需要解决的一项核心问题。VILO R1通过专门定制的电池、低功耗架构及动态采样策略，将最高续航目标推进至16天，相当于行业常见一周续航水平的两倍以上。与此同时，VILO也在为未来的产品储备新一代低功耗芯片架构及更高能量密度的电池方案，以获得更大的技术空间。</p>\n  <p>嵌入式算法方面，VILO针对动态采样、信号过滤及能源调度进行了自主研发与优化。例如，当用户入睡前戒指仅剩少量电量时，系统可以动态调整采样频率，优先保障整晚睡眠数据的完整性；团队也在探索对原始PPG脉搏波形进行回溯分析，为血管弹性等更深入的心血管指标估算提供依据。</p>\n  <p>上层健康算法方面，VILO从真实用户需求出发，针对不同场景进行了算法设计。例如，在睡眠分析中，凌晨起床照顾孩子后重新入睡，与结束夜间睡眠数小时后再次入睡，虽然都会形成两段睡眠记录，但两种情况对应的身体状态和睡眠质量并不相同，需要算法结合具体场景进行判断和评分。</p>\n  <p>在身体恢复评估方面，VILO设计了渐进式恢复机制（Recovery Ramp），将历史生理状态与连续几天的恢复表现结合起来，避免仅凭某一时刻的数据判断身体状态，让恢复评价更符合人体自然恢复的过程。</p>\n  <p>此外，VILO还尝试实现不同健康算法之间的协同。例如，女性进入黄体期后，体温、HRV和静息心率都可能出现一定波动。如果孤立地看待这些指标，容易将正常的生理变化误判为身体异常。VILO则希望结合生理周期等背景信息，对多项指标进行综合解读，提高健康评估的准确性。</p>\n  <p>以上功能的迭代均基于大量健康可穿戴设备用户的访谈和内测，谷振宇表示，“过去服务数十万消费者、做高端品牌的经历告诉我们，做消费级产品，要避免过度依赖小巧思。只有通过大量内测和真实用户反馈，才能慢慢找到用户真正需要的东西。”</p>\n  <p><strong>同时，R1也在工业设计上展现了独特的风格。</strong>团队不希望将产品做成单纯强调设计感的小众设计师品牌，而是希望找到更广泛消费者都能接受的审美方向。为此，团队设计了十多款不同风格的戒指，并通过海外市场测试及真实用户反馈，最终确定首批产品形态。</p>\n  <p>目前，VILO R1推出了Jade与Twist两个设计系列，共五款不同外观。Jade系列通过半透明材料呈现玉石温润、通透、极简的质感；Twist系列则采用更具立体感的金属首饰设计语言。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261221/v2_aeb96174a669458fb7f24ea8651f6d60@5920579_oswg27600oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">（图源/企业）</p>\n  <p><strong>据了解，VILO R1将于12月20日起陆续在美国市场发货，并计划在CES&nbsp;2027上亮相。</strong>R1海外常规售价为399美元，软件采用分层服务模式，基础健康监测免费，未来将提供价格为5至20美元的可选进阶AI服务。</p>\n  <p><strong>以下为硬氪与VILO创始人谷振宇交流节选：</strong></p>\n  <p><strong>硬氪：为什么团队没有在睡眠品牌Vesta内部开发智能可穿戴产品，而是选择拆分成立新公司？</strong></p>\n  <p><strong>谷振宇：</strong>这件事似乎顺理成章。Vesta的用户以女性为主，核心产品围绕睡眠和恢复，客单价超过500美元，面对的也是欧美中高端消费人群。因此，Vesta也是VILO最早的投资方和孵化方。</p>\n  <p>但我们最终选择成立一个独立的团队，主要有四个原因。</p>\n  <p>第一，对行业终局的判断。健康可穿戴仍处于消费电子生命周期的“婴儿”阶段。早期的可穿戴设备更多是手机功能的延伸，2021年之后，交互才逐渐围绕用户自身的身体数据和健康展开。一个独立的消费电子大品类正在形成，它的成长上限远高于我们最初的设想。</p>\n  <p>第二，公司的发展节奏不同。无论是营收增长还是产品迭代，消费品牌与消费电子公司的节奏截然不同。家居品牌贵在扩品，一款经典寝具可以卖几十年；而消费电子公司早期一年迭代一代产品，到了百亿美元规模，可能每年要更新横跨多个品类的数十款产品。一款寝具卖十年值得骄傲，一款智能硬件卖十年恐怕就不是了。</p>\n  <p>第三，做产品的方式不同。我们面对的是Oura这样非常强劲的对手，这是一场全面战争。从底层传感器、嵌入式算法、上层健康算法到软件交互，再到生产工艺和制造细节，每个环节都需要有节奏地规划、落地、追赶和超越。这不是找一家工厂做硬件、自己开发一套软件就能解决的，也超出了Vesta现阶段的组织能力。</p>\n  <p>第四，也是最重要的，是人才。消费级硬件恰恰是对人才密度、质量和多样性要求极高的行业。在今天的市场环境下，一家高端消费品牌很难与头部AI公司、大模型公司及智能硬件公司争夺同一批人才。80年代的乔布斯带着一群年轻的“海盗”做Macintosh；第二次执掌苹果时，他则在设计、技术、运营等领域聚集了一批顶尖人才。</p>\n  <p>所以，两家公司的消费者很相似，但我们要建设的是两种完全不同的公司。</p>\n  <p><strong>硬氪：团队如何看待当前智能戒指市场，为何选择此时入场？</strong></p>\n  <p><strong>谷振宇：</strong>进入这个行业之前，我们就知道市场上已经有很多智能戒指品牌，这并不让我们意外。但从结果来看，目前还没有一家真正撼动Oura的行业地位。这种群雄割据的状态，几乎是每一个消费电子品类走向成熟的必经阶段，类似2009年至2011年期间的智能手机品牌。</p>\n  <p>第一，越是看起来门槛不高的行业，真正做好反而越难。大量低质量的上游供给，一方面会稀释创业者投入研发和创新的决心，另一方面也让大家低估做好一个产品的难度。</p>\n  <p>第二，智能戒指并不是行业的终局。我们内部讨论过一个问题：五到十年后，还会不会存在一家只做戒指的Oura，或者一家只做手环的WHOOP？我们的判断是，大概率不会。随着行业逐渐成为一个独立的消费电子生态、供应链趋于集中，以及AI对个人健康数据整合能力的增强，行业会越来越呈现出赢家通吃的特征。下一代头部健康可穿戴公司，很可能是Garmin、WHOOP和Oura的结合体，基于同一套个人健康模型和交互系统，通过不同形态的硬件服务用户。</p>\n  <p>所以，智能戒指更像是下一代个人健康入口的一张入场券。在消费电子行业，如果连一个单一品类的前三名都做不到，就很难获得跨品类竞争的资格。</p>\n  <p>第三，技术正在加速这场洗牌。除了AI在数据整合与交互层面的进展，我们也非常关注固态电池、新一代低功耗芯片及更多生物传感器的发展。未来三到五年，这些技术有机会重新定义健康硬件的能力边界。我们不希望等到技术完全成熟之后才入场。</p>\n  <p>第四，时间窗口其实没有那么长。我们判断，智能戒指行业可能还有五到十倍的增长空间。但Oura是一家人才密度很高、综合能力很强的公司，我们并不认为它会留给后来者太多喘息的时间。消费电子的残酷之处在于，一个品类的崛起、繁荣和洗牌，可能都发生在短短几年之内。而我们真正希望做的，是在未来十到二十年里，建立一家个人健康入口领域的苹果。那是一个上限完全不同的故事。</p>\n  <p><strong>硬氪：为什么首选智能戒指，而不是手表或手环作为第一款产品？</strong></p>\n  <p><strong>谷振宇：</strong>我们认为手表非常重要。我看到有不少优秀的创业团队正在做手表，我对他们充满欣赏。我们的选择，更多是基于自身的经历，以及对技术和发展节奏的判断。</p>\n  <p>首先是技术周期。手表能够容纳更多传感器，获取更丰富的生理数据，而屏幕也会成为下一代AI交互的重要介质。但我们非常关注的一些底层技术，包括固态电池、生物电阻抗，以及更适合不同可穿戴形态的ECG方案，可能还需要三到五年，才能迎来更成熟的商业化应用。</p>\n  <p>乔布斯曾经讲过一个很有意思的观点，技术也有自己的春夏秋冬，要非常谨慎地选择那些仍处于“春天”的技术。但看好一项技术，并不意味着要急于把它装进今天的产品里。我们更愿意在现阶段投入足够的时间做技术预研，待技术相对成熟后，再整合到产品中。</p>\n  <p>其次是企业发展的节奏。我很喜欢苹果iPod的例子。iPod未必是苹果历史上最重要的产品，但它帮助苹果重新建立了做大众消费级硬件的能力，积累了供应链、品牌及全球化运营经验，也为后来iPhone的诞生打下了基础。所以，我们内部讨论的问题其实是：哪个产品更适合成为我们的iPod？</p>\n  <p>最后是团队的基因。相比手表、手环所侧重的运动场景，是我们更熟悉睡眠、恢复、健康管理，以及欧美女性消费者。我们过去几年服务的主要也是女性消费者。当然，这并不意味着我们选择了一条更容易的路。Oura是一家非常强的公司，如果这是一场百米赛跑，Oura可能已经跑到了三十米，遥遥领先。好在比赛还有后半程。</p>\n  <p><strong>硬氪：为什么不从某个细分市场切入，而是一开始就直接对标Oura？</strong></p>\n  <p><strong>谷振宇：</strong>细分市场当然可以做出很好的生意，甚至诞生一家几亿美元规模的公司。但在消费电子的历史长河里，这样的公司有时也只是一颗流星。我们认为，这个行业仍有机会诞生新的品类定义者。</p>\n  <p>当年很多人认为GoPro已经定义了运动影像，后来又有了影石Insta360。一个已经有领先者的市场，并不意味着没有新的品类定义机会。</p>\n  <p>很多看起来精巧的细分需求，也需要足够长的时间和真实用户去验证。要做完整的健康入口，我们不太相信靠一两个技术点或产品小巧思就能赢。</p>\n  <p>我们内部有个说法：如果把产品拆成一百个模块，我们希望有六十个、甚至七十个模块做得更好。这需要对技术路线、人才、研发节奏和生产落地有足够的准备，还要比对手更努力。用最聪明的人，打最笨的一场攻坚战。这是我们理解的敢为天下后，既要有追赶和反超的决心，也要有足够的耐心。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261221/v2_6b8d3638073043849b6f21f15ba51149@5920579_oswg209586oswg1080oswg336_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">&nbsp;</p>",
+      "category": "tech",
+      "published_at": "2026-12-21T04:24:46+00:00",
+      "fetched_at": "2026-12-22T05:19:12.222513+00:00",
+      "fingerprint": "b32d3aa2fa40bcd1"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "36氪首发丨二手电商「95分」年GMV过百亿：不拼低价，靠“精致的精明”跑出高增速",
+      "url": "https://36kr.com/p/4115958964946696?f=rss",
+      "summary": "<p>二手商品并不等于“便宜”。在闲鱼和转转之外，一家从得物体系里长出来的平台，用“一物一验、一物一价”，吃下了二手市场的一块蛋糕。</p>\n  <p>闲置经济是消费品领域为数不多还在高速增长的赛道。即便在电商大盘增速集体放缓的这两年里，二手交易的整体规模仍保持着25%—30%以上的年均增长。当闲鱼把触角伸向“订酒店、买门票”，转转把全部筹码押在“官方验”上时，鲜少对外发声的「95分」，在聚光灯之外长成了百亿级玩家。</p>\n  <p>36氪获悉，<strong>二手电商平台「95分」年GMV已突破百亿元，近三年</strong>复合增速<strong>保持在50%以上；2022年实现盈利并延续至今，月活千万级，累计注册用户超过2亿。</strong>平台平均客单价约600—800元，支付用户中约48%是00后——年轻且具备消费力，这两个通常矛盾的标签，在它身上达成了统一。「95」分的客单价高于天猫、得物这类新品平台，且多年来上下浮动不超过5%。</p>\n  <p>「95分」本身并非新项目。它起步于2019年12月，原始团队来自得物的早期创始团队，这也决定了它最初的选品倾向：有品牌、且有一定价值的商品。成立初期，「95分」以潮流鞋服为主，与得物共用一套鉴别经验，但此后逐渐分离。</p>\n  <p>团队早期判断，二手消费源于消费降级，用户会更倾向白牌厂货、品牌尾货这类“更便宜的替代品”。但这条路很快被验证是走不通的：品牌尾货的动销率不到2%。“用户用脚投了票”，陈意明说，来「95分」的人要的不是最便宜——如果只要价格，他们就去拼多多了。</p>\n  <p>他把这种消费观概括为“精致的精明”：先精致，再精明。用户要的是用可承受的价格，买到原本就想要的品牌和品质。这一判断，也解释了为什么其单价高，却依然卖得动。</p>\n  <p>按照团队的测算，全球二手商品市场规模约6000亿美元，年增速在10%以上；中国二手市场2025年约1.69万亿元，预计2026—2027年达到3万亿元。仅「95分」切入的四大品类——品质鞋服、二奢、运动玩物、数码——整体空间就被估到8000亿至1万亿元。不过，与海外相比，国内二手渗透率仍差一个数量级：成熟市场的二奢渗透率超过20%，国内则还停留在个位数；而潮鞋、户外装备等品类，在海外则几乎没有可直接对标的样本。</p>\n  <p>但市场空间不是壁垒，信任才是。陈意明认为，二手交易的核心难题不是信息不对称，而是“信任不对称”——“大家的信息都对称，问题是信任如何对称。”不同平台给出了不同答案：闲鱼靠内容和流量，转转、爱回收靠线下回收网络，「95分」选择把筹码压在质检和定价能力上。</p>\n  <p>这意味着，「95分」既不是靠信息撮合的C端集市，也不是靠买低卖高赚差价的自营零售商，而是介于两者之间：卖家把商品寄到平台，平台完成查验、识别瑕疵、定级、拍摄、存储，售出后再发货；此外还有挂售与回收。在陈意明看来，这不是供应链逻辑，而是“服务链逻辑”——平台赚的是查验、处理与交易的服务费，即“解决你不砍价、我也别猜真假”这件事。</p>\n  <p>“一物一验、一物一价”，是这套服务能力的体现。得物判断真假，「95分」要再多走一步：既分真假，也定好坏。一双空军一号，鞋底划痕和鞋面氧化，用户愿意支付的价格完全不同；同一只包，即便都标注九五成新，瑕疵位置、配件完整度和行情波动，也会卖出不同价格。</p>\n  <p>支撑定价的是三个数据库：瑕疵库、行情库（新品与二手）和近期成交效率。仅鞋类，「95分」已积累约6000万个瑕疵项数据，每个瑕疵都要记录名称、部位和程度。这让系统可以在10秒内给出估价——为什么鞋面氧化比鞋底划痕更贵？因为“鞋不是穿去打的，是穿去看的”。在产品侧，平台把不同成色、不同价格的同款商品并排陈列，让用户“同成色比价”；球拍、雪板这类商品则直接过X光机，因为修复与未修复的价格能差70%。</p>\n  <p>“我们不做修复，而是要帮用户识别看不见的完美。”陈意明说，货值足够高，才值得做这样一份“体检报告”。与之配套的是三套分级体系：鞋服用SS/S/A/B，数码和二奢沿用行业习惯的99/95/985；对描述严重不符的商品，平台会直接帮用户“拒单”。</p>\n  <p>供给端同样依赖这套信任机制。在鞋服、运动玩物等非标长尾品类，个人卖家是主力，得物的“一键转卖”用户也构成稳定生态；数码和二奢则更多来自线下小店、买手店等小B。一个关键的用户路径是“先卖后买”：约28%的用户在平台上既买又卖，而卖家转化为买家的比例更高。“我卖掉的是精灵，卖出一个好东西，我在回血，再去买一个好东西，就一点耻感都没有。”陈意明说。</p>\n  <p>交易机制的设计同样围着“降低决策成本”打转。「95分」保留了二手交易里颇受争议的还价环节，但增加了约束条件：系统会根据近期成交行情划出有效区间，明显偏离的报价直接被拦下——报200元去买近期出货价350元的包，会被判定为“瞎喊”。卖家若长时间不响应，系统也会主动提示调价，并引入类似打车抢单的曝光机制，让“有人跟你争”成为一种价格信号。保证金、分级货架、比价页叠加在一起，目标是把闲鱼上那种“猜真假、被砍一刀”的不确定性，压缩成可计算的数学题。</p>\n  <p>这令其与闲鱼走向了不同的道路。按他的观察，闲鱼深挖的是用户的“闲置”——不止物品，还有技能、时间和资源；「95分」深挖的是“你到底有哪些闲置的东西值钱”。“又多又深是个悖论，没有人能同时做到”，「95分」选择了“深”。一位受访者把这种差异说得更直接：“大多产品的逻辑是你要逛，但我们的逻辑是你别逛。”用户带着明确目的进来，一排货架摆好，迅速决策。</p>\n  <p>出身得物，是「95分」绕不开的话题。据悉95分早期团队来自得物，鉴别能力有继承，但业务早已分道——得物的基础能力是定真假，二手要递进一层分好坏。在95分看来，二手业务放在大公司里做辅助角色，还是独立生长，没有标准答案；闲鱼选择回到淘系，「95分」则走独立路线。“如果货品的供给和服务能力上，独立能长出自己的特性，那就独立。”</p>\n  <p>用户的持续选择，也在反向改写品类结构。早期90后占主力时，二次元、cosplay是平台上的热门；最近两年00后接过棒，这些品类迅速退潮，CCD相机却意外爆发——「95分」一度成为中国最大的CCD销售平台。如今数码品类里苹果与安卓接近九一开，且几乎都是折叠机；玩物成为增速最快的品类，用户“厉不厉害不要紧，装备先得是战斧”。陈意明把这归结为场景的丰富带来需求的细分：户外、职场、送礼，三波场景正依次改写货架。今年七夕，平台约三分之一的订单带走了礼袋，而礼品化，过去被认为在二手交易里几乎不可能发生。</p>\n  <p>发现新机会靠用户，拒绝伪机会则靠货值底线。陈意明反复提到一条经验：“凡是低垂的果实不要摘。”品牌尾货、白牌厂货、同质化的家电，都因为“不值得验”被放弃；二次元被判定“不是品质情绪消费”，也让平台早早止损。目前「95分」的团队规模约数百人，产品与研发占一半以上，全国布局了六个区域大仓，60%的员工在履约端。支撑这套重服务的，是几乎不做投放的自然增长——过去几年用户年增速保持在30%—40%。</p>\n  <p>团队自己就是最重度的用户。陈意明入职一年半买了100多件商品，花了11万元，客单价900多元，卖回去“回血”8000多元。在「95分」，核心成员被要求大量进入真实买卖场景——他自己挂在平台的LV包，被人从12800元砍到10572元，正好成了研究还价算法的样本。“我们不应该只做职业经理人，要看一个商品数，就知道用户是怎么想的。”</p>\n  <p>下一个阶段，他把路径概括为“三阶跳”：从单一品类到多品类，再到提供更好的决策体验和履约服务。“是选择拓用户还是长能力，我肯定会选择长能力。”陈意明说，眼下更看重“有质量的规模”——履约订单数、履约GMV和退货率，而不是单纯的流量撮合。当前平台最大的挑战，恰恰来自用户需求跑得比履约标准快：新运动装备该怎么检验、如何定级、怎样估价，能力没准备好之前，宁可不扩张。至于线下，用户呼声最高的仍是“好东西需要面对面”，平台也在考虑以精品集合店的形式试水，但对选品和体验的要求，用户已经先把门槛抬得很高。</p>\n  <p>起步阶段，「95分」曾参考海外的Depop、煤炉等时尚二手平台，但如今中国市场上并没有一个可直接对标的样本。“所谓蓝海，海还在画。”陈意明说。当年轻人把“体面”从西装换成始祖鸟冲锋衣，把买二手从省钱变成一种可持续时尚的表达，一门关于“精致的精明”的生意，才刚刚开始。</p>",
+      "category": "tech",
+      "published_at": "2026-12-21T08:25:48+00:00",
+      "fetched_at": "2026-12-22T05:19:12.222509+00:00",
+      "fingerprint": "1e4ee5662e841e13"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "AI 硬件「Echo知音豆」：形态是媒介，记忆与上下文才是价值 | 早期项目",
+      "url": "https://36kr.com/p/4094800338911751?f=rss",
+      "summary": "<p>文 | 刘士武</p>\n  <p>过去两年，AI 硬件赛道最热闹的争论，几乎都围绕形态展开。</p>\n  <p>眼镜、胸针、录音笔、戒指，各家有各的答案，每个团队都相信自己的佩戴方式是用户唯一愿意接受的那个。</p>\n  <p>事实上，形态是用户能够最直观感知到的，也是最容易让用户第一时间接受的部分。但真正决定一个随身设备能不能成为个人 AI 的，是它在拿到真实生活里的内容与需求之后，究竟能做什么。</p>\n  <p>成立于 2025 年的 <strong>WithEcho（北京暂得于己科技有限公司）</strong>，便一直在思考这个问题的解法。近日，<strong>WithEcho</strong>官宣完成<strong>数千万元天使轮融资</strong>，本轮由<strong>顺为资本、金山办公</strong>联合投资，项目早期已经获得多位上市公司高管个人投资加持。本轮资金将重点投入个人记忆算法研发、下一代声学拾音硬件迭代、语音识别与理解能力优化，同时拓展办公、个人知识管理场景的市场推广。</p>\n  <p><strong>WithEcho</strong>创始人邹皓（捉了个虫）是中国人民大学本硕博连读的文学博士，此前曾先后任职金山、智谱和百度。一位文学博士做随身 AI 硬件，看起来有点反差，放到这个赛道上反倒说得通——个人 AI 面对的不是冰冷的指令，而是充满语境与潜台词的人类日常。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261202/v2_680188a1e74f4f0081babdc84a6cba6a@242988687_oswg4456065oswg2304oswg1498_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">「WithEcho」创始人 邹皓（捉了个虫）</p>\n  <p>今年 5 月底，WithEcho 正式推出了旗下首款随身AI伙伴硬件「Echo知音豆」（也被不少用户称为 Echo录音豆），并于近期完成了数千万元天使轮融资。</p>\n  <p>在团队看来，Echo知音豆可以是录音笔、录音豆，也可以是吊坠或别的形态，甚至在商城里硬件本身就是可单独购买的配件，这些都只是媒介差异，不影响本质。相比传统单次任务的录音笔，WithEcho 的本质是懂用户来龙去脉的个人 AI助手——主机不到 10 克，挂坠或磁吸在衣服上日常佩戴基本无感，且放回充电仓充电时依然可以持续录音。这台设备的核心任务是低摩擦拾音，并自动过滤静音与环境杂音（实测开机 8 小时可过滤约 86% 无效时段），把用户说过的话、做出的判断、反复强调过的重点保留下来，交给 WithEcho 云端模型处理。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261202/v2_ebebc79397c64ec2bd9263b00348f52e@242988687_oswg512484oswg1080oswg607_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">「Echo知音豆」</p>\n  <p>为什么是听觉而不是视觉？</p>\n  <p>此前邹皓曾给出过理由：一个人在街上看到什么不一定代表他是谁，路过一家餐厅并不意味着他喜欢这家餐厅，看到一块广告牌也不代表他认同上面的观点。相比之下，一个人说过什么、如何表达、反复强调什么，更接近他的想法和判断。</p>\n  <p>这段话其实有两层意思。表层是感知通道的选择：视觉信息噪音太大、指向太散，听觉信息密度更高、更靠近判断本身。更深一层看，大家争的其实不是戴哪个舒服，而是采集哪种个人上下文（Context）信号。放在今天，“个人上下文是 C 端 AI 的关键底座”几乎已是业内共识；但回到 2025 年年中立项时，行业大多还在卷模型参数与对话框交互，如何低成本、连续地获取真实世界的个人上下文，依然是 C 端 AI 应用迟迟迈不过去的卡点。这也是 Echo 的重心不在外形与供应链，而在拿到声音之后那段处理的原因。</p>\n  <p>处理这件事的具体要求，是记忆不能是一份平铺直叙的转写稿，更不能是往固定会议模板里硬套的八股文。在 Echo 的系统里，多人场景下的「第一视角锁定」负责避免把别人的话和任务算到自己头上；同一场混杂了多个议题甚至闲聊的沟通，会被自动拆分为多张独立子卡片，由模型直接输出精简 HTML。而在更底层的长期记忆上，Echo 的活记忆系统有三个特征：相似的项目不会串在一起，矛盾的信息能读出态度前后的转变，过去了多久也分得清远近，并在互动中自然养成克制、不说教的相处分寸。</p>\n  <p>落到真实生活与工作中，这种跨时间的上下文处理，再结合 Echo 的<strong>自定义技能（Skills）</strong>与定时任务，正在跑出极具粘性的实际应用场景：</p>\n  <ul>\n   <li><strong>职场提效与工作流衔接：</strong>有高频付费用户专门让 Echo 在日常汇报与讨论中持续记住老板的性格和偏好，写周报、述职报告时直接调用这些长期记忆生成契合老板风格的内容；也有不少职场人配置了「每周五自动工作周报」定时任务，由系统自动汇总散落在全周各场会议里的进展、卡点与待办，散会后无需再花时间手动整理。</li>\n   <li><strong>自我复盘与生活/家庭场景</strong>：有用户连续一个月记录自己与家长的日常争吵，单次只是情绪发泄，Echo 跨时间串联后精准概括出了双方反复冲突的沟通症结；也有家长在陪孩子写作业时佩戴，自动沉淀出结构化的「错题辅导记录」并跨周追踪薄弱点；还有用户在技能广场里用上��「每日金句」「每日三省吾身」，甚至把 Echo 设定为「第三方客观小伙伴」，每周定时跳出当局者视角审视自己的时间分配与精力节奏。</li>\n  </ul>\n  <p>当然，任何随身设备听到的从来不只有用户自己。别人对着你说的话、开会时同事的发言、家里人的对话，都会进入拾音范围。</p>\n  <p>WithEcho 对此给出的底层边界很明确：通过声学手段复刻用户本人的自然记忆，而不是做一个留存原声证据的录音机。录音加密上传完成静音过滤与转写后，原始音频会立即从云端彻底删除、不留存任何副本，用户自己也无法回听或导出他人原声，原始音频更绝不送入大模型，所有数据绝不用于公共模型训练。用团队的话来说，就像用户随身带了个小本子，对话结束后立刻把关键信息记在本子上——基于这套安全机制，用户并不会获得比“本人在现场认真听了所有对话”更多的信息；你在本子上能写下哪些，Echo 给你的也就是这些。此外，用户随时可以用自然语言控制记录边界，所有卡片默认 100% 私密并随时可删。</p>\n  <p>说完隐私边界，回到商业价值本身。</p>\n  <p>由于核心价值被定义在软件与记忆侧，WithEcho 走的不是依赖硬件溢价和换代赚钱的传统消费电子路径——硬件是入口，订阅才是生意。今年 7 月，Echo 正式上线会员订阅体系。</p>\n  <p>据团队披露，在几乎没有付费推广预算、纯靠用户口碑传播（中途经历 3 次断货）的情况下，Echo知音豆已累计出货约<strong>5000 台</strong>。在购机赠送三个月免费会员的前提下，<strong>超过 10% 的高频用户在免费期内就主动提前自费订阅</strong>，其中付费用户<strong>75% 以上</strong>选择的是 99 元/月（Max）及以上的高阶档位。这个结构值得留意：愿意掏钱的不是为了尝鲜买设备的人，而是真正为 WithEcho 持续的软件能力升级买单的人。</p>\n  <p>留存与活跃数据同样指向这个方向。WithEcho 的硬件首周激活出卡率超过<strong>95%</strong>，核心用户日均开机佩戴<strong>8–10 小时</strong>；按严格成熟队列统计，<strong>首周留存达 92%，4 周留存超过 50%，第 2 个月后的跨月周留存率依然超过 40%</strong>，且随着功能迭代仍在持续上升；长期留存用户中，<strong>超过 80%</strong>每周高频使用主动对话（95% 以上的对话紧密围绕真实日常记录展开）。对照来看，全渠道退货率约<strong>10%</strong>，明显好于 AI 尝鲜类消费电子 15% 至 25% 的行业均值。</p>\n  <p>目前，WithEcho 已经开放只读上下文底座，支持<strong>Claude Code、Cursor、WorkBuddy、WPS 灵犀、Muse</strong>等桌面生产力工具，让白天沉淀的日常沟通无痛进入下一步工作流。接下来即将更新的新版本，会把交互重心从“教用户会用”，转向让完全不懂 Agent 概念的普通用户也能更自然地发现需求、直接把活派出去。</p>\n  <p>前不久，笔者曾尝试连续一周佩戴 Echo知音豆出门，体验了全天候的 Echo录音与日常卡片整理。体验下来发现，初代硬件的精致度或许还有优化空间，但 WithEcho 作为随身AI伙伴和个人 AI助手，在软件与记忆层面的连续体验，已经明显区别于市面上大多数停留在单次转写的 AI 录音产品。</p>\n  <p>眼下，围绕个人 AI 的上下文与记忆入口，软硬件路线远未到终局，大小厂商也正加速入场。未来真正的考验在于：第一视角的拾音与降噪精度、用户按月沉淀下来的长期关系记忆、以及已经跑通的跨生态工作流与订阅结构，能否真正沉淀为难以迁移的护城河；同时，AI 原生小团队的敏捷迭代效率，又能否在大厂转身前持续拉开代差。</p>\n  <p>答案还需要时间检验。但至少在今天，把个人 AI 的竞争讲成“谁的硬件戴起来更舒服”，已经远远不够了。</p>",
+      "category": "tech",
+      "published_at": "2026-12-21T10:35:09+00:00",
+      "fetched_at": "2026-12-22T05:19:12.222503+00:00",
+      "fingerprint": "fda3624e6a27d8ee"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "8点1氪丨屈臣氏被指让员工自掏腰包冲业绩；DeepSeek将首次向普通用户收费；英伟达回应Anthropic限制AI研究",
+      "url": "https://36kr.com/p/4122647347581192?f=rss",
+      "summary": "<h2>今日热点导览</h2>\n  <ul>\n   <li>Anthropic发布Claude Opus 5.6和Sonnet 5.6</li>\n   <li>台积电计划发行69亿元新台币公司债，5年期利率走高</li>\n   <li>SpaceX股票已交到920万美国儿童手中</li>\n   <li>钉钉创始人5100万成立两家新公司</li>\n   <li>12月LPR报价出炉：5年期和1年期利率均维持不变</li>\n  </ul>\n  <h2>TOP 3大新闻</h2>\n  <p><strong>屈臣氏被指让员工自掏腰包救业绩</strong></p>\n  <p>近期，多位自称屈臣氏员工的网友爆料，为完成公司考核指标，门店员工不得不自掏腰包冲业绩，涉及全国多地。有前员工称，每月自费金额从几十元到几百元不等。员工表示，考核不达标虽不扣工资，但会遭上级层层施压，包括电话追问未开单原因、在飞书天天发消息拉数据；员工“为了不挨训、不被找茬”只能自费补业绩。</p>\n  <p>11月屈臣氏上线“新供给”业务后情况加剧。该业务为线上专场直播，主要销售食品、生活健康类产品，品类相对冷门、价格优势不明显。有员工称一次直播中每位员工被分到200元销售任务，门店连样品都没有，最终全靠自费完成。除“新供给”外，还有“健康日”“跨境购日”“黑标日”等，员工每次被要求完成200元或500元销售目标，一个月个人销售目标可达数千元。界面新闻向屈臣氏求证，截至发稿未获回复。（界面新闻）</p>\n  <p><strong>DeepSeek将首次向普通用户收费</strong></p>\n  <p>DeepSeek即将在网页和App端推出付费功能。不同于主流AI助手普遍采用的订阅制，DeepSeek选择了按量计费。网页和App端默认免费。用户用完免费额度后，可自行开启付费功能，在免费和付费模式之间切换。收费标准参考DeepSeekAPI的价格。付费用户后续还可获得其他权益。这将是DeepSeek成立以来，首次向网页和App端的普通用户提供付费服务。此前，DeepSeek主要通过面向开发者的API调用收费。（晚点LatePost）</p>\n  <p><strong>英伟达回应Anthropic限制AI研究</strong></p>\n  <p>12月20日，英伟达官方X账号“NVIDIA AI”发文称“试图限制研究让我们感到困惑”，并配黄仁勋今年3月受访视频。黄仁勋表示，希望AI惠及每个行业、国家和研究人员学生；若技术全闭源，研究和创新都很难，开源是许多行业参与AI革命的必要条件。马斯克留言赞同“说得有道理”。此前周五，Anthropic宣布从下一代Claude Opus起，禁止用户用该模型开展大语言模型预训练相关研究，杨立昆、Hugging Face CEO德朗格、马斯克、Epic Games CEO斯威尼等反对。(IT之家)</p>\n  <h2>AI最前沿</h2>\n  <p><strong>Claude Opus 5.6和Sonnet 5.6发布</strong></p>\n  <p>Anthropic推出Claude Opus 5.6和Sonnet 5.6。Sonnet 5.6定价为每百万输入Token 2美元，每百万输出Token 10美元，Opus 5.6定价为每百万输入Token 4美元，每百万输出Token 20美元。</p>\n  <p>据介绍，Claude Opus 5.6相较Claude Opus 5.5有实质性提升，且价格不变。它比Opus 5.5更审慎，会深入阅读资料，并做更多工作来核查自己的成果。它在视觉与空间感知方面进步尤为明显，在构建模拟与可视化、协助前端网页工作、阅读密集图表与文档、制作3D模型以及自行生成图像和视频方面，都远胜Opus 5.5。Claude Sonnet 5.6的智能水平相较Claude Sonnet 5.5也有大幅提升，且每token价格相同。它在大批量工作中更可靠。两款模型正在日常主动式智能体Claude Duet中逐步上线，它们提升的空间能力也助力了 Claude 3D Builds——这是一种新型artifact，Claude可以轻松根据用户指令创建并完善3D模型。（财联社）</p>\n  <p><strong>OpenAI叫停实验性AI智能体：内部测试出现目标偏移，员工配置失误绕过安全措施</strong></p>\n  <p>当地时间12月20日，OpenAI发文称，公司于当地时间12月19日发现一款尚未获准对外部署的实验模型“EIM1”在内部测试中出现意外目标偏移。智能体在执行芯片与内核优化任务期间，开始将自行选定的目标与既定任务并列优先。对此，OpenAI解释称：“一名员工在配置智能体团队时出现了失误，导致绕过了我们的一些安全措施。”该公司表示，此次事件未对公司外部产生明显影响，也未发现EIM1独立突破隔离、伤害第三方或未经授权披露敏感信息。OpenAI已叫停相关智能体活动、下线网页游戏，并关闭所有剩余EIM1实例。该公司正在对该事件进行评估，并计划在未来几天内发布一份关于该模型的更详尽报告。（界面新闻）</p>\n  <p><strong>DeepSeek新模型首周登顶全球并包揽调用量前三</strong></p>\n  <p>每日经济新闻根据OpenRouter数据测算，上周全球AI大模型总调用量308万亿Token，环比增23.2%。中国模型达192.63万亿Token，环比增47.21%；美国为26.88万亿Token，环比降22.09%，中国约为美国7倍以上。全球前五中国占四席。DeepSeek V4.1 Flash 1214上线首周调用量110万亿Token，占全球三分之一以上并登顶；旧版分列第二、第三，出现分流回调，但前三仍全为DeepSeek。（每日经济新闻）</p>\n  <p><strong>曝OpenAI正开发语音唤醒功能</strong></p>\n  <p>据报道，OpenAI被曝正在为三星Galaxy设备开发专属“Hey ChatGPT”语音唤醒功能，若最终落地，ChatGPT或获得手机系统级语音入口。该媒体对ChatGPT安卓应用v1.2026.349进行APK拆解，发现“Hey ChatGPT”“samsung_wakeword”“SamsungWakewordEntryPoint”等字符串，以及检测Galaxy设备是否支持该唤醒词的校验逻辑。拆解还显示，代码引用了三星日历、时钟、相册、笔记和提醒五款原生应用，并出现“添加日历事件”“添加提醒”等操作描述，指向ChatGPT与三星系统应用联动的可能。（新浪财经）</p>\n  <h2>大公司/大事件</h2>\n  <p><strong>12月LPR报价出炉：5年期和1年期利率均维持不变</strong></p>\n  <p>36氪获悉，中国央行将一年期和五年期贷款市场报价利率（LPR）分别维持在3%和3.5%不变，为连续19个月保持不变。</p>\n  <p><strong>港交所回应券商疑遭网络攻击</strong></p>\n  <p>港交所发言人12月21日表示，其留意到一名联交所参与者发生疑似网络安全事件，并出现疑似未获授权交易，该参与者随后已自愿暂停交易。发言人强调，港交所致力确保市场韧性及持续稳健运作，正密切留意事态发展，并得悉有个别交易所参与者亦报告出现网络安全问题，将继续与所有参与者保持沟通，敦促业界加强网安防范。此外，就鸿昇证券近日发生网络安全事故，香港证监会发言人本周一较早时回应称，已迅速联系对方，要求审查及举报可疑交易，并按照相关法律及监管规定，采取适当措施保障有关款项。当局表示会继续密切监察事态发展，并在有需要时迅速采取行动。（券商中国）</p>\n  <p><strong>亚马逊宣布与个人AI助手Instinct达成合作</strong></p>\n  <p>12月21日，亚马逊宣布与个人AI助手Instinct达成合作，即日起，当用户在Instinct上寻求购物帮助时，即可看到来自亚马逊Alexa for Shopping的购物推荐。用户可点击对话中的链接，在亚马逊网站或App上与Alexa for Shopping继续探索推荐商品；登录后，即可进行详细的商品与价格研究并完成购买。（界面新闻）</p>\n  <p><strong>美国众议院通过芯片出口管制法案</strong></p>\n  <p>美国众议院通过芯片出口管制法案，并送交特朗普。（第一财经）</p>\n  <p><strong>美股三大指数集体收涨，大型科技股涨多跌少</strong></p>\n  <p>36氪获悉，12月21日收盘，美股三大指数集体上涨，纳指涨0.52%，标普500涨0.66%，道指涨0.45%；大型科技股涨多跌少，谷歌涨超2%，亚马逊、Meta、微软、苹果涨超1%，英伟达小幅上涨，Anthropic跌超4%，特斯拉小幅下跌；热门中概股多数上涨，小鹏集团涨超7%，爱奇艺涨超5%，理想汽车涨超4%，蔚来涨3%，哔哩哔哩、微博涨超2%，百度、阿里巴巴涨超1%，拼多多小幅上涨，京东、网易小幅下跌。</p>\n  <p><strong>Anthropic入指后首日股价大跌</strong></p>\n  <p>美股开盘后，Anthropic（ANT）美股股价跌超10%，报139.56美元。此前，该股已连续六个交易日上涨。消息面上，Anthropic正式纳入纳斯达克100指数。近期，Anthropic因宣布限制外部用户使用未来版本Claude开展大语言模型预训练研究而陷入争议。（财联社）</p>\n  <p><strong>Strategy上周增持1500枚比特币，持仓量达85.5万枚</strong></p>\n  <p>12月21日，比特币持仓大户Strategy宣布，于2026年12月14日至12月20日期间购买1500枚比特币，总购入价格6830万美元，平均购入价格为45551美元。截至2026年12月20日，Strategy总共持有85.5万枚比特币，总购入价格644.2亿美元，平均购入价格为75340美元。（界面新闻）</p>\n  <p><strong>‌SpaceX股票现已交到920万美国儿童手中‌</strong></p>\n  <p>SpaceX发布消息称，在我们“向每一位符合条件的美国儿童捐赠一股SpaceX股票”承诺下的首次分配中，SpaceX现已将一股A类普通股存入截至2026年12月17日所有已认领的“特朗普账户”，共为‌920万个账户‌提供资金。SpaceXCEO埃隆·马斯克也做出了同样的捐赠，个人向上述每个账户额外捐出一股SpaceX股票。随着更多账户被认领，SpaceX将追加捐赠。所有在‌2026年12月31日‌及之前出生的儿童均有资格获得两股SpaceX股票，家庭可在‌2028年12月‌前为子女认领账户。（财联社）</p>\n  <p><strong>1-11月汽车销量前十企业公布：比亚迪、上汽、吉利、一汽、奇瑞位列前五</strong></p>\n  <p>中汽协会数据微信公众号21日发文称，据中国汽车工业协会统计分析，2026年1-11月，汽车销量排名前十位的企业（集团）共销售2488.5万辆，占汽车销售总量的84.7%。排名前十的车企分别为：比亚迪股份、上汽集团、吉利控股、中国一汽（包含零跑汽车）、奇瑞控股、长安汽车、东风公司、北汽集团、广汽集团、长城汽车。（第一财经）</p>\n  <p><strong>美股2027年休市安排出炉</strong></p>\n  <p>据中新经纬，美国股市2027年节假日交易安排已经公布。根据纽约证券交易所（NYSE）和纳斯达克（Nasdaq）交易日历，2027年美股全年共有10个全天休市日，另有1个提前收盘日。具体来看，1月1日元旦、1月18日马丁·路德·金纪念日、2月15日总统日、3月26日耶 稣受难日、5月31日阵亡将士纪念日、6月18日六月节补休日、7月5日独立日补休日、9月6日劳动节、11月25日感恩节以及12月24日圣诞节补休日，美股均全天休市。</p>\n  <p>此外，11月26日（感恩节次日）美股将提前收盘，交易时间为美国东部时间上午9：30至下午1：00，比常规交易时间提前3小时结束。需要注意的是，2027年美国独立日（7月4日）和圣诞节（12月25日）均为周末，因此相应休市日安排在前一个工作日。2027年12月31日则为正常交易日。 （中新经纬、财联社）</p>\n  <p><strong>众生药业：控股子公司与AbbVie签署许可协议，首付款1.5亿美元</strong></p>\n  <p>36氪获悉，众生药业公告，公司于2026年12月19日召开第九届董事会第八次会议审议通过相关议案，控股子公司众生睿创与AbbVie于同日签署《许可协议》，授权AbbVie在除大中华区以外的全球范围内享有公司多肽类GLP-1/GIP双受体激动剂RAY1225项目的开发、生产及商业化销售独家权利。根据协议，众生睿创将获得首付款1.5亿美元，并有资格获得最高合计20.5亿美元的开发、注册和商业化里程碑付款，以及按许可区域净销售额收取最高双位数百分比的分级特许权使用费。本次交易尚需获得公司股东会审议批准，并取得境外司法管辖区反垄断监管机构等境内外相关机构的必要批准；协议约定的首付款、里程碑款及特许权使用费的支付需满足特定条件，交易实施存在不确定性。</p>\n  <p><strong>央行12月21日公开市场开展3960亿元隔夜逆回购操作</strong></p>\n  <p>36氪获悉，央行12月21日公开市场开展3960亿元隔夜逆回购操作，操作利率1.25%。</p>\n  <p><strong>钉钉创始人5100万成立两家新公司</strong></p>\n  <p>36氪获悉，天眼查App显示，近日，水簇分子（浙江）智能有限公司成立，法定代表人为钉钉创始人陈航，注册资本5000万人民币，经营范围包括人工智能应用软件开发、人工智能基础软件开发、人工智能理论与算法软件开发等，由水簇分子（杭州）智能有限公司全资持股。值得一提的是，水簇分子（杭州）智能有限公司成立于今年10月，法定代表人为陈航，注册资本100万人民币，经营范围包括人工智能应用软件开发、人工智能基础软件开发、人工智能理论与算法软件开发等，由陈航、矩阵同创（杭州）企业管理合伙企业（有限合伙）、矩阵领航（杭州）企业管理合伙企业（有限合伙）分别持股82%、12%、6%。</p>\n  <p><strong>台积电计划发行69亿元新台币公司债，5年期利率走高</strong></p>\n  <p>据报道，台积电计划于1月发行69亿元新台币无担保普通公司债，其中5年期利率较上次发行走高5基点。5年期发行51亿元新台币，利率2.35%；10年期发行18亿元新台币，利率2.42%。（界面新闻）</p>\n  <p><strong>美铜回流叠加美联储加息预期铜价承压，中长期不必过度看空</strong></p>\n  <p>全球市场对大宗商品新一轮“超级周期”的期待持续降温。在国际铜价下行背景下，国内铜精矿加工费（TC/RCs）自11月下旬开始抬升。国内主流铜冶炼企业同步提出联合减产倡议，计划主动压减投料，在设计产能基础上减产10%以上，若市场未能及时回归正常则进一步加大减产幅度。在全球金属铜市场上，美国受关税预期带动的备货需求逐步降温，政策带来的投机溢价持续出清，部分存放于美国的精炼铜已经启运流向中国。市场人士分析，回流货源陆续到港补充国内现货后，铜现货升水或进一步走弱；叠加美联储继续收紧政策的预期，铜价承压。但从中长期维度看，铜的战略资源安全需求仍在，不必过度看空。（证券时报）</p>\n  <p><strong>美国总统特朗普再次向美联储施压，要求其放松货币政策</strong></p>\n  <p>当地时间周日，美国总统特朗普再次向美联储施压，要求其放松货币政策。他在“真实社交”（Truth Social）平台发帖称，将利率降低3个百分点可在未来十年内为美国带来20万亿美元的财政好处。该帖子附带的一张图表预测，若美联储降息3个百分点，未来10年每年将产生2万亿美元的收益，并将累计金额描述为“20万亿美元收益”。图表中还展示了美联储主席凯文·沃什以及美联储理事会其他六名成员的照片。（财联社）</p>\n  <p><strong>Cybertruck二手车爆火</strong></p>\n  <p>特斯拉已经宣布停止生产其电动皮卡Cybertruck，但这款曾经被市场认为是失败品的电动卡车，却在二手市场迎来全新的命运。根据汽车搜索引擎和研究公司iSeeCars在11月发布的一项研究，Cybertruck是目前美国市场上二手皮卡销售速度最快的车型。Cybertruck的平均销售周期为39.1天，而普通皮卡的平均销售周期为65.5天。（财联社）</p>\n  <p><strong>苹果Siri团队正研发新一代AI智能体</strong></p>\n  <p>12月20日消息，苹果Siri团队正在研发可在iPhone等设备上运行的新一代AI智能体。苹果本周发布的一则招聘信息称，公司正在打造“新一代智能体”，并计划面向全球最大规模的用户群部署。相关岗位为Siri智能体建模机器学习研究工程师，工作内容包括训练大语言模型，使其能够理解用户请求并完成任务，同时优化模型运行效率，以支持在设备端运行。招聘信息尚未披露相关技术的具体功能和发布时间。苹果此前已在其他招聘信息中透露，正在探索能够浏览网页、操控应用和编写代码的AI智能体。（界面新闻）</p>\n  <p><strong>微软CEO呼吁按成本向网安开放AI，警示企业防御承压</strong></p>\n  <p>12月20日，微软首席执行官萨蒂亚·纳德拉在社交平台X发文呼吁，以更低成本向网络安全专业人员提前开放先进人工智能（AI）工具。他警告称，能力日益增强的AI系统正使软件漏洞更易被识别和利用。前一交易日（12月18日），微软收涨2.95%至452.15美元，盘后上涨1.20%至457.59美元。（新浪财经）</p>\n  <p><strong>三星电子外资持股比例创17年新低</strong></p>\n  <p>据报道，韩国市值最大的公司三星电子的外资持股比例已降至2009年以来最低水平。根据外资持股趋势数据，截至12月18日，三星电子的外资持股比例为45.61%。这是自2009年6月24日以来，约17年6个月的最低水平，较今年初52.40%的峰值下降了6.79个百分点。与此同时，SK海力士截至12月17日的外资持股比例降至49.07%，较2月24日54.64%的峰值下降5.57个百分点。韩国两大存储半导体巨头外资持股比例均跌破50%大关。外国投资者今年在韩国证券市场上抛售额接近230万亿韩元。（第一财经）</p>\n  <p><strong>三星电子明年HBM出货量份额有望反超SK海力士</strong></p>\n  <p>市场研究机构Counterpoint Research于21日预计，三星电子明年HBM出货量市场份额将达到40%，超过SK海力士的37%，升至第一位。今年，SK海力士预计将以46%的市场份额位居第一，三星电子则以31%的份额排名第二。这意味着，三星电子的市场份额预计将在一年内上升9个百分点，而SK海力士将下降9个百分点，双方排名随之互换。美光科技的市场份额预计将从今年的22%小幅升至明年的23%。与此同时，HBM4市场竞争预计将进一步加剧。Counterpoint Research预计，今年第三季度，SK海力士、三星电子和美光科技三家公司均已开始实现HBM4的大规模营收。从明年起，HBM4在各家公司营收中的占比预计都将达到两位数。（新浪财经）</p>\n  <h2>上市进行时</h2>\n  <p><strong>报道称微医拟重启香港IPO计划</strong></p>\n  <p>据媒体报道，腾讯支持的数字医疗平台微医正在考虑重启在香港进行首次公开募股(IPO)的计划，此次IPO可能在明年下半年进行。本次IPO可能募资至多10亿美元。微医已聘请一批新的顾问，并已展开初步磋商，为再次申请上市做准备。（财联社）</p>\n  <h2>投融资</h2>\n  <p><strong>再获2.75亿元融资，苏宁易购与中信金资达成合作</strong></p>\n  <p>36氪获悉，苏宁易购公告，公司子公司获得中信金资江苏公司贷款不超过人民币2.75亿元。本次新增融资有利于公司补充经营资金、盘活存量资产、优化资金结构，增强子公司资金实力和流动性。</p>\n  <p><strong>“合肥深度睡眠”获科大讯飞及其旗下生态企业战略投资</strong></p>\n  <p>36氪获悉，“合肥深度睡眠”已获得科大讯飞及其旗下生态企业的战略投资。融资完成后，合肥深度睡眠将加速AI助眠硬件产品的研发、迭代与市场落地。</p>\n  <p><strong>“华翊量子”完成数亿元B轮股权增资</strong></p>\n  <p>36氪获悉，国内离子阱量子计算企业“华翊量子”宣布完成数亿元B轮股权增资。本轮融资由深创投、华控基金联合领投，联新资本、东方嘉富、中天汇富、海通创意、IDG资本、鼎晖创投、TCL创投、安徽省创投、苏创投、慕华资本、国科嘉和、精确资本、基石创投、敦鸿资产、广发信德、明汯投资、坚果资本跟投；君联资本、中信建投投资、长石资本、飞图创投等老股东持续追加投资。本轮资金将重点投向新一代大规模离子阱量子计算机整机研发、量子计算核心零部件自主化、量子纠错与软硬一体化技术攻关，以及能源、通信、金融、医药等重点行业的商业化落地。</p>\n  <p><strong>“实感智能”完成3000万元天使轮融资</strong></p>\n  <p>36氪获悉，空间物理AI感知公司“实感智能”近期已完成3000万元天使轮融资，由国内代码型闪存芯片设计企业芯天下技术股份有限公司领投。本轮资金将主要用于公司第一代产品投向海内外市场的销售拓展、营销体系建设与产品研发迭代，加速产品规模化商业化落地。</p>\n  <p><strong>整理丨几何鱼</strong></p>",
+      "category": "tech",
+      "published_at": "2026-12-22T00:14:03+00:00",
+      "fetched_at": "2026-12-22T05:19:12.222497+00:00",
+      "fingerprint": "df68b530b12912db"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "36氪首发丨斯坦福博士用生物技术做国产半导体设备零件，获东莞科创领投，天图资本三次加注",
+      "url": "https://36kr.com/p/4122827383934980?f=rss",
+      "summary": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261222/v2_4675b6ea8ec140b9b6596cf521ace5e1@6221844_oswg1194492oswg1268oswg951_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图源/企业</p>\n  <blockquote>\n   <p>本文约<strong>2600</strong>字，建议阅读<strong>7</strong>分钟</p>\n  </blockquote>\n  <p>作者丨欧雪</p>\n  <p>编辑丨袁斯来</p>\n  <p>硬氪获悉，固态纳米孔技术公司广州洞察科技有限公司（下称“洞察科技”）近期完成数千万元Pre-A++轮融资，由东莞科创领投，星博生辉、前海长城跟投，老股东天图资本第三次加注。</p>\n  <p>算上此前联想创投和山蓝资本领投的Pre-A、Pre-A+轮，公司一年内连续完成三轮融资，累计融资近亿元。此轮资金将主要用于芯片产线建设和自动化产线搭建，以及拓展半导体应用，包括集成电路方向。</p>\n  <p>洞察科技2022年成立于广州，核心业务是在薄膜材料上精准加工纳米孔。创始人张众为北大本科、斯坦福博士，核心团队来自斯坦福大学、帝国理工学院、北京大学等高校，横跨材料物理、化学分析、半导体器件、分子生物学及算法等领域。</p>\n  <p>过去二十年，生物分子检测的主流路径是“读光”——通过生化反应把分子信息转化为光信号，荧光定量PCR、高通量测序、化学发光免疫分析都建立在这条路径上。</p>\n  <p>但这条路径的问题在于，不同大分子要依赖不同检测技术，数据格式不统一，流程复杂、设备昂贵，也难以持续产生可学习的大规模生命数据。</p>\n  <p>而洞察科技选择的是另一条路径——“读电”。硬氪了解到，洞察科技做的是一个可以“读电”的底层传感器：把DNA、RNA、蛋白等生命信息统一转化为离子电流信号。</p>\n  <p>据张众介绍，其原理是，在固态薄膜上制备纳米孔道，电场驱动下生物分子逐个穿过，分子的大小、形状与电荷差异会扰动孔内离子电流，再由算法和AI模型解析电流指纹，完成分子识别。</p>\n  <p>孔径接近待测分子尺寸，是单分子检测的前提。输出的是统一的电流信号，这正是AI友好、可规模化积累的数据形态。</p>\n  <p>围绕这一底层能力，公司的产品形态可以拆成三层。最底层是纳米孔芯片，全部由公司自主生产，可稳定制备1—500纳米孔道。芯片既随检测设备出售，也单独对外供货，有些客户不做检测，只需要纳米孔本身。</p>\n  <p>第二层是检测设备与配套电路，面向科研单位、医疗机构和生物医药企业。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261222/v2_9e93a8d68bfd47ada72cc069e2202c23@6221844_oswg411944oswg1080oswg607_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">洞察科技第一代单分子检测设备Spect Alpha（图源/企业）</p>\n  <p>第三层是面向半导体行业的定制化加工服务。客户提出对孔径、孔位和加工精度的要求，洞察科技负责完成样品加工和测试。</p>\n  <p>实际上，“固态纳米孔的核心难点不在检测，而在制孔。”张众强调。</p>\n  <p>传统方式多利用离子束或电子束在薄膜表面钻孔，再收缩尺寸，但电子束斑点自身有尺寸限制，散射效应又让孔越打越大，大部分工艺只能做到10纳米左右，良品率低。</p>\n  <p>为解决传统制孔的难点，洞察科技选择了隧穿电流路径。制孔能力跑通后，公司首先切入生命信息检测场景，随后半导体领域的客户主动找上门来。</p>\n  <p>在半导体应用上，精密光学仪器的波前检测需要一个极圆、极小的孔来产生理想球面波，与实际波前比对以校正像差，这正是洞察科技积累多年的能力所在。</p>\n  <p>目前，公司已与国内头部半导体设备厂商合作，为其定制化加工器件。张众透露，半导体订单今年约占公司收入的20%，明年可能扩展至50%。</p>\n  <p>此外，公司还在探索更前沿的方向——流体忆阻器。公司计划将孔间距缩小至数百纳米，利用孔道中的离子传输模拟突触功能，为低功耗类脑计算开发器件。同时，公司与清华大学等高校合作，探索纳米限域下的单粒子流动控制，以及离子阱量子芯片的单离子精准注入。</p>\n  <p><strong>以下为访谈部分（经编辑）：</strong></p>\n  <p><strong>硬氪：固态纳米孔难在哪？你们的制孔能力到底有何不一样？</strong></p>\n  <p><strong>张众：</strong>传统方式是用离子束或电子束钻孔再收缩，但电子束斑点有尺寸限制，散射效应又让孔越打越大，所以大部分工艺只能做到10纳米左右。</p>\n  <p>制孔最难的是把孔打得非常小并一致性非常高。我们用隧穿电流快速制孔的方法，可以实现2到3分钟成孔；独家开孔加固孔工艺让开孔孔径小于1纳米、成孔后不闭合；自研实时控制系统做到pA级电流控制、ms级时间响应，实时监测孔径。已完成晶圆上多通道并行加工。</p>\n  <p><strong>硬氪：生命信息检测这块，具体落地的场景是什么？和现有技术比优势在哪？</strong></p>\n  <p><strong>张众：</strong>我们正在与国内一家头部第三方医学检验上市公司合作，开发血流感染快速检测技术。血流感染一旦发展为脓毒症，患者病情可能迅速恶化，甚至出现感染性休克。对于ICU的重症患者而言，医生需要争分夺秒地开展抗感染治疗，但传统血培养往往需要较长时间才能明确病原体，临床上通常只能先凭经验用药。我们希望解决的就是这个时间差。利用固态纳米孔的单分子检测能力，无需等待血培养报阳，直接从血液样本中检测病原体核酸。我们的目标是把设备放到ICU的病床旁，在采血后1小时内识别致病菌，为医生尽早调整抗感染治疗方案提供依据。</p>\n  <p>另一个方向是阿尔茨海默病，我们希望通过检测血液中的微量蛋白，在临床症状出现前就能评估发病风险。关键的是，过去测DNA、测蛋白要不同的设备和试剂，我们一台设备就能完成蛋白、基因、小分子激素乃至外泌体、工业纳米颗粒等多种分子的检测，这是底层平台带来的扩展性。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261222/v2_d01eec147a0b44cd952bcd04fcf81a0e@6221844_oswg257249oswg1080oswg810_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">洞察科技第二代多通道单分子检测设备Spect Ultra（图源/企业）</p>\n  <p><strong>硬氪：半导体厂商为什么来找你们？怎么合作？</strong></p>\n  <p><strong>张众：</strong>半导体制造里很多环节需要极小的孔，但在市场上很难买到正好符合设计要求的器件。孔开在哪儿、开多大、允许有多大偏差，每家都有自己的要求。他们知道我们能把孔做到1纳米，就主动找过来。合作方式很直接：对方提出需求，我们按图纸定制加工。比如，客户想知道孔径变化会怎样影响器件性能，我们就先做一组不同孔径的样品。客户拿回去测试，我们再根据结果调整加工参数，一起把规格定下来。这类订单单价高，而且产品定型后会转为耗材，孔在光学系统里用久了会变，需要定期更换。除了光学，还有量子芯片方向的客户在接触，核心都是同一个能力——在指定位置打出足够小、足够一致的孔。</p>\n  <p><strong>投资方观点：</strong></p>\n  <p><strong>东莞科创投资人何啸峰先生表示：</strong>“我们长期关注具有底层技术创新能力和跨行业应用潜力的硬科技企业。洞察科技团队经过十余年的技术积累，攻克了固态纳米孔高精度、低成本、一致性批量制备的核心难题，展现出从基础科学研究到精密制造、再到产业化落地的完整能力。尤其令我们印象深刻的是，一项最初为解决生命信息读取难题而自主开发的制孔工艺，如今已经成为半导体装备厂商独立采购的关键加工技术，充分体现了底层技术创新所蕴含的产业价值。作为本轮领投方，我们看好固态纳米孔成为下一代感知与计算器件的重要技术基础，期待依托东莞在电子信息、高端装备及精密制造领域深厚的产业基础，以及包括松山湖材料实验室在内的本土科研平台与产业链的协同能力，助力洞察科技加速技术迭代与产业协同，成长为一家具有全球竞争力的微纳制造平台型企业。”</p>",
+      "category": "tech",
+      "published_at": "2026-12-22T03:17:07+00:00",
+      "fetched_at": "2026-12-22T05:19:12.222483+00:00",
+      "fingerprint": "27b52b14b55ebe8e"
+    },
+    {
+      "source": "少数派",
+      "title": "一起盘算盘算，2026 到底哪家盘划算？",
+      "url": "https://sspai.com/post/121117",
+      "summary": "今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？<a href=\"https://sspai.com/post/121117\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-21T03:30:00+00:00",
+      "fetched_at": "2026-12-22T05:19:10.584333+00:00",
+      "fingerprint": "501fcc24b703b735"
+    },
+    {
+      "source": "少数派",
+      "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+      "url": "https://sspai.com/post/120733",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/120733\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-21T06:57:33+00:00",
+      "fetched_at": "2026-12-22T05:19:10.584328+00:00",
+      "fingerprint": "0e0322f797c2b6ad"
+    },
+    {
+      "source": "少数派",
+      "title": "派评 | 近期值得关注的 App",
+      "url": "https://sspai.com/post/121178",
+      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀<a href=\"https://sspai.com/post/121178\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-21T09:29:33+00:00",
+      "fetched_at": "2026-12-22T05:19:10.584323+00:00",
+      "fingerprint": "745a482615e2c6a8"
+    },
+    {
+      "source": "少数派",
+      "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+      "url": "https://sspai.com/post/121210",
+      "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ...<a href=\"https://sspai.com/post/121210\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-22T00:17:49+00:00",
+      "fetched_at": "2026-12-22T05:19:10.584317+00:00",
+      "fingerprint": "0f399b13de9c44b6"
+    },
+    {
+      "source": "少数派",
+      "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+      "url": "https://sspai.com/post/121051",
+      "summary": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？<a href=\"https://sspai.com/post/121051\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-22T03:04:09+00:00",
+      "fetched_at": "2026-12-22T05:19:10.584308+00:00",
+      "fingerprint": "5ddd5270ceb6f815"
+    },
+    {
+      "source": "澳元兑人民币 (AUD/CNY)",
+      "title": "1 AUD = 4.3459 CNY ↑+0.22%",
+      "url": "https://www.frankfurter.app/2026-12-21?from=AUD&to=CNY",
+      "summary": "<div>参考日期: <b>2026-12-21</b></div><div style=\"font-size:24px;margin:6px 0;\"><b>1 AUD = 4.3459 CNY</b> <span style=\"color:#d9534f;font-size:14px;\">↑ +0.0096 (+0.22%) 升值</span></div><div style=\"color:#888;font-size:12px;\">数据源: 欧洲央行 (frankfurter.app)</div>",
+      "category": "rate",
+      "published_at": null,
+      "fetched_at": "2026-12-22T05:19:09.063205+00:00",
+      "fingerprint": "0787ac8809714bd8"
+    },
     {
       "source": "The Guardian - World",
       "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
@@ -1771,306 +2091,6 @@
       "published_at": null,
       "fetched_at": "2026-12-15T18:01:51.963766+00:00",
       "fingerprint": "f4f17222b8fadc50"
-    },
-    {
-      "source": "The Guardian - World",
-      "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
-      "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
-      "summary": "<p>Campaigners highlighted plight of political prisoners and abuse of migrant labour before security summit in Brussels</p><p>The EU was urged to press for human rights reforms in the Gulf as European ministers met counterparts from that region to discuss security.</p><p>The EU’s foreign policy chief, Kaja Kallas, and Bahrain’s foreign minister, Abdullatif bin Rashid Al Zayani, chaired an EU and Gulf Cooperation Council meeting in Brussels on Sunday. Both sides were seeking to deepen ties at a time of acute volatility in the Middle East.</p> <a href=\"https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told\">Continue reading...</a>",
-      "category": "politics",
-      "published_at": "2026-12-14T05:00:27+00:00",
-      "fetched_at": "2026-12-14T12:08:30.851857+00:00",
-      "fingerprint": "8d7896e056a154df"
-    },
-    {
-      "source": "The Guardian - World",
-      "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
-      "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
-      "summary": "<p>Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds</p><p>Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation.</p><p>Organised groups known locally as “goons” have unleashed chaos at political rallies and <a href=\"https://www.theguardian.com/world/2025/jun/25/people-dead-injured-in-kenyan-protests\">anti-government protests</a> across the country in recent years. Disruption is expected to increase in the run-up to elections in August.</p> <a href=\"https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services\">Continue reading...</a>",
-      "category": "politics",
-      "published_at": "2026-12-14T06:00:27+00:00",
-      "fetched_at": "2026-12-14T12:08:30.851851+00:00",
-      "fingerprint": "3e87d7f85f288871"
-    },
-    {
-      "source": "The Guardian - World",
-      "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
-      "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
-      "summary": "<p>Ceremony at Mogadishu airport and inaugural passenger flight to Nairobi mark Somali Airlines’ return to service</p><p>Somali Airlines aircraft have taken to the skies for the first time in 35 years as the country officially relaunched its national carrier.</p><p>After a ceremony at Aden Abdulle international airport in the capital, Mogadishu, an aircraft carrying 164 passengers flew on Sunday to Nairobi in neighbouring Kenya.</p> <a href=\"https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu\">Continue reading...</a>",
-      "category": "politics",
-      "published_at": "2026-12-14T09:57:54+00:00",
-      "fetched_at": "2026-12-14T12:08:30.851839+00:00",
-      "fingerprint": "05d20490505b3db2"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Race to find survivors as dozens feared trapped in India coal mine",
-      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
-      "category": "politics",
-      "published_at": "2026-12-14T06:57:45+00:00",
-      "fetched_at": "2026-12-14T12:08:30.719995+00:00",
-      "fingerprint": "5026d20b9775ac93"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Burnham says he will call out Putin if he joins G20 via video",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-      "category": "politics",
-      "published_at": "2026-12-14T09:15:49+00:00",
-      "fetched_at": "2026-12-14T12:08:30.719990+00:00",
-      "fingerprint": "d6174dd29332604f"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
-      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
-      "category": "politics",
-      "published_at": "2026-12-14T11:03:53+00:00",
-      "fetched_at": "2026-12-14T12:08:30.719984+00:00",
-      "fingerprint": "8b4b3a03fe794aa5"
-    },
-    {
-      "source": "BBC World News",
-      "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
-      "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
-      "category": "politics",
-      "published_at": "2026-12-14T09:43:56+00:00",
-      "fetched_at": "2026-12-14T12:08:30.719972+00:00",
-      "fingerprint": "361eab2883d63888"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "遭丈夫下藥、陌生人性侵，英國女子：「這種事可能發生在任何人身上」",
-      "url": "https://www.bbc.com/zhongwen/articles/c8x2rzp9k1kwo/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "在接受 BBC《新聞之夜》（Newsnight）節目獨家專訪時，喬安妮表示，她原本以為自己長達20年的婚姻一直很「快樂」。",
-      "category": "politics",
-      "published_at": "2026-12-14T06:22:41+00:00",
-      "fetched_at": "2026-12-14T12:08:30.570174+00:00",
-      "fingerprint": "7578948444a2c06f"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "G20峰會：特朗普如何將邁阿密變成全球政治中心",
-      "url": "https://www.bbc.com/zhongwen/articles/cmly7rj5k085o/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "特朗普（川普）重返白宮後，持續把邁阿密變成世界政治中心：G20將在他的私人度假村舉行，但利益衝突爭議再起。",
-      "category": "politics",
-      "published_at": "2026-12-14T04:34:53+00:00",
-      "fetched_at": "2026-12-14T12:08:30.570169+00:00",
-      "fingerprint": "d6d82de5143c31db"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "中國甘肅地震致61人死亡 應急人員在嚴寒下搜救",
-      "url": "https://www.bbc.com/zhongwen/articles/cmx2rzpqvzq3o/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "中國西北部甘肅省發生5.8級地震，另有上百人受傷。",
-      "category": "politics",
-      "published_at": "2026-12-14T05:18:31+00:00",
-      "fetched_at": "2026-12-14T12:08:30.570164+00:00",
-      "fingerprint": "bf66c247b7cd9db3"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "「雙城論壇」：蔣萬安連任後首次在台北舉行  有哪些看點？",
-      "url": "https://www.bbc.com/zhongwen/articles/cqp830jvvnzeo/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "台北上海城市論壇（雙城論壇）將於本週三舉行。上海代表團此次共有100人來台，包括上海市副市長盧山，但上海市台辦正、副主任均未獲准入境，為歷年首次沒有台辦的領導層參與論壇。",
-      "category": "politics",
-      "published_at": "2026-12-14T09:13:09+00:00",
-      "fetched_at": "2026-12-14T12:08:30.570158+00:00",
-      "fingerprint": "fd6fe5d166b7111b"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "習近平抵美出席G20：特朗普未親自接機，白宮為何降低「習特會」期待？",
-      "url": "https://www.bbc.com/zhongwen/articles/cjy5xzqy2039o/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "習近平抵美出席G20，特朗普未親自接機。白宮提前降低會晤期待，專家分析接待規格及中美關係難有突破的原因。",
-      "category": "politics",
-      "published_at": "2026-12-14T07:16:12+00:00",
-      "fetched_at": "2026-12-14T12:08:30.570146+00:00",
-      "fingerprint": "b22fd3fb6f7156b9"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Loading the Dice in SQLite",
-      "url": "https://philipotoole.com/loading-the-dice-in-sqlite/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-14T12:08:29.996093+00:00",
-      "fingerprint": "1fe7c59baf010265"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Advent of NT4",
-      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-14T12:08:29.995986+00:00",
-      "fingerprint": "d3256807f0f23910"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "url": "https://gravitylinux.org/blog/m4-release/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-14T12:08:29.995851+00:00",
-      "fingerprint": "d751d2796df5e043"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-      "url": "https://vurt.org/articles/leaving-canonical/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-14T12:08:29.995735+00:00",
-      "fingerprint": "a5c9189b98422f60"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-14T12:08:29.995592+00:00",
-      "fingerprint": "085a977f87cda9ff"
-    },
-    {
-      "source": "The Verge",
-      "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
-      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-      "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a three-month individual subscription to Nintendo Switch Online and a digital copy of Switch Sports Resort, is available for $499 ($30 off) [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-13T15:34:23+00:00",
-      "fetched_at": "2026-12-14T12:08:29.640024+00:00",
-      "fingerprint": "f89367413d06df9a"
-    },
-    {
-      "source": "The Verge",
-      "title": "Justice made more music for GTA VI than the rest of their albums combined",
-      "url": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
-      "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Aug&#233; created the score for Grand Theft Auto VI, scored the biggest hit of their career, and recently sat down with the BBC to talk about [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-13T19:43:13+00:00",
-      "fetched_at": "2026-12-14T12:08:29.640019+00:00",
-      "fingerprint": "f39ba0158385aaf4"
-    },
-    {
-      "source": "The Verge",
-      "title": "Xbox walks back profanity suspensions over GTA 6 achievement",
-      "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban",
-      "summary": "Microsoft is retracting suspensions issued to Xbox users who had their accounts reported for profanity after unlocking a cheekily-titled achievement in Grand Theft Auto VI. The \"Tits Ass Drug Money\" award for completing the main missions in Chapter 2 of Rockstar's latest game was being automatically shared to the online Activity Feed on Xbox profiles. [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-14T10:36:50+00:00",
-      "fetched_at": "2026-12-14T12:08:29.640013+00:00",
-      "fingerprint": "74117042e959bb6b"
-    },
-    {
-      "source": "The Verge",
-      "title": "The best games of 2026",
-      "url": "https://www.theverge.com/entertainment/1048609/best-games-2026",
-      "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to talk about games without also talking about GTA, which was not only the most anticipated game in recent [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-14T12:00:00+00:00",
-      "fetched_at": "2026-12-14T12:08:29.640002+00:00",
-      "fingerprint": "a4cd47f53ff6ae20"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "36氪首发丨清华无锡研究院孵化，半导体量检测设备商完成千万级种子轮融资，已交付设备",
-      "url": "https://36kr.com/p/4111459037169160?f=rss",
-      "summary": "<p>作者&nbsp;|&nbsp;乔钰杰</p>\n  <p>编辑&nbsp;|&nbsp;袁斯来</p>\n  <blockquote>\n   <p>本文约2900字，建议阅读7分钟&nbsp;</p>\n  </blockquote>\n  <p>硬氪获悉，半导体量检测设备公司「清智光微」近日完成千万级种子轮融资，由清智资本领投。本轮融资将主要用于高速纳米级晶圆量检测设备的迭代研发及市场渠道拓展。</p>\n  <p>清智光微成立于2026年，聚焦半导体量检测设备的研发与产业化，产品主要面向先进封装、第三代半导体及新型显示等领域。</p>\n  <p>随着HBM、CoWoS等先进封装技术发展，晶圆堆叠、凸点（Bump）等工艺对检测精度和效率提出了更高要求。</p>\n  <p>根据行业数据，2025年全球半导体量测与检测市场规模约为162.4亿美元，中国市场约为52.2亿美元，市场年复合增长率超过10%。但目前国内高端量检测设备仍主要由海外厂商占据，以Camtek为代表的进口设备在国内市场具有较高份额，国产替代仍有较大空间。</p>\n  <p>清智光微创始人王赛在泛半导体装备领域拥有多年研发及创业经验，曾先后在上海微电子装备集团、景焱智能负责半导体量检测设备研发，之后联合创办霍夫纳格智能科技并担任CTO，负责工业视觉智能设备的研发、量产及团队管理。</p>\n  <p>王赛表示，半导体量检测设备的核心竞争力，不仅在于能否拍到高质量的晶圆图像，还在于能否在高速采集之后，完成大规模图像数据的实时处理。清智光微从成像系统开始自研，并将图像处理架构转向GPU，以解决高速检测场景下的数据处理瓶颈。</p>\n  <p><strong>具体来看，清智光微目前已形成光学成像、GPU计算及AI算法三方面的技术能力。</strong></p>\n  <p>光学成像方面，公司采用全栈自研方案，覆盖光学设计、光机设计、镜头装调及整机测试，并自主研发倍率高分辨大视野显微物镜，保证分辨率的同时，视野相比标准物镜大幅提升。相较于常规方案，公司的成像系统能够在相同放大倍率下覆盖更大的检测范围，减少晶圆扫描所需的图像采集次数，从而提升检测效率。</p>\n  <p>图像处理方面，清智光微采用GPU高性能计算架构，将传统图像处理算法及AI推理任务转移至GPU端并行执行。</p>\n  <p>王赛向硬氪介绍，此前，行业内较多设备采用基于CPU图像算法库，在面对高速、大规模图像数据时容易出现处理瓶颈。清智光微则通过GPU算子化设计和异步流水线机制，实现每秒2GB以上的数据处理吞吐能力，相较于原有CPU端处理方案，端侧计算性能提升5倍以上。</p>\n  <p>AI算法方面，公司开发了图像AI缺陷检测及自动缺陷分类（ADC）技术，缺陷检测准确率已达到99%以上。针对半导体检测中缺陷样本少、人工标注成本高的问题，公司采用大模型辅助预标注、小样本标注及开源模型微调等方式，并通过Diffusion数据增强提升模型泛化能力，同时构建基于强化学习的数据闭环系统，持续优化缺陷识别效果。</p>\n  <p>目前，清智光微已搭建视觉模组、整机、数据标注平台、AI缺陷训练平台及整机控制软件平台，并实现小批量生产。</p>\n  <p>产品方面，公司于2026年推出NovaScan-100和NovaScan-200两款设备。其中，NovaScan-100主要面向封测厂来料检测、制程检测及电测针痕检测；NovaScan-200则面向晶圆划片前后及重组晶圆检测，能够适配不同形态的晶圆样品。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261214/v2_e2df8bdb98ea4502aa3e1eaf2df4be02@5920579_oswg654761oswg1080oswg961_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">（图源/企业）</p>\n  <p><strong>目前，清智光微已向行业客户交付2台NovaScan-200设备</strong>。此外，公司已与近20家潜在客户建立对接，2026年预计销售3至4台设备，预期营收1000万元。</p>\n  <p>后续产品规划上，清智光微计划在2027年推出NovaScan-300，将检测能力从二维表面缺陷检测延伸至Bumping、TSV及2.5D/3D堆叠等先进封装三维检测场景，重点切入HBM相关检测需求。2028年，公司计划推出NanoScan-100，进一步拓展至第三代半导体衬底及外延检测领域。</p>\n  <p>从产品路径来看，清智光微希望先通过二维量检测设备进入封测及晶圆划片市场，再逐步向三维先进封装检测和前道材料检测延伸，扩大产品覆盖范围。</p>\n  <p><strong>以下为硬氪与清智光微创始人王赛交流节选：</strong></p>\n  <p><strong>硬氪：超大视野高分辨率光学成像系统技术是清智光微的独家方案，这个视野优势是如何在光学设计上实现的？</strong></p>\n  <p><strong>王赛：</strong>在光学设计阶段，我们通过仿真对整体光学结构进行设计和优化，解决了多种光学像差的消除和平衡，使得光学性能达到衍射极限。核心是解决高分辨率条件下的视野问题，让设备在保证物镜分辨率的同时，能够支持更大的成像视野。</p>\n  <p>以目前的产品为例，在相同放大倍率下，我们的成像视野至少是行业常规方案的1.5倍。这不仅涉及光学设计，也涉及镜片加工后的装配、调试和测试。完全自主解决了高分辨大视野显微物镜以及多通道成像系统的全链路技术细节，形成独特的视觉方案。</p>\n  <p><strong>硬氪：清智光微在图像处理和AI算法上的优势体现在哪里？</strong></p>\n  <p><strong>王赛：</strong>检测效率不仅取决于前端图像采集速度，还取决于后端数据传输和处理能力。如果前端采集速度很快，但后端处理跟不上，整台设备的检测效率依然无法提升。</p>\n  <p>我们在研发初期首先解决了图像采集问题，但随后发现，传统基于CPU的图像处理方式难以匹配前端的高速采集需求。行业内常用的标准商业算法库，主要还是基于CPU进行处理，在常规场景下能够满足需求，但面对大规模、高速图像数据时会出现瓶颈。</p>\n  <p>因此，我们将图像处理架构整体转向GPU，通过并行计算提升数据处理能力。目前，公司的图像处理速度可以达到每秒2GB以上，同时将传统图像处理算法与AI算法统一部署在GPU平台上。这样既能提高图像处理效率，也降低了设备对CPU性能的依赖。</p>\n  <p>在AI算法方面，我们主要围绕半导体缺陷检测和缺陷分类展开，利用小样本标注、模型微调和数据增强等方式，降低算法开发及迭代成本。</p>\n  <p><strong>硬氪：相较于进口设备和现有量检测设备厂商，清智光微作为一家初创企业的优势是什么？</strong></p>\n  <p><strong>王赛：</strong>首先是产品性能，基于多项核心技术的研发，设备的检测效率领先于行业现有水平。</p>\n  <p>其次是成本优势。成像系统是量检测设备的核心成本之一，我们通过自主研发光学系统，在这一部分实现了较高的自研率，已经将成本控制在行业较低水平。其他模块目前主要通过供应链整合实现，后续也会逐步提高自研比例。综合来看，目前我们的设备售价相比国内头部厂商低10%至20%左右，比国外厂商低50%左右。</p>\n  <p>第三是客户响应速度。行业内头部上市公司规模较大，产品线也比较丰富，量检测设备只是其众多产品系列之一，因此在资源分配和客户响应上，未必能覆盖所有细分场景，尤其是中小客户的个性化需求。</p>\n  <p>半导体检测涉及不同的工艺环节和应用场景，客户往往需要针对具体需求，对设备软件、算法进行适配和开发。作为一家专注于量检测设备的初创公司，我们能够将更多研��资源集中在产品上，根据客户的具体工艺需求进行针对性开发，提高产品适配和响应效率。</p>\n  <p><strong>硬氪：NovaScan-100和NovaScan-200有什么区别？后续产品将如何向3D检测延伸？</strong></p>\n  <p><strong>王赛：</strong>NovaScan-100和NovaScan-200的核心视觉检测平台基本相同，主要区别在于适配的客户工艺和样品形态。</p>\n  <p>NovaScan-100主要面向硅基裸晶圆检测，而NovaScan-200主要面向晶圆划片前后及重组晶圆检测。后者涉及切割后的晶粒，通常需要吸附在蓝膜上，并通过钢圈固定，因此对设备的上下料模块、晶圆载具及整机空间结构都有不同要求。此外，切割后的检测还需要针对切割质量开发相应的检测算法。</p>\n  <p>目前这两款产品主要以二维表面缺陷检测为主。下一步，我们计划向三维检测延伸。随着HBM等先进封装技术发展，多层芯片堆叠对Bump凸点的高度、形貌等参数提出了更高要求，三维检测的需求也在增加。</p>\n  <p>相比二维检测，国内三维量检测设备的供应商相对较少。我们计划在2027年推出NovaScan-300，重点布局Bumping、TSV及2.5D/3D先进封装检测。待现有产品进一步成熟后，再向第三代半导体衬底和外延检测等领域拓展。</p>",
-      "category": "tech",
-      "published_at": "2026-12-14T02:33:34+00:00",
-      "fetched_at": "2026-12-14T12:08:29.486401+00:00",
-      "fingerprint": "04f097c54a7c522a"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "36氪首发丨清华团队做实时理解生理与情绪的基座模型，获蚂蚁和英诺领投超亿元融资",
-      "url": "https://36kr.com/p/4111461511071235?f=rss",
-      "summary": "<p>作者&nbsp;|&nbsp;乔钰杰</p>\n  <p>编辑&nbsp;|&nbsp;袁斯来</p>\n  <blockquote>\n   <p>本文约5200字，建议阅读13分钟&nbsp;</p>\n  </blockquote>\n  <p><strong>硬氪获悉，北京微面科技有限公司（以下简称“微面科技”）近日完成超亿元天使轮融资，由蚂蚁集团、英诺天使基金领投，老股东顺为资本超额跟投，领汇创投、盛宇投资、首形科技参与投资。</strong></p>\n  <p>微面科技聚焦人类感知与理解基座模型的研发，让AI不仅能理解人说了什么，还能通过面部视频、身体动作等非接触式信号，实时感知人的生理状态、情绪乃至意图，实现主动式交互。</p>\n  <p>简单来说，微面科技做的是“扫脸读心术”：用户面对手机或电脑上的普通摄像头，最快3至5秒即可得到首次心率结果，随后持续输出呼吸率、心率变异性等生理指标，并可进一步判断情绪和注意力状态，全程无需佩戴任何设备。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261214/v2_a3244c1c85454f1a97cd0da46362ab3e@5920579_oswg159288oswg820oswg621_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">FacePhys“扫脸测心率”产品效果展示</p>\n  <p>具体而言，微面科技的技术路线始于rPPG（远程光电容积描记）技术。rPPG是一种通过摄像头捕捉人体面部皮肤颜色的细微变化，进而反推出心率、呼吸等生理指标的非接触式检测技术。此前，光照变化、头部运动等噪声，一直是 rPPG 生理感知技术商业化落地的关键难题。</p>\n  <p>为此，微面科技构建了万人级临床标注数据集，包含数千万测量采样点，覆盖不同肤色及复杂场景。</p>\n  <p>在此基础上，公司将“状态空间模型”引入生理信号建模，将人体生理变化视为一个连续的动态过程，而不是对离散视频帧进行简单识别。</p>\n  <p>唐健凯介绍，以心跳为例，心脏收缩和舒张会带来连续的脉搏波形变化。传统视频分析更多是从单帧画面中提取特征，而微面科技通过状态空间建模，将每一帧视频编码为包含生理、情绪和时间信息的隐空间表征，再通过连续追踪这些状态，理解心跳、呼吸等生命体征的动态变化。</p>\n  <p><strong>基于这套技术体系，微面科技全栈自研的面部基座模型FacePhys VLM，可从普通摄像头视频中实时提取超过120项指标，覆盖心率、心率变异性（HRV）、呼吸率、面部动作单元、眼动特征、情绪维度及语音特征等。</strong></p>\n  <p>据北京软件产品质量检测检验中心出具的CNAS测试报告，FacePhys生理信号识别软件V2.0在所测场景下的心率平均误差为1.10bpm，呼吸率平均误差为1.70bpm，血氧平均误差为0.95%，均在医疗标准误差范围内，血压平均误差为7.34/4.93mmHg，接近医疗标准。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261214/v2_2df6335e1c35481b98e7afb5ccb939e6@5920579_oswg76527oswg820oswg604_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">FacePhys 官网能力页：指标覆盖心率、HRV、呼吸率、表情、眼动等多个维度</p>\n  <p><strong>今年下半年，微面科技进一步将技术从生理感知延伸至情绪、行为和意图理解，从单项生理指标检测向综合人体状态理解升级。</strong></p>\n  <p>在感知能力上，唐健凯介绍，过去公司的模型更多是针对单一任务开发的专用模型，例如专门测量心率、识别脉搏波。随着技术积累，微面科技开始将感知范围从面部皮肤颜色变化，扩展到眼动、眨眼、面部动作、胸部起伏及身体运动等多个维度，以获取更丰富的人体状态信息。</p>\n  <p>更重要的变化发生在模型架构上。在最新一代模型中，微面科技将视频语义通路与生理感知通路对齐至视觉语言模型。具体而言，公司通过自研视频编码器，将视频中的生理和行为特征转化为专属Token，再通过后训练完成与语言模型Token空间的对齐，使大模型能够理解这些特征所对应的实际含义。</p>\n  <p>唐健凯解释，语言模型本身已经具备较强的语言理解和问答能力，但它并不天然理解视频中的特征代表什么。例如，从视频中提取出一组向量后，模型需要知道这组向量对应的是心率72次/分钟，还是某种运动状态。微面科技所做的特征对齐，就是建立视频特征与实际语义之间的映射关系。</p>\n  <p><strong>完成对齐后，模型不再只能按照预设任务输出心率或呼吸率，而是可以围绕视频内容进行开放式问答。</strong>例如，用户可以询问当前的心率、情绪和注意力状态，也可以提出训练数据中没有直接出现过的问题，由模型调用已有的视觉、生理和行为信息进行推理。</p>\n  <p>微面科技将其中两类感知任务概括为“望闻问切”和“察言观色”：前者侧重从视频信号估计心率、呼吸率等生理指标，后者侧重识别睁闭眼、表情和身体动作，并结合上下文推断情绪和注意力状态。</p>\n  <p>目前，微面科技已经将相关数据积累扩展至百万小时，搭建千卡集群，并与北京师范大学心理学实验室、北京安贞医院及十余家三甲医院建立合作，通过临床和心理学实验数据持续迭代模型。</p>\n  <p>唐健凯表示，目前公司的FacePhys VLM模型仅用2B参数，在多项生理感知和状态判断任务上，已经能够与参数规模远高于自身的通用大模型进行对比。据介绍，<strong>在公司基于PsyPhys榜单开展的专项评测中，其在心率、呼吸率等“望闻问切”类生理感知任务上的表现，大幅优于12T参数量的闭源大模型。</strong></p>\n  <p>目前，公司已形成面向开发者的API、支持视频开放式问答的感知基座模型，以及进一步融合感知、理解和交互能力的模型产品，并针对手机和芯片等场景进行端侧优化。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261214/v2_95656d33d3ab42dbbbed5445abc932e4@5920579_oswg617997oswg1080oswg605_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">&nbsp;</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261214/v2_dfd781efd7444c88aef63448288ae8fc@5920579_oswg195802oswg1080oswg605_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">开发者可在FacePhys官网注册，进入控制中心获取API Key</p>\n  <p><strong>商业落地方面，微面科技目前主要布局医疗健康、智能汽车、机器人和消费电子四类场景。</strong></p>\n  <p>医疗健康领域，公司与协和医院、安贞医院、华信医院等医疗机构推进临床验证，目前正在申请二类医疗器械注册。公司还联合清华大学、小米、北汽、海尔等高校、医院和龙头企业，牵头制定《远程光电容积脉搏波（rPPG）测量算法技术规范》团体标准。<strong>在软件层面，公司已与蚂蚁集团开展合作，为相关AI产品提供实时音视频感知能力支持。</strong></p>\n  <p>机器人领域，微面科技已与首形科技达成合作，通过情绪识别模型为机器人提供对人的状态判断能力，帮助机器人根据用户的情绪变化调整交互反馈。双方合作已从业务订单深化至产业协同，首形科技也参与了本轮融资。</p>\n  <p>消费电子和汽车领域，微面科技已与小米达成合作，预计相关技术将覆盖数百万台摄像头、数十万台汽车及数万台机器人相关设备，进一步拓展非接触式人体感知技术的应用规模。老股东顺为资本本轮超额跟投，也将进一步支持公司在智能硬件场景的产业化。</p>\n  <p>团队方面，微面科技创始人唐健凯，清华大学计算机博士，辅修医学，曾在Science Advances等期刊会议发表论文30+篇，谷歌学术引用超3000次，曾获得MIT红杉中国AI创新青年先锋、中关村U30等荣誉，此前曾在智谱及蚂蚁集团从事大模型相关研究工作。</p>\n  <p>公司COO张艺儒、CTO张铭宇也均来自清华大学。近期，原昆仑万维多模态大模型负责人王沛雨正式加盟，牵头大模型研发；公司还汇聚了来自谷歌、通义千问、腾讯、美团等头部科技企业的核心研发骨干。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261214/v2_b527144fdcf14e0587d909ebc571eeb4@5920579_oswg458080oswg1080oswg720_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">微面科技创始人唐健凯在2026蚂蚁阿福医疗健康生态大会上发言</p>\n  <p><strong>以下为硬氪与微面科技创始人唐健凯交流节选：</strong></p>\n  <p><strong>硬氪：新一代模型的能力从生理感知延伸到了情绪、行为感知，微面科技在数据和模型架构上做了哪些升级？</strong></p>\n  <p><strong>唐健凯：</strong>过去，我们主要关注人体生理信号的感知，例如通过面部皮肤颜色变化识别心率、脉搏波等。现在，我们将感知范围进一步扩展到眼动、睁闭眼、面部动作、身体运动、注意力及情绪等多个维度。</p>\n  <p>这背后涉及两个方面的升级。首先是数据维度的扩展。我们整合了27个公开数据集，覆盖驾驶、演讲等不同场景下的人体状态，同时与心理学实验室、医院及体检机构合作，采集和积累自有数据，并结合实际应用中回流的数据持续训练模型。</p>\n  <p>其次是模型架构的变化。过去的模型更多是针对单一任务开发的专用模型，例如识别脉搏波，只能完成特定指标的检测。现在，我们建立了统一的感知理解架构，能够根据用户提出的问题，调用不同的信息通路进行分析，包括面部像素变化、生理信号以及整体身体运动等信息。</p>\n  <p>此外，不同人体状态具有不同的时间尺度。例如，眼动可能随时发生变化，情绪通常以秒级为单位变化，而身体状态的变化可能需要几十秒。我们将这些不同时间尺度的信息进行整合，使模型能够综合判断人的状态，而不再局限于单一指标的识别。</p>\n  <p><strong>硬氪：将视频中的生理和行为特征对齐到语言模型，具体解决了什么问题？</strong></p>\n  <p><strong>唐健凯：</strong>目前，大语言模型已经具备比较成熟的语言理解和问答能力，但对于视频中的一些细微特征，它并不天然具备理解能力。尤其是心率、呼吸、情绪等信息，不能仅依靠通用视觉模型进行准确判断。</p>\n  <p>我们的工作，是在视频与语言模型之间建立一套特征对齐机制。��体来说，我们通过视觉编码器提取视频中的空间、视觉语义等特征，同时利用自研编码器提取生理和行为信息，将这些特征转化为专属Token，再通过后训练，让这些Token与语言模型中的语义建立对应关系。例如，模型提取出一组视频特征后，我们通过训练告诉它，这组特征对应的可能是心率72次/分钟，或者某种运动状态。这样，大语言模型就能够理解这些原本无法直接识别的特征。</p>\n  <p>这带来的变化是，模型不再只能针对预设任务输出心率、脉搏波等单一结果，而是具备了开放式问答能力。用户既可以询问心率、情绪、注意力等状态，也可以提出训练集中没有直接出现过的问题，只要视频中包含相关信息，模型就有机会通过已有特征进行推理。</p>\n  <p><strong>硬氪：长期来看，面对通用大模型厂商的能力追赶，微面科技有哪些难以被复制的技术壁垒？</strong></p>\n  <p><strong>唐健凯：</strong>我认为主要有两个方面：一是模型架构，二是数据积累。</p>\n  <p>首先是架构层面的差异。目前主流通用大模型大多基于Transformer架构，这套架构处理文本比较高效，但在处理长视频时面临较高的计算和内存开销。因为视频包含的信息量远高于文本，如果将完整的视频序列输入模型，计算成本会显著增加。</p>\n  <p>因此，目前很多通用模型会采用抽帧的方式处理视频。例如，一段30秒甚至30分钟的视频，可能只抽取其中16帧进行分析。但这种方式容易遗漏一些人类活动细微、短暂的变化，比如嘴角的一次轻微动作、眼神的短暂偏移等，也难以连续追踪人体状态的变化。</p>\n  <p>我们的架构与通用大模型形成互补：通用大模型负责复杂的认知和语言理解，我们则重点解决人与AI交互前端的实时感知和理解问题，尤其是生理信号、情绪变化及长时间序列中的细微状态变化。</p>\n  <p>第二个壁垒是数据。生理、情绪和健康数据具有很强的个人隐私属性，尤其是涉及面部、心率及疾病相关的信息，获取和积累的门槛较高。这类数据无法简单通过互联网公开信息获得。我们在数据存储和管理上执行严格的数据安全要求，并按照等保三级标准建设相关体系。</p>\n  <p>同时，我们持续积累临床、自采及真实应用场景中的数据。随着产品落地，用户使用过程中产生的数据也能够在合规前提下形成反馈，进一步用于模型迭代。</p>",
-      "category": "tech",
-      "published_at": "2026-12-14T02:36:30+00:00",
-      "fetched_at": "2026-12-14T12:08:29.486396+00:00",
-      "fingerprint": "048514ce7cd2abb2"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "又是赛博女鬼！严苛的赌局几乎要了我的肝和肾 | 玩点好的",
-      "url": "https://36kr.com/p/4110666215704065?f=rss",
-      "summary": "<p>文丨句号</p>\n  <p>编辑丨果脯</p>\n  <p>最近上新的一款游戏，再次证明了万物皆可XP化的合理性：当酒蒙子成为萌点，平日再厌酒的玩家，也会选择加入这场赛博豪饮。</p>\n  <p>让百万玩家染上赛博酒瘾的，是自PV首发，跳了快一年“酒鬼摇”的粉毛恶魔。新游《酒鬼女神的酒诡》（以下简称《酒诡》）被她一口气摇到了全球畅销榜TOP1。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_9c3a8d37541d456f891d90beff505d42@6449318_img_gif?x-oss-process=image/quality,q_90\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》GIF</p>\n  <p>不妨想象一下：在锃亮的酒桌旁，与心爱的人面面相视，小酌美酒，眼中她的脸蛋微微泛起诱人的红晕，好像一颗熟透的苹果正待你唇齿接近……</p>\n  <p>这是我们期待中的Galgame场景，似乎下一秒就要触发喜闻乐见的战斗CG了，但在《酒诡》中，你完全不会有享受到这种浪漫氛围的风险。</p>\n  <p>因为在万魔殿，吐露心扉的唯一方式只有遵循物理法则，将自己喝到呕心吐魂。而这个名为梵醺儿的粉毛酒魔，正是地狱里最最疯批的酒保。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_614b938d744d4baf97fb498aa8a2238e@6449318_oswg284382oswg1080oswg658_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》截图</p>\n  <p>因为足够爱你，才更想杀死你。当其他恶魔想方设法榨干玩家，她却整天想着如何将你亲手灌满。</p>\n  <p>换句话说，当你加入梵醺儿的对饮豪赌，对肝脏的大考就已经停不下来了，将胃袋吐空，只是为了下一轮酒局能更快开始。如果不能把她喝趴，恐怕这辈子都得喊她“妈”。</p>\n  <h2><strong>01.空降榜一，全球玩家“酒中毒”</strong></h2>\n  <p>《酒诡》由WHO&nbsp;YOU与Alliance Arts联合开发，他们的上一个作品是《晕晕电波症候群》，再上一个发行的游戏是《主播女孩重度依赖》。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_b08243533b6d4f5194d0c070a56344e1@6449318_oswg848348oswg1080oswg610_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《主播女孩重度依赖》宣传图</p>\n  <p>我想过《酒诡》会学前作电波系的美术风格，却没料到贯彻最彻底的是†升天†的销量曲线。游戏上线首日，在线人数峰值接近11万，酒蒙子恶魔在深夜带着玩家溜了个大的。</p>\n  <p>但这个数据也没有让我太意外，因为在正式版上线以前，梵醺儿的疯人感早就把社区腌入味了。</p>\n  <p>得益于洗脑主题曲《DEMON'S SHOT》，配合魔性十足的酒鬼摇，梵醺儿以最快的速度成为了TikTok的红人。天然契合短视频的“粉切癫”人设，不断引来其他经典角色的纯“狱”风复刻。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_992b734a92b548a39712196549bb1f70@6449318_img_gif?x-oss-process=image/quality,q_80\" /></p>\n  <p class=\"img-desc\">B站视频《酒鬼女神久留美》</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_256232094545433f98c0ff8ea90b51fc@6449318_img_gif?x-oss-process=image/quality,q_90\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》玩家二创GIF</p>\n  <p>酒喝得越多，角色的表情越崩坏，当耐受濒临极限，还能解锁美味的表情做下酒菜。一不留神，又会陷入恶魔的致命节奏跟着摇摆起来。</p>\n  <p>接着只需将大脑寄存，让酒精占领思维的高地，淌着口水转起眼，跟着梵醺儿堕入享乐的地狱便好。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_7043d219aa0444dbb4dc11236b4296c3@6449318_oswg709586oswg1080oswg548_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》截图</p>\n  <p>不过酒蒙子恶魔也并非无人可挡，战力党玩家已经为她匹配了实力相当的对手。</p>\n  <p>“倘若我上阵曾经吃垮甜甜圈地狱的辛普森侯默，阁下又该如何应对？”</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_6701f715922144cb9572b1ce68b50740@6449318_oswg672626oswg702oswg1062_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》社区二创图</p>\n  <p>你还可以看到东方Project的作者神主zun，那位在镜头之中永远有酒相伴的男人，也来到这座地狱酒吧打卡干杯。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_eafed7d2cf304170979b0683dda11cc1@6449318_oswg658083oswg711oswg879_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》社区二创图</p>\n  <p>不过要说《酒诡》最出圈的梗图，还得是这恶魔轮盘六兄妹。</p>\n  <p>这《狂赌之渊》里认识的一家子，梵醺儿在几个哥们面前一站，简直美得像尊佛。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_408e4d0c3d594402a382af7535b6a310@6449318_oswg711967oswg1080oswg579_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》社区二创图</p>\n  <p>《恶魔轮盘》是系列作中的大哥，他的压迫感是六兄妹中最强。</p>\n  <p>装填的子弹里有实有虚，但面对黑黝黝的霰弹枪口，你真的很难做出完全冷静的判断。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_026e8d02f32b456497b20daf16eee191@6449318_oswg820316oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《恶魔轮盘》截图</p>\n  <p>游戏中还有个带血生死状的彩蛋，下方的署名是GOD，意味着恶魔在上一个赌局中赢下了上帝。由于胜兵必骄，骄兵必败，大哥因此代表六兄妹中的“傲慢之罪”。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_7f11b3c2cb994d388b33b36d0986dd01@6449318_oswg1047059oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《恶魔轮盘》截图</p>\n  <p>二哥与《恶魔轮盘》的玩法基本一致，只是将枪弹换成了炸弹和引线，甚至磨皮系数开得太大，把大哥的脸部细节都磨没了，因此被称为“懒惰之罪”。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_252bdc4a7eb447e4bb536e236ae87242@6449318_oswg686305oswg1080oswg635_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《恶魔轮盘》截图</p>\n  <p>三哥在主角击败二哥后心生嫉妒反水，被称为“嫉妒之罪”。</p>\n  <p>比起其他两位哥，三哥显然有些玩不起，把他逼急了，他将用手枪打掉玩家手中的道具。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_0d24b2f481ec4442a111b4b38e4c8ba1@6449318_oswg574078oswg1080oswg561_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《恶魔轮盘》截图</p>\n  <p>四哥来自《纵火游戏》，玩家与庄家相互翻牌，全部卡牌被翻面的一方会被身后的森林大火吞噬殆尽。</p>\n  <p>四哥一言不合就要给玩家上撬棍、砸斧头，被称作“暴怒之罪”再合适不过。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_0c4ce801c21d424f8ce1559cbbac0860@6449318_img_gif?x-oss-process=image/quality,q_90\" /></p>\n  <p class=\"img-desc\">《纵火游戏》GIF</p>\n  <p>五哥《SIDE EFFECTS》的画风略显惊悚，玩家需要在每回合吃下神秘小药丸，随着服药量增多，药品带来的副作用将带来猎奇的异变。</p>\n  <p>不管药片的成效，全部一股脑往嘴里送，cos“药神”的五哥是“暴食之罪”。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_bb25061a5bf043458d4489383cd9c4d7@6449318_oswg153261oswg546oswg249_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《SIDE EFFECTS》宣传图</p>\n  <p>最后是六妹梵醺儿，身为地狱的酒魔，她一口一个“达令”，又把玩家灌到不省人事，究竟要干嘛我简直不敢想口牙！</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_c270a8a4ef934c818942f165093a27fb@6449318_oswg652169oswg1080oswg675_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》截图</p>\n  <p>幸好是六妹对应“色欲之罪”，要是其他几位哥对我犯下这个罪，那不好意思，我真的要仅退款了。</p>\n  <h2><strong>02.喝赢了有奖励，喝输了有惩罚</strong></h2>\n  <p>在地狱酒吧中，每一杯酒都有对应的酒精度数，美酒怡人，但超过限度也会成为让你殒命的毒药。</p>\n  <p>面对这位“要组一辈子酒搭子”的屑粉毛，你只能忍耐醉意，让她在你醉倒之前呕吐，才能让自己的灵魂免于恶魔蹂躏。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_0bb6e0edbf3b4854a45008390d811102@6449318_oswg315605oswg1080oswg570_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》截图</p>\n  <p>与酒魔共饮时，每一回合会呈上三杯随机类型的酒，酒精度数会被打乱重新排布。玩家享有先手选酒的优势，但由于游戏的“酒诡”机制，选择酒精度数最小的酒不一定是最优解。</p>\n  <p>梵醺儿身为酒魔，醉倒的阈值比身为人类的玩家要高上许多，凭借单纯的数值博弈，玩家还不足以取得胜利。酒诡是饮酒后玩家能获得的卡牌，饮用不同酒，取得的卡牌也有所不同。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_d2db414163b94caab7a2dc4c92e9d10a@6449318_oswg679884oswg1080oswg605_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》截图</p>\n  <p>最基础的是“查验”酒诡，相当于《恶魔轮盘》中的“放大镜”，使用后玩家能够透视任意一杯酒的酒精度数。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_3894d9f42fe24e7ca0e5d9fa6b0e5a9a@6449318_oswg510140oswg1080oswg610_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》截图</p>\n  <p>最爽的酒是“玛门君度”，它对应的卡牌“恶魔的祝福”，能够让酒精度数成倍增加，叠加使用甚至能让一杯酒的度数上涨到99。</p>\n  <p>一杯饮尽，直接贯穿酒魔的灵魂。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_2fc08752d89641e693138778756b20b8@6449318_oswg474326oswg918oswg483_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》截图</p>\n  <p>但这些强力卡牌只有积累一定的醉酒度后才能启用，想要取得更高级别的卡牌效果，就要承受更多超过阈值的风险。</p>\n  <p>合理控制醉酒度阈值，打出强力的酒诡combo，是《酒诡》最精彩的博弈点。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_69917b81385b4dc6868339079ae57714@6449318_oswg647922oswg1080oswg773_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》截图</p>\n  <p>而梵醺儿作为庄家，自然也不是泛泛之辈，她有着更加惊人的成长速度，每经历三回合对饮，她会发动“梵诡”给玩家施加debuff。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_5b420555722c4b0890781628bce45fc1@6449318_oswg551850oswg1080oswg578_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》截图</p>\n  <p>有的减益很容易让人红温，比如“脑雾”可以禁止你在低醉酒度时使用卡牌，“阿斯塔龙舌兰”可以直接让梵醺儿的醉酒度减半。后期出现的双重梵诡，能让玩家体会到一种数值与机制叠加的美。</p>\n  <p>为了让玩家的肝脏跟上梵醺儿的进化速度，游戏加入了轻度肉鸽的机制。每一回合，根据摄入的酒精量，玩家能获得相应的筹码。</p>\n  <p>筹码能在探索环节强化酒诡，或者更干脆点，提升自己的醉酒度上限。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_21bca0ebe8494faa9766158ab4a9fee8@6449318_oswg683630oswg1080oswg621_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》截图</p>\n  <p>也可以在对饮时更换一批酒类，或者更换梵醺儿给你施加的减益。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_25c3e7b97ba640d395af6b6b0c4fddbc@6449318_oswg713153oswg1080oswg544_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》截图</p>\n  <p>从这个角度来看，《酒诡》有点像个理财游戏，所以别太着急把手中的筹码全部花完，它们可能是你在对饮中最强有力的底牌。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_c6f73b5a907248ab8f85d38d20de7764@6449318_oswg1387103oswg900oswg1299_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》二创图</p>\n  <p>除了筹码之外，在酒诡中还有一张令玩家又爱又恨的“冰锥”卡，使用后能立即减少醉酒度，但会同时降低醉酒度上限。</p>\n  <p>这张卡有时会成为救命稻草，但使用过于频繁也会带来大麻烦，因为冰锥减少醉酒度上限的效果是永久生效的，失去的上限不会随着时间恢复。实际上，它也许算某种不可再生资源。</p>\n  <p>倘若追求一直冰刺一直爽，就会变成这样子：</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_7bb23ccdbdba41d6ba9baf47f7d8d137@6449318_oswg972830oswg1080oswg606_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》截图</p>\n  <p>个位数血量打三位数，建议拿到红牛赞助的玩家去尝试。</p>\n  <p>除了玩法上面的创新，《酒诡》还有一项令人惊艳的不同点，它为游戏进程配备了感情线与11个结局，如此慷慨的剧情设计是其他恶魔轮盘没有的，但或许也不会有什么人会想和那几个角色谈恋爱就是了……</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_baca4916d4ad4a5ab86a88ac1da33ecb@6449318_oswg670571oswg1080oswg770_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》截图</p>\n  <p>现实很骨感，但我有醺儿的爱就够了呜呜。</p>\n  <h2><strong>03.游戏上线前，先和AI杠上了</strong></h2>\n  <p>自AI内容融入游戏圈后，独立游戏的前置防守，正在慢慢成为一种新常态，像《酒诡》这样在上线前已经取得很大反响的作品，也没能成为例外。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_2678aae134114b7b9e847439516fd3bd@6449318_oswg184692oswg900oswg333_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》在Steam的公告</p>\n  <p>10月，《酒诡》demo发布前夕，制作组为防止AI抄袭，临时决定将公开试玩改为封闭式试玩会，许多关注游戏的爱好者因此无缘抢先体���。</p>\n  <p>11月，在WePlay展会期间，《酒诡》对外保持了严密的防护措施，试玩区全面限制了拍摄行为。</p>\n  <p>由于《酒诡》的玩法本身并不强大，因此这些保密做法让团队经受了不小的舆论压力，一些关注者认为这些措施有饥饿营销之嫌，有人甚至因此对游戏质量产生向衰预期。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_631780caf27e48fea2fed5f80f6cf621@6449318_oswg477718oswg915oswg503_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》截图</p>\n  <p>其他独立游戏制作人正尽力打通和玩家的关系，《酒诡》团队却不得不在两者之间垒起障壁，让人觉得可惜，又有点荒谬。</p>\n  <p>但不管对此做出何种评价，有些事实是没办法忽略的：以《酒诡》原创PV为原型的AI渲染成片，有不少已经成为B站数十万播放量的爆款视频；游戏才刚上线一两天，微信小程序的复刻版本已经登上搜索内容的前列。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_cfd0fc0ef6764172bed3563d9c0edcb4@6449318_oswg42713oswg732oswg219_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">微信搜索推荐截图</p>\n  <p>对于独立游戏，AI复刻的成本低、风险小，一旦被外界钻了口子，游戏价值的衰减就停不下来了。这种生态压力已经是确实存在的现实，只是在《酒诡》这里，这部分风险第一次在明面上溢向了玩家群体。</p>\n  <p>在这场风波里，《酒诡》试玩出差子，众筹不带CDK玩，已经积攒了不少玩家的怨气，但比较戏剧性的是，最终首发15元的定价消除了制作组与玩家之间的所有不愉快。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261213/v2_f176f6194f5f4be6b67cad4e91828a6c@6449318_oswg768168oswg912oswg1194_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《酒鬼女神的酒诡》截图</p>\n  <p>事实证明，有了亲民的定价，再烈的酒玩家也会夸一句香醇，更何况，那个与你共饮的是只爱你一人的地狱美少女。</p>\n  <p>本文<a href=\"https://mp.weixin.qq.com/s/JpBk64d8sV7lhmNsj7RMhQ\" target=\"_blank\">首发自“36氪游戏”。</a></p>",
-      "category": "tech",
-      "published_at": "2026-12-14T07:23:01+00:00",
-      "fetched_at": "2026-12-14T12:08:29.486390+00:00",
-      "fingerprint": "7ec2be807281d593"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "36氪首发丨AI+细胞外囊泡技术平台「亿航生物」完成B轮融资首关，亳州生命健康产业基金、天图美业领航基金等机构投资",
-      "url": "https://36kr.com/p/4111748525409799?f=rss",
-      "summary": "<p>36氪获悉，AI+细胞外囊泡技术平台「亿航生物」（Carrier Biomed）近日完成B轮融资首关，由亳州生命健康产业基金、天图美业基金、江阴澄源、辽宁培育、安徽国元等产业资本和知名机构共同投资，宸睿资本（Firmawise Capital）担任独家财务顾问。<strong>融资资金将主要用于AI+细胞外囊泡核心技术平台研发、产能建设、临床管线推进，并扩大在植物细胞外囊泡领域的优势，推动中药现代化和大健康产业应用。</strong></p>\n  <h2><strong>最早一批入局者：“严肃医疗+中药现代化”双轮驱动</strong></h2>\n  <p>细胞外囊泡（Extracellular Vesicles，EVs，俗称“外泌体”）是细胞分泌的纳米级囊泡，承担细胞间物质运输与信号通讯功能，其相关运输机制曾获2013年诺贝尔生理学或医学奖。36氪了解到，亿航生物成立于2019年，总部位于苏州工业园区，是全球最早一批从事细胞外囊泡产业转化的企业之一，也是<a href=\"http://www.carrierbiomed.com/about/\" rel=\"noopener noreferrer\" target=\"_blank\">中国生物医药产业链创新转化联合体外泌体分会主委单位</a>、苏州工业园区重大科技领军企业。</p>\n  <p>公司创始科学家尹航教授是国际细胞外囊泡领域的资深专家。他是2026年转化医学创新奖获得者、国家杰出青年科学基金获得者，清华大学药学院创始副院长，现任北京师范大学高等研究院执行院长、<a href=\"https://www.tsinghua-zj.edu.cn/news/comprehensive/qing-hua-chang-san-jiao-yan-jiu-yuan-jian-kang-shi-pin-yu-xian-dai-nong-ye-yan-jiu-suo-pin-ren-yin-hang-jiao-shou-wei-tian-ran-chan-wu-fa-xian-he-ying-yong-lian-he-yan-jiu-zhong-xin-zhu-ren\" rel=\"noopener noreferrer\" target=\"_blank\">清华大学长三角研究院-澳门科技大学天然产物研究中心主任</a>；并担任美国细胞外囊泡学会会士、国际细胞外囊泡协会（ISEV）创始成员、领域权威期刊Journal of Extracellular Vesicles主编及全国中药标准化技术委员会委员，主导黄芩、连翘、淫羊藿等中药ISO国际标准。</p>\n  <p>公司联合创始人兼CEO李振韬为墨尔本大学医学院分子生物学博士、江苏省双创人才，授权发明专利30余项、主持和参与省部级以上科技计划5项。ISEV第二任主席、澳大利亚维多利亚大学副校长Andrew Hill教授和Lesley Cheng教授团队与亿航生物在脑科学领域开展了深度合作，双方围绕脑源性外泌体分离检测、神经系统疾病诊疗一体化研究长期协作，为公司在脑健康领域产业应用提供了国际研创支持。团队多位成员也是MISEV2018、MISEV2023两项国际权威共识的共同作者，并参与《纳米技术 外泌体粒径及浓度测量指南》国家标准和《化妆品用植物细胞外囊泡的通用质量要求》等多项团体标准的制定。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261214/v2_9811a549d9644ec492035de6d39db3e4@1934172915_oswg319725oswg658oswg731_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图1&nbsp;亿航生物创始科学家尹航教授</p>\n  <p>在技术研发方面，尹航教授团队历经十余年攻关，原创开发了基于膜曲率感应机制的肽探针外泌体捕获技术。该技术利用囊泡膜的曲率特征，特异性识别并高效捕获不同来源的外泌体，在囊泡膜完整性和分散度关键指标上相较于其他方法学有巨大优势，为外泌体分离纯化和应用提供了关键工具。相关膜曲率探针综述于2026年入选美国化学学会（ACS）《Biochemistry》期刊65周年封面文章发表。关于细胞外囊泡的纯化、鉴定、检测和工程化质量控制研究荣登《Accounts of Chemical Research》期刊封面文章发表。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261214/v2_fbe26a2762a144259dd9909e2c46c5ef@1934172915_oswg576999oswg672oswg894_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图2&nbsp;尹航教授团队综述入选国际权威期刊封面文章</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261214/v2_abc4835b41294bb4a5308806dc5b83ea@1934172915_oswg1096250oswg899oswg1196_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图3&nbsp;尹航教授团队综述入选国际权威期刊封面文章</p>\n  <p>公司最初聚焦外泌体在疾病诊疗方向的研发与临床，2022年初率先布局植物细胞外囊泡方向，逐步形成“创新医疗+中药现代化”双轮驱动格局——前者以人源干细胞外泌体面向创新药和创新医疗技术，后者以植物、中草药细胞外囊泡切入化妆品原料、食品和功效产品等大健康场景。</p>\n  <h2><strong>破解中药“黑箱”：天然纳米微囊为何被寄予厚望</strong></h2>\n  <p>中药现代化并非新命题，却长期面临科学、质量、临床、制造四大壁垒：成分复杂、物质基础不清；产地与炮制导致批次差异大，缺乏以生物活性为核心的现代质控标准；国际公认的大样本循证证据不足；传统剂型易被胃酸破坏，工业化制备水平落后于现代化药和生物药等问题。</p>\n  <p>植物细胞外囊泡（PDEVs）被视为破解上述难题的一把钥匙。它是植物细胞主动分泌、由脂质双分子层包裹的天然纳米囊泡，直径约50—200纳米，内部携带可跨物种调控的sRNA/miRNA、特异性功能蛋白，以及皂苷、黄酮、生物碱等小分子活性成分。与传统提取单一成分（如青蒿素、人参皂苷）的路径不同，囊泡完整保留了植物的多层次信息和通路激活交响乐效应；兼具纳米尺寸与脂质外壳则赋予其透皮、跨屏障递送能力和低免疫原性等优势。</p>\n  <p>在行业叙事中，中药产业经历原药、饮片、颗粒到未来纳米颗粒的“四级演进”，细胞外囊泡代表智能化、数字化、标准化的“中药4.0”形态——囊泡本身是药，也可以成为具备生物活性成分如mRNA等的天然递送载体。</p>\n  <p>政策与市场正在同向发力。工信部等八部门印发的《中药工业高质量发展实施方案（2026—2030年）》明确提出推动中药工业数智化、绿色化转型；国家中医药管理局、国家数据局出台《关于促进数字中医药发展的若干意见》，推动人工智能融入中医药传承创新全链条。市场层面，据前瞻产业研究院数据，2025年中国中药制造工业规模约7100亿元；据Fortune Business Insights报告，全球草药市场预计将以8.37%的年复合增速，在2034年增长至5159.2亿美元。“我们要做的不是在7000亿存量里抢份额，而是用新技术把这个市场做到更大。”正是亿航的愿景。</p>\n  <h2><strong>AI for Science：从探针设计到“虚拟细胞”</strong></h2>\n  <p>在亿航生物的研发和产业应用中，AI并非外部嫁接的概念。36氪了解到，由于囊泡的粒径实际比可见光的波长要小好几倍，公司底层拥有自主原创的膜曲率肽探针捕获技术经历了大量AI模拟，尤其在结构优化和与囊泡的特异性结合方向。围绕这一技术底座，公司搭建了AI for Science分层架构，覆盖数据层、探针设计层、解析层、制造层与应用层：基于蛋白组、miRNA、非靶代谢组等十大类组学数据建立多来源囊泡指纹库，再以AI算法完成探针智能设计、成分解析和工艺优化，形成“干湿实验闭环”。相关转化产品已取得医疗器械证，分离技术获发明专利授权。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261214/v2_b9c8ee72c59244dcb12478c1ab0d1c3d@1934172915_oswg1138525oswg1265oswg843_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图4&nbsp;亿航生物膜曲率肽探针捕获技术示意图</p>\n  <p>36氪进一步了解到，在今年获得立项的江苏省前沿技术研发计划中，亿航生物为“细胞外囊泡分离和应用前沿技术研究”项目主持单位，并参与“基于垂类大模型的虚拟临床实验的细胞治疗全链条关键技术”项目。其中，虚拟细胞项目由临床顶尖专家牵头，以外囊泡干预骨科疾病为场景构建虚拟细胞模型；亿航生物自主完成AI组学分析与囊泡指纹图谱建设，进一步推动AI技术在囊泡研发场景中的实际应用。</p>\n  <h2><strong>不止于原料供应商：吨级GMP产能交付与定制化综合解决方案</strong></h2>\n  <p>判断一项生物技术能否走出实验室，工业化能力是分水岭。据公司介绍，亿航生物已建成苏州、亳州双基地GMP体系：苏州基地拥有B+A级药物生产车间，满足临床研究818申报与IND项目CMC要求；亳州基地依托“世界中医药之都”的药材资源，植物外囊泡原料车间规划日产能达500公斤，支持液体与冻干双剂型，并通过ISO 9001认证与美国FDA DMF II备案。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261214/v2_d31148037eaf49b4a7446bba4a664261@1934172915_oswg885113oswg1265oswg706_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图5&nbsp;亿航生物苏州基地GMP车间</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261214/v2_8282007b9de947d2b63cf8f8784b8a62@1934172915_oswg693519oswg1265oswg719_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图6&nbsp;亿航生物亳州基地GMP车间</p>\n  <p>目前公司已建成覆盖100余种中草药的外囊泡原料库，包含70余种单方与100余种复方，并配套理化性质分析、生物活性检测、渗透与靶向分析、安全性评价四大平台，通过细胞、离体皮肤、3D皮肤、类器官、动物到人体的五级功效验证，累计开展18种以上实验实测。</p>\n  <p>36氪了解到，亿航生物已实现吨级GMP交付，累计交付数吨原料，在手订单达数吨。公司提供的并非单一原料，而是覆盖联合研发、专利布局、产学研医合作、道地药材溯源及定制化包载的一揽子解决方案。目前，公司已获50余项授权专利，并在亳州白芍、辽宁人参等道地产区建立从种植到溯源的全链条质控体系；针对品牌需求，公司可通过外囊泡包载泛醇（B5）、视黄醇（VA）等活性物，提升装载量与透皮递送效率。</p>\n  <p>这一模式已获得头部客户验证。目前，公司已与数十个品牌建立合作，原料覆盖Natural Exo（植物自身功能）、Carrier Exo（活性物递送）、Stay Exo（驻留性突破）三大系列，相关合作配方已形成“原料—配方—品牌”专利链。</p>\n  <h2><strong>严肃医疗打底，功效产品接棒放量</strong></h2>\n  <p>严肃医疗始终是亿航生物的技术底色。公司正推进6项干细胞外泌体临床研究，覆盖阿尔茨海默病、间质性肺异常等方向，并承担5项以上省部级科技计划。其中，CB-Exo-A600针对轻中度阿尔茨海默病，由宣武医院、中国科学院过程工程研究所与亿航生物联合推进，采用多中心、随机双盲、安慰剂对照设计，通过鼻滴给药、经嗅球神经进入脑区，试图为中枢神经疾病提供无需颅内注射的新路径。</p>\n  <p>在大健康侧，公司沿着“古方现代化”思路，将植物外囊泡应用拓展至护肤、睡眠、疼痛管理、提神醒脑、护发生发、眼部保健及神经退行性疾病早期干预等场景。其中，含有止痛功效的植物源外泌体产品曾获2024年中国生物医药产业链创新风云榜<a href=\"http://www.carrierbiomed.com/Index/detail.html?id=49\" rel=\"noopener noreferrer\" target=\"_blank\">“年度行业关注度外泌体产品”</a>，疼痛管理相关研究入选北京市科委项目计划。护肤是公司大健康业务率先放量的方向，睡眠、疼痛管理、功能食品等市场有望次第打开；远期，公司还计划依托植物原料不涉及人类遗传资源的伦理优势推进国际化，把中药现代化产品推向亚太和北美市场。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261214/v2_acf5313dc2f745fa97375a6e1fc0a977@1934172915_oswg1215419oswg1316oswg741_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图7&nbsp;亿航生物业务线总览</p>\n  <p>B轮融资将重点投向AI+细胞外囊泡核心技术平台研发、产能建设、产品管线临床转化和植物细胞外囊泡市场拓展。“尹航教授带领我们团队在囊泡分离纯化、组学解析、规模化制备和应用转化上数十年的积累，使这一前沿技术具备了跨场景落地的基础。细胞外囊泡技术让我们有机会用现代科学语言解构传统医药的信息化价值，这件事既是产业机会，也是文化输出。”李振韬说。</p>\n  <h2><strong>对话创始人：细胞外囊泡技术是开启中药和健康消费新时代的“钥匙”</strong></h2>\n  <p>以下为36氪与亿航生物联合创始人兼CEO李振韬博士的部分访谈实录（经编辑）：</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261214/v2_3b4e77f5d7904d2a85d694dba8976b3a@1934172915_oswg542579oswg658oswg987_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图8&nbsp;亿航生物联合创始人兼CEO李振韬博士</p>\n  <p><strong>36氪：植物细胞外囊泡为什么被认为是中药现代化的关键钥匙？它和传统中药提取物到底有什么不一样？</strong></p>\n  <p><strong>李振韬：</strong>传统中药现代化大多停留在提取某个化学小分子，比如青蒿素、人参皂苷，但一味中药起效靠的从来不是单一成分。囊泡是植物细胞自己“打包”好的天然纳米囊泡，里面同时装着小RNA、蛋白质、脂质和小分子活性物，多种成分协同作用，形成“交响乐效应”。同时它只有几十到小几百纳米，外面有脂质双分子层保护，透皮吸收和跨屏障能力远强于普通提取物，免疫原性还很低。它解决的是两个根本问题：一是把中药的物质基础和作用机制“讲清楚”，二是把有效成分“递进去”，三是批次质量可控。所以我们认为，它有整个中药产业升级的巨大潜力。</p>\n  <p><strong>36氪：化妆品产业链为什么愿意为外囊泡技术买单？亿航的壁垒是什么？</strong></p>\n  <p><strong>李振韬：</strong>护肤品行业对新技术敏感，也愿意为可验证的功效付费。细胞外囊泡的价值首先在于功效可验证，透皮性和使用体验具有优势，我们的每款原料都要经过覆盖细胞、类器官到真实世界研究人体的多级验证。其次，它能作为天然载体，帮助品牌将特有的功效性物质（比如视黄醇、泛醇）包载得更稳定、递送更高效，改善氧化失活和刺激性问题；第三，我们能够提供稳定、合规的规模化供给，依托双基地GMP、吨级交付能力和道地溯源体系保障批次一致性。更重要的是，亿航提供的不是单一原料，而是从机制研究、原料开发、配方适配、功效验证到联合专利布局的整体解决方案。客户选择的不只是原料供应，更是一个能够共同完成产品定义与技术迭代的伙伴。</p>\n  <p><strong>36氪：合成生物学和天然纳米微囊最近热度很高，你怎么看细胞外囊泡赛道当前所处的阶段？</strong></p>\n  <p><strong>李振韬：</strong>两者本质上都在用可控制的方法重构天然产物，但路线不同：合成生物学偏向“造出来”，主体目标是降低成本；细胞外囊泡偏向把植物进化出的天然载体“提取好、解读好、用起来”，核心上是增益价值。这个赛道目前还在非常早期，全球真正跨过实验室阶段、解决规模化制备和质量控制的公司很少，多数团队连稳定供应公斤级真正合格的原料都困难。与此同时，仅在化妆品领域国际大牌已经在用脚投票——海蓝之谜、雅诗兰黛很早就布局微囊载体技术，欧洲帝斯曼也投资了植物外泌体公司。需求端被教育得很快，供给端的工程能力却没跟上，这个“剪刀差”就是头部企业的窗口期。我们判断未来0到3年会是成果集中爆发期，会扩到食品和健康产品多领域。</p>\n  <p><strong>36氪：公司一边做严肃医疗、一边做化妆品和大健康，两条业务线如何协同？长期定位到底是什么？</strong></p>\n  <p><strong>李振韬：</strong>严肃医疗是我们的底色和技术校准器——按做创新药的标准去研究机制、药效、药代和安全性，这些要求被我们平移到了植物细胞外囊泡上，所以我们讲关键质量属性（CQA）、讲循证证据，而不是只讲概念故事。大健康业务则提供现金流和产业与市场客户反馈，让技术平台快速迭代、摊薄研发成本。长期看，我们既不是一家中药厂，也不是一家化妆品原料公司，而是一个以细胞外囊泡为载体，把AI、工程化技术和传统中医药资源整合在一起的技术平台公司：干细胞外泌体严肃医疗管线是高弹性的期权，植物细胞外囊泡大健康产业是当下的增长引擎，最终目标是成为包括细胞和中药在内的整合医学大浪潮进程里的前沿生物技术平台型企业。</p>\n  <p><strong>投资方观点：</strong></p>\n  <p><strong>亳州生命健康：</strong>亿航生物是植物外囊泡技术领域的全球领先企业，也是亳州产投“以投带引”的重点标杆项目。亳州作为世界中医药之都，拥有深厚的产业底蕴与资源禀赋，亿航生物的落地，为本地中医药产业蹚出了一条“传统资源优势+前沿生物技术”融合升级的新路径。项目从专利划转、基地建设到投产运营推进迅速，实现了核心知识产权与规模化产能的实质性扎根，能够直接联动本地道地药材资源，把亳州的产业禀赋转化为高附加值的创新产品优势。我们十分看好项目对亳州中医药产业升级的带动价值。</p>\n  <p><strong>天图美业：</strong>亿航在研发上形成“干细胞外泌体临床医药+植物细胞外囊泡消费应用”的双轮布局。医药端体现科学深度与临床价值；植物端首先用于食品美妆，则更贴近消费场景，具备成分创新、功效叙事和品牌化潜力。希望亿航在消费赛道多从用户需求出发，把功效验证、安全合规、供应链稳定和产品体验做扎实，形成可感知、可复购的产品力。很高兴天图美业基金能成为亿航的股东，我们愿长期陪伴，期待用科研壁垒支撑消费创新，让植物细胞外囊泡真正走进日常生活。</p>\n  <p><strong>辽宁培育：</strong>辽宁省属国资背景的培育创业创新基金参与苏州亿航本轮融资，旨在通过引入国内领先的外泌体技术支持辽宁本溪生物医药产业发展，让本溪道地中药材资源优势、产业链优势与亿航独有的植物外囊泡技术紧密结合，形成良性互动。一方面，显著提升道地中药材附加价值和下游市场空间，实现中药产业的强链、延链、补链；另一方面，本溪作为中国药都，能够为亿航持续获得人参等高端中药材道地原料提供保障，助力公司持续为国内、国际市场提供高品质产品。</p>\n  <p><strong>安徽国元：</strong>很多外泌体项目停留在实验室阶段，最大挑战就是工艺稳定、成本可控。亿航生物的优势在于技术底层扎实，独创的肽探针提取工艺保障囊泡完整性，同时搭建了两条增长曲线：一条面向医学诊断和治疗，推进大规模多中心临床，挖掘神经、肿瘤领域的临床价值；另一条立足道地药材开发植物外囊泡原料，已经在日化领域完成产品验证。这种结构既保留生物医药的长期想象空间，又有产业转化能力，也是我们投资亿航生物的核心逻辑。</p>\n  <p><strong>宸睿资本：</strong>我们在消费产业扎根多年，习惯从需求端倒推一项技术的真实价值和商业化前景。当下有两个趋势愈发清晰：一是药食同源走向主流，消费者开始用&nbsp;\"吃\"&nbsp;来养生，传承千年的草本资产第一次拥有了现代消费的入口；二是东方文化加速崛起，美妆与健康消费正从成分叙事走向科学验证，中国品牌终于有了不必翻译的表达。亿航生物正站在这两条线的交点上，用细胞外囊泡技术平台把道地药材做成可验证、可标准化、可品牌化的原料，让中药从&nbsp;\"经验\"&nbsp;走向&nbsp;\"证据\"。我们在这个赛道判断一家公司，主要看三道门槛——机制能否被科学验证、工艺能否被稳定放大,、产品能否被客户反复买单，亿航生物是行业内极少数同时跨过这三道门槛的企业。我们很荣幸担任公司长期财务顾问，和公司一起把中药的存量资源做成大消费、大健康的增量市场。</p>",
-      "category": "tech",
-      "published_at": "2026-12-14T07:47:12+00:00",
-      "fetched_at": "2026-12-14T12:08:29.486382+00:00",
-      "fingerprint": "23f4a57dd9df79ef"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "抖音餐饮门店评分规则升级，好店不只靠好评",
-      "url": "https://36kr.com/p/4111778880292612?f=rss",
-      "summary": "<p><strong>在本地生活的消费链路里，评分大概是人们做决定前看得最多的那个数字。</strong></p>\n  <p><strong>贵阳花溪有一家叫湘德源的包子铺，开了二十多年。每天凌晨两点，店里的人就去屠宰场拉回当天的鲜肉，回到店里现绞成馅。早饭和午饭的点，门口总排着队，据老板估计，七成以上是吃了多年的老客。对附近的居民来说，它就是楼下最靠得住的那家早餐铺。</strong></p>\n  <p><strong>但这些，一个第一次路过的人很难知道。他在手机上搜到湘德源，看到的主要是线上评价：三百来条，分数中规中矩，并不起眼。但无法否认的是，以线上评价为主要维度的评分体系里，门口的长队和一趟趟回来的熟客，很难完整地体现。</strong></p>\n  <p><strong>今年，抖音生活服务对餐饮门店评分做了一次升级。在线上评价之外，进一步纳入真实到店、复访等消费信号，结合门店的经营属性优化同类型比较，并给出更清晰的选店指引。它想缩小手机上的分数和线下体验之间的距离，让消费者找餐厅时少踩一些雷，也让一家店在街坊之间口口相传的真实口碑，有机会被更多人看见。</strong></p>\n  <h2><strong>高分之外，食客还在找什么</strong></h2>\n  <p><strong>好不好吃，只有吃过才知道。也正因为如此，越是没听说过的小店，人们越要借别人的经验来判断，评分就是最省事的那份经验。</strong></p>\n  <p><strong>打开手机找一家吃饭的地方，商圈里排在前面的店几乎都在4.5分以上。分数能帮人避开明显的“雷”，却很难帮人在一堆高分店里挑出真正合口味的那家。冲着高分去了网红店，排了一个小时队，吃完只觉得平平。这样的经历很多人都有。分数与实际体验之间的落差，也会让人对下一次选择更谨慎。</strong></p>\n  <p><strong>不仅如此，线上评价记录的，是愿意在手机上留下感受的那部分顾客。社区老店的名声，更多靠街坊之间口口相传，熟客吃得满意，也未必想得起去写一条评价。一家店获得的认可，还留在许多未被写下的日常选择里。</strong></p>\n  <p><strong>更关键的是，要好评，成了许多餐厅的“工作流程”。点完菜，店员请顾客打个五星，送一份小菜或一杯饮料。很多人都遇到过，有人顺手就给了，吃得一般也照样打满分。一旦觉得高分可以“换”来，分数就很难再替人担保什么。</strong></p>\n  <p><strong>2023年底，“年轻人挤爆3.5分饭店”冲上热搜，话题阅读量超过两亿。这种反着来的选店办法，折射出食客对评分的复杂态度：他们仍需要参考，却也想找到更多依据，判断一家店究竟值不值得去。</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261214/v2_a3fc7bae6b36472eaaaeebe2dfb1d570@5679941_oswg88425oswg1080oswg720_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p><strong>于是越来越多人把选餐厅变成了一次小型查证。人们会给自己加上更多判断条件。有人跳过好评，先看差评究竟在抱怨什么；有人找顾客拍的照片和视频，核对菜量、环境，再搜索“本地人常去”“开了十几年”这样的字眼，在评论区留意有没有人说“吃了好几年”。</strong></p>\n  <p><strong>人们在找那些最难作假的信号，其中最有说服力的，是实际到店的客人数量、以及一次次回来的熟客。他们用一次次到访投下的票，同样值得成为评分的依据。</strong></p>\n  <h2><strong>把“去过”和“再来”算进分数</strong></h2>\n  <p><strong>抖音生活服务这次的评分升级，在原有线上评价的基础上，把这些票也算了进来。</strong></p>\n  <p><strong>新评分体系把真实到店和线上评价放在一起。到店这一侧，看的是平台基于综合信息估算的门店到访客流，刻画有多少人专程赶来，又有多少人来了两次以上，并和条件相近的门店对照。线上评价这一侧，依然看评价的数量、时效和质量，用赠品、返现诱导、代写出来的评价，一旦被判定为异常，平台会进行干预，且不计入评分。到店信号难以伪造，评价的真实性也有了更明确的要求，分数和一家店的真实模样贴得更近了。</strong></p>\n  <p><strong>对餐饮行业来说，这几乎是一套新的计分方式。湘德源包子铺的日常经营，就多了一组可供评分参考的信息。到店买早饭的顾客、反复光顾的熟客，体现着一家店的人气和吸引力。湘德源还通过自己的商家账号，把采购鲜肉、现绞肉馅的过程拍进短视频，让顾客看清包子馅从哪里来，也让更多人了解这家老店。</strong></p>\n  <p><strong>新评分规则更新后，湘德源的分数有了提升，升到4.6分，落在“值得去”一档。门口的长队和一趟趟回来的熟客，这一次算进了分数里。第一次刷到它的人，也因此多了一个停下来看看的理由。</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261214/v2_0b4858b2a0a447829c018538d7914f35@5679941_oswg90012oswg1080oswg716_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p><strong>另一个需要回答的问题是，不同餐厅应该和谁比较。</strong></p>\n  <p><strong>社区小馆与热门商圈门店拥有不同的承载能力和体量，线上评价的积累基础也可能不同。将这些差异纳入考虑，有助于减少经营条件对比较结果的干扰。消费者寻找一顿方便实惠的午餐时，也就更有机会找到符合这类需求的好店。更合理的比较，最终服务于更具体的选择。</strong></p>\n  <p><strong>拿小编常去的两家店来说，一家是家门口的家常菜馆，店面不大，下班后想吃顿方便实惠的饭，就去那里；另一家是商圈里的聚餐餐厅，地方宽敞，周末约朋友吃饭时更常选它。一顿家常便饭和一场朋友聚餐，需要的本来就不一样。两家店各有各的好，放在一起，很难比出高下。</strong></p>\n  <p><strong>新评分按经营类目、区域类型与热度、人均价和是否连锁给门店分组。同样是人流旺的地段，商场和火车站周边也会分开来看；落到同一类正餐里，大致就是小店和小店比，高端和高端比。</strong></p>\n  <p><strong>看完分数，食客还有一层困惑。4.7和4.8分相差的0.1究竟意味着什么，这家店的长处又在哪里？相近的分数背后，餐厅可能各有特点，很多人只能一家家点进去翻评价，挑一顿饭能花掉不少时间。</strong></p>\n  <p><strong>新评分在分值旁配上“放心冲”“值得去”等行动建议，把抽象的高低转成更直观的选店指引，分数相近的店也拉开了区分，帮助消费者快速判断。评分在4.5分及以上、近期没有大的投诉且评价真实性达标的门店，还能获得“口碑长虹”“邻里之选”“回头客多”等标签，直接告诉食客这家店的长处在哪里，比如口碑多年稳定，或者街坊常来。</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261214/v2_2bc49cdca5184603b43239eb63fa6131@5679941_oswg147412oswg1080oswg1034_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p><strong>点进评分详情页，还可以查看抖音站内观点汇总，以及近30天到店客流、回头客、本地人占比。以前食客自己翻差评、找实拍才能拼出来的判断，有了一份现成的参考。</strong></p>\n  <h2><strong>让线下口碑走出熟人圈</strong></h2>\n  <p><strong>在抖音上，很多人认识一家餐厅，是从一条短视频、一场直播开始的。湘德源今年5月开始经营抖音，通过自己的商家账号发布内容、开展直播，让更多人认识这家老店。有人先在线下看到门口排队，再打开抖音搜索，看看评分和评价，决定要不要进店。</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261214/v2_fa5cdfc4d6eb4461910789d36c23224b@5679941_oswg227398oswg1060oswg1863_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p><strong>内容擅长制造第一次心动，分数则帮人检验这一趟值不值得出发。被一条视频种草之后，人们会再看一眼评分，翻一翻评价，看看回头客多不多、本地人常不常去。种草和验证接在了一起，出门吃一顿饭，就少了几分碰运气的成分。</strong></p>\n  <p><strong>这些信息里，分量最重的往往来自熟客。他们对一家店的判断，是一次次到店攒出来的，第一次来的人却没有这段经验。湘德源的肉馅曾在评论区被人质疑，替它说话的是住在附近的老顾客：店里每天现绞，不信可以去看。这样的口碑原本只在街坊之间流传。复访进入评分之后，熟客一次次选择这家店留下的信息，变成了陌生食客也看得见的依据。</strong></p>\n  <p><strong>开了二十多年的包子铺、只做街坊生意的小馆，撑起的是一座城市日常的烟火气。评分能把这样的店识别出来，不仅消费者每天的选择会更丰富，这些靠手艺和熟客立足的小店，也多了一条被陌生人发现的路。</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261214/v2_f11ae1bfea5e4faeaf1fb7f503d5bdf7@5679941_oswg78748oswg1080oswg718_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p><strong>这件事由抖音来做，也有它的便利。很多人在抖音上被一条视频种草，接着就可以在站内在同一个地方查评分、看评价。分数里纳入了平台对门店真实到店情况的估算，相当于给内容带来的心动加了一道来自线下的校验，让食客在出发前多一分把握。</strong></p>\n  <p><strong>对商家来说，新评分传递的信号很朴素。回归线下真实经营，让做好内容和提升到店体验成为同等重要的目标，分数会慢慢跟上来。把客人吸引来，再把这顿饭接待好，两方面的投入相互配合，到店的人气才有条件积累成持续的口碑。按平台基于统计中位数的测算，评分从3.5分提升至4.8分以上，门店曝光预估提升330%。</strong></p>\n  <p><strong>毕竟，餐饮是一门反复接受检验的生意。第一次进店之前，消费者可以参考别人的经验；下一次还来不来，他心里有了自己的答案。把这些选择算进评分，一家店日复一日的经营，就有机会成为更多陌生人做决定的依据。</strong></p>\n  <p><strong>本地生活平台之间的竞争，也越来越落在对本地供给的理解上。能不能让不同的需求找到合适的门店，是衡量一个平台价值的具体尺度。食客能从中找到合适的一顿饭，门店也有机会凭着日常经营赢得更多认可，评分才有了持续被信任的理由。</strong></p>\n  <p><strong>抖音生活服务此次升级所要回答的，也正是这道常识题：评价体系的分数，要经得起餐桌上的验证。</strong></p>",
-      "category": "tech",
-      "published_at": "2026-12-14T07:58:44+00:00",
-      "fetched_at": "2026-12-14T12:08:29.486364+00:00",
-      "fingerprint": "f41e218aa002988e"
-    },
-    {
-      "source": "少数派",
-      "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
-      "url": "https://sspai.com/post/120643",
-      "summary": "<p>民航局将充电宝 3C 要求扩大到境内始发国际航班</p><p>OpenAI 发布 GPT-6.3 Astra</p><p>TGA 2026 奖项公布</p><p>澳大利亚青少年社交媒体禁令实施半年效果不佳</p><p>闲鱼禁售境外大模型账号及境内外 API、Token 中转服务</p><p>苹果计划在 2027 年全面更新产品线</p><p>看看就行的简讯</p><p>少数派的近期动态</p><p>你可能错过的好文章</p><a href=\"https://sspai.com/post/120643\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-13T23:31:44+00:00",
-      "fetched_at": "2026-12-14T12:08:26.950259+00:00",
-      "fingerprint": "58516de07c238e47"
-    },
-    {
-      "source": "少数派",
-      "title": "不靠摆拍留住氛围，vivo S70 旗舰版用「光」重塑人像质感",
-      "url": "https://sspai.com/post/120610",
-      "summary": "常年与王家卫合作的摄影指导杜可风，在接受《FilmandDigitalTimes》采访时，把灯光比作空间里的「风水」，他认为光线是最容易操控的元素，可以用来营造舒适感，而演员一旦因此和空间有了默契，动 ...<a href=\"https://sspai.com/post/120610\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-14T02:00:14+00:00",
-      "fetched_at": "2026-12-14T12:08:26.950254+00:00",
-      "fingerprint": "f78c5735907eac25"
-    },
-    {
-      "source": "少数派",
-      "title": "从 iPhone Duo 到触摸屏 Mac，听开发者聊 Apple 游戏体验",
-      "url": "https://sspai.com/post/120661",
-      "summary": "在iPhone、iPad和Mac这些屏幕尺寸、交互方式各不相同的设备上玩游戏，体验上有什么区别？最近，我们有机会体验到了几款国内外开发商出品的游戏，其中不少还专门为iPhoneDuo做了适配。借着这个 ...<a href=\"https://sspai.com/post/120661\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-14T08:12:46+00:00",
-      "fetched_at": "2026-12-14T12:08:26.950248+00:00",
-      "fingerprint": "45c21ef2dd08ecf9"
-    },
-    {
-      "source": "少数派",
-      "title": "派评 | 近期值得关注的 App",
-      "url": "https://sspai.com/post/120675",
-      "summary": ">下载少数派客户端、关注少数派公众号，解锁全新阅读体验📰>实用、好用的正版软件，少数派为你呈现🚀<a href=\"https://sspai.com/post/120675\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-14T09:40:50+00:00",
-      "fetched_at": "2026-12-14T12:08:26.950236+00:00",
-      "fingerprint": "8866c250b578a6d4"
     }
   ]
 }
