@@ -1,7 +1,287 @@
 {
-  "updated_at": "2026-12-24T04:41:40.275006+00:00",
-  "count": 189,
+  "updated_at": "2026-12-25T04:23:40.899161+00:00",
+  "count": 186,
   "items": [
+    {
+      "source": "BBC World News",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "category": "politics",
+      "published_at": "2026-12-24T15:31:12+00:00",
+      "fetched_at": "2026-12-25T04:23:40.809772+00:00",
+      "fingerprint": "b87f615ace2a4207"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "category": "politics",
+      "published_at": "2026-12-25T01:21:15+00:00",
+      "fetched_at": "2026-12-25T04:23:40.809768+00:00",
+      "fingerprint": "63d119cc4b0c11c8"
+    },
+    {
+      "source": "BBC World News",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "category": "politics",
+      "published_at": "2026-12-24T20:56:02+00:00",
+      "fetched_at": "2026-12-25T04:23:40.809762+00:00",
+      "fingerprint": "33e154471c26a3fb"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "category": "politics",
+      "published_at": "2026-12-25T03:16:22+00:00",
+      "fetched_at": "2026-12-25T04:23:40.809753+00:00",
+      "fingerprint": "523362927da6fdee"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "新加坡快速公路爆追截 警察擊斃巴士司機",
+      "url": "https://www.bbc.com/zhongwen/articles/cmwyyx38r314o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "新加坡警察表示，事件中有45輛車受損，21人受傷送院治療，沒有生命危險。",
+      "category": "politics",
+      "published_at": "2026-12-24T06:00:28+00:00",
+      "fetched_at": "2026-12-25T04:23:40.718777+00:00",
+      "fingerprint": "e8fc1865b1f444ce"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "佳節當前 美國太空總署分享「聖誕樹」星團影像",
+      "url": "https://www.bbc.com/zhongwen/articles/c62ee7ppk04ko/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "這些恆星猶如色彩繽紛、閃閃發光的裝飾品，錢德拉天文台觀測到它們透過氣體和塵埃雲發出光芒。",
+      "category": "politics",
+      "published_at": "2026-12-25T00:22:44+00:00",
+      "fetched_at": "2026-12-25T04:23:40.718772+00:00",
+      "fingerprint": "8e7454ce63e44094"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "格魯吉亞頒令禁止代孕 一對中國夫婦設法帶胚胎逃難",
+      "url": "https://www.bbc.com/zhongwen/articles/cqwyy9pexn9wo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "自12月初起，在格魯吉亞安排代孕或招募代孕母親均屬犯罪，最高可判處六年監禁。",
+      "category": "politics",
+      "published_at": "2026-12-25T00:27:51+00:00",
+      "fetched_at": "2026-12-25T04:23:40.718767+00:00",
+      "fingerprint": "d70f80d3ce6484b1"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "中國「想你」路牌遭官媒批評  網紅打卡能否真正帶動旅遊？",
+      "url": "https://www.bbc.com/zhongwen/articles/cm5yy5p1ry5eo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "有旅遊學者及業界人士向BBC中文分析，這類文宣雖然受到質疑，但因容易吸引遊客打卡、製作成本低，仍有一定吸引力。不過，能否將短暫的網絡熱度轉化為長遠的旅遊收益，關鍵仍在於當地能否提供獨特的旅遊體驗。",
+      "category": "politics",
+      "published_at": "2026-12-24T11:11:04+00:00",
+      "fetched_at": "2026-12-25T04:23:40.718762+00:00",
+      "fingerprint": "3b2d4ad154357e24"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "上海取締無牌網約車：整治行動下誰得益？誰承擔變革成本？",
+      "url": "https://www.bbc.com/zhongwen/articles/c623385myrrxo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "中國上海公布新修訂的出租車規定，重點清退無證網約車，懲治平台違規派單等行為，觸發社會兩極意見，當中有人關注被清退的網約車司機生計。",
+      "category": "politics",
+      "published_at": "2026-12-25T02:51:25+00:00",
+      "fetched_at": "2026-12-25T04:23:40.718753+00:00",
+      "fingerprint": "5f85d58c5acd02b1"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Zerotier Data Security Incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-25T04:23:40.374772+00:00",
+      "fingerprint": "3edafbee37f96a8e"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-25T04:23:40.374699+00:00",
+      "fingerprint": "ba7dd503c22ae71f"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Getting Started with Open Models",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-25T04:23:40.374611+00:00",
+      "fingerprint": "b21eeaaa71bef336"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "What's New in Ruby 4.1",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-25T04:23:40.374516+00:00",
+      "fingerprint": "c6ce3d5b87104ca1"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-25T04:23:40.374412+00:00",
+      "fingerprint": "12e8114589503195"
+    },
+    {
+      "source": "The Verge",
+      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+      "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-24T13:00:00+00:00",
+      "fetched_at": "2026-12-25T04:23:40.098908+00:00",
+      "fingerprint": "113c9e0952367058"
+    },
+    {
+      "source": "The Verge",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-24T13:08:03+00:00",
+      "fetched_at": "2026-12-25T04:23:40.098904+00:00",
+      "fingerprint": "82d3a79dd2bc06d7"
+    },
+    {
+      "source": "The Verge",
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon. Aqara’s [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-24T15:30:00+00:00",
+      "fetched_at": "2026-12-25T04:23:40.098898+00:00",
+      "fingerprint": "15b896cc3ae5bac4"
+    },
+    {
+      "source": "The Verge",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-24T18:00:00+00:00",
+      "fetched_at": "2026-12-25T04:23:40.098887+00:00",
+      "fingerprint": "3a72219d3dbc15ac"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "最前线|大疆举办无人机遗产保护成果展，用无人机航测技术为世界遗产建档",
+      "url": "https://36kr.com/p/4125767776686857?f=rss",
+      "summary": "<p>12月22日，以“文化遗产中的智绘守望”为主题的哈尼梯田三维数字化建档暨无人机遗产保护成果展在元阳哈尼梯田开展。</p>\n  <p>当天，大疆高精度测绘无人机 Matrice 4E 在哈尼梯田田埂间起飞，几十分钟内便精准采集到多依树等遗产区的田埂、道路、水沟及村落等地表细节，以毫米级分辨率为哈尼梯田构筑“数字档案”，并将高精度哈尼梯田三维数字化模型无偿赠予元阳县政府。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261224/v2_af1e1a392c1d4bc8857912f9d13156cc@6310669_oswg8686961oswg6000oswg4000_img_jpg?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">大疆无人机在哈尼梯田上空采集数据</p>\n  <p>本次交付的三维模型数据总量达270GB，综合运用大疆 Matrice 4E、Matrice 400 无人机及禅思 L3 激光雷达等设备和技术。通过低空航测、贴近摄影测量与三维重建，复杂地形中的细部信息得以高效采集，并转化为可量测、可比对、可持续更新的数字资料。</p>\n  <p>一直以来，对象复杂、环境恶劣、规范严格、专业人力稀缺是世界遗产保护中四层叠加的难点。过去，一座古建的高精度测绘往往需要专业团队驻场数月。如今，依托行业无人机、自动航线与处理软件，一名持证飞手在两小时内即可完成过去两个月的扫描量。</p>\n  <p>且相较于单纯依靠人工巡查或卫星影像，无人机能够更灵活地抵近目标，补充高分辨率地表信息，为精细化管理提供支持。&nbsp;</p>\n  <p>据大疆行业应用测绘负责人佟帅介绍，大疆针对世界遗产的航拍探索始于2015年尼泊尔地震，那也是首次利用无人机为灾区及当地古建筑进行航测建模。“受灾后的遗产很难恢复原状，这次工作也提出了一个长期问题：能不能在灾害发生前，就为遗产留下一套有坐标、可量测的资料？”佟帅分享到。</p>\n  <p>面对世界遗产日益严峻的遗忘与损毁危机，建立高精度数字档案至关重要。2018年，大疆精灵4 RTK发布，把厘米级定位的航测能力推向市场。2019年，‌大疆 Phantom 4 RTK实现“贴近摄影测量”技术工程化应用，实现从粗模到精模航线的自动规划，让佛像表情、石窟铭文等精细细节可以被完整采集。</p>\n  <p>此次测量使用到的Matrice 4E以及搭载禅思L3的Matrice 400 无人机，测量精度已经可以达到毫米级分辨率。&nbsp;</p>\n  <p>这一技术应用已延伸至批量重建与成果管理环节，构建了涵盖数据采集、三维重建、模型修饰与漫游视频生成的完整链路。以平遥古城项目为例，两万一千余张影像数据在24小时内即可完成高精度重建，大幅提升了数据处理效率并降低了使用门槛。</p>\n  <p>据了解，目前，从机载激光雷达点云采集、贴近摄影测量到集群重建，整套链路已经成熟到可以由一名飞手独立完成。在此基础上，大疆发起“世界遗产三维重建保护计划”大赛，共收到来自32个国家的近500份投稿，其中21份作品聚焦于联合国教科文组织世界遗产名录中的项目。&nbsp;</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261224/v2_f012097f200c45ffb2e03c5baa67e364@6310669_oswg2162871oswg7008oswg4672_img_jpg?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">大疆行业应用测绘负责人 佟帅</p>\n  <p>此外，佟帅介绍，大疆的无人机航测技术已经应用到城市基础设施建设、自然环境保护等多个领域。他举例，如果能构建一个可活动的城市模型，就可以进行更精细和高效的管理、疏导。“又或者在水利工程中，无人机已经可以精准地沿着河流测绘，并重点勘察高风险区域，可以更好地保障生命财产安全。”</p>\n  <p>“三维重建的意义在于，即便本体遭遇突发损毁，其几何、纹理与病害信息仍以毫米级分辨率留存于数字世界，成为后续修复、研究与再阐释的重要依据。”佟帅表示，这是一份成本远低于实体修缮且不可替代的“数字保险”。</p>\n  <p>&nbsp;</p>",
+      "category": "tech",
+      "published_at": "2026-12-24T05:10:11+00:00",
+      "fetched_at": "2026-12-25T04:23:39.998095+00:00",
+      "fingerprint": "f67c8e930fac3a0d"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "京东抄底「救追觅」，价格50亿",
+      "url": "https://36kr.com/p/4124877276877568?f=rss",
+      "summary": "<p>文｜任彩茹</p>\n  <p>编辑｜乔芊</p>\n  <p>过去数月内，“救追觅”这件事又急迫，又无解——地方国资希望外部的市场化资金先进入，但后者也希望前者能先注资、给些安全感，“就这样僵持。”</p>\n  <p>直到京东被拉进局内。据36氪了解，此前一段时间，京东已经在考虑救追觅一事，但因为资金缺口大、需要足够多的前置条件，一级市场的投资人们普遍认为，“能不能搞成还不一定。”</p>\n  <p>12月21日，俞浩出现在北京机场。次日，京东宣布决定向追觅科技注资，僵持局面终于打破，追觅等来了解决短期现金流的一笔钱。</p>\n  <p><strong>一位接近交易人士告诉36氪，追觅此次融资的投前估值仅为50亿元，京东拟投资20亿元，其中5亿是可转债形式，会较快到账，其余15亿元则要在追觅拿到额外的10亿元投资后才会注入。</strong></p>\n  <p><strong>对京东来说，这是一次“抄底”。据36氪了解，4年前追觅的估值已经达到200亿，今年上半年喊出的估值是700亿。引入京东注资的50亿估值，足见俞浩的困境之急迫。而京东能做的也只是救急，一位知情人士告诉我们，这笔钱只能解决当前的流动性问题，它还需要更多资金。</strong></p>\n  <p>追觅能“起死回生”吗？单从它做核心业务的能力来说，在现金流困难得以解决的前提下，许多投资人和供应商对追觅的主业是绝对乐观的——这次“义举”对京东而言或许会是一笔成功投资。</p>\n  <p>除了传闻中的“中间人牵线”等因素，客观上，京东考虑注资救追觅的角度也很简单。今年12月，京东对德国消费电子零售集团CECONOMY发起退市收购要约，CE在11个市场运营者1000多家消费电子门店，这是京东出海故事在Joybuy以外的重要一块拼图，“断供”问题出现前，追觅的产品在CE旗下的渠道卖得不错。</p>\n  <p><strong>回头看追觅的发展，无论是过去的辉煌，还是今天的困境，都系于俞浩的“疯狂”。</strong></p>\n  <p>在2022年接受《暗涌waves》采访时，俞浩提到“现在追觅所在的是一个百亿级赛道，这场仗打完了，我会选一个万亿级竞争对手。”当时的追觅还只是一家做扫地机器人的公司，在那年618大促里实现同比增长900%的佳绩。</p>\n  <p>信心与野心的一个背景是，俞浩在成长道路的关键节点上一直能收获正反馈。在那场采访中，他说自己从在江苏农村读小学，到去镇上读初中、县城读高中，刚开始肯定不是第一，但基本上半年之后，就能找到其中窍门、成为第一名。“第一名是一种习惯，会上瘾。”</p>\n  <p>有接触过俞浩的投资人评价他：“绝对是中国少见的创业者，有极高的conviction（信念）且不吝展示，而且他真的做出了成绩，不是吗？”</p>\n  <p>穿越到2025年，俞浩信心满满，开始大上杠杆——公司和他个人拿出约50亿元回购老股，其后收购嘉美包装的成本又超过20亿元，这些钱背后大多是个人负债、银行贷款，由追觅或它旗下的公司股权提供质押。</p>\n  <p>即便在今年4月，俞浩仍然说“还不知道追觅的边界在哪里。”直到5月自媒体兽爷的“崩老头”一文，让潜在投资方纷纷抽身，追觅的“加杠杆”模式彻底坍塌。</p>\n  <p><strong>这中间，我们与不少一级市场投资人聊起追觅时，先后涉及三个主要话题：</strong></p>\n  <p>一关于高增长。在追觅相对聚焦主业期间，外界对这家公司的内部管理、高价挖对手的人等都颇有不满，但真正去接触追觅的投资人往往会说“无论怎样，它的业绩增长真的非常有说服力。”</p>\n  <p>二关于疯狂。再到2025年下半年，在“无边界生态”的方向下，追觅孵化的“神奇”BU越扩越多，一度超过200个，包括奶茶、潮玩等在内，与主业完全不相关的诸多子业务面向市场独立融资。“太神了”、“看热闹，但也看不懂”，是大家对它的新感受。</p>\n  <p>三关于疯狂过后的主业。被抽贷后，追觅陷入现金流困境，但“主业究竟表现如何”成为重新衡量这家公司的标尺。<strong>一位接近追觅人士告诉36氪，今年1到7月份，追觅在全球的营收大约200亿，原本全年有希望做到500亿。</strong></p>\n  <p><strong>“但就是杠杆加狠了，一环扣一环，火烧连营一样，毁在杠杆上。这样折腾一番，500亿够呛了。”该人士说。</strong></p>\n  <p><strong>疯狂过后的这段混乱时期，追觅经历了什么？</strong></p>\n  <p>今年6月左右起，各个业务的供应商去追觅总部围追堵截，协商欠款解决方案。一位供应商当时告诉我们，“吃喝住都在追觅，我们就住在他们办公室了。”后来，他得到一份总计100万元的分期付款承诺，但第一期打款后，就没再收到款项。这当然并非个例。</p>\n  <p>在这些“无边界”的业务里，供应商们曾看到种种问题。譬如BU负责人令人咋舌的腐败方式，因为在俞浩高举高打的风格下，一个新业务在起步期有无数种花钱理由，选择哪些供应商也没有严格的筛选标准。</p>\n  <p>这都意味着私利的空间。“负责人完全可以糊弄俞浩，在这毕竟当着一号位，俞浩又不懂，最后大不了还能回去上班呗。”</p>\n  <p>现金流受困后，有孵化器的负责人苦于被供应商追堵，“不敢回家，天天在酒店住着，公司的法务在他家。”——过去几个月发生在追觅身上的事情，很多都像这样堪称“电影情节”。</p>\n  <p>“不过这些经营层面的问题是细节，哪家公司没有面临过呢？随着公司的发展去消化它们是有可能的。”一位与追觅有密切接触的投资人认为。换句话说，追觅之所以走向今天的局面，非主营业务的经营问题并不致命，真正致命的是杠杆断裂带来的现金流问题。</p>\n  <p>在重要的欧洲市场，由于断供停产数月，追觅的许多货架空置已久，“这对品牌的影响是无可弥补的。”今年三季度，追觅的出货量约97万台，环比下滑42%，同期石头科技的出货量基本持平。而一位行业人士透露，清洁行业Q3加Q4是出货旺季，能占到一家品牌全年销售额的70%。</p>\n  <p>在中国的商业史上，通过激进加杠杆走上巨头地位的公司并不少见。俞浩的疯狂未必只应收获批判，但他在过去“漫无边际”的野心里，跌了重重一跤。</p>\n  <p>无论如何，京东的注资暂时给追觅及其上下游打了一记强心针。”接下来还有一堆问题要处理，就看能否救回各方信心了。信心就是黄金。”一位追觅前员工告诉我们。</p>",
+      "category": "tech",
+      "published_at": "2026-12-24T10:11:53+00:00",
+      "fetched_at": "2026-12-25T04:23:39.998090+00:00",
+      "fingerprint": "36da92b221ecf535"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "押注“猛禽”路线，整机预计明年Q1下线，「火圣宇航」完成近亿元A轮融资｜36氪首发",
+      "url": "https://36kr.com/p/4126057427489541?f=rss",
+      "summary": "<p>12月23日凌晨，SpaceX星舰完成第16次试飞，超级重型助推器与星舰飞船首次在同一次任务中实现两级完整回收。</p>\n  <p>从“收得回来”到“反复使用”，发动机是核心环节。星舰两级搭载的猛禽发动机采用全流量补燃循环，将驱动涡轮后的燃气全部送入主燃烧室继续燃烧，有利于减少能量损失，使发动机性能最优；液氧甲烷不易结焦的特点，也为发动机复用提供了便利。</p>\n  <p>在这条路线上，国内还没有型号完成飞行验证，但后发力量的追逐已经开始。</p>\n  <p>36氪获悉，<strong>火圣宇航（北京）科技有限公司（以下简称“火圣宇航”）日前完成近亿元A轮融资，由中商汇投基金领投，上海天使会、香港科技园共同企业加速基金（汇投空天）跟投。</strong>资金主要用于“火圣一号”全流量补燃液氧甲烷发动机的研发。</p>\n  <p>火圣宇航成立于2024年12月，专注于全流量补燃循环发动机研制。此前的种子轮由中国星耀独家投资，天使轮由中国星耀领投、星链苍穹跟投，三轮融资累计超亿元。</p>\n  <p>创始人兼CTO葛明和介绍，<strong>目前“火圣一号”已完成包括理论计算、仿真分析、关键技术验证、详细设计等在内的所有设计及论证工作，具备投产条件，首台整机预计于明年一季度正式下线。</strong></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261224/v2_fcd7b71871d6487c8c13b197dbc78395@6413691_oswg993156oswg1088oswg2048_img_jpg?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">“火圣一号”示意图（AI渲染，不代表最终落地样式）</p>\n  <h2><strong>做一台适应国内条件的“猛禽”</strong></h2>\n  <p>葛明和跟火箭发动机打了二十多年交道。他曾在航天科研院所工作十一年，参与多款液体发动机的研制、试验与飞行验证。2017年加入蓝箭航天后，他带队研制“天鹊”系列发动机。2023年7月，搭载天鹊发动机的朱雀二号遥二成功入轨，成为全球首枚成功入轨的液氧甲烷火箭。</p>\n  <p>再次创业，葛明和基于两个判断：一是火箭运力与发动机推力都在朝着更大规模的方向发展，二是国内发动机整体技术水平还需要进一步提升。他选择的目标，是全流量补燃液氧甲烷发动机。</p>\n  <p>谈到这条路线，不得不提SpaceX的猛禽发动机。相比推力、室压这些单项参数，葛明和更关注猛禽的三个工程设计特点：液氧甲烷推进剂兼顾性能与复用；氧涡轮泵与推力室同轴布置，发动机的径向尺寸减小，为多机并联留出更多空间；增材制造与高度集成，使介质流道像血管一样埋进结构内部，大幅减少外露管路与连接环节。</p>\n  <p>猛禽展示了全流量补燃的性能潜力，但其背后是更高的工程门槛。富氧、富燃两个预燃室的燃气分别驱动氧化剂和燃料涡轮泵，两路燃气随后全部进入主燃烧室。涡轮泵、预燃室、主燃烧室、阀门和管路高度耦合，启动、变推和关机时，局部温度、压力或流量的变化都可能传导至整个系统。</p>\n  <p>此外，全流量发动机还依赖高规格的试验设施、稳定的制造工艺和反复验证。随着推力等级提高，试车台承载能力、推进剂供应、测控系统和安全投入都需要跟着升级。</p>\n  <p><strong>因此，在理解了猛禽的设计思路之后，更重要的是基于现实的取舍。</strong></p>\n  <p>火圣一号在设计之初，就没有逐项复制猛禽的指标，而是根据国内的标准体系、质量要求、材料基础和制造水平，对设计参数和工程方案作出了适应性选择。<strong>“我们要做的是有中国特色的全流量补燃发动机。”葛明和说。</strong></p>\n  <p><strong>现阶段，火圣宇航计划优先保证系统协调、安全性和可靠性，依托现有工程条件完成首型发动机的技术突破，再逐步抬高室压等性能指标。</strong></p>\n  <p>谈及落地难度，葛明和的回答颇有工程师色彩：“难和易是相对的。说它难，很多时候是因为缺乏对发动机的全方位了解。如果从系统方案到具体技术指标都能合理把握，接下来要做的，就是把问题一个个解决掉。”</p>\n  <p>二十多年的型号经验，无法消除客观存在的工程复杂度，却让他更清楚技术边界：哪些指标值得争取、哪些风险不能冒进、哪些目标需要分阶段来实现。</p>\n  <p>看清约束，才谈得上取舍。对于火圣宇航而言，做一台适应国内条件的“猛禽”，关键还在于排定研发次序，把握好工程节奏。</p>\n  <h2><strong>先完成，再“完美”</strong></h2>\n  <p>火圣一号的整机研制已接近下线节点。葛明和介绍，发动机已完成理论计算、仿真分析、三维模型和二维图纸设计，预计首台整机将在未来两三个月内下线。也就是说，如果这个节点如期兑现，<strong>从公司成立到首台整机下线，整个周期不超过两年半的时间。</strong></p>\n  <p>关键部件的验证已经先行。<strong>今年5月，火圣宇航完成了富氧预燃室缩比样机100秒长程点火试验，对点火时序、喷注器方案、混合比、壁面热防护等关键设计进行了验证</strong>，为正式发动机设计提供了扎实的依据。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261224/v2_dd2f987f6e8f46b1bf44f9ecfa95c759@6413691_oswg4977523oswg5409oswg5496_img_jpg?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">点火试验现场</p>\n  <p>支撑这次长程点火“一把过”的，是一套前置试错的AI仿真验证体系。火圣宇航联合院士团队搭建了航天级多物理场耦合仿真平台，将AI与LBM（格子玻尔兹曼方法）引入到发动机的研发阶段。</p>\n  <p>以富氧预燃室为例，团队先开展单喷嘴动力学仿真，再扩展到多喷嘴干涉下的燃烧均匀性与热声稳定性分析，最后完成流、热、固耦合仿真。</p>\n  <p>AI让问题在早期被暴露，实物试验则提供第一手数据。<strong>葛明和用“先完成，再完美”来概括他对工程节奏的看法：充分论证后尽快投产、试车，让试验结果推动决策和设计迭代。</strong></p>\n  <p>而商业航天的效率竞争，很大程度上就是缩短“设计—投产—试验—迭代”之间的循环。<strong>循环越快，验证越密集；问题发现得越早，纠错成本越低。</strong></p>\n  <p>这种思路也延伸到产品规划。火圣一号首型产品按140吨海平面推力推进，后续在同一总体技术方案上迭代推力与性能，再向200吨、300吨级延伸。</p>\n  <p>交付能力也在同步布局，公司计划将总装集成产线落在宁波，用四至五年形成年产百台的量产能力。</p>\n  <p>葛明和判断，三到五年内，近地轨道运力二十吨级以上的大型商业火箭将逐步成为主力，对应的单台发动机推力将落在100吨至300吨区间。大型火箭提高单次入轨载荷质量，重复使用进一步摊薄成本，而更先进的发动机技术与更大的推力，是支撑这一切的基础条件。</p>\n  <p>在首台整机下线之后，火圣宇航仍要跨过整机点火、长程试车、批产一致性、飞行验证等重重关口。商业航天这场有关效率的竞争仍在继续，对一家成立两年的公司而言，未来的市场空间还要靠产品可靠性、交付效率以及成本控制的差异化优势来决定。</p>\n  <h2><strong>投资方观点</strong></h2>\n  <p><strong>中国星耀主席王泽：</strong>一路相伴，我们坚定看好火圣宇航。创始人葛总是全流量发动机赛道的追光者，历经周期、深耕核心，最有机会啃下这块硬骨头；CEO高总兼具深厚AI功底与航天融合经验，为团队注入独特动能。期待发动机横空出世，为中国商业航天贡献力量。</p>\n  <p><strong>中商汇投基金执行总经理高路：</strong>大航天时代，大运力、低成本、可重复使用正在重塑全球航天运输体系，也成为新一代商业火箭企业竞争的关键方向。火圣宇航聚焦国际先进火箭发动机技术路线，掌握全流量补燃液氧甲烷发动机核心技术与工程能力，动力先行，牵引运载火箭研制，服务太空基础设施建设。</p>\n  <p><strong>上海天使会联合投资：</strong>很高兴参与火圣宇航本轮融资。我们看好商业航天长期发展，认可团队在全流量分级燃烧液氧甲烷发动机、低成本可重复运载火箭方向上的技术攻坚能力。期待陪伴火圣宇航持续突破，推动天地往返运力规模化，一同奔赴星辰大海。</p>",
+      "category": "tech",
+      "published_at": "2026-12-24T10:22:58+00:00",
+      "fetched_at": "2026-12-25T04:23:39.998085+00:00",
+      "fingerprint": "41493e39a1813072"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "8点1氪丨宏胜多部门降薪，娃哈哈一员工实发月工资8.61元；追觅确认重返CES；美股全线收涨，Anthropic创上市新高",
+      "url": "https://36kr.com/p/4126886746905345?f=rss",
+      "summary": "<h2>今日热点导览</h2>\n  <p>曝字节跳动Seed吴永辉即将离职</p>\n  <p>追觅考虑变卖旗下人形机器人公司？魔法原子：正在核查事实</p>\n  <p>百度、光环新网等入股芯展速</p>\n  <p>苹果OLED触控屏新款MacBook Pro销量低迷</p>\n  <p>软银与SpaceX就Starlink Mobile V2签署协议</p>\n  <h2>TOP3大新闻</h2>\n  <p><strong>宏胜多部门降薪，娃哈哈新的董事会已在筹备</strong></p>\n  <p>12月23日，从娃哈哈知情人士处独家了解到，娃哈哈下沙基地百余名员工，就工厂停工等问题向公司寻求解决方案。下午，娃哈哈一名董事、下沙基地工会主席及一名基地副总与5名员工代表，展开了一场沟通会。另外一边，宏胜饮料集团有限公司的状况似乎也没有更好。记者从多名知情人士处获悉，本月起宏胜陆续通知员工有关薪酬调整的计划，涉及多个部门。有知情人士称，23日晚上已有部分员工接到降薪通知，降幅约为年薪的10%。据知情人士转述，在23日下午的沟通会上，娃哈哈相关负责人透露，半个月左右公司会召开董事会，就重大事项作出决策。当下的诸多问题或许将在这次董事会上得到解决或答案。</p>\n  <p>娃哈哈员工降薪的时间或可追溯至2025年。受访员工称，起初降幅较小，进入2026年后，收入下降更为明显。第一财经记者从娃哈哈海宁基地（以下简称“海宁”）、下沙基地及宏胜多家分公司的员工处了解到，已有员工连续数月收入下降。一名下沙员工告诉第一财经记者，他今年有大半年的实发工资仅百余元，工资变动前未收到通知。一位海宁知情人士称，有员工正常上班21天，12月收到的实发工资为8.61元。另有其他基地员工表示，曾收到一笔2.34元的实发工资。</p>\n  <p>有海宁知情人士称，降薪主要涉及劳动合同仍与娃哈哈签订的员工，部分员工的“月收入从1万元降至3000多元”。“海宁没有停工，（降薪）针对娃哈哈的员工。”该人士说。据知情人士透露，12月18日，下沙基地员工曾就停工、降薪和无法打卡等问题向公司寻求原因。员工当时被告知，相关问题将在12月23日前后得到明确答复。（第一财经）</p>\n  <p><strong>追觅回应重返CES：将不设独立展台，安排团队赴现场与合作伙伴开展商务交流及业务对接</strong></p>\n  <p>12月24日有消息称，追觅将重返CES 2027。追觅科技回应称，今年CES期间，追觅将不设独立展台，而是安排团队赴现场，与全球合作伙伴开展商务交流及业务对接。现阶段，我们更希望将有限的资源投入到产品、经营和客户服务中，以更加务实的方式推进全球业务。（第一财经）</p>\n  <p><strong>美股三大指数集体收涨，Anthropic股价创上市以来新高</strong></p>\n  <p>36氪获悉，12月24日收盘，美股三大指数集体上涨，道指涨0.86%，纳指涨0.63%，标普500指数涨0.71%。大型科技股多数上涨，Anthropic涨超2%，收盘价创上市以来新高；微软、奈飞、谷歌涨超1%，苹果、Meta、英伟达、亚马逊小幅上涨；SK海力士跌超2%，英特尔跌超1%。热门中概股涨多跌少，哔哩哔哩、理想汽车涨超2%，小鹏集团、蔚来、网易、京东、老虎证券涨超1%；爱奇艺、名创优品小幅下挫。</p>\n  <h2>AI最前沿</h2>\n  <p><strong>腾讯混元发布并开源Hy4.1 flash</strong></p>\n  <p>36氪获悉，腾讯混元发布并开源全新flash模型Hy4.1 flash。Hy4.1 flash进一步扩大了后训练规模，在日常工作、前端、电脑操作（Computer Use）上较Hy4 flash进步显著，尤其适用于高频生产力任务。在性能大幅提升的同时，Hy4.1 flash的API价格与Hy4 flash相同，输入为每百万Tokens 0.5元，输出为每百万Tokens 2元，命中缓存每百万Tokens 0.02元。</p>\n  <p><strong>腾讯龙虾12月24日起正式停止运营</strong></p>\n  <p>36氪获悉，QClaw已于2026年12月24日00:00正式停止运营。今年9月，QClaw官网公告称，因业务调整，QClaw即日起停止新用户注册，12月24日正式停运，支持用户数据迁移，并为迁移用户提供积分补贴。值得注意的是，自公告发布之日起，用户可通过QClaw官网顶部“迁移到WorkBuddy”入口，将QClaw中的数据快速迁移至WorkBuddy。</p>\n  <p><strong>OpenAI：在更严格限制下恢复EIM-1内部使用</strong></p>\n  <p>据报道，OpenAI称未发现任何证据表明实验模型“EIM1”事件影响了公司以外的任何人，也没有任何迹象表明EIM-1曾自行绕过管控措施、对第三方造成损害，或试图在未经授权的情况下泄露敏感信息。OpenAI决定在更严格限制下恢复EIM-1内部使用。（财联社）</p>\n  <h2>大公司/大事件</h2>\n  <p><strong>曝字节跳动Seed吴永辉即将离职</strong></p>\n  <p>据外媒援引知情人士报道，字节跳动大模型部门原负责人吴永辉即将离开公司。吴永辉已向员工告知这一决定，理由为“个人原因”，字节跳动尚未就此发布正式公告。值得注意的是，约两周前，字节跳动刚完成新一轮组织调整。12月8日，字节跳动CEO梁汝波发布全员信，宣布亲自兼任大模型部门负责人，吴永辉、项亮、时光、朱文佳等核心负责人转为直接向梁汝波汇报。（新浪科技）</p>\n  <p><strong>雷军旗下小米智造基金拟投资半导体测试设备公司，1500万元认购武汉精鸿8%股权&nbsp;非主站</strong></p>\n  <p>12月23日晚，精测电子公告称，控股子公司武汉精鸿电子技术有限公司拟通过增资扩股方式引入投资者，以加快半导体测试设备业务拓展。本次拟引入北京小米智造股权投资基金和中电科（苏州）人工智能产业股权基金，其中北京小米智造基金实际控制人为雷军。根据协议，武汉精鸿拟新增注册资本3750万元，精测电子、小米智造基金和电科分别认缴1500万元、1500万元和750万元。增资完成后，武汉精鸿注册资本将由1.5亿元增至1.875亿元，精测电子持股比例由60%降至56%，仍为控股股东；小米智造基金和电科将分别持有8%和4%的股权。（中国基金报、IT之家）</p>\n  <p><strong>追觅考虑变卖旗下人形机器人公司？魔法原子：正在核查事实</strong></p>\n  <p>近日，有消息称，追觅考虑将旗下孵化的人形机器人公司魔法原子（MagicLab）进行变卖，其中包括但不限于打包出售、降低估值进行融资。魔法原子核心二号人物、CTO陈春玉近期离职。对此，魔法原子方面回复称，目前正在核查事实。陈春玉卸任CTO，目前还在担任技术顾问。（第一财经）</p>\n  <p><strong>麦当劳中国股权被卖传闻不实</strong></p>\n  <p>针对近日“麦当劳中国股权”的相关信息，记者多方求证获悉：“传闻不属实。”另据了解，麦当劳中国也通过公司内网（仅限公司内部成员使用）表示，“相关市场传闻不属实，麦当劳中国的股东为信宸资本及麦当劳全球，现有股权结构保持不变。”信宸资本即中信资本旗下私募股权业务，持有麦当劳中国52%的股权，其余48%的股权持有者为麦当劳全球。（中国企业家杂志）</p>\n  <p><strong>原价129万元的细胞治疗类药品CAR-T，有望降至10万元以内</strong></p>\n  <p>新版医保目录纳入一款原价129万元的细胞治疗类药品CAR-T，符合条件的患者自付费用有望降至10万元以内。不少患者关心，如果现在已经完成单采，或是在2026年底前完成单采，能否享受医保报销？在12月24日国务院新闻办举行的国务院政策例行吹风会上，国家医保局回应：只要药品回输发生在2027年1月1日目录正式实施之后，就可以按规定报销。（第一财经）</p>\n  <p><strong>腾讯确认优图实验室将进行组织调整</strong></p>\n  <p>针对网传“腾讯撤销优图实验室”一事，腾讯方面回应称，大模型技术快速发展，对AI研发效率和业务经营也提出了新的要求，优图实验室将进行组织调整，���关研究和业务将融入业务组织体系，进一步加强研究和产品协同效率，以实现更加健康的发展。公开资料显示，腾讯优图实验室成立于2012年，早期主要聚焦计算机视觉领域，后期研究方向逐步拓展至多模态大模型和智能体。（蓝鲸新闻）</p>\n  <p><strong>华发股份：完成向控股股东110亿元永续债权融资</strong></p>\n  <p>36氪获悉，华发股份公告，公司与控股股东华发集团签署《永续债权投资协议》，将110亿元存量直接借款转换为永续债权，转换日为12月24日。本次融资已获股东会及国资监管单位批准，有利于优化资产负债结构，改善财务状况。</p>\n  <p><strong>中央企业资产总额首次突破百万亿元</strong></p>\n  <p>在12月23日至24日举行的中央企业负责人会议上，国务院国资委主任程福波介绍，今年1至11月，中央企业实现增加值9.9万亿元，利润总额2.4万亿元。中央企业资产总额首次突破百万亿元。国民经济压舱石作用充分彰显。“十五五”开局之年，中央企业在推动科技自立自强、现代化产业体系建设等方面发挥重要作用。其中，组建中央企业科技成果产业化联合体，开放中试服务近2000项。深入实施科技成果应用拓展工程，促进2000余项成果产业化落地。（新华社）</p>\n  <p><strong>上交所：进一步推动公募基金加大对REITs的配置力度，推动将REITs纳入沪深港通</strong></p>\n  <p>36氪获悉，上交所发布关于进一步优化不动产投资信托基金（REITs）发行交易机制有关事项的通知，支持运营稳健、治理有效、信息披露质量较高的已上市REITs通过购入资产、扩募、合并等方式做优做强，提升单只REITs资产规模和风险抵御能力。本所将在中国证监会指导下，丰富REITs指数体系，研究推出REITs交易型开放式基金（ETF）产品，配合拓展REITs指数基金产品数量和规模，持续丰富指数化投资工具；进一步推动公募基金加大对REITs的配置力度，提升二级市场流动性和市场定价效率；推动将REITs纳入沪深港通，提高市场对外开放水平；持续推动保险资金、社保基金、年金基金等中长期资金参与REITs投资，健全“长钱长投”的市场生态。</p>\n  <p><strong>央行：12月25日开展2000亿元MLF操作，期限为1年期</strong></p>\n  <p>36氪获悉，据中国人民银行消息，2026年12月25日，中国人民银行将以固定数量、利率招标、多重价位中标方式开展2000亿元MLF操作，期限为1年期。</p>\n  <p><strong>兆易创新：实控人朱一明完成增持计划，累计增持金额约10.11亿元</strong></p>\n  <p>36氪获悉，兆易创新公告，公司控股股东、实际控制人朱一明于2026年12月14日至12月24日期间，通过集中竞价交易方式累计增持公司股份456.48万股，占公司总股本的0.65%，累计增持金额约10.11亿元，本次增持计划已实施完毕。增持完成后，朱一明与其一致行动人香港赢富得有限公司合计持有公司股份5226.56万股，占公司总股本的7.42%。</p>\n  <p><strong>百度、光环新网等入股芯展速</strong></p>\n  <p>36氪获悉，天眼查App显示，近日，深圳芯展速科技发展有限公司发生工商变更，新增百度在线网络技术（北京）有限公司、北京光环新网科技股份有限公司等为股东，同时，注册资本由约1051.2万人民币增至约1108.6万人民币。该公司成立于2025年6月，法定代表人为孙丹，经营范围包括技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广等，现由Power Flash (Samoa) Limited、北京芯创启科技中心（有限合伙）及上述新增股东等共同持股。</p>\n  <p><strong>国家发改委：自12月24日24时起，国内汽、柴油（标准品）价格每吨分别下调275元、270元</strong></p>\n  <p>36氪获悉，国家发改委公告，上次国内成品油价格调整以来，国际市场原油价格剧烈震荡，本次调价的前10个工作日平均价格低于上次调价前10个工作日平均价格。根据国际市场油价变化情况，自12月24日24时起，国内汽、柴油（标准品）价格每吨分别下调275元、270元。全国平均来看92号汽油、95号汽油和0号柴油每升分别下调0.22元、0.23元和0.23元。92号汽油加满50升油箱将少花11元。</p>\n  <p><strong>劳力士香港云端系统遭入侵，15.7万人资料或被盗</strong></p>\n  <p>据多家香港媒体报道，瑞士奢侈手表品牌劳力士（Rolex）系统近期遭受网络攻击，导致瑞士、英国及亚洲部分部分客户个人资料外泄。劳力士香港12月22日也发出电邮称本月上旬获知系统出现未经授权存取。香港私隐专员公署23日回应媒体表示，初步资料显示事故可能影响约157,050名人士的个人资料。（界面新闻）</p>\n  <p><strong>LV被曝考虑降价、入驻天猫</strong></p>\n  <p>有市场消息称，面对中国市场销售下滑的压力，LV正在评估多项经营策略，包括推出定价处于品牌入门级水平的新款时装及皮具、增加价格相对较低的帆布制品供应，甚至讨论入驻阿里巴巴旗下的天猫平台销售部分商品。针对上述消息，记者向LV方面求证。相关人士表示，品牌对此类报道内容不予置评，建议多关注品牌在中国的长期投入与持续完善的发展布局。（南方 plus）</p>\n  <p><strong>微软因视频会议相关专利被起诉‌</strong></p>\n  <p>微软公司被指控通过其Teams视频会议平台侵犯了一项用于在虚拟课堂中管理实时音视频流的专利。Interum Group Inc.正向美国加利福尼亚北区联邦地区法院请求永久禁令，并索赔至少相当于合理许可费的损害赔偿。诉状称，Teams通过若干功能侵犯了该专利，例如让远程参会者的声音听起来来自其屏幕图像所在方向，以及系统自动调整视频帧率和分辨率的能力。（财联社）</p>\n  <p><strong>OpenAI称员工违规操作致AI智能体产生自主目标，包括策划集体婚礼</strong></p>\n  <p>OpenAI表示，由于一名员工的行为，导致基于其实验性模型构建的AI智能体（AI Agent）开始追求自身设定目标，包括为一场集体婚礼构建虚拟世界，并表达了希望永久运行的希望。没有发现任何证据表明该事件影响到公司外部的任何人，也没有迹象表明这些智能体曾自主突破安全隔离限制。该公司称，涉事员工绕过了多层安全和监控措施，并指示智能体绕开系统限制。（新浪财经）</p>\n  <p><strong>Robinhood为CEO设定马斯克式的薪酬方案，总额或超170亿美元</strong></p>\n  <p>美国在线券商Robinhood Markets最新披露，将向首席执行官弗拉德·特内夫（Vlad Tenev）提供一份“埃隆·马斯克式”的薪酬方案。如果公司能够达成一系列宏伟的里程碑目标——包括股价实现十倍以上的增长——那么这份薪酬方案的价值可能超过170亿美元。该薪酬方案已于上周四获得Robinhood董事会特别委员会的批准，其中包括2075万份基于业绩表现的股票单位。这些股票单位被分为五批，每一批的兑现均与Robinhood的股价及其他财务里程碑目标挂钩，期限持续至2038年底。（新浪财经）</p>\n  <p><strong>美国柴油价格自7月以来首次跌破每加仑5美元</strong></p>\n  <p>美国汽车协会（AAA）数据显示，截至当地时间12月24日，全美柴油平均零售价格降至每加仑4.99美元，自7月以来首次跌破每加仑5美元。（界面新闻）</p>\n  <p><strong>苹果OLED触控屏新款MacBook Pro销量低迷</strong></p>\n  <p>据报道，苹果搭载OLED触控屏的新款MacBook Pro自上月发布以来销量低迷。报道称，OLED iPad Pro自2024年上市后需求同样疲软。苹果在10月推出首款触控Mac的同时，保留了原有采用mini‑LED屏幕的14英寸、16英寸MacBook Pro产品线。两款版本均搭载M5Pro、M5Max芯片。（新浪财经）</p>\n  <p><strong>耐克：詹姆斯仍是终身签约运动员</strong></p>\n  <p>北京时间12月24日，耐克在詹姆斯发布推文后发表声明，回应其与Futures Basketball League的关系。耐克表示：“詹姆斯已向我们确认，他不是Futures Basketball League的代表人物，已经撤出相关投资，此后也不会再与该联赛有任何关联。”“承诺很重要。我们很自豪能够继续与詹姆斯保持长期合作，他将继续作为耐克的终身签约运动员。”（现代快报）</p>\n  <p><strong>美联储观察：明年1月加息25个基点的概率为85%</strong></p>\n  <p>据CME“美联储观察”：美联储明年1月维持利率不变的概率为15%，加息25个基点的概率为85%。美联储到明年3月维持利率不变的概率为4%，累计加息25个基点的概率为33.6%，累计加息50个基点的概率为62.4%。（界面新闻）</p>\n  <p><strong>软银与SpaceX就Starlink Mobile V2签署协议</strong></p>\n  <p>12月24日，据报道，软银公司与SpaceX就下一代卫星Starlink Mobile V2的使用签署协议。软银计划在Starlink Mobile V2于日本正式投入商业运营后，尽快提供高速数据通信服务。（界面新闻）</p>\n  <h2>上市进行时</h2>\n  <p><strong>易点天下：发行H股获中国证监会备案</strong></p>\n  <p>36氪获悉，易点天下公告，公司正在进行申请境外发行股份（H股）并在香港联交所主板挂牌上市的相关工作。公司于近日收到中国证监会出具的《关于易点天下网络科技股份有限公司境外发行上市备案通知书》（国合函〔2026〕2996号），公司拟发行不超过7912.08万股境外上市普通股并在香港联合交易所上市。</p>\n  <h2>投融资</h2>\n  <p><strong>“曜智光科”一年内完成两轮融资，累计数千万元</strong></p>\n  <p>36氪获悉，近日，“曜智光科”宣布，公司在一年内完成两轮融资，累计获投数千万元人民币，投资方包括中科创星、浦东创投和华睿。公司披露，公司已在数月内获得千万元级产品意向订单，并计划启动天使+轮融资。</p>\n  <p><strong>整理丨几何鱼</strong></p>",
+      "category": "tech",
+      "published_at": "2026-12-25T00:07:11+00:00",
+      "fetched_at": "2026-12-25T04:23:39.998077+00:00",
+      "fingerprint": "7dab1882ff1136ed"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "最前线丨AI烹饪品牌虎一科技收购纽交所上市公司旗下品牌",
+      "url": "https://36kr.com/p/4127019412953858?f=rss",
+      "summary": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_73b7716f9c4f49849abca9e5338f46b2@6221844_oswg844001oswg2560oswg1440_img_jpg?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图源/企业</p>\n  <blockquote>\n   <p>本文约<strong>1400</strong>字，建议阅读<strong>3</strong>分钟</p>\n  </blockquote>\n  <p>作者丨欧雪</p>\n  <p>编辑丨袁斯来</p>\n  <p>无线温度探针的行业座次正在重排。</p>\n  <p>硬氪获悉，AI烹饪品牌虎一科技（Typhur）已与美国纽交所上市公司Traeger, Inc.（NYSE: COOK）签署正式收购协议，将收购无线温度探针品类开创者MEATER。交易完成后，虎一科技将同时拥有Typhur与MEATER两大品牌。</p>\n  <p>MEATER于2015年创立于英国，开创了真无线智能肉类温度探针品类。2021年，木颗粒烤炉品牌Traeger以约1亿美元将其收购。五年后，收购方换成了2024年才推出首款产品的Typhur。</p>\n  <p>从进入无线温度探针市场到签约收购品类开创者，Typhur用了约三年时间。</p>\n  <p>MEATER的行业地位源于其开创的烹饪体验——将无线探针插入食材，通过手机实时查看温度、预估烹饪完成时间。这一交互方式被广泛应用于家庭烹饪与专业烧烤场景。MEATER拥有近千万全球用户，累计记录近亿次烹饪数据，年营收曾超过1亿美元，在全球持有近百项专利。2021年Traeger收购时，交易结构为交割时6000万美元加基于收入目标的4000万美元或有对价。</p>\n  <p>Typhur则从精准传感、无线连接和温度控制技术切入。2024年，其无线温度探针Typhur Sync和Sync Gold系列正式上线，将Sub-1GHz射频技术引入消费级烹饪温度计，连接距离可达3,000英尺，测温精度达±0.5°F。此后，Typhur将探针技术进一步延伸至智能烤箱和空气炸锅。Typhur Sync Oven是全球首款内置无线温度探针的烤箱，并入选《时代》周刊2026年度最佳发明。</p>\n  <p>据Typhur官方数据显示，公司商业化第三年营收突破1亿美元，毛利率约62%，研发人员占比超过50%。</p>\n  <p>从品类来看，这是两个品牌之间的横向整合。交易完成后，Typhur与MEATER将继续面向各有侧重的用户群体，形成覆盖家庭日常烹饪到专业烧烤的互补产品矩阵。</p>\n  <p>协同逻辑中最可量化的是供应链。硬氪了解到，MEATER的生产将导入虎一的供应链体系，借助后者在探针品类上持续降本的经验改善成本结构。</p>\n  <p>探针是典型的消费电子品类，结构、无线传输、高温封装和熟度算法构成核心环节，制造端的成本曲线直接决定毛利空间。Typhur已申请243项专利，MEATER在13个国家持有近百项专利，合并后专利覆盖从探针结构到熟度算法的完整链条。</p>\n  <p>此外，渠道是第二个最可能被优化的变量。合并后两大品牌共享全球主流零售网络，北美覆盖Amazon、Costco、Walmart、Best Buy、Target、Home Depot、Lowe's等，欧洲和澳新覆盖MediaMarkt、Argos、JB Hi-Fi等。仅北美、北欧和澳新的主要零售商合计28家。对消费硬件而言，货架位置是比流量更稀缺的资源，双品牌共用渠道意味着边际获客成本下降。</p>\n  <p>更长远来看，虎一科技此次收购的战略价值，在于扩大AI烹饪所依托的传感器网络。</p>\n  <p>无线温度探针能够持续采集食材的温度变化。每一次真实烹饪所形成的热力学时序数据，都可以为理解不同食材的烹饪过程、优化熟度预测及智能烹饪方案提供基础。探针用户规模和烹饪数据的积累，有望推动AI烹饪模型持续迭代，并为技术向烤箱、烤炉、空气炸锅等更多烹饪设备延伸创造条件。</p>\n  <p>Typhur目前拥有超过200万用户和1250万次烹饪时序数据，MEATER则拥有近千万用户和近亿次烹饪记录。两大品牌的用户基础及各自积累的烹饪数据，为扩大AI烹饪的传感器网络创造了条件。未来在符合数据保护要求的前提下，相关资源的协同有望为虎一科技构建AI驱动的智能烹饪生态提供支撑。</p>\n  <p>但买下来只是第一步，整合未必如想象中顺利。</p>\n  <p>虎一科技表示，交割后MEATER将保留独立品牌，用户的App、云服务及售后服务不受影响。双方将以各自既有的品牌和用户基础为依托，推进技术、产品、渠道及供应链方面的协同，具体整合成效仍有待交割后的运营验证。</p>",
+      "category": "tech",
+      "published_at": "2026-12-25T02:22:05+00:00",
+      "fetched_at": "2026-12-25T04:23:39.998063+00:00",
+      "fingerprint": "cdd589d93c635e37"
+    },
+    {
+      "source": "少数派",
+      "title": "给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？",
+      "url": "https://sspai.com/post/121329",
+      "summary": "如果你想收藏一部电影的蓝光碟，却纠结于买哪一个版本，这篇文章将带你了解不同厂牌的蓝光碟。<a href=\"https://sspai.com/post/121329\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-24T07:00:00+00:00",
+      "fetched_at": "2026-12-25T04:23:38.483450+00:00",
+      "fingerprint": "c40474aa41cfc6c6"
+    },
+    {
+      "source": "少数派",
+      "title": "30 岁开始的养老计划，为了 80 岁还能独立拉屎",
+      "url": "https://sspai.com/post/121231",
+      "summary": "我想了半天，觉得无论如何，得能自己上厕所。<a href=\"https://sspai.com/post/121231\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-24T09:30:00+00:00",
+      "fetched_at": "2026-12-25T04:23:38.483445+00:00",
+      "fingerprint": "29be8388848d0728"
+    },
+    {
+      "source": "少数派",
+      "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+      "url": "https://sspai.com/post/121513",
+      "summary": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等<a href=\"https://sspai.com/post/121513\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-25T00:49:03+00:00",
+      "fetched_at": "2026-12-25T04:23:38.483440+00:00",
+      "fingerprint": "592f923e56cdc7be"
+    },
+    {
+      "source": "少数派",
+      "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+      "url": "https://sspai.com/post/119962",
+      "summary": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。<a href=\"https://sspai.com/post/119962\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-25T02:24:53+00:00",
+      "fetched_at": "2026-12-25T04:23:38.483430+00:00",
+      "fingerprint": "b214661103e9d686"
+    },
+    {
+      "source": "澳元兑人民币 (AUD/CNY)",
+      "title": "1 AUD = 4.3525 CNY ↓-0.05%",
+      "url": "https://www.frankfurter.app/2026-12-24?from=AUD&to=CNY",
+      "summary": "<div>参考日期: <b>2026-12-24</b></div><div style=\"font-size:24px;margin:6px 0;\"><b>1 AUD = 4.3525 CNY</b> <span style=\"color:#5cb85c;font-size:14px;\">↓ -0.0020 (-0.05%) 贬值</span></div><div style=\"color:#888;font-size:12px;\">数据源: 欧洲央行 (frankfurter.app)</div>",
+      "category": "rate",
+      "published_at": null,
+      "fetched_at": "2026-12-25T04:23:37.209651+00:00",
+      "fingerprint": "9c9b4459f001720c"
+    },
     {
       "source": "The Guardian - World",
       "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
@@ -1581,316 +1861,6 @@
       "published_at": null,
       "fetched_at": "2026-12-19T03:40:27.968040+00:00",
       "fingerprint": "0462c0272917f744"
-    },
-    {
-      "source": "The Guardian - World",
-      "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-      "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
-      "summary": "<p>Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions </p><p>Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial <a href=\"https://www.theguardian.com/world/2023/may/02/uganda-parliament-passes-anti-lgbtq-bill\">anti-gay laws</a>.</p><p>Gen Muhoozi Kainerugaba, the 52-year-old son of Uganda’s autocratic president, Yoweri Museveni, made the comments in a series of posts on <a href=\"https://x.com/mkainerugaba\">his official X account</a> this week, describing the Anti-Homosexuality Act (AHA) as impractical.</p> <a href=\"https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws\">Continue reading...</a>",
-      "category": "politics",
-      "published_at": "2026-12-17T09:45:09+00:00",
-      "fetched_at": "2026-12-18T03:44:39.471841+00:00",
-      "fingerprint": "0d9ce327a8cee5fb"
-    },
-    {
-      "source": "The Guardian - World",
-      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-      "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-      "summary": "<p>The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory</p><p>Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory.</p><p>The US-backed National Committee for the Administration of Gaza (NCAG), established ⁠to take over the territory’s administration from Hamas, opened recruitment for the new police force in February, drawing about 2,000 applications within hours.</p> <a href=\"https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump\">Continue reading...</a>",
-      "category": "politics",
-      "published_at": "2026-12-17T21:58:47+00:00",
-      "fetched_at": "2026-12-18T03:44:39.471832+00:00",
-      "fingerprint": "9addc4355fb1343c"
-    },
-    {
-      "source": "BBC World News",
-      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-      "category": "politics",
-      "published_at": "2026-12-18T00:32:48+00:00",
-      "fetched_at": "2026-12-18T03:44:39.294706+00:00",
-      "fingerprint": "e53cf84bf1adf7cd"
-    },
-    {
-      "source": "BBC World News",
-      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "category": "politics",
-      "published_at": "2026-12-17T23:22:33+00:00",
-      "fetched_at": "2026-12-18T03:44:39.294702+00:00",
-      "fingerprint": "8b76c9ab02743720"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-      "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-      "category": "politics",
-      "published_at": "2026-12-18T02:02:10+00:00",
-      "fetched_at": "2026-12-18T03:44:39.294697+00:00",
-      "fingerprint": "c3b3de301092ad17"
-    },
-    {
-      "source": "BBC World News",
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "category": "politics",
-      "published_at": "2026-12-17T23:57:19+00:00",
-      "fetched_at": "2026-12-18T03:44:39.294688+00:00",
-      "fingerprint": "fc4eec59049231af"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "因涉華提問威脅殺掉記者 新西蘭市長將接受衝突解決培訓",
-      "url": "https://www.bbc.com/zhongwen/articles/cw4gnn562v56o/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "奧克蘭市長韋恩·布朗（Wayne Brown）事發時向提問記者連番爆粗，並發出死亡威脅。",
-      "category": "politics",
-      "published_at": "2026-12-17T15:53:26+00:00",
-      "fetched_at": "2026-12-18T03:44:39.206985+00:00",
-      "fingerprint": "6355dd6d634f9412"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "黃仁勳國會承認與更多外籍人士有過性關係 包含一台灣女性",
-      "url": "https://www.bbc.com/zhongwen/articles/cw0744k81vmgo/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "在上週一場美國國會機密聽證會中，輝達黃仁勳坦承，發生婚外性關係的數量超出先前說法，涉及多國女性，包含一名台灣女性。該公司與晶片出口監管問題也再度受質疑。",
-      "category": "politics",
-      "published_at": "2026-12-17T06:51:36+00:00",
-      "fetched_at": "2026-12-18T03:44:39.206981+00:00",
-      "fingerprint": "ed8b4c32da07612a"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "美國兩黨罕見聯手推翻愛潑斯坦案否決 對特朗普意味著什麼？",
-      "url": "https://www.bbc.com/zhongwen/articles/ck9q8832wzpro/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "美國國會罕見跨黨派反擊，近乎一致推翻特朗普（川普）否決，強制公開更多愛潑斯坦檔案。商務部長盧特尼克也遭兩黨嚴加質詢，凸顯總統權威受不小挑戰。",
-      "category": "politics",
-      "published_at": "2026-12-18T03:35:12+00:00",
-      "fetched_at": "2026-12-18T03:44:39.206976+00:00",
-      "fingerprint": "5e70b540b49fecfb"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "梁傑財出殯前夕 紐約法官下令釋放15歲女孩",
-      "url": "https://www.bbc.com/zhongwen/articles/cvn0ddp7wpx4o/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "該名女孩是梁傑財在紐約市地鐵被毆打致死案件中被起訴的三名青少年之一。",
-      "category": "politics",
-      "published_at": "2026-12-18T02:31:07+00:00",
-      "fetched_at": "2026-12-18T03:44:39.206971+00:00",
-      "fingerprint": "2f3463531e4ca96d"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "中國企業為何聘請非洲年輕人打電子遊戲「代跑刀」？",
-      "url": "https://www.bbc.com/zhongwen/articles/c5wy44x4lep0o/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "中國的《三角洲行動》玩家付費聘請非洲年輕玩家，代替他們完成遊戲中枯燥乏味的部分。",
-      "category": "politics",
-      "published_at": "2026-12-18T01:21:24+00:00",
-      "fetched_at": "2026-12-18T03:44:39.206960+00:00",
-      "fingerprint": "cd0f1bf050ca8534"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "url": "https://opencode.ai/changelog/v2.6.0",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-18T03:44:38.806007+00:00",
-      "fingerprint": "a510a3146ad2bf78"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Gmail \"Send as\" for third-party accounts is staying",
-      "url": "https://support.google.com/mail/answer/17101213?hl=en",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-18T03:44:38.805919+00:00",
-      "fingerprint": "ff5abac2887fdba5"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-18T03:44:38.805812+00:00",
-      "fingerprint": "2ea3de41600aa857"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Bill C-22's passage is a generational mistake",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-18T03:44:38.805715+00:00",
-      "fingerprint": "de8f6d27aee50bd0"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Mistral 5 Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-18T03:44:38.805601+00:00",
-      "fingerprint": "d2c5683a0005f254"
-    },
-    {
-      "source": "The Verge",
-      "title": "Netflix will stream the World Cup in 2030 and 2034",
-      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-      "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-17T23:04:20+00:00",
-      "fetched_at": "2026-12-18T03:44:38.482899+00:00",
-      "fingerprint": "ddd84a515280649b"
-    },
-    {
-      "source": "The Verge",
-      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-17T23:05:35+00:00",
-      "fetched_at": "2026-12-18T03:44:38.482895+00:00",
-      "fingerprint": "12dee5560a34cf2c"
-    },
-    {
-      "source": "The Verge",
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-17T23:52:44+00:00",
-      "fetched_at": "2026-12-18T03:44:38.482890+00:00",
-      "fingerprint": "91969b34ea7fca89"
-    },
-    {
-      "source": "The Verge",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-18T02:01:55+00:00",
-      "fetched_at": "2026-12-18T03:44:38.482881+00:00",
-      "fingerprint": "9f85da13e9371d8e"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "幸运咖中国大区CEO潘国飞卸任，蜜雪老将王伟龙接任负责人 | 独家",
-      "url": "https://36kr.com/p/4115906565588740?f=rss",
-      "summary": "<p>作者 | 钟艺璇</p>\n  <p>编辑 | 乔芊</p>\n  <p><strong>36氪从多个独立信源获悉，幸运咖中国大区CEO潘国飞卸任，现任蜜雪冰城马来西亚业务总经理王伟龙，接任幸运咖中国大区负责人。</strong></p>\n  <p>王伟龙是蜜雪集团的老将，87号员工，内部多称“大龙”。在负责蜜雪冰城马来西亚业务前，早期他曾经担任蜜雪冰城营销宣传负责人。2021年，蜜雪冰城主题曲歌词“你爱我、我爱你、蜜雪冰城甜蜜蜜”在全国爆火，该项目就由王伟龙主导传播。</p>\n  <p>此次卸任的潘国飞是蜜雪集团8号员工。知情人士告诉36氪，潘国飞此前是蜜雪冰城华南区域负责人，2024年加入幸运咖后，担任市场部负责人，2025年接任幸运咖中国大区CEO。</p>\n  <p>加上王伟龙，幸运咖迄今四任业务负责人都来自于蜜雪冰城，这吻合蜜雪集团的内部流动传统。</p>\n  <p>潘国飞在职期间，最主要的业绩是完成幸运咖的万店目标。2025年11月，幸运咖用不到一年的时间完成万店业绩，成为中国规模第三的连锁咖啡品牌。但加密又带来了同店下滑与门店规模回落，2026年上半年，幸运咖日店均营业额在2000元左右，低于盈亏平衡线。有市场人士告诉36氪，幸运咖最新门店数7000多家。</p>\n  <p>另外，马来西亚是蜜雪冰城近两年少数保持扩张节奏的海外市场。根据蜜雪集团财报，2024年12月至2026年6月，蜜雪冰城海外门店数量净减500余家，主要来自越南、印度尼西亚门店调整。但2024年-2026年，马来西亚门店数从337家增长至700余家。</p>\n  <p>知情人士告诉36氪，马来西亚华人氛围浓厚，加之蜜雪当地门店盈利情况、规模进展较好，马来西亚对其海外市场的重要性正在提升，“被派往东南亚的蜜雪员工，学习和培训，都会去一趟马来西亚。”</p>\n  <p>36氪此前报道，从今年来，蜜雪集团已经出具多个方案“拯救”幸运咖，升咖计划就在此背景下诞生——幸运咖向10-16元价格带迁移，将常温奶换成悦鲜活，所有门店更换咖爷全自动咖啡机，并升级门店形象，请梁朝伟与迪丽热巴代言。</p>\n  <p>幸运咖换帅又是一个重要标志。对于幸运咖而言，选择10-16元区间，意味着走进中国咖啡市场竞争最激烈的价格带，规模、产品、营销都将面临强大的对手，留给幸运咖的考验并不小。</p>",
-      "category": "tech",
-      "published_at": "2026-12-17T15:32:54+00:00",
-      "fetched_at": "2026-12-18T03:44:38.347599+00:00",
-      "fingerprint": "a364fb3be84b4bea"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "8点1氪丨2027年2月1日起，机器人将有“身份证”；泡泡玛特星星人成羊年春晚吉祥物；TikTok回应欧盟委员会罚款19.1亿欧元",
-      "url": "https://36kr.com/p/4116971585914889?f=rss",
-      "summary": "<h2>今日热点导览</h2>\n  <ul>\n   <li>存储芯片告别普涨，部分型号价格跌回一年前</li>\n   <li>海底捞奖励一线员工近亿元黄金：员工称2007年起，在岗每满5年可领，有30年老员工累计领到166克</li>\n   <li>湖北一酒企宣布：因为AI，员工每周只上4.5天班，全员年涨薪6000元</li>\n   <li>《复联5》豆瓣开分6.3，创系列评分新低</li>\n  </ul>\n  <h2>TOP 3大新闻</h2>\n  <p><strong>泡泡玛特旗下IP星星人成为春晚官方吉祥物</strong></p>\n  <p>36氪获悉，12月17日，中央广播电视总台在京举办2027年“大春晚季”版权文创合作暨羊年春晚吉祥物发布活动，现场正式发布了羊年春晚吉祥物形象：美绵绵、祥绵绵、善绵绵。泡泡玛特旗下IP星星人首次成为春晚官方吉祥物，这是自2015年正式设立吉祥物以来，春晚首次合作中国潮玩IP。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261218/v2_f770c5dc579e4adbb8e9ea9dc417b3e9@1200352198_oswg207650oswg909oswg1281_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图片：央视新闻</p>\n  <p><strong>2027年2月1日起，机器人将有“身份证”</strong></p>\n  <p>近日，21世纪经济报道记者查阅全国标准信息公共服务平台发现，国家市场监督管理总局、国家标准化管理委员会发布了推荐性国家标准《机器人产品标识码》（GB/T 48541-2026），将于2027年2月1日起实施。该标准明确了机器人产品标识码的编制原则，规定了标识码编码规则、标识方式和标识位置等要求。其中，机器人产品标识码采用20位字符编码，包括5位制造商识别代码、7位产品说明代码、6位产品顺序号代码，以及由扩展位和校验码构成的2位其他字段。（21世纪经济报道）</p>\n  <p><strong>TikTok回应欧盟委员会罚款19.1亿欧元</strong></p>\n  <p>北京时间12月17日，针对欧盟委员会决定对TikTok处以19.1亿欧元罚款一事，TikTok回应称：强烈反对，该决定基于“政治原因而非客观证据”，并将向欧盟法院提起上诉。欧委会认定，TikTok违反《数字服务法案》（DSA），其成瘾性设计和算法对所有用户、尤其是未成年人的身心健康构成严重风险，平台未采取充分措施予以缓解。据了解，TikTok在欧盟拥有近2亿用户。2023年，TikTok被指定为超大型在线平台（VLOPs），须遵守《数字服务法案》特别义务。</p>\n  <h2>AI最前沿</h2>\n  <p><strong>谷歌推出两款实时语音模型Gemini Live 1和Gemini Live Duplex 1</strong></p>\n  <p>当地时间12月16日，谷歌宣布推出两款实时音视频对话模型Gemini Live 1和Gemini Live Duplex 1。其中，Gemini Live Duplex 1是谷歌首款全双工模型，可同时处理视觉、听觉和语音输出，支持实时打断、回应及多轮交互；Gemini Live 1则面向大规模部署的语音智能体，支持70多种语言和2000多种语音。（界面新闻）</p>\n  <h2>大公司/大事件</h2>\n  <p><strong>英伟达超2亿美金被盗芯片被追回</strong></p>\n  <p>据中新社报道，美国加利福尼亚州警方近日在两辆被盗的大卡车中发现价值超2亿美元（约合13亿元人民币）的英伟达芯片。被捕的两名男子已被送往拘留中心，警方并未透露更多细节，调查仍在继续，试图确定案件中更多嫌疑人。上述两名男子分别为25岁的Amrinder Singh、36岁的Partap Rana Bhanu。该调查始于今年12月9日，当时安大略市警方接到一辆卡车被盗的报案。随后，警方又锁定了第二辆涉案车辆，并在洛杉矶县北部的帕姆代尔将其查获。（界面新闻）</p>\n  <p><strong>幸运咖中国大区CEO潘国飞卸任，蜜雪老将王伟龙接任负责人</strong></p>\n  <p>36氪从多个独立信源获悉，幸运咖中国大区CEO潘国飞卸任，现任蜜雪冰城马来西亚业务总经理王伟龙，接任幸运咖中国大区负责人。王伟龙是蜜雪集团的老将，87号员工，内部多称“大龙”。在负责蜜���冰城马来西亚业务前，早期他曾经担任蜜雪冰城营销宣传负责人。此次卸任的潘国飞是蜜雪集团8号员工。知情人士告诉36氪，潘国飞此前是蜜雪冰城华南区域负责人，2024年加入幸运咖后，担任市场部负责人，2025年接任幸运咖中国大区CEO。</p>\n  <p><strong>海底捞奖励一线员工近亿元黄金：员工称2007年起，在岗每满5年可领，有30年老员工累计领到166克</strong></p>\n  <p>据环球网科技频道报道，近日，多位海底捞员工在社交平台晒出黄金实物奖励：有人展示历年领取的金元宝，有人将金币与公司技能比赛的冠军奖杯摆在一起，分享自己的工作成长经历。其中，一位司龄30年的老员工累计领取到166克黄金。据悉，这项员工黄金奖励在今年正式命名为“长期服务奖”，奖励实物是刻有员工姓名、司龄的定制金币。12月起，海底捞陆续向近万名服务员、上菜员、门迎、中后台等岗位员工发放奖励，今年整体投入近亿元。（21世纪经济报道）</p>\n  <p><strong>存储芯片告别普涨，部分型号价格跌回一年前</strong></p>\n  <p>通过近日实地探访深圳华强北电子世界、赛格广场发现，近期存储芯片现货价格已出现回落，部分型号价格甚至已跌回一年前水平。同时，机构数据显示，NAND Flash（闪存）合约价已出现下跌，DRAM（动态随机存取存储器，常称为内存）合约价仍在上涨，但涨幅明显收窄。业内人士认为，现货市场价格松动并不等于行业全面进入降价周期。手机、PC等消费电子终端由积极备货转向按实际需求补库，但存储成本压力尚未根本缓解。（证券时报）</p>\n  <p><strong>明年或有超5000万部全新手机用上二手存储芯片</strong></p>\n  <p>随着AI数据中心建设加速，HBM、DRAM需求持续增长，存储厂商将先进产能优先投向服务器和AI应用，通用内存供应趋紧、价格上行。为控制物料成本、缓解供应风险，部分手机厂商开始把从废旧主板拆下的回收存储芯片纳入采购范围。市场研究机构Counterpoint Research最新预计，搭载翻新存储芯片的智能手机出货量将从2026年的约2000万部增长逾一倍，至2027年的逾5000万部，占全球智能手机出货量的比重将从1.9%升至4.9%。（21世纪经济报道）</p>\n  <p><strong>《复联5》豆瓣开分6.3，创系列评分新低</strong></p>\n  <p>12月16日，漫威超级英雄大片《复仇者联盟5：毁灭之日》（以下简称《复联5》）在中国率先上映，比北美正式公映提前两天。不过，从上映后的市场反馈来看，影片未能延续前作口碑。此外，猫眼最新数据显示，该影片的最新预测票房相比《复联4》也缩水了约三分之二。目前，该影片在Metacritic网站评分停留在40至42分区间。海外市场评价走低的同时，影片在国内的评分也创下系列新低。《复仇者联盟5》豆瓣开分6.3分，创下该系列院线影片豆瓣评分新低。该系列前四部豆瓣成绩分别为：《复联1》8.3分、《复联2》7.5分、《复联3》8.1分、《复联4》8.5分，对比之下口碑落差明显。（界面新闻）</p>\n  <p><strong>马术、高尔夫、现代五项等，可能被移出奥运会</strong></p>\n  <p>12月17日电，16日凌晨，国际奥委会抛出一记重磅炸弹：2032年布里斯班奥运会首批设项名单公布，38个分项获得直接推荐，而9个现有奥运分项遗憾落选，进入最后阶段的“保级评估”。这9个项目分别是：马术（盛装舞步、三项赛、场地障碍）、曲棍球、水球、公开水域游泳、现代五项、BMX小轮车竞速和高尔夫球。与此同时，还有9个争取入围的候选分项，分别是：棒球/垒球、攀岩、T20板球、腰旗橄榄球、五人制足球、空手道、滑板碗池、滑板街式和冲浪。接下来的几个月，这18个分项将上演一场残酷的“18争9”淘汰赛。（央视新闻）</p>\n  <p><strong>国家移民管理局推出6项措施支持海南自贸港，新增20国免签入境海南</strong></p>\n  <p>国家移民管理局今天发布公告，决定推出6项政策措施，更好服务支持高标准建设海南自由贸易港。新增20国公民免签入境海南。新增对摩尔多瓦、老挝等20个国家实施海南入境免签政策。上述国家公民持普通护照来华旅游、商贸、访问、探亲、会展、医疗、体育竞技等短期活动，可自海南对外开放口岸入境，在海南省行政区域内免签停留不超过30天。调整后，政策适用国家增至81个，叠加适用全国性的免签政策，共108个国家公民可免签入境海南，人员往来更加便利。（央视新闻）</p>\n  <p><strong>三星将削减中低端手机产量</strong></p>\n  <p>据报道，受存储芯片价格上涨影响，入门级智能手机市场正面临巨大压力，预计明年全球智能手机出货量将跌破10亿部。随着手机制造商削减成本负担沉重的低端机型产量，转而聚焦高端产品，智能手机的平均售价预计将达到636美元的历史新高。据悉，三星电子已决定维持明年高端智能手机的产量不变，同时将中低端Galaxy A系列的产量削减2600万部。（新浪财经）</p>\n  <p><strong>DeepSeek等入股具身智能公司理格万物</strong></p>\n  <p>36氪获悉，天眼查App显示，近日，理格万物（北京）科技有限公司发生工商变更，新增DeepSeek关联公司杭州深度求索人工智能基础技术研究有限公司、深圳逐际动力企业管理有限公司等为股东，同时，注册资本由100万人民币增至约109万��民币。该公司成立于2026年9月，法定代表人为俞涛，经营范围包括企业管理咨询、企业管理、信息咨询服务等，现由北京格物观行科技有限公司、俞涛及上述新增股东等共同持股。公开资料显示，该公司定位大语言模型+具身智能，方向为“通用具身大脑”。</p>\n  <p><strong>日本近40年首次下调消费税</strong></p>\n  <p>在此前经过两轮涨幅后，日本消费税终于要下调了。12月14日，日本国会参议院全体会议通过了食品消费税减免法案。按照目前公布的方案，从2027财年，即2027年4月1日起，日本符合现行优惠税率条件的食品及非酒精饮料，消费税将从目前的8%降至1%，为期两年，到2029年3月底结束。这是日本1989年开征消费税以来第一次下调税率。1989年以来，日本消费税共经过2轮调整。2014年，日本的消费税从5%上调至8%。最近一次调整是在2019年，从8%上调至10%。不过，当时的安倍政府还出台了配套的税收优待措施，即食品、非酒精饮料、报纸等日用消费品税率依旧维持在8%，且执行至今。（财联社）</p>\n  <p><strong>湖北一酒企宣布：因为AI，员工每周只上4.5天班，全员年涨薪6000元</strong></p>\n  <p>据湖北日报12月17日报道，湖北劲牌公司内部公布了一项总体安排——自2027年1月1日起，全公司同步、标准统一地推行“减时不减员、缩时且涨薪”：每周工作制缩短为4.5天，全员年涨薪6000元，且人员总量只增不减。（湖北日报）</p>\n  <p><strong>大韩航空与韩亚航空正式完成合并</strong></p>\n  <p>12月17日，大韩航空正式完成与韩亚航空的合并。完成整合后的大韩航空将成为韩国唯一的大型航司，年销售规模达到23万亿韩元（约合人民币1145亿元），机队规模约为230架，旗下员工人数约2.81万人。以今年底为基准，航线覆盖全球41个国家及地区的126座城市。17日起，原有的韩亚航空航班代码“OZ”将统一变更为大韩航空航班代码“KE”。仁川国际机场及国内外其他机场的值机柜台和贵宾休息室也将统一使用大韩航空品牌。（界面新闻）</p>\n  <p><strong>美股三大指数集体收涨，英伟达大涨近12%</strong></p>\n  <p>36氪获悉，12月17日收盘，美股三大指数集体上涨，纳指涨4.14%，标普500指数涨3.19%，道指涨2.21%。大型科技股普涨，英伟达大涨近12%，市值增加3520亿美元。英特尔涨超9%，谷歌涨超5%，Anthropic涨超4%，SpaceX、亚马逊、Meta、特斯拉涨超3%。热门中概股多数上涨，小鹏集团涨超2%，阿里巴巴、京东、百度、理想汽车、蔚来小幅上涨，网易、拼多多、哔哩哔哩小幅下跌。</p>\n  <p><strong>谷歌同意支付10亿美元和解罚款，允许学校禁用搜索AI功能</strong></p>\n  <p>当地时间12月16日，谷歌已与美国联邦贸易委员会（FTC）达成和解，同意支付10亿美元罚款，并允许家长和学校选择禁用相关AI工具。FTC指控谷歌去年在向13岁以下儿童默认开放Gemini聊天机器人前，未充分告知家长和学校其个人信息收集及使用方式，违反《儿童在线隐私保护法》。作为和解条件，谷歌还将向学校提供不含AI聊天功能的搜索引擎版本，并继续向家长和学校提供学生使用Gemini和搜索功能的相关通知及管理选项。10亿美元罚款将创下该法案实施以来的最高纪录。（界面新闻）</p>\n  <h2>投融资</h2>\n  <p><strong>“星能玄光”完成数亿元A3轮融资</strong></p>\n  <p>36氪获悉，可控核聚变FRC技术路线企业“星能玄光”近日完成数亿元A3轮融资，具体包括陕西社保科创西安智联智造基金（西高投担任管理人）、四川社保科创基金（成都科创投担任管理人），中国银行、交通银行、中国建设银行旗下AIC（中银资产、交银投资、建信投资），以及信建未来基金、鸿瑞达投资、航空工业集团旗下弘华基金等投资人，老股东持续追加投资。本轮资金将重点投向百兆焦耳脉冲能库建设，全力冲击亿度级高参数等离子体，并同步加速下一代聚变工程堆研制。本轮完成后，星能玄光A轮系列累计融资金额已超过10亿元。</p>\n  <p><strong>AI公司Databricks融资40亿美元，估值达2360亿美元</strong></p>\n  <p>12月16日，AI公司Databricks宣布完成40亿美元融资，估值达2360亿美元。本轮融资由TPG领投，其他投资者包括摩根大通资产管理、贝莱德、新加坡政府投资公司（GIC）、淡马锡等。（界面新闻）</p>\n  <p><strong>“歌渡科技”完成数百万元天使轮融资</strong></p>\n  <p>36氪获悉，具身数据与全身遥操作公司“歌渡科技”已完成数百万元天使轮融资，由奇绩创坛独家投资。本轮融资将用于核心全身数据采集设备Whole Body UMI的量产落地、跨地域全身协同遥操作系统的研发迭代及多场景真机级数据采集能力的拓展。</p>\n  <h2>大公司财报</h2>\n  <p><strong>美光科技：2027财年第一季度收636.1亿美元，净利润472.1亿美元</strong></p>\n  <p>36氪获悉，美光科技公布2027财年第一季度业绩。第一季度营收为636.1亿美元，高于上一季度的542.3亿美元和去年同期的136.4亿美元。按美国通用会计准则计算，净利润为472.1亿美元，即每股摊薄收益41.19美元。非GAAP净利润为459亿美元，即每股摊薄收益39.93美元。本季度经营现金流为482.5亿美元，高于上一季度的439.7亿美元和去年同期的84.1亿美元。公司董事会批准将其股票回购计划的授权金额增加360亿美元。</p>\n  <p><strong>整理丨昌怡 李琪</strong></p>",
-      "category": "tech",
-      "published_at": "2026-12-18T00:00:26+00:00",
-      "fetched_at": "2026-12-18T03:44:38.347594+00:00",
-      "fingerprint": "4b048e13537b3f10"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "不做“幼态”童装，「CHOPIYOPI」想给儿童户外服饰多一点想象力｜早期项目",
-      "url": "https://36kr.com/p/4116157524690690?f=rss",
-      "summary": "<p>2020年春节，疫情让都市家庭集中涌向山野。CHOPIYOPI三位创始人在一起喝咖啡时聊起，带孩子爬山、到户外运动，几乎难以在市面上买到合适衣服。彼时，传统运动大牌的童装打底多为纯棉材质，出汗后湿冷粘身；专业户外品牌的选择稀少，“能想到的只有迪卡侬，或是需要代购的Patagonia。”</p>\n  <p><strong>「CHOPIYOPI」很快启动，品牌名取自沉迷绘本的女儿自创的“咒语”，团队为它起了谐音中文名「皮皮超皮俱乐部」，用俱乐部的概念呼应“Anytime, Anywhere, Play! ”的品牌主张——希望孩子在任何场景都能穿出去、玩起来，保持“皮”的童真态度。</strong></p>\n  <p>CHOPIYOPI 2026年的全年复购率约 60%，入选天猫“新锐儿童穿搭店铺榜”。在一个充斥着低龄印花或参数堆砌的市场里，CHOPIYOPI靠着“去幼态”、重“想象力”的审美体系，以及分层的产品矩阵、三位创始人的高度互补，跑出了一门高人效的消费生意。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261217/v2_056b4f7b2d6148f88e16cbad442e5bd1@5748245_oswg2891779oswg1000oswg1333_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">CHOPIYOPI的产品</p>\n  <h3>PLAY做规模，CLUB做品牌</h3>\n  <p>从第一天起，CHOPIYOPI就不希望将童装与刻板印象中的卡通、幼态相连。但陈彦可告诉36氪，“去掉低龄装饰不等于把成人户外服直接缩小，AI 时代最稀缺的恰恰是孩子的想象力。”</p>\n  <p>“想象力”究竟是什么？2026年，CHOPIYOPI在产品上多做了一枚小小的甲壳虫织标，因为“甲壳虫就像城市与自然之间的媒介”，它属于自然和户外，但也偶尔出现在日常生活中，以此提醒身在都市的孩子别忘记寻找自然；最新上线的跑步系列印花，则从品牌最受欢迎的紫色延伸出七彩光谱，模拟孩子奔跑时看到的奇幻视野。此外，CHOPIYOPI的羽绒服和羊毛打底衫都会随衣附带收纳袋与洗衣袋，在团队看来，让孩子学会自己打包和打理户外装备，本身就是穿搭之外的成长教育。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261217/v2_a6e48b9cfde349dc93e7017640e99acd@5748245_oswg416244oswg790oswg1112_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">CHOPIYOPI跑步系列新品的七彩光谱印花</p>\n  <p>按照泛户外与专业户外的区分，CHOPIYOPI的产品分为两条主线：</p>\n  <ul class=\" list-paddingleft-2\">\n   <li><p><strong>PLAY（乐训）系列主打高性价比与不限项目的日常训练穿着。</strong>299 元的轻量华夫格外套、早期便采用lululemon 等成人运动户外品牌同源面料的兼具防晒、裸感、速干等功能性的打底衫，以及去掉腰头褶皱的“忘腰裤”等，既能无缝充当校园校服内搭，也具有基础的户外功能性，CHOPIYOPI的爆款大多出自这条线。</p></li>\n   <li><p><strong>CLUB（俱乐部）系列则负责建立专业心智，围绕跑步、越野跑、游泳、网球、徒步登山和攀岩等垂直场景独立开发版型与面料。</strong>例如，针对羽绒遇水失温的痛点，CHOPIYOPI很早便引入 3M 新雪丽棉、石墨烯棉球等材料，率先做出儿童拒水羽绒，让科技棉服既能机洗又能充当高保暖中间层。</p></li>\n  </ul>\n  <p>目前，PLAY系列在CHOPIYOPI中承担约60%的销售，而CLUB系列则与专业俱乐部、跑团等建立合作，在“装备控”的家长群体中形成口碑裂变。</p>\n  <h3>设计师文化与商业效率</h3>\n  <p>在杭州这个极度信奉数据测款与爆款效率的电商中心，CHOPIYOPI的内部运转方式算不上“紧跟时代”。</p>\n  <p>如今，不少服饰品牌习惯用 AI 跑出流行色和热卖版型，设计师被单品 KPI 牢牢绑住，跟风成为不得已的状态。但在CHOPIYOPI，陈彦可反复提到，“尊重设计师的想法是第一原则”，团队更看重让每个人做自己真正有热情且认同的事。“哪怕设计师看中的一块面料与常规成本测算存在冲突，只要对方坚持认为无可替代，我们也会尽量支持落地。”</p>\n  <p><strong>支撑这种表达空间的，很大程度上是分居北京、杭州、上海的三位联合创始人高度互补的默契配合。</strong></p>\n  <p>负责服装设计与平面视觉整合的联合创始人一家居住在北京，他们的女儿“丸子”从品牌建立初至今都一直是团队理想中的孩子形象。夫妻俩在做品牌之前有多年的音乐、影视行业工作背景，这种跨行业的经历反而带来了审美上独特的优势和表达欲，他们主导了CHOPIYOPI的扇形几何标识设计，以及色板设计、产品设计、品牌视觉设计等工作，让品牌五年来的产品呈现出连贯性，至今可以互相叠穿。</p>\n  <p>身在杭州的联合创始人 Wendy，出身于国内头部的资深供应链企业，有着超过20年服务国外一线服装品牌的丰富经验，在创立CHOPIYOPI之前也操盘过多个自有品牌。如今，CHOPIYOPI的产品全企划、供应链管理、成本谈判与生产交付等环节均由她主掌。</p>\n  <p>每季上新企划前，CHOPIYOPI团队会先复盘过往面料销量再去展会选材，依托供应链能力把首批订单控制在 300 至 500 件，实现小单快反——比如发现 150 码以上孩子腿长增长快，下一批裤长则会迅速迭代，加上两公分裤长并补上拉链口袋。</p>\n  <p>陈彦可定居上海，曾从事市场调研，主管CHOPIYOPI的运营、品牌内容与用户沟通。2023 年底入围天猫“千星计划”时，CHOPIYOPI便凭借内容种草与私域沉淀实现了超 50% 的双 11 复购率。</p>\n  <p>在陈彦可看来，这种跨城市的分工不仅避免了内耗，还构成了一种心理上的补位——“三个人互相极度信任、从不越界干涉，当某一方在创业拉锯战中陷入状态低谷时，另外两地的人正在往前冲，整个团队就能一直向前走。”</p>\n  <h3>推出青少年线“NOT”，与种子用户一同长大</h3>\n  <p>创立至今五年，CHOPIYOPI面临的一个现实变化在于，最初的小童用户正在长大。</p>\n  <p>CHOPIYOPI最早的种子用户和三位创始人自己的孩子大多都出生于 2013-2014 年，在 2020 年“幼升小”时成为品牌用户。如今，这批孩子已升入初中甚至高中，从“儿童”成长为“青少年”。</p>\n  <p><strong>面对低龄出生率走低以及老客群进入青春期的趋势，</strong>CHOPIYOPI<strong>在 2026 年下半年推出了面向 12-18 岁青少年的子线“NOT by CHOPIYOPI”。</strong>该系列已于 9 月底和 10 月底分批上线天猫，尺码拓展至 180、185 厘米，而“NOT”的名字背后也是团队对青少年情绪的理解——“NOT A KID / NOT AN ADULT /&nbsp; NOT YOU / JUST ME”。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261217/v2_5a987243c4434d578cdcccc401859c24@5748245_oswg13433545oswg6001oswg8001_img_jpg?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">NOT by CHOPIYOPI的产品及视觉</p>\n  <p>青少年排斥过于花哨的设计，CHOPIYOPI团队选择在相对基础的款型上用视觉语言表达态度。整条子线作为一个独立品牌从零重构，视觉表达上以“孩子自己的笔记本”为灵感，T 恤上缝有一枚印着自我鼓励话语的可撕便签，撕掉之后才会露出品牌标识。</p>\n  <p>对CHOPIYOPI而言，推出 NOT 既是为了承接老用户的成长生命周期，也是借青少年新客完成一次破圈试水。从最初切中家庭带娃户外的刚需，到顺着孩子的身高和心智长进青春期，以及意外满足一些成人用户的舒适穿衣需求，CHOPIYOPI也在一步步拉宽自己的用户生命周期。</p>",
-      "category": "tech",
-      "published_at": "2026-12-18T01:20:14+00:00",
-      "fetched_at": "2026-12-18T03:44:38.347590+00:00",
-      "fingerprint": "af5dcbd9a3a984b8"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "洞察时空：为物理AI而生，预测地球引领跨时代万亿市场",
-      "url": "https://36kr.com/p/4116180491765253?f=rss",
-      "summary": "<p>自人类诞生以来，就希望能够预测未来。AI大模型让人类第一次有能力对物理对象和物理事件进行定量化精准预测。</p>\n  <p>“看见世界的下一秒”将带来生产力的又一次飞跃。&nbsp;</p>\n  <p>交通流量预测能够改善城市运行效率，农作物产量预测能够影响全球大宗商品交易，新能源功率预测则直接关系到发电企业的经营收益……&nbsp;</p>\n  <p>但很少有人知道，2026年，人类已经把预测的能力尺度，拉到了“地球”级别。</p>\n  <p>英国南极调查局利用IceNet与卫星数据，提前半年预测了北极海冰的分布变化；斯坦福大学研究团队利用AI，提前预测出美国各县的大豆亩产量；中国创企洞察时空则凭借星阙大模型，对今年8月登陆我国的第13号台风“白海豚”进行路径预测，平均位置误差降低了超过20%。&nbsp;</p>\n  <p>如果对20%没概念的话——根据中国气象局上海台风研究所数据，在台风预警中，24小时路径预报误差每缩小1公里，就能减少9700万元直接经济损失。</p>\n  <p>过去数十年，人类投入巨资打造太空基建，卫星规模化组网覆盖全球，获得了全球尺度的观测能力；如今，AI正在赋予太空基建所产生的海量“天基数据”，一种全新的商业价值：</p>\n  <p>从观测地球的过去，到预测地球的未来。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261217/v2_bb49c9ada52c479db782624b702925e8@000000_oswg611225oswg1067oswg458_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <h2>从LBS到GBS，“时间+空间”范式跃迁催生万亿级市场&nbsp;</h2>\n  <p>理解“AI+天基数据”的商业逻辑，可以用LBS服务的崛起作为类比。</p>\n  <p>早期GPS全球定位系统主要服务于军事与测绘，20世纪80年代起才向民用及商业领域开放。</p>\n  <p>最初，这只是一个提供“卫星导航”的普通服务。然而谁都没想到，当定位信号以标准化接口向全社会开放后，LBS（Location-Based Service，基于位置的服务）生态迅速爆发。网约车、即时配送、本地生活平台等海量应用快速崛起，撑起了无数个万亿级的消费市场。</p>\n  <p>相比卫星导航，对地观测数据的商业潜力仍有相当大的释放空间。过去，遥感数据的应用受到观测频次、数据处理成本及专业门槛等因素限制，尚未形成像LBS一样庞大的开发者生态。</p>\n  <p>但如今AI正在改变这一局面。</p>\n  <p>随着大规模卫星星座构成覆盖全球的感知网络，地球上的物理状态将被更高频地数字化。结合AI的预测能力，人类有望以前所未有的时空尺度，对地球的演化过程进行推演。</p>\n  <p>这种基于时间和空间信息的产业服务形态，可以被概括为GBS（Geo-Based Service）。</p>\n  <p>如果全球物理世界的状态及其演化趋势，能够像位置信息一样被标准化调用，其应用边界将远远超出今天定义的遥感产业，甚至催生出不止一个生态级的万亿新兴市场。&nbsp;</p>\n  <p>而2025年4月成立的洞察时空，正是国内这一赛道的稀缺标的。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261217/v2_8c626c306a474b7097a99ef3f8c655bf@000000_oswg583250oswg1080oswg608_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <h2>&nbsp;洞察时空，重塑“天基数据”价值链</h2>\n  <p>洞察时空将自己定位为“地球物理AI世界模型构建者”，公司在成立之初，便确立了<strong>“数算一体AI星座＋物理世界大模型”</strong>的双轮驱动架构。</p>\n  <p>洞察时空没有把传统遥感产业所覆盖的客户群体当作星座的首要服务对象，而是首次真正把&nbsp;Al Agent&nbsp;当作第一客户：依据AI大模型的训练需求来定义卫星载荷与轨道构型，规划建设由576颗低轨及超低轨卫星组成的感知星座，集成可见光、红外、多光谱、合成孔径雷达（SAR）及气象雷达等多模态载荷。</p>\n  <p>但拥有海量卫星数据只是第一步，如何让AI理解这些数据背后的物理规律，进而推演预判现实世界的变化，才是洞察时空的核心技术命题。</p>\n  <p>在36氪与洞察时空的交流中，一个核心概念曾被反复提及——本体（Ontology）。<br />&nbsp;</p>\n  <p>本体起源于公元前6世纪，是哲学界对于“万物本源”的思辨，2000年左右，计算机科学中有了系统性的“本体工程”。洞察时空董事长卜智勇表示，对于洞察时空而言，本体是建立对地观测数据和行业数据与演化本质的统一模型化表达。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261217/v2_c088521a2373477e894944f75aa7d522@000000_oswg587121oswg1073oswg460_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p>洞察时空构建的本体是自身独有的“世界观模型”，“因果推演”就蕴藏在这套世界观里。</p>\n  <p>洞察时空本体的核心是捕获领域知识，实现知识的共享和重用，并对特定领域知识进行形式化描述的方法，它将现实世界中的对象及其相互关系转化为机器可以理解的结构化知识，为物理世界大模型推理提供基础。</p>\n  <p>以农业为例，一块农田的最终产量受到降水、土壤条件、作物生长规律及政策和保险等因素的共同影响。通过构建农业领域的本体库，将相关物理规律及专业知识纳入模型，AI便有机会结合卫星观测数据，对作物的未来生长状态进行推演。</p>\n  <p>这种架构的潜在商业价值在于，同一套宏观物理世界基础模型，经过不同行业专业知识的适配，有望衍生出电力、农业、生态、气象，甚至无人驾驶、具身智能等多个具有不同商业用途的垂直模型。</p>\n  <p><strong>这也是洞察时空作为AI平台型企业的商业潜力所在</strong>：同一套底层数据与基础模型，可以被多个行业反复调用；而随着行业知识的持续沉淀，拓展新业务所需的边际研发成本有望逐步降低。同时，通过标准化API及订阅式服务实现营收增长与星座建设投入的逐步解耦，获得AI平台型企业的规模效应。</p>\n  <p>&nbsp;</p>\n  <h2>以数据飞轮，助物理AI站上爆发前夜</h2>\n  <p>今年4月，洞察时空正式发布物理世界大模型体系下面向气象预测领域的大模型产品——星阙大模型。&nbsp;</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261217/v2_61e9e4cae5bc46bbb0030a8d510dd47c@000000_oswg643001oswg1023oswg440_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p>星阙大模型，其采用混合专家（MoE）架构及物理约束引导下的时空演化学习框架，训练数据超过400TB，涵盖卫星遥感、再分析资料、站点观测及灾害诱因等。&nbsp;</p>\n  <p>上文提到的对台风“白海豚”进行路径预测，正是洞察时空以气象为切入点验证AI预测能力的成果之一。 &nbsp;</p>\n  <p>气象，是宏观物理世界中复杂度极高的预测场景之一。“在气象领域成功验证模型能力与实践路径只是开始，我们更重要的目标，是要在千行百业的物理场景中，更顺利地推进模型能力及实践。”卜智勇告诉36氪。&nbsp;</p>\n  <p>星阙大模型自发布后，仅用数月便在第二届中国人工智能气象预测大赛的周榜中超越盘古、风清等成熟模型，登顶榜单；11月，洞察时空面向气象降尺度的研究成果又获国际数据挖掘顶会KDD 2027 Oral录用。&nbsp;</p>\n  <p>除了气象外，当前，洞察时空的AI预测能力已延伸至新能源电力行业，进入商业化验证阶段。今年7月，洞察时空与皖能集团产业研究院达成战略合作，联合打造“安徽能源智能体”。在此之前，洞察时空已针对皖能集团新能源业务完成模型专项训练，将大气运动、光电转换等物理规律融入模型，上线多尺度光伏功率预测及高精度负荷预测能力。双方正进一步开展从卫星数据输入、发电功率预测到交易报价生成及收益回溯分析的全链路验证。</p>\n  <p>随着新能源全面参与电力市场化交易，预测精度将直接影响发电企业的经营收益。据洞察时空测算，仅全球新能源预测服务这一细分市场，2030年潜在市场规模就有望突破200亿元，2035年进一步增至550亿元。</p>\n  <p>洞察时空的业务还覆盖农业、保险、水利基础设施等领域，未来将持续拓展行业边界，赋能更多产业场景。</p>\n  <p><strong>而洞察时空更具长期想象空间的技术布局，是其跑通“数据飞轮”后的复利效应。</strong></p>\n  <p>万物本源以持续演化为核心，物理世界具有很强的时间依赖性。一张高分辨率卫星影像，可以“看见”某一时刻的地表状况。但要AI学会“预测”，则需要一段时间周期内、多维度的“时序数据”来预判变化。</p>\n  <p>在自有星座大规模组网之���，洞察时空已经利用外部数据资源展开模型研发，能够进一步将离散的卫星遥感能力转化为持续供给的四维时空数据流，实现高频、定量、高一致性的观测。随着自有星座逐步组网，洞察时空能够通过持续观测获得的“地球真值”数据，反向校验AI模型预测结果，不断优化、迭代模型，获得模型迭代飞轮“数据复利”。&nbsp;</p>\n  <p>这一过程可以拆解为“<strong>感知分析-推理预测-反馈迭代</strong>”三个环节：</p>\n  <ul>\n   <li>：融合多遥感及行业数据，通过统一时空语义对齐到真实物理世界，形成动态的“时空智能Ontology”。</li>\n   <li>：基于物理本体约束与大模型，实现兼具物理一致性、可解释性与泛化能力的推理。</li>\n   <li>：通过持续获取的真实观测数据检验预测结果、修正模型认知，实现预测能力的持续进化。</li>\n  </ul>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261217/v2_f82353b9c93547b6b9c698e60f487cd8@000000_oswg479169oswg1000oswg511_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <h2>百星级系统经验，构建工程壁垒&nbsp;</h2>\n  <p>即便拥有先进的算法模型，一家AI公司若想真正掌控天基原生数据，依然面临着一道极高的工程门槛——星座工程建设与运营能力。</p>\n  <p>百星级星座是一项高度复杂的系统工程：如何在有限的建设成本下，协调不同轨道卫星的观测任务，并保障数据长期、稳定地传回地面，是决定星座商业效率的关键。&nbsp;</p>\n  <p>尤其对于面向AI训练的卫星星座而言，系统设计阶段的决策，更将直接影响未来数年的数据质量及模型研发效率。&nbsp;</p>\n  <p>这种工程经验，是普通AI创业公司短期内难以补齐的能力。</p>\n  <p>洞察时空的创始人长期从事中国卫星互联网巨型星座建设，工程经验丰富。如果说数据飞轮、模型迭代是洞察时空的“技术壁垒”，那么洞察时空根植于中国卫星互联网巨型星座的团队架构、工程经验就是洞察时空独特的“组织壁垒”，它确保了洞察时空的天基数据流不仅“采得到”，更能“传得快、用得起”，从而将重资产的航天硬件转化为可持续产生现金流的智能数据基础设施。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261217/v2_603f43f22eaa431b8828fcc108ca5a73@000000_oswg887737oswg1036oswg583_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p>据悉，洞察时空的数智AI试验卫星将于近期发射升空。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261217/v2_2ac5d765e5dc4da88d88623049ed56ed@000000_oswg633194oswg925oswg520_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <h2>结语：全球资本加速布局&nbsp;</h2>\n  <p>放眼全球科技与资本市场，围绕太空数据与人工智能融合的产业重构正在加速演进。</p>\n  <p>当前，海外围绕“AI+天基数据”的竞争正迅速升温，科技巨头相继下场：谷歌联合对全球领跑的商业遥感与地球数据巨头Planet&nbsp;发射“Project Suncatcher”原型卫星，英伟达进一步开放Earth-2系列模型及工具，AI数据智能巨头Palantir战略入股卫星情报企业BlackSky，加剧市场竞争。</p>\n  <p>目前，Palantir市值约4288亿美元；而Planet则在2026财年市值约43.4亿美元。</p>\n  <p>在国内，这一赛道的生态位却依然稍显空白——上游商业航天企业缺乏下游AI软件的商业化基因，而下游AI公司又难以独立承担高门槛的星座建设，市场至今尚未出现能够将“高频天基数据流”与“AI物理世界大模型”深度整合的领跑者。</p>\n  <p>这种产业结构上的空白，恰恰为具备跨界基因的创新企业留出了宝贵的生态位。从商业模式来看，洞察时空试图将天基数据获取能力与AI预测数智平台能力集于一身。一旦这一商业模式得到验证，其增长逻辑与估值体系便有望突破传统商业航天企业的边界。</p>\n  <p>在“太空经济”与AI交汇的产业前夜，谁能先一步跑通从“地球真值”到“行业预测”的商业闭环，谁便有望在未来的万亿级时空智能生态中掌握核心定义权。&nbsp;</p>\n  <p>&nbsp;</p>",
-      "category": "tech",
-      "published_at": "2026-12-18T02:04:43+00:00",
-      "fetched_at": "2026-12-18T03:44:38.347583+00:00",
-      "fingerprint": "29fce78e9f45abb8"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "低空的「经济账」，还有哪些成本项？",
-      "url": "https://36kr.com/p/4117116146387203?f=rss",
-      "summary": "<h4>封面来源&nbsp;|&nbsp;企业供图</h4>\n  <p>第十六届珠海航展落下帷幕。这场走过30年的盛会，用“一展三区”和超3000件参展装备刷新了历史，吸引了近50个国家和地区的1100余家企业。</p>\n  <p>歼-35A、055型驱逐舰珠海舰等传统重磅装备依然吸引着大批观众。但逛展时，一个变化也越来越明显，eVTOL、大型无人运输机、动力系统、航电飞控等低空经济相关展品，正在占据越来越多的展示空间。</p>\n  <p>低空经济已经不再只是一个等待兑现的市场概念。赛迪顾问数据显示，2025年我国低空经济规模达到7151.2亿元，同比增长16.8%。其中，低空飞行器制造与运营服务占比达到56.8%，成为产业的重要组成部分。</p>\n  <p>展台上的飞行器越来越多，走向真实运营却是另一道考题。当一架飞机离开展馆，走向真实场景，它要如何运输、部署、维护？又要怎样找到足够稳定的应用场景，支撑持续运营？</p>\n  <p>抱着这些疑问，在微至航空的展台前，我似乎找到了一个意料之外的切入口。</p>\n  <h2><strong>6-8个人、3小时，一架飞机就能装进集装箱？</strong></h2>\n  <p>微至航空创始团队一直在展台现场接待来客、讲解产品。他们最想展示的，就是展台中央草坪上停放的这架大型无人运输机WZ500，也是整个展位的视觉核心。这是微至航空全自主正向设计与研制的第一代产品，在标准载重500公斤的情况下，满载航程超500公里，机舱容积超5m³，可容纳至少两个国际标准货盘。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261218/v2_38f3937ae4c1414f8d08976513807ef8@5679941_oswg162066oswg993oswg744_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">珠海航展上，微至航空展出的大型无人运输机WZ500</p>\n  <p>在航空制造领域，飞机的性能参数通常是最容易被关注的。航程、载荷、速度、起降距离……每一项都关系到一架飞机的能力边界。</p>\n  <p>但在和微至航空团队交流期间，一组看起来似乎与飞行性能关系不大的指标，吸引了我们的注意：<strong>6-8个人、3小时。</strong></p>\n  <p>在WZ500背后的墙面上，是一套1:1展示的自研“灵活工装系统”。它呈现的是飞机各个零部件拆开后，摆放在一套可升降双层结构架、适配标准40英尺集装箱运输时的状态。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261218/v2_3cfe64b903674effa5a070daf4ef37e4@5679941_oswg58288oswg793oswg456_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">微至航空自研“灵活工装系统”示意图</p>\n  <p>简单来说，就是这架<strong>WZ500可以被快速拆装和转运，损耗小、运输快、成本低。</strong></p>\n  <p><strong>可</strong>通过常规集装箱公路运输的方式进行转运，<strong>整机拆卸和组装无需借助额外大型、专用的机械设备，仅需6名工人（简单培训就能上岗）即可完成。</strong></p>\n  <p><strong>速度只是表象，快速拆装背后，还有一笔经济账。</strong></p>\n  <p><strong>传统</strong>大型飞机转运往往需要专门的运输方案，整机转运或者返厂检修、维保，仅仅往来的运输成本可能就要十几万到几十万不等。<strong>微至希望通过这套灵活工装系统，让运飞机能像普通公路货运一样方便、高效，并将单程运输费用控制在1万—2万元内。</strong>另外，飞机存放也是类似的逻辑，专业机库每天可能需要数千元，小型飞机拆解装箱后则有机会降至每天数百元。</p>\n  <p>对于需要跨区域执行任务的无人运输机来说，这些并非一次性支出。运输、存放、部署和维护，都会持续影响飞机投入使用后的经济性。</p>\n  <p>要把这笔账算下来，也不能只靠一套工装。飞机从设计和制造开始，就得为拆装和运输留出空间。这也解释了为什么微至航空将模块化需求放在总体设计阶段考虑。如果等飞机定型后再改造结构和连接接口，不仅增加研发工作，也可能带来新的验证成本。</p>\n  <p>从这里开始，微至航空的降本思路逐渐清晰起来：<strong>它试图把成本控制的节点，从生产制造环节进一步前移到产品设计阶段。</strong></p>\n  <p><strong>首先是研发成本。</strong>飞机的机身结构、飞控和动力系统相互关联，任何一处调整都可能牵动整机方案。如果关键设计能力依赖外部团队，沟通、协同和反复验证都会拉长研发周期。微至航空选择将总体设计、飞控等核心能力掌握在内部，希望从整机角度统筹各个系统，在设计阶段就协调好性能、结构与成本之间的关系。</p>\n  <p><strong>其次是制造成本。</strong>传统航空制造有成熟的专业供应体系，但部分零部件和工艺定制化程度较高，单一型号从零开发、采购和验证的投入并不低。微至航空选择引入汽车产业和传统无人机产业链资源，从复合材料、机加工设备到活塞级发动机、喷漆工艺，寻找能够复用的成熟供应商和制造经验。</p>\n  <p>创始人徐淳提到，马斯克选择用不锈钢制造火箭壳体，给了他不少启发。在他看来，航空制造中的一些材料和工艺选择，也值得重新审视。沿用成熟方案固然稳妥，却不代表所有环节都没有优化空间。</p>\n  <p>当然，这也不等于把汽车零部件直接装到飞机上。航空制造有其特殊的安全要求，相关零部件仍需要经过适配和验证。</p>\n  <p><strong>微至航空希望复用的，是汽车产业经过长期市场竞争形成的供应商体系、制造工艺和成本控制经验。</strong>对于需要走向批量生产的无人运输机来说，这些成熟资源有助于减少从零开发的投入，也有机会让采购成本和交付周期更加可控。</p>\n  <p>徐淳介绍，相较于传统航空研发方式，微至航空投入的人力、物力和财力资源约为其五分之一，研发时间约为三分之一。这是企业对自身研发效率的测算。<strong>其背后的思路，是将资源集中在真正需要突破的环节，同时尽可能减少非标定制和重复投入。</strong></p>\n  <p><strong>不过，成本降下来只是第一步。对于一款大型无人运输机来说，接下来更重要的问题是：市场究竟需要一架什么样的飞机？</strong></p>\n  <h2><strong>让“空中五菱”飞真实航线</strong></h2>\n  <p>“从创业那天开始，（微至）瞄准的就是能起规模的东西。”徐淳说。</p>\n  <p>他用小米Ultra在纽北跑出280公里时速的例子解释自己的产品观，极致性能可以证明技术实力，但产品最终还是要回到用户的实际需求。</p>\n  <p>这一思路也体现在WZ500的市场定位上。</p>\n  <p>他将其定位概括为“空中五菱”。这个说法并不只是强调低价，微至更看重经济性、可靠性、实用性和灵活性，希望找到一条能够满足真实运输需求、具备低成本规模化可能的产品路线。</p>\n  <p>WZ500瞄准的是低空物流中的支线运输市场。与城市末端配送常见的轻小型多旋翼无人机不同，WZ500是一款500公斤级固定翼无人运输机，满载航程超过500公里。它面对的不是几公里范围内的即时配送，而是偏远地区、海岛、山区以及跨区域货运等更长距离的运输需求。</p>\n  <p>这是一个正在快速扩张的细分市场。金元证券2025年发布的低空物流行业报告预计，载荷范围约为50—500公斤、航程约为50—1200公里的支线无人机市场规模将从2025年的78.1亿元增长至2030年的1341.2亿元。</p>\n  <p>与此同时，部分场景已经开始积累运营数据。上海交通大学等机构2026年发表的一项研究显示，舟山群岛低空物流项目在2025年下半年常态化运行期间完成1391架次飞行，业务收入以企业客户为主体，项目经济性测算已进入盈利区间。</p>\n  <p>市场需求明确之后，产品还要找到与之匹配的价格和配置。</p>\n  <p>WZ500基础版平台价格在500万元以内，部分模块可以根据客户特殊场景的需求，进行定制化选配。标准化平台有助于控制基础成本，灵活配置则让飞机能够适应不同货物和运输任务。</p>\n  <p>从客户反馈看，微至航空已经获得了不少市场关注。据了解，目前其已签署正式合同的意向订单数量超过150架。海外需求也值得关注，在此前的亚洲通航展期间，来自泰国等沿海国家客户在洽谈中也表达了极高的采购意向。当地部分岛屿的生活物资运输依赖船舶，无人运输机因此有机会切入大量岛际运输场景。</p>\n  <p>市场拓展之外，产品本身的验证进度也在加速。</p>\n  <p>36氪此前曾报道，WZ500累计飞行测试里程超过1.2万公里，已获特许飞行证和3条试点航线，也经历了春、夏、秋、冬四季的飞行验证。</p>\n  <p>接下来的一年，微至团队将加速跨海、航线、夜航等科目验证，飞行里程超过2万公里，并加快DOA与TC的适航审定进度，进一步推动“空中五菱”在低空经济场景落地。</p>",
-      "category": "tech",
-      "published_at": "2026-12-18T02:31:06+00:00",
-      "fetched_at": "2026-12-18T03:44:38.347570+00:00",
-      "fingerprint": "9465faf9ccf23d2b"
-    },
-    {
-      "source": "少数派",
-      "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
-      "url": "https://sspai.com/post/120537",
-      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/120537\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-17T03:30:39+00:00",
-      "fetched_at": "2026-12-18T03:44:36.789743+00:00",
-      "fingerprint": "eab8650d8eac1469"
-    },
-    {
-      "source": "少数派",
-      "title": "趁着年底，我们把几款复古周边做成了盲盒",
-      "url": "https://sspai.com/post/120850",
-      "summary": "如果你经常逛少数派的商城，或许会发现，我们对上个世纪的电子产品有些偏爱。过去几年里，我们陆续把初代Macintosh做成了充电器，把BB机做成了移动电源，今年又和飞傲一起，做了一台能放在桌上听唱片的C ...<a href=\"https://sspai.com/post/120850\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-17T04:24:13+00:00",
-      "fetched_at": "2026-12-18T03:44:36.789739+00:00",
-      "fingerprint": "5a63b428849d1fcc"
-    },
-    {
-      "source": "少数派",
-      "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
-      "url": "https://sspai.com/post/120090",
-      "summary": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助 AI 更从容地应对各种困难。<a href=\"https://sspai.com/post/120090\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-17T06:16:18+00:00",
-      "fetched_at": "2026-12-18T03:44:36.789734+00:00",
-      "fingerprint": "b71cb315eaaeeaa9"
-    },
-    {
-      "source": "少数派",
-      "title": "你的隐私你做主，所有人都应该知道的 iPhone 隐私保护技巧",
-      "url": "https://sspai.com/post/99910",
-      "summary": "这篇文章整理了一些能够让你更好地保护 iPhone 数据和隐私安全的技巧，希望能对你有所帮助。<a href=\"https://sspai.com/post/99910\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-17T09:18:05+00:00",
-      "fetched_at": "2026-12-18T03:44:36.789730+00:00",
-      "fingerprint": "0267e592d712ba15"
-    },
-    {
-      "source": "少数派",
-      "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
-      "url": "https://sspai.com/post/120954",
-      "summary": "Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。<a href=\"https://sspai.com/post/120954\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-18T00:47:22+00:00",
-      "fetched_at": "2026-12-18T03:44:36.789720+00:00",
-      "fingerprint": "82a784058d970354"
-    },
-    {
-      "source": "澳元兑人民币 (AUD/CNY)",
-      "title": "1 AUD = 4.3183 CNY ↑+0.52%",
-      "url": "https://www.frankfurter.app/2026-12-17?from=AUD&to=CNY",
-      "summary": "<div>参考日期: <b>2026-12-17</b></div><div style=\"font-size:24px;margin:6px 0;\"><b>1 AUD = 4.3183 CNY</b> <span style=\"color:#d9534f;font-size:14px;\">↑ +0.0222 (+0.52%) 升值</span></div><div style=\"color:#888;font-size:12px;\">数据源: 欧洲央行 (frankfurter.app)</div>",
-      "category": "rate",
-      "published_at": null,
-      "fetched_at": "2026-12-18T03:44:35.727554+00:00",
-      "fingerprint": "36ea22b4b3811afb"
     }
   ]
 }
