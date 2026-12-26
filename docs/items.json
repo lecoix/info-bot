@@ -1,7 +1,227 @@
 {
-  "updated_at": "2026-12-25T04:23:40.899161+00:00",
-  "count": 186,
+  "updated_at": "2026-12-26T04:21:49.845899+00:00",
+  "count": 182,
   "items": [
+    {
+      "source": "BBC World News",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "category": "politics",
+      "published_at": "2026-12-25T16:09:00+00:00",
+      "fetched_at": "2026-12-26T04:21:49.629051+00:00",
+      "fingerprint": "133392b9d0b4e85b"
+    },
+    {
+      "source": "BBC World News",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+      "category": "politics",
+      "published_at": "2026-12-25T21:15:05+00:00",
+      "fetched_at": "2026-12-26T04:21:49.629046+00:00",
+      "fingerprint": "1c664f2b5312d482"
+    },
+    {
+      "source": "BBC World News",
+      "title": "China warns of global economic chaos over US chip law",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "category": "politics",
+      "published_at": "2026-12-25T14:01:20+00:00",
+      "fetched_at": "2026-12-26T04:21:49.629041+00:00",
+      "fingerprint": "6e48c1f1e40fa634"
+    },
+    {
+      "source": "BBC World News",
+      "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+      "category": "politics",
+      "published_at": "2026-12-26T04:14:53+00:00",
+      "fetched_at": "2026-12-26T04:21:49.629031+00:00",
+      "fingerprint": "1a50a51f4c0107d9"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "英王聖誕文告談 AI：科技絕不能掩蓋人性光輝",
+      "url": "https://www.bbc.com/zhongwen/articles/c5vgg77rj4lxo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "今年的傳統聖誕文告在英王私宅錄製，更添個人色彩。",
+      "category": "politics",
+      "published_at": "2026-12-25T17:09:33+00:00",
+      "fetched_at": "2026-12-26T04:21:49.532907+00:00",
+      "fingerprint": "c8bcfa7705c0e7e8"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "平安夜變長津湖勝利日？中國加碼收緊聖誕節慶活動",
+      "url": "https://www.bbc.com/zhongwen/articles/crx224dz7lx6o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "學者對BBC中文表示，在中美競爭加劇下，地方官員為了「避免出事」，可能進一步加碼了限制措施。",
+      "category": "politics",
+      "published_at": "2026-12-25T07:43:37+00:00",
+      "fetched_at": "2026-12-26T04:21:49.532896+00:00",
+      "fingerprint": "518e946a55d6f093"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "中國追查富豪離岸信託：錢轉到海外，還安全嗎？",
+      "url": "https://www.bbc.com/zhongwen/articles/cq7774vzdzj7o/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "中國加強追查富豪離岸信託稅款，背後動因及資產外流影響引關注。",
+      "category": "politics",
+      "published_at": "2026-12-25T07:16:18+00:00",
+      "fetched_at": "2026-12-26T04:21:49.532890+00:00",
+      "fingerprint": "b0a7809660161e97"
+    },
+    {
+      "source": "BBC 中文 - 头条",
+      "title": "中國遊客微信談「海參崴是中國領土」遭俄羅斯罰款：一座城市的歷史與現實",
+      "url": "https://www.bbc.com/zhongwen/articles/cqkggrg4z4mzo/trad?at_medium=RSS&at_campaign=rss",
+      "summary": "中國遊客因在微信談論海參崴歷史領土歸屬，遭俄羅斯法院以「煽動仇恨」為由罰款，引發對中俄歷史爭議的關注。",
+      "category": "politics",
+      "published_at": "2026-12-25T10:08:52+00:00",
+      "fetched_at": "2026-12-26T04:21:49.532879+00:00",
+      "fingerprint": "f96cf91487991e03"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-26T04:21:49.090732+00:00",
+      "fingerprint": "7958a00f0c77dfec"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-26T04:21:49.090635+00:00",
+      "fingerprint": "62f77d4ddf9d91aa"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-26T04:21:49.090501+00:00",
+      "fingerprint": "e08f68b6135e64a0"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-26T04:21:49.090390+00:00",
+      "fingerprint": "d71b1494e47c5cb5"
+    },
+    {
+      "source": "Hacker News Front Page",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "summary": "",
+      "category": "tech",
+      "published_at": null,
+      "fetched_at": "2026-12-26T04:21:49.090252+00:00",
+      "fingerprint": "1f702447bc5ab4c1"
+    },
+    {
+      "source": "The Verge",
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-25T12:00:00+00:00",
+      "fetched_at": "2026-12-26T04:21:48.859598+00:00",
+      "fingerprint": "e52401df81743746"
+    },
+    {
+      "source": "The Verge",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-25T12:00:00+00:00",
+      "fetched_at": "2026-12-26T04:21:48.859589+00:00",
+      "fingerprint": "ffe6db58d84e6bd3"
+    },
+    {
+      "source": "The Verge",
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a Negroni is a famously simple cocktail. [&#8230;]",
+      "category": "tech",
+      "published_at": "2026-12-25T13:00:00+00:00",
+      "fetched_at": "2026-12-26T04:21:48.859574+00:00",
+      "fingerprint": "2cd0c62e6691e64f"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "可灵4.0用户观察｜超7000条评论、3组跨代实测：36氪AI测评独家深度评测",
+      "url": "https://36kr.com/p/4121576025231369?f=rss",
+      "summary": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_e982037d9dcc4c01b2ad4fe9042c79fa@6049238_oswg251362oswg1358oswg460_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <h2><strong>引言｜4.0夯爆了，普通人一句话也能成片？</strong></h2>\n  <p>打开可灵4.0官网，最先映入眼帘的不是一串技术参数，而是一支充满视觉冲击力的宣传片。</p>\n  <p>从跑车爆炸到弹道射出，从武侠打斗的刀光剑影到高空跳伞的大场面运镜，整体动作衔接都无比丝滑。之前偏向于文戏细腻情感表达的灵这次大幅度强化了动作表现力，赋予创作者更加自由的空间和更炸裂的生成效果。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_916c3fc3475f4ef6ba459a1c5640c11a@6049238_oswg851181oswg5120oswg3168_img_jpg?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p>视频来源：Keling官网： https://kling.ai/feature/kling-4-ai-video-generation</p>\n  <p>此前，可灵3.0已经能够生成相当惊艳的电影感画面，但在36氪AI测评《霸王别姬·前世今生》的原创测试中，我们发现，复杂空间调度、多人交互和连续动作仍然需要大量拆分镜头。3.0已经是一个不错的摄影师，但创作者还得承担不少导演和剪辑师的工作。</p>\n  <p>10月15日，可灵4.0正式上线，单次生成时长从15秒延长至30秒，支持最多10张关键帧和15项组合参考素材，并进一步升级动作表现与视频编辑能力。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261221/v2_1769d17ffd04411296489c643663c42d@6049238_oswg139841oswg1374oswg878_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p><strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;表格：可灵4.0 vs 3.0 升级对比</strong></p>\n  <p>但这次升级究竟有多少真正落到了成片上？</p>\n  <p>为了回答这个问题，36氪AI测评独家整理了抖音、B站和小红书的7,168条公开评论。同时，我们沿用此前3.0测评的三个原创场景，分别对人物一致性、动作与物理、连续叙事进行同题对照测试。</p>\n  <p>先说结论：可灵4.0在人物视觉稳定性、有效击打和连续镜头组织上都有值得肯定的进步，但距离完全按照创作者意图稳定完成一部短片，还有一段距离。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_d804f3615ebc45ab885cf18b45e8fd58@6049238_oswg14617oswg1346oswg184_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <h2><strong>三平台797条口碑调研：画面已经能打，但用户更在意生成稳定性</strong></h2>\n  <p>一款AI视频模型到底好不好用，不能只看官方放出的几支惊艳样片，还更得看看普通用户的实操体验，以及他们在实际使用中遇到了什么问题。</p>\n  <p>这次，36氪独家整理了抖音、B站和小红书三个平台的7,168条公开评论，并对评论的相关性、评价对象、讨论主题和情感倾向进行统一标注。其中，797条明确指向可灵4.0模型，分别来自抖音306条、B站304条和小红书187条。</p>\n  <p>从讨论主题来看，竞品对比是出现频率最高的内容，共222条，占27.9%；其次是生成效果，共165条，占20.7%；画质122条，占15.3%；价格与积分118条，占14.8%。在AI视频生成平台百花齐放的今天，用户关心的不只是「能不能生成一条好看的视频」，还包括「和其他模型相比到底好在哪里」以及「花了这么多积分，最后能不能拿到一条真正可用的成片」。</p>\n  <p>但更值得关注的是，用户在不同功能上的评价，出现了明显的反差。</p>\n  <p>超过70%的用户表示满意于视频生成效果；画质相关评论中，也有84条为正向，占68.9%。这说明4.0的整体视觉表现已经获得了不少用户认可。</p>\n  <p>然而，到了更考验模型稳定性的环节，评价就没有那么乐观了。</p>\n  <p>在106条涉及人物与一致性的评论中，有51条负面评论，占48.1%，接近一半；运动与物理相关的108条评论中，也有37条为负向，占34.3%。<strong>这组数据揭示了可灵4.0当前一个值得关注的矛盾：用户已经愿意为它的画面质感点赞，却仍然会因为一个不自然的动作、一处不连贯的表情，否定整条视频的完成度。</strong></p>\n  <p>因此，这次36氪的测评不再停留在单纯的光影、构图和画面质感，而是回到3.0此前暴露的问题，通过相同提示词和参考素材进行3.0与4.0对照实测，重点检验人物面容、服装、道具、动作以及连续叙事能否更加稳定。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_a7d13d938cf34afc8b088a2fc421bf9b@6049238_oswg21649oswg1390oswg192_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <h2><strong>人物一致性：48%负面吐槽，AI能否真正记住角色？</strong></h2>\n  <p>在本轮三平台评论统计中，人物一致性是用户吐槽最集中的问题之一。</p>\n  <p>36氪对797条可灵4.0相关评论进行分类后发现，有106条提及人物与一致性问题，其中51条呈不满意态度，占48.1%。如果只看排除明确图像生成内容后的84条相关讨论，负向评论比例进一步达到53.6%。</p>\n  <p>悬疑短片《备用替身》的评论区，就把这种落差表现得十分直观。这部使用可灵4.0制作的短片，</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_b8d11973fcfc4631acabfaa36e23036a@6049238_oswg578825oswg5120oswg1900_img_jpg?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p>视频来源：B站：https://www.bilibili.com/video/BV1BeaH63Eud/?vd_source=4a274905e647ace89148f2e26c938ff7</p>\n  <p>有观众称赞短片的人物表现「无可挑剔」「真人感十足」，如果不提前知道是AI制作，很难看出画面与真人拍摄的区别。但另一方面，也有观众开始注意到更细微的表演破绽。</p>\n  <p>一条获得68个赞的评论指出，人物被扇耳光后，虽然做出了扶眼镜的动作，却没有表现出相应的惊讶情绪。B站评论区也有观众直接评价「依旧AI式演技」，认为人物的表情过于流畅、完美，反而显得不够真实。</p>\n  <p>带着这个问题，我们重新回到此前《霸王别姬》的原创测试。</p>\n  <p>在可灵3.0的测试中，我们曾使用主体绑定功能维持虞姬的人物形象。但在舞剑场景中，双剑数量、水袖形态和手部动作仍然出现偏差。这一次，我们沿用相同的场景设定和提示词，分别使用3.0和4.0生成同一段舞剑画面，重点观察人物面容、服装、头饰与双剑在连续运动中的稳定性。</p>\n  <h3><strong>【视频1｜36氪原创实测：虞姬舞剑，3.0与4.0人物及道具一致性对比】</strong></h3>\n  <p>&nbsp;</p>\n  <p>从本轮生成结果来看，4.0有一个比较明显的进步：人物在更长的动作过程中，依然维持了相对稳定的视觉形象。</p>\n  <p>3.0的视频约10秒，人物正面展示的时间相对较短，随后便转入侧身和背面持剑动作。4.0则延长至约15秒，人物经历了正面亮相、举剑、双剑交叉、向两侧展开以及转身等</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_001a681cbfaf42b29f77e609beb3cb89@6049238_img_gif?x-oss-process=image/quality,q_80\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_011b7a5decc64eefa15e2fad049d7295@6049238_img_gif?x-oss-process=image/quality,q_80\" /></p>\n  <p>多个动作。即使人物在正面、侧面和背面之间切换，面容、红色外袍、浅色内裙和长水袖也没有出现明显变化。</p>\n  <p>还有一个有意思的细节：4.0在结尾把视觉重心从单独的虞姬转向虞姬与项羽的对望。此前3.0中的项羽更多像是背景板，而4.0让两个人物之间的关系有了��多表达空间。</p>\n  <p>不过，画面上的进步并不意味着表演也完全到位。4.0版本中，虞姬的台词仍然有比较明显的AI念稿感，缺少真人演员在情绪起伏、语气停顿上的自然变化。道具方面，4.0的双剑在更多动作阶段保持可见，数量没有出现明显的凭空增减。不过，部分剑刃与袖口、手臂仍存在遮挡，剑的运动轨迹也还谈不上完全精准。</p>\n  <p>4.0已经更会维持角色的视觉身份，但让角色真正表现出情绪、完成自然表演，仍然是另一道难题。</p>\n  <p>AI越来越会「画人」，但还没有完全学会「演人」。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_747e3b7fdcec4f47900c75adfe9e041e@6049238_oswg22021oswg1448oswg200_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <h2><strong>动作与物理：接近35%的吐槽评论，AI动作流畅就够了吗？</strong></h2>\n  <p>如果说人物一致性考验的是AI能不能记住一个角色，那么动作与物理考验的，就是它能不能让这个角色真正动起来。</p>\n  <p>挥剑、奔跑、跳跃，这些动作AI已经能够生成得相当流畅。但真正困难的地方在于：剑挥出去之后，有没有打中对手？盾牌受到攻击后，会不会产生相应的反应？人物被击中时，身体能不能呈现出合理的受力变化？这些不同对象之间的因果受力关系，才是目前AI视频动作生成的难点所在。</p>\n  <p>36氪的三平台评论调研也印证了这一点。在108条涉及运动与物理的评论中，63条为正向，占58.3%；但仍有37条为负向，占34.3%，另有8条为中性。</p>\n  <p>为了验证这一点，我们重新拿出了此前《霸王别姬》测试中的项羽战场打斗场景，使用相同的场景设定和提示词，分别生成可灵3.0和4.0版本，重点观察人物攻击、兵器碰撞以及对手受击后的反馈。</p>\n  <h3><strong>【视频2｜36氪原创实测：项羽破阵，3.0与4.0动作物理对比】</strong></h3>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_199a8d511f5b4dbc80ff6200571776ca@6049238_img_gif?x-oss-process=image/quality,q_80\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_62f3f270d29b480ab6d4986c91d48912@6049238_img_gif?x-oss-process=image/quality,q_80\" /></p>\n  <p>差距十分明显：先看3.0。</p>\n  <p>攻击更像是独立的视觉效果：剑挥出去了，画面出现了火花，却没有击中对手，马上又转移到下一个画面，有些画面中敌人没有攻击，项羽却向空气大力挥剑。</p>\n  <p>再看4.0。</p>\n  <p>从约3秒开始，项羽与前方士兵展开连续交锋。面对敌人的盾牌和兵器，人物不再只是反复挥剑，而是出现了更加明确的格挡、转身、反击和横向挥砍。约4—8秒，前景士兵的盾牌、身体姿态随着攻击发生变化，项羽也会根据对手的位置调整自己的动作。攻击与受击之间的因果关系清楚又连贯。</p>\n  <p>当然，4.0也不是没有问题。结尾从持矛对峙转向骑马画面时，空间和动作衔接有些突然；部分兵器交错时，也难以完全符合真实的接触关系。但无可否认，可灵4.0在有效击打、格挡反馈和多人动作交互上已经有了比较明显的进步，尤其是让打斗过程更有来有回。</p>\n  <p>从3.0到4.0，AI不只是学会了把动作做得更流畅，也开始尝试理解动作发生之后会带来什么结果。</p>\n  <p>3.0让项羽挥出了剑，4.0则让观众看懂这一剑打中了谁。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_544f60eeba7c4b9e9c0746a84e67c23e@6049238_oswg19078oswg1344oswg186_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <h2><strong>连续叙事：73%的正向反馈，30秒和多关键帧能否兑现期待？</strong></h2>\n  <p>相比人物和物理问题，时长与连贯性是用户比较认可的升级方向。</p>\n  <p>36氪的评论分析中，有52条评论提及时长与画面连贯，其中38条为正向，占73.1%。其中，B站有36条相关讨论，34条为正向，占94.4%。有用户特别提到，4.0在一镜到底场景中的表现更加自然，例如镜头跟随茶碗移动的画面，已经有了接近专业摄影师拍摄的流畅感。</p>\n  <p>这一反馈与4.0的产品升级方向十分吻合。</p>\n  <p>此前3.0最长支持15秒生成，创作者需要把较长的情节拆成多个片段。4.0将单次生成上限提高到30秒，并支持最多10张关键帧，让用户能够对故事中的中间状态进行更多控制。</p>\n  <p>在之前3.0的测试中，我们曾让一名京剧演员从后台梳妆区域出发，经过服饰架和后台通道，最终走向舞台中央。经过5轮测试，模型能够完成最终的登台动作，却很难稳定控制人物经过不同空间节点的具体路线。</p>\n  <p>这一次，我们沿用相同的提示词和人物参考素材，分别使用3.0和4.0重新生成了这段场景。</p>\n  <h3><strong>【视频3｜36氪原创实测：戏子登台亮相，3.0与4.0连续叙事对比】</strong></h3>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_a44fc9b94b6840568b5c5818ba569964@6049238_img_gif?x-oss-process=image/quality,q_80\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_5e8b308e3f5a488285b131067e6ef48e@6049238_img_gif?x-oss-process=image/quality,q_80\" /></p>\n  <p>两版视频都完成了从镜前准备、后台移动到舞台亮相的基本叙事，但在时间分配上出现了明显区别。</p>\n  <p>3.0的视频受到15秒时长的生成限制，开场直接进入镜前特写，人物经过后台、走向舞台后，很快便开始表演。</p>\n  <p>4.0则生成了约20秒的视频，开场先增加一个侧后方的环境镜头，观众能先看到戏子所在的后台空间，再逐渐进入铜镜中的人物特写。这让故事的开头多了一层空间交代，而不是一上来就把人物推到镜头中央。进入舞台后，也没有立即开始表演，而是先留出一段人物走向中央、站定的过程，再展开水袖动作。这一时间上的延长也给到情绪更多酝酿的空间，使得最后舞剑亮相的定格画面更加震撼。</p>\n  <p>不过，这次测试也没有显示出4.0在所有方面都实现了明显领先。两版在后台移动的动作顺序、服饰架经过方式以及最终登台的基本路径上差异不大，4.0也没有解决提示词中人物从侧面登台亮相的中间动作。</p>\n  <h2><strong>结语｜可灵4.0，已经从「会拍」走向「会演」了吗？</strong></h2>\n  <p>回到最初的问题：可灵4.0能不能让普通人一句话就做出一部完整大片？</p>\n  <p>我们的答案是：还不能，但它确实比3.0更接近这件事了。</p>\n  <p>4.0的进步并不是单纯把画面做得更漂亮，而是让视频中的不同元素开始建立更合理的联系。</p>\n  <p>人物方面，4.0在更长的舞剑过程中维持了相对稳定的角色形象，但台词和情绪表演仍然有AI感；动作方面，攻击、格挡和受击之间的联系更加清楚，多人打斗也更有层次，但复杂物理交互仍然可能出错；连续叙事方面，更长的生成时间让情节有了舒展的空间，但精确控制人物的移动路线，仍然需要更多参考素材和分镜设计。</p>\n  <p><strong>所以，我们对可灵4.0的判断是：它已经不只是一个生成漂亮镜头的工具，而是开始具备参与一段完整短片制作的能力，但还不是一个可以把剧本交进去、直接拿走成片的AI导演。</strong></p>\n  <p>备注：所有测试结果受提示词、首尾帧设计、主体参考图、镜头时长和生成随机性等多重因素影响，结论仅适用于本轮测试参数，不代表所有场景效果。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_d4a7de4487124c3abe4820641fad9425@6049238_oswg106863oswg4120oswg656_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_c289bb8e51c740228d3915ad63b06a1c@6049238_oswg912960oswg5120oswg2132_img_jpg?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>",
+      "category": "tech",
+      "published_at": "2026-12-25T06:29:57+00:00",
+      "fetched_at": "2026-12-26T04:21:48.694049+00:00",
+      "fingerprint": "deb5cfbd0271f0cb"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "36氪研究院 | 2026年具身智能大模型四维评测与L1-L5分级研究报告",
+      "url": "https://36kr.com/p/4127277360454149?f=rss",
+      "summary": "<p>从理解语言、生成内容到感知环境、执行任务，人工智能的能力边界正加速向物理世界延伸，具身智能已纳入国家未来产业布局。具身智能能否实现高质量发展，关键取决于具身智能大模型的发展水平。本体硬件决定机器人“能不能动”，具身智能大模型则决定机器人“能不能理解指令、适应新任务与新环境，并在部署后持续进化”，是具身智能从技术演示走向规模化落地的核心变量。具身智能大模型以多模态大模型为主流基座，构建感知、认知、决策与运动控制的物理交互闭环，其语义理解、常识推理、任务决策、跨域泛化与部署后学习闭环能力，直接决定具身智能的应用边界与商业价值。</p>\n  <p>政策层面，2023年10月，工业和信息化部印发《人形机器人创新发展指导意见》（工信部科〔2023〕193号），聚焦大脑、小脑与肢体等关键环节推进技术攻关；2025年3月，具身智能首次写入政府工作报告；2026年3月，政府工作报告进一步提出培育发展具身智能等未来产业，“十五五”规划纲要提出推动具身智能等成为新的经济增长点。2026年6月，工业和信息化部与国务院国资委启动实景实训专项行动，目标到2026年底形成百个以上高价值应用场景和万台级规模落地能力；同年11月，工业和信息化部发布《人形机器人&nbsp;智能化能力分级》（SJ/T 12355-2026）等5项行业标准，能力分级评价逐步走向标准化。政策重心正由关键环节技术攻关，延伸至场景实训、规模化落地与智能化能力分级，具身大脑的成熟度日益成为衡量具身智能发展水平的关键标尺。</p>\n  <p>与此同时，具身智能产业正处于由技术验证向规模化落地过渡的关键阶段。评估企业技术实力，需要由单点突破转向“数据-模型-部署”全链条能力。在此背景下，36氪研究院联合专业研究团队构建“4+13+43”四维评价指标体系与L1-L5分级框架，对12家代表企业开展评估，为产业研究、投资判断及政策制定提供可参照的评估工具。</p>\n  <h2><strong>01 具身智能大模型由技术验证迈向规模化落地，主流技术路线在并行探索中显现分工协同</strong></h2>\n  <p>在政策牵引、技术底座成型与场景需求释放的共同驱动下，具身智能大模型正由技术验证迈向规模化落地。技术侧，视觉语言模型为机器人提供语义理解与常识推理能力，仿真平台与无本体采集方式缓解高质量物理交互数据稀缺。根据中国信通院数据，截至2026年6月底，全国建成启用的具身智能训练场超70家。需求侧，人口结构变化与产业升级双重驱动。根据国家统计局数据，2025年末全国60岁及以上人口占总人口的比重为23.0%，较2021年末提高4.1个百分点；2026年前三季度全国工业机器人产量约79.5万套，同比增长29.1%。2026年11月，北京市经信局征集智能机器人应用场景，重点面向脏（Dirty）、险（Dangerous）、乏（Dull）、难（Difficult）等环节；具身智能优先进入与现有岗位互补的“4D场景”，并带动遥操作、机器人训练、部署调试与维修等岗位需求。技术路线上，系统架构以端到端为主流方向，分层协作架构仍具工程落地优势；模型范式上，视觉-语言-动作模型（VLA）与世界模型两条源流走向融合，世界动作模型（WAM）将环境预测与动作生成统一于同一模型，有望承担基座模型角色；智能体系统侧重任务编排与数据组织，VLA经轻量化处理后适合端侧部署，分工协同初步显现。整体来看，技术路线尚未收敛，能够统筹多条技术路线、贯通数据生产到模型部署完整链路的企业，有望占据有利位置。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_2693554b33c84b2481fa1d192f70b0dd@6292127_oswg347383oswg2222oswg905_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <h2><strong>02 四维评价贯穿数据到部署全链条，12家参评企业形成三级梯队，模型部署为整体短板</strong></h2>\n  <p>本报告从数据基建、模型端到端、模型通用与模型部署四大层面构建评价指标体系，权重依次为30%、30%、20%与20%，下设13项二级指标与43项三级指标，评价对象限定为具身智能大模型，不涵盖本体硬件。36氪研究院联合专业研究团队以公开可核查的技术资料为依据，对12家代表企业的516个评价单元逐项评分，资料截至2026年11月14日。以维度得分60分为优势基准，在本报告评测框架下，银河通用与Physical Intelligence（PI）四个维度均具有明显优势、处于前列，位列第一梯队：银河通用打通数据、具身智能模型与落地应用全栈链路，PI以通用动作策略串联长时记忆、反馈学习与开放工具能力。第二梯队8家企业在1至3个维度具有明显优势，以模型驱动型为主；第三梯队企业侧重细分技术方向打磨。从维度看，12家参评企业平均综合得分为57.79分，四个维度呈端到端能力领先、通用与数据能力居中、部署能力偏弱的格局。模型端到端维度样本均值为64.58分，8家企业优势明显；模型部署维度样本均值为50.42分，仅3家企业优势明显，公开验证覆盖最为有限。从二级指标看，“长期自适应能力”样本得分率为31.9%，居13项二级指标末位，“模型的抗干扰能力”样本得分率为37.5%，二者是样本企业的共性短板，也是第一梯队拉开差距的主要环节。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_9bd6fed2ecbb46d09b90776c18841fb8@6292127_oswg673310oswg2210oswg2997_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_89d9ae03308742c19c56f592cea3d9ed@6292127_oswg495488oswg2225oswg1839_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <h2><strong>03 以部署后学习闭环程度构建L1-L5分级框架，行业头部处于L2后期向L3过渡阶段</strong></h2>\n  <p>本报告借鉴自动驾驶分级以自主性递进为主线的思路，将分水岭锚定于模型从数据吸收到真实世界自主进化的闭环程度，将具身智能大模型划分为L1单点智能、L2场景智能、L3通用智能、L4自适应智能与L5涌现智能五个级别，模型依次经历部署后不可更新、少量数据短期微调、真实数据回流、部署后自主进化与理解世界五个阶段。该框架与工业和信息化部2026年11月发布的推荐性行业标准《人形机器人智能化能力分级》（SJ/T 12355-2026）形成互补：后者以人形机器人为对象建立L0-L5分级，本报告聚焦模型层，以数据闭环与部署后学习为分水岭。L3是当前竞争分水岭，跨越的关键在于四项转变：建模由模块化拼接转向纯端到端或分层端到端的统一建模，泛化由垂域泛化转向零样本跨域泛化，数据由采集转向“仿真生产+真机校准”的复合模式，本体适配由“一机一模型”转向“一模型多本体”；进入L3后，模型开始具备软件溢价能力，定价权向模型侧迁移。从行业所处阶段看，多数具身智能创业公司处于L2，部分头部企业进入L2后期，目前仅银河通用、PI等极少数头部企业进入L3，其中银河通用通过最新发布的URA已向L4方向开展探索。根据中国信通院数据，2026年上半年国内具身智能领域融资金额约935亿元，较2025年上半年提升约5倍，但实际运行仍高度依赖场景改造、定制化调试与人工保障。L4行业整体尚未触及，部署后持续学习与自主进化能力将是未来3-5年的主要竞争方向。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_528fbb402c064af388386d572daf80dc@6292127_oswg554476oswg2429oswg1177_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <h2><strong>04 未来，技术竞争重心将由单点算法转向系统级协同，产业在首轮出清中走向分层协作</strong></h2>\n  <p>未来，具身智能大模型依赖单一维度的线性扩展正逼近收益递减区，技术竞争重心将由单点算法转向系统级协同。根据中国信通院数据，Dyna-2模型的预训练数据从10万小时增至百万小时，在14个自建任务集上的平均成功率仅从45%提升至53%。技术层面，VLA与世界模型走向共享表征或统一框架的联合建模，虚实融合从“仿真预训练+真机微调”向协同训练闭环过渡。产业层面，落地逻辑转向投资回报与全生命周期成本核算。根据中国信通院数据，2026年上半年全球人形机器人出货量超过2.2万台，同比增长近300%，但文娱商演与科教数采合计超过60%，进入生产环节的合计不足两成；工业制造有望在局部标准化工位率先跑通并走向规模化。与此同时，行业首轮出清已经启动。根据IT桔子数据，2026年前11个月国内具身智能单笔10亿元以上融资合计1127亿元，占融资总额的59%，资源加速向具备模型能力、数据闭环与场景交付能力的企业集中。生态层面，标准建设与开源实践推动模型与本体解耦，场景数据飞轮在部署规模与闭环运转前提下有望成为长期壁垒，行业有望形成少数基座模型企业、众多垂类模型与场景方案企业、专业本体与零部件企业分层协作的格局。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_7fce0f48dcab4cd3b348d280718dac01@6292127_oswg269564oswg2214oswg764_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p><strong>本报告重点��究问题如下：</strong></p>\n  <ul>\n   <li>什么是具身智能大模型？其与通用大模型、传统机器人控制系统有何关联与差异？</li>\n   <li>推动具身智能大模型发展的政策、技术与需求环境发生了哪些变化？“4D场景”将带动哪些应用需求与新岗位？</li>\n   <li>具身智能大模型在系统架构与模型范式上形成了哪些技术路线？各路线如何分工协同？</li>\n   <li>如何构建贯穿数据到部署全链条的具身智能大模型评价指标体系？参评企业如何遴选？</li>\n   <li>数据基建、模型端到端、模型通用与模型部署四个维度分别考察哪些核心能力？</li>\n   <li>12家参评企业呈现怎样的类型分布与梯队格局？样本企业的共性短板集中在哪些环节？</li>\n   <li>具身智能大模型L1-L5分级的划分依据是什么？各级别的能力特征与商业价值上限有何差异？</li>\n   <li>具身智能大模型行业处于哪一发展阶段？迈向L3与L4的关键分水岭体现在哪些方面？</li>\n   <li>银河通用、特斯拉分别代表了怎样的具身智能大模型发展路径？其核心竞争力体现在哪些方面？</li>\n   <li>未来具身智能大模型将呈现哪些发展趋势？技术融合、产业落地与生态协同将如何演变？</li>\n  </ul>\n  <p>更多精彩内容，详见《2026年具身智能大模型四维评测与L1-L5分级研究报告》，点击<a href=\"https://pan.baidu.com/s/1VW-mel2BdLpN1DD2f_cjUA?pwd=ehme\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>下载链接</strong></a>，提取码：ehme</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_044a736326d649c5a7ed4a8c5f6bc81a@6292127_oswg6946946oswg3570oswg5052_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_125ea5809997490c9918d682768bc049@6292127_oswg1878212oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_e22d7a3ad00749abae64331205d6a3df@6292127_oswg558377oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_7ed44acc06364c589319e084ff35fb56@6292127_oswg358497oswg3570oswg5052_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_fb659b0ec28a47439ed04f12783100a5@6292127_oswg1695678oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_b618dc990062486e91d9c984d68e1104@6292127_oswg1814603oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_c2280c578ae9409da0077ecc81de3f0b@6292127_oswg1657256oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_bf8fa135739642108396f09cb299d565@6292127_oswg1833794oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_83f866ed662747429d4b8d477c23c452@6292127_oswg1853135oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_58dc14b35df14faab7f82a13a0f272aa@6292127_oswg1723823oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_b916d1cf90b94f95afaeb555ba5776da@6292127_oswg1897858oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_c8b237a8fd554cf4b120e15b6576adb6@6292127_oswg388788oswg3570oswg5052_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_ed96f33c7b7249f18d7940b314a9baa0@6292127_oswg1587643oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_0dee36aeaa9543429fd78f6a7df6a5ec@6292127_oswg2079617oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_dc5d3334c95847ffb1a9d5fa573bea94@6292127_oswg1198612oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_0c2ae30f868d40c48b86b81f6c96443a@6292127_oswg1961682oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_fa13b1f2345c4e79967af82dbb10f62c@6292127_oswg1821927oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_c2cce369c49141709fba58789a1b9710@6292127_oswg1686156oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_3b517c3e643842d99090d58fd879239b@6292127_oswg1752829oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_9bf73fcb8a7f4582a94c2122304591e9@6292127_oswg2025403oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_d6a437f38ade4b72a48a45a319c268aa@6292127_oswg1909153oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_c005805338104404bf639f10687490b7@6292127_oswg1557764oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_fb7962e8b1514b5793b7da55b69e3916@6292127_oswg1613708oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_7b2220b1bc5f4a94b6aae17c91a0af70@6292127_oswg1738272oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_0b033c0d50ab41349de98b29911280e6@6292127_oswg1967123oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_9b40d4ba5a9549c28826aa8b3ce7d282@6292127_oswg390550oswg3570oswg5052_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_a41e8a53ce9448afb06af8e673dfbd5f@6292127_oswg1815569oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_3e40c0218f0a425b946d29d694611560@6292127_oswg2069113oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_ee904c12f86d46e9ba2a6e58530fbf2b@6292127_oswg1595263oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_0a72d191464d4e9db4a6b5ce42fdcee9@6292127_oswg1781211oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_e7c106490832499eb62d64913e7dd99f@6292127_oswg1740877oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_59979b7f94a6497f888506fe49669db5@6292127_oswg1559156oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_9475a013f6e4419e9e499696f5282f42@6292127_oswg1433031oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_e396e9ecb0344757ba0ff66f7ed57479@6292127_oswg1933857oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_8471d6b981d04005b56e1a867d156331@6292127_oswg308457oswg3570oswg5052_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_dc3f73fa5b59430cb44d7fb748040081@6292127_oswg1976985oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_79b82ec48b864daca26fa9ab070e64fd@6292127_oswg1823344oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_b5fab1c40ce24a9db963349630fd714a@6292127_oswg1609911oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_a00abdce3d7647ec91c6d355a4c49068@6292127_oswg1561333oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_554877236523465ea47c75b332aa193e@6292127_oswg1805554oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_12b24f1bd5d3411b87d676576724e9d3@6292127_oswg332587oswg3570oswg5052_img_png?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_7fbe895cbd2a47b78594a13d1ac23126@6292127_oswg1967877oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_f5296cf3e15640dc8e9a5db8e1e96473@6292127_oswg1932304oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_fb47206a0dd1456ab0472a3be6ebd47b@6292127_oswg1743760oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_be0d5ac3ca0044fd97ef99ee639cede5@6292127_oswg1794783oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_58a604bc49ce4ec594c097b599739227@6292127_oswg1423342oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_31eabb6fca6c402a8a729ec7f65c39a0@6292127_oswg1003652oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_9eb706962de94993a9c7f41234fbf0fc@6292127_oswg524884oswg3570oswg5052_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>",
+      "category": "tech",
+      "published_at": "2026-12-25T07:58:45+00:00",
+      "fetched_at": "2026-12-26T04:21:48.694043+00:00",
+      "fingerprint": "f1551d8e769dad15"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "科大讯飞投资，宠物AI科技公司PettiChat，完成千万元级天使轮融资｜36氪首发",
+      "url": "https://36kr.com/p/4126212773829120?f=rss",
+      "summary": "<p>过去十年，宠物消费市场的增长主要来自食品、用品、医疗和服务。随着智能硬件和人工智能技术的发展，越来越多的创业公司开始尝试用技术理解宠物，从定位、运动监测，到健康管理，再到情绪识别和人宠交互。</p>\n  <p>但相比人类，动物世界仍然缺少足够丰富的结构化数据。宠物无法像人一样直接表达需求，声音、动作和行为背后的情绪与意图，也很难被传统设备准确理解。</p>\n  <p>36氪获悉，宠物AI科技公司PettiChat（杭州皮皮窝科技有限公司）近日完成千万元级天使轮融资。本轮投资方包括科大讯飞、杭州浩钥企业管理有限公司（百草味创始人邱浩群相关产业投资平台）及浙大强鹰相关基金。PettiChat也正式成为科大讯飞生态合作伙伴。</p>\n  <p>这是PettiChat今年第二次对外披露融资。2026年4月，36氪曾报道，PettiChat获得由浙大校友基金藕舫天使与华旦天使联合投资的100万美元种子轮融资。当时，这家创业公司推出了一款AI硬件产品——宠物AI翻译器。这款佩戴在宠物项圈上的智能设备，尝试将猫狗的叫声翻译成人类能够理解的语言，也可以将主人的话转换为模拟的猫狗叫声。</p>\n  <p>PettiChat创始人李景元告诉36氪，截至目前，这款宠物AI翻译器已累计售出约3万台。其海外标准售价为179美元，销售渠道包括品牌独立站、亚马逊及TikTok等。在国内，产品也已进入京东、淘宝等电商平台。从用户构成来看，养猫与养狗的用户比例接近1∶1，其中美国市场的养狗用户相对更多，中国市场则以养猫用户居多。</p>\n  <p>PettiChat（萌小译）正准备推出第二代产品，并于近期上线了宠物数字孪生PettiLive!、AI健康管理助手PettiCare等功能。这些功能都由PettiChat自研的宠物多模态模型PettiWorld提供支持。这一次，一家以人类语音识别和翻译技术起家的AI公司，出现在了它的投资人名单中。</p>\n  <h2>科大讯飞为什么投资一家宠物翻译器公司？</h2>\n  <p>从人类语言翻译到动物语言翻译，听起来似乎是一次顺理成章的技术延伸。但两者之间存在一个很大的区别——如何判断翻译结果是否准确？一段英文被翻译成中文，可以由同时掌握两种语言的人来评价翻译质量。但同一只猫在不同情境下发出相似的叫声，可能表达着不同的需求。如果翻译器告诉主人它饿了，谁来验证这次翻译是否准确？</p>\n  <p>这也是PettiChat与科大讯飞希望共同解决的问题之一。据李景元介绍，除资本层面的合作外，双方还在探讨动物声纹识别、技术评价标准及产品销售渠道等方面的合作。</p>\n  <p>在动物声音识别上，PettiChat希望解决三个层次的问题。首先，识别一段声音来自猫、狗，还是人类对动物叫声的模仿。其次，进一步区分同一物种中的不同个体，判断发出叫声的是不是用户自己的宠物。最后，尝试理解这段声音所对应的情绪和行为意图。为此，PettiChat希望未来能够建立一套类似于大模型Benchmark（基准测试）的评价体系，让不同的动物声音识别模型在相同的测试标准下进行比较。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_26cf1dc83b04455e9eb261b2adfdbeae@1849_oswg1079883oswg3600oswg900_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">动物语言翻译</p>\n  <p>一旦具备识别动物声音及个体的能力，这项技术的应用范围也有机会超出宠物翻译器本身。例如，家庭摄像头除了能识别婴儿哭声外，还可以识别宠物的异常吠叫；扫地机器人在通过视觉识别并避让宠物的同时，也可以根据宠物的声音判断其状态，增加互动功能。</p>\n  <p>PettiChat未来计划通过API向其他智能硬件厂商开放部分模型能力。在消费电子产品之外，双方还在探讨将动物行为模型应用于智慧农业及畜牧业的可能性。</p>\n  <p>渠道则是另一个合作方向。科大讯飞AI学习机等产品所覆盖的家庭消费群体，与养宠家庭存在一定重合。未来双方有机会通过线下门店、运营商渠道及联名产品等方式开展合作。</p>\n  <p>PettiChat的宠物翻译功能已从手机延伸到智能眼镜。2026年6月，Rokid AI眼镜上线“萌小译”AI智能体。用户通过PettiChat设备采集宠物声音后，可以在眼镜上查看翻译结果。</p>\n  <p>在运营商渠道方面，浙江移动杭州分公司曾联合合作伙伴推出4G/5G+AI宠物实时翻译器。据公开报道，这款产品面世后一个月内预售量达2万台。PettiChat还在筹备面向国内市场的Cat.1版本，希望通过蜂窝通信减少设备对家庭Wi-Fi的依赖。</p>\n  <h2>给宠物做一个数字分身</h2>\n  <p>在今年4月接受36氪采访时，李景元曾提到：“我们想做的不仅仅是一个翻译器，而是动物的行为世界模型。”</p>\n  <p>仅仅依靠叫声，很难了解一只宠物一天的生活。更多时候，它可能在睡觉、进食、散步，或者独自在家里玩耍。如何理解一只大部分时间并不“说话”的宠物？</p>\n  <p>PettiChat近期推出的PettiLive!将宠物一天的活动整理成一条行为时间线。用户可以为自己的宠物生成一个三维数字形象。即使家中没有安装摄像头，主人也能在手机上查看宠物的进食、运动和睡眠记录。</p>\n  <p>这一功能主要依靠设备内置的声音传感器和六轴运动传感器实现。其中，麦克风负责捕捉宠物的叫声及部分声音事件，运动传感器则持续采集宠物的运动状态。通过对两类数据进行分析，系统将识别出的行为按照时间顺序记录下来。整个过程无需持续拍摄家中画面，减少了视频采集可能带来的隐私顾虑。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261224/v2_3b0939939663425383f30f13451b86d4@1849_oswg191726oswg2276oswg1280_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">PettiLive!</p>\n  <p>目前，PettiChat可以识别约24种不同的动作及行为状态，包括进食、饮水、奔跑、跳跃、抓挠、舔毛、翻滚及睡眠等，日常频繁触发的有十余种。在向36氪演示产品时，李景元调出了一只实际佩戴设备的宠物的行为记录。沿着时间轴，可以看到它什么时候入睡、夜间是否醒来、几点开始进食，以及每次进食持续了多长时间。</p>\n  <p>据公司披露，PettiWorld已积累数千万级的动物行为数据和千万级的动物叫声数据。模型会结合宠物发声时的运动状态和前后行为，尝试理解同一种叫声在不同情境下的含义。</p>\n  <p>据PettiChat介绍，团队在ACM Multimedia 2025和NeurIPS 2026的专题研讨会（Workshop）上发表了关于宠物情绪感知和实时人宠交互的研究成果。</p>\n  <h2>宠物翻译之后，下一步是健康管理</h2>\n  <p>持续记录一只宠物的日常生活，还有另一层价值。一只猫今天睡了15个小时，单独来看，很难判断它的身体是否出现了异常。但如果它过去几个月的睡眠时间相对稳定，近期却突然变长，同时伴随活动量下降、进食习惯改变，这些变化就值得主人关注。</p>\n  <p>基于此前积累的行为数据，PettiChat推出了AI健康管理助手PettiCare，结合单只宠物的行为变化趋势、对应物种的行为规律及动物行为医学知识，为宠物主人提供健康管理和行为引导建议，并支持日常问答。当宠物的行为模式发生变化时，PettiCare可以提醒主人留意。这些提示仅供日常照护参考，不能替代兽医的检查和诊断。团队已经开始积累与宠物心脏病、皮肤病等疾病相关的数据，希望未来进一步探索疾病风险预警及辅助判断。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261225/v2_bcd42b8f9463439faeea2c98593ca3fd@1849_oswg237244oswg3600oswg900_img_jpg?x-oss-process=image/quality,q_100/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">PettiCare</p>\n  <p>但相比吃饭、喝水和睡觉等日常行为数据，宠物患病或处于异常状态时的行为数据更加难以获取。品种、个体差异和生活环境都会影响宠物的行为表现。团队在标注数据时，还要区分这些行为发生的具体情境。目前，PettiChat在这一领域的数据积累仍然有限，相关模型的准确率也有待提高。对于团队而言，相较于模型训练，数据采集的成本更高。</p>\n  <p>要连续记录宠物的行为，设备既要有足够的续航，也要让宠物戴得舒服。由于第一代产品仍存在一些使用体验上的问题，PettiChat此前并未大规模推广产品，而是希望等到第二代产品推出后再加大市场投入。</p>\n  <p>据PettiChat介绍，新一代硬件采用了新的AI芯片，设备活跃期间的工作电流较此前降低95%，常规使用场景下续航约为3天。同时，团队重新设计了项圈固定夹的结构，并对设备发热、灯光及音效进行了优化，以减少对宠物日常活动的干扰。</p>\n  <p>下一步，PettiChat将继续训练PettiWorld、改进产品并拓展海外市场。公司计划在CES 2027上展示其宠物AI产品和技术。</p>\n  <p>从一款宠物翻译器起步，PettiChat正在尝试将人宠对话延伸至对宠物日常生活的持续观察。最初，PettiChat试图回答的是，宠物发出叫声时想表达什么。如今，它还想知道，当宠物不“说话”时，正在发生什么。</p>\n  <p>行为监测和健康管理能否让用户长期且高频使用这款设备，仍是挑战。即便宠物每天都戴着设备，持续积累的记录能否让模型更准确地识别每只宠物的行为变化，也有待验证。</p>\n  <h3>投资人观点</h3>\n  <p><strong>科大讯飞产业加速中心副总经理 胡民：</strong></p>\n  <p>科大讯飞的技术、产品和应用丰富了人与人之间、人与机器之间的沟通和交流。皮皮窝科技（萌小译PettiChat）的宠物翻译器，让人和宠物之间的沟通交流更便捷。AI不止服务于人，也可以成为人和宠物之间的桥梁。皮皮窝科技这支年轻团队，抓住真实的养宠痛点，坚持技术落地，打造萌小译PettiChat，用AI让宠物的情绪、健康被看见被听见。科大讯飞产业加速中心很开心可以陪伴这样有温度的科创企业成长，一起探索AI应用更丰富的边界。</p>",
+      "category": "tech",
+      "published_at": "2026-12-25T09:19:36+00:00",
+      "fetched_at": "2026-12-26T04:21:48.694035+00:00",
+      "fingerprint": "9cbac2fbda735055"
+    },
+    {
+      "source": "36氪 - 最新文章",
+      "title": "9点1氪丨京东年终奖公布：绩效A+员工将获12倍月薪；散户大举抄底英伟达；长鑫科技:首次回购公司股份1352.04万股，支付5亿元",
+      "url": "https://36kr.com/p/4128351926904585?f=rss",
+      "summary": "<h2>今日热点导览</h2>\n  <ul>\n   <li>宇树科技王兴兴新公司名叫芯生创新</li>\n   <li>俞敏洪卸任东方甄选法定代表人</li>\n   <li>羲禾科技登陆A股，中一签浮盈超10万</li>\n   <li>智源发布并开源跨物种多模态神经数据统一编码器BrainToken</li>\n   <li>OPPO A7 Ultra正式发布</li>\n  </ul>\n  <h2>TOP3大新闻</h2>\n  <p><strong>京东年终奖公布：绩效A+员工将获12倍月薪</strong></p>\n  <p>据《科创板日报》25日消息，京东已在内部发放年终奖公告，O序列同事2月3日（腊月二十七）到账年终奖，P序列同事2月25日到账。据了解，2026年京东薪酬结构继续升级，今年升级为20薪的部门内，绩效A+同事将获得12倍月薪年终奖；绩效A同事将获得10倍月薪年终奖；绩效B+同事将获得8倍月薪年终奖。采销同事将达到全年平均26薪，上不封顶。全集团约90%员工可拿到全薪及以上，因部分业务业绩未达预期，受少数团队绩效结果影响，比例略低于去年。</p>\n  <p>京东集团此前曾表示，自2024年10月1日起，京东零售集团和职能体系将用两年时间实现20薪，其他部门也将随后陆续启动加薪计划。记者从知情人士处了解，今年20薪如期落地，在部分业务业绩未达预期的情况下，仍然保证90%拿满年终奖。（第一财经）</p>\n  <p><strong>散户大举抄底英伟达</strong></p>\n  <p>尽管英伟达股价已较历史高点下跌逾四成，散户仍在大举逢低买入这家人工智能（AI）芯片巨头的股票。今年第四季度以来，英伟达一只股票就占据了美股散户净买入总额的36%。</p>\n  <p>然而，在散户持续抄底之际，美国互联网券商Robinhood旗下的投资管理团队却已降低对英伟达的配置，其首席投资官目前更加青睐存储芯片制造商美光科技。专业投资人士之间也存在分歧。随着华尔街对英伟达的盈利预期逆势上调，部分投资人士认为，此轮股价调整已经创造了难得的买入机会。(财联社)</p>\n  <p><strong>长鑫科技:首次回购公司股份1352.04万股，支付5亿元</strong></p>\n  <p>36氪获悉，长鑫科技公告，公司此前审议通过以集中竞价交易方式回购公司股份方案，回购资金总额不低于人民币25亿元且不超过人民币50亿元，回购价格不超过人民币63.78元/股，回购股份用于股权激励/员工持股计划、注销并减少注册资本及维护公司价值及股东权益。2026年12月25日，公司首次通过上海证券交易所系统以集中竞价交易方式回购公司股份1352.04万股，占公司总股本678.84亿股的比例为0.02%，回购成交最高价37.41元/股，最低价36.53元/股，支付资金总额为人民币5亿元(不含交易费用)。</p>\n  <h2>AI最前沿</h2>\n  <p><strong>智源发布并开源跨物种多模态神经数据统一编码器BrainToken</strong></p>\n  <p>36氪获悉，北京智源人工智能研究院正式发布并全面开源跨物种、多模态神经科学数据统一编码器BrainToken。BrainToken首次将人类、猕猴与小鼠三大核心模式生物的8类神经活动与行为生理记录映射至同一套离散词表（One Vocabulary），实现异构脑信号的标准化表征。</p>\n  <p><strong>招聘信息显示OpenAI筹建“人工智能转型学院”</strong></p>\n  <p>根据本周发布的一则招聘启事，OpenAI正在筹建一所“人工智能转型学院”。该学院旨在成为一个“关于各类组织如何借助人工智能实现变革，并开展相关研究、教学及公共讨论的全球中心”。OpenAI将为该学院负责人提供最高40.5万美元的薪酬，外加股权激励，正在寻找具备学术背景、且曾向企业高管及资深领导者授课的人才。OpenAI在招聘信息中写道，“人工智能转型学院”将成为一个“学习生态系统”，旨在推动政府、学校系统、医疗机构及企业组织实现代际变革，从而让AI真正造福人类。（新浪财经）</p>\n  <p><strong>MiniMax在腾讯上单日创建沙箱峰值超千万个</strong></p>\n  <p>36氪获悉，腾讯云通过官方公众号介绍与MiniMax在大模型研发领域的最新合作进展。腾讯云表示，过去一年，随着MiniMax从M2.5一路迭代至M4，其在腾讯云上单日创建的沙箱峰值已超千万个；同时，Agent Runtime围绕MiniMax的后训练需求累计完成了20余项功能创新。</p>\n  <p><strong>AI加速科研打假，诺奖得主用AI自查4篇论文存疑</strong></p>\n  <p>近日，2024年诺贝尔化学奖得主、计算蛋白质设计领军人物戴维·贝克（David Baker）公布了一份自查结果：团队用AI智能体倒查了近年来发表的200多篇论文，发现4篇存在潜在数据问题。贝克随后公开致歉，并声明作为资深作者承担全部责任。</p>\n  <p>贝克的自查行为，缘起于科研诚信调查公司BlacklightScience的AI筛查论文行动。在贝克自查前，Blacklight公布了一份涉及500篇学术论文的名单。这些论文中，部分本应来自实际测量的实验数据，可以通过计算机随机数生成器复现。借助AI工具，上述Blacklight创始人德里克·考夫曼（Derik Kauffman）已对超过100万篇生物医学论文的源数据进行了筛查。记者在某头部AI工具上试图复现查证戴维·贝克实验室那篇发表在《自然》上数据异常的论文，仅用7分多钟，AI工具就详细罗列了该论文的存疑数据。(第一财经)</p>\n  <p><strong>阿里发布HappyShrimp 2.0音乐模型</strong></p>\n  <p>阿里巴巴旗下音乐生成大模型HappyShrimp（中文名：快乐虾米）正式发布2.0版本。针对短剧、播客转场、旅行Vlog等中长视频配乐场景，HappyShrimp 2.0将单次生成时长上限提升至10分钟。同时，HappyShrimp音乐生成模型开放API调用服务，在千问AI平台、鲸锐AI、万镜一刻等平台同步上线。(金十数据APP)</p>\n  <h2>大公司/大事件</h2>\n  <p><strong>宇树科技王兴兴新公司名叫芯生创新</strong></p>\n  <p>36氪获悉，天眼查App显示，近日，芯生创新（上海）企业管理咨询合伙企业（有限合伙）成立，执行事务合伙人为宇树科技创始人王兴兴名下杭州天则科技有限公司，出资额10万人民币，经营范围为企业管理咨询、社会经济咨询服务、财务咨询。合伙人信息显示，该合伙企业由王兴兴、杭州天则科技有限公司共同出资。</p>\n  <p><strong>俞敏洪卸任东方甄选法定代表人</strong></p>\n  <p>36氪获悉，天眼查App显示，近日，东方甄选（北京）科技有限公司发生工商变更，俞敏洪卸任法定代表人，由CEO孙进接任。值得一提的是，去年11月，孙东旭卸任法定代表人、执行董事、经理，俞敏洪接任法定代表人、经理，并担任董事。东方甄选（北京）科技有限公司成立于2021年12月，注册资本1000万人民币，经营范围包括企业形象策划、会议及展览服务、食用农产品批发等。股东信息显示，该公司由东方优选（北京）科技有限公司全资持股。</p>\n  <p><strong>消息称娃哈哈下沙基地将于12月28日复工</strong></p>\n  <p>从多位知情人士处获悉，杭州娃哈哈集团有限公司（以下简称“娃哈哈”）下沙生产基地预计于本月28日恢复生产。该基地自11月13日起停工至今。下沙生产基地是娃哈哈生产基地中“较为核心”的一个，内部称其为娃哈哈生产的“堡垒”。（第一财经）</p>\n  <p><strong>SK集团会长崔泰源，须向前妻卢素英支付9440亿韩元财产分割款</strong></p>\n  <p>12月24日，据报道，韩国大法院当天驳回SK集团会长崔泰源的上诉，维持发回重审判决，确认其须向前妻、美术馆“蝴蝶艺术中心”馆长卢素英支付9440亿韩元（约合人民币47亿元）财产分割款。至此，两人持续约9年的离婚财产分割诉讼正式落幕。</p>\n  <p>报道称，随着大法院驳回上诉，二审重审判决发生法律效力。崔泰源须以现金形式向卢素英支付上述分割款，并自判决生效次日（12月25日）起，按年利率5%支付逾期利息，直至款项付清。折算下来，逾期利息每年约472亿韩元，每天约1.3亿韩元（约合人民币65万元）。(界面新闻)</p>\n  <p><strong>亿晶光电锁定退市，昔日“光伏组件第一股”或将落幕</strong></p>\n  <p>曾被称为“A股光伏组件第一股”的亿晶光电科技股份有限公司(以下简称*ST亿晶或公司)24日盘后披露异动暨风险提示公告称，公司存在多重终止上市风险。*ST亿晶24日开盘即一字跌停，收报0.35元/股，跌幅10.26%，连续第9个交易日跌停收盘，目前公司总市值缩至4.14亿元。公告称，公司股票于2026年12月24日收盘价为0.35元/股，已连续12个交易日收盘价低于1元。即使后续8个交易日连续涨停，也将因公司股票收盘价连续20个交易日低于1元而触及交易类强制退市。</p>\n  <p>*ST亿晶于2025年经审计期末净资产为-8936.26万元，公司股票自2026年4月29日起被实施退市风险警示；2026年三季报显示，归母净资产为-2.84亿元，公司预计全年仍为负值、年报继续被出具非标意见的可能性较高。(中新经纬、同花顺、财联社)</p>\n  <p><strong>央行12月25日公开市场开展180亿元隔夜逆回购操作</strong></p>\n  <p>36氪获悉，央行12月25日公开市场开展180亿元隔夜逆回购操作，操作利率1.25%。</p>\n  <p><strong>中国证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流</strong></p>\n  <p>36氪获悉，近日，中国证监会主席吴清带队分别赴中国人民银行、国务院国资委、金融监管总局，与潘功胜行长、程福波主任、丁向群局长，就深入贯彻落实中央经济工作会议精神和国务院常务会议部署要求，进一步完善资本市场稳市机制，持续深化资本市场投融资综合改革等进行了深入交流。会谈中各方一致表示，资本市场事关经济发展大局。新“国九条”发布实施以来，资本市场防风险、强监管、促高质量发展工作取得一系列积极成效。当前，我国经济正加快转型升级，新动能持续培育壮大，这为资本市场平稳健康发展提供了有力支撑。下一步，各方将深入贯彻党中央、国务院决策部署，加强工作协同，实施好存量政策，同时谋划出台更多增量政策。持续完善资本市场稳市机制，加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障，推动用好用足支持资本市场的结构性货币政策工具。进一步完善保险资金、年金基金等入市政策，全面落实长周期考核，积极发展壮大中长期投资力量。督促引导国有上市公司在市值管理、分红回购等方面发挥好带头示范作用，不断提高自身发展质量和投资价值。相关部委负责同志及有关司局参加会谈。</p>\n  <p><strong>网易有道回应“丁磊卸任董事长”：常规工商变更，治理权责与实际经营角色更加一致</strong></p>\n  <p>12月25日，据天眼查App显示，近日，网易有道信息技术（北京）有限公司发生工商变更，丁磊卸任董事长，由周枫接任。当天，网易有道回应称，此次系有道国内运营主体的常规工商变更。周枫作为有道的创始人兼CEO，长期担任公司法定代表人，全面负责有道的战略与日常经营。本次变更将董事长职务一并交由周枫担任，使公司治理层面的权责与实际经营角色更加一致，属于正常的企业治理安排，公司运营一切如常。（澎湃新闻）</p>\n  <p><strong>羲禾科技登陆A股，中一签浮盈超10万</strong></p>\n  <p>12月25日，羲禾科技登陆A股，开盘涨超260%，截至午间收盘涨幅达204.34%，报269.95/股，以发行价88.70元/股计算，中一签可赚超10万元。</p>\n  <p>羲禾科技为全球主要的独立第三方硅光集成芯片设计企业。公司主要产品为高性能硅光集成芯片，速率覆盖400G、800G及1.6T，已实现单通道100G、200G芯片规模量产，并完成单通道400G样品开发，同时布局面向NPO、CPO应用的3.2T及6.4T收发集成芯片。据弗若斯特沙利文数据，按2025年收入计，公司在全球硅光集成芯片市场的份额约为13%，位列第二。公司产品已进入主要光模块厂商供应链，客户包括新易盛、剑桥科技、海信宽带、立讯精密、锐捷网络等。羲禾科技预计，2026年公司营业收入同比增长252.61%至330.97%，归母净利润同比增长260%至340%。(36氪、21世纪经济报)</p>\n  <p><strong>信维通信：高端MLCC仍处于供不应求的状态</strong></p>\n  <p>36氪获悉，信维通信在互动平台表示，目前，高端MLCC仍处于供不应求的状态。公司正在扎实推进产能建设、客户认证与批量交付。收入层面，益阳信维电科同���去年已实现数倍增长；利润层面，预计随着量产扩大和收入增长，益阳信维电科即将实现扭亏转盈。</p>\n  <p><strong>华强北存储价格震荡，有商家称电脑比去年低点贵1000元</strong></p>\n  <p>存储颗粒现货价格松动，华强北台式机内存条和固态硬盘近期则陷入价格震荡。12月24日走访深圳华强北了解到，近期存储产品价格震荡明显，本月前十多天价格有所下滑，最近几日又开始小幅抬头。商家难以准确预测接下来的价格走势，但在消费级市场，存储产品确实告别了前期的“涨涨不休”。即便如此，存储仍未回到去年的价格低点。有商家称，现在装一台办公电脑，价格还是会比去年的价格低点贵1000元左右。（第一财经）</p>\n  <p><strong>曝台积电产能利用率升至97%，2/3/5nm制程节点几乎没有余量</strong></p>\n  <p>台积电先进制程产能持续面临供应压力。据报道，受AI数据中心扩张带动，台积电整体产能利用率已升至97%，甚至中国台湾地区晶圆代工行业整体产能利用率也已超过90%。消息人士称，台积电2nm、3nm和5nm等先进制程需求持续超过供应能力，其中2nm和3nm产线的产能已被AI加速器及旗舰智能手机客户提前预订，部分产能订单已排至2027年。（新浪财经）</p>\n  <p><strong>马斯克称明年AI将全方面超越人类</strong></p>\n  <p>特斯拉和SpaceX首席执行官马斯克25日在社交平台转发网友帖文，并评论：“到2027年，AI将在几乎所有方面超越人类。”他认为，人类实际上已经进入AI奇点时代，未来10至15年全球机器人数量可能达到数十亿，AI的智能水平也将远超人类总和。马斯克甚至预测，得益于AI和机器人技术的发展，未来5至10年人类有望迎来所谓的“全民极致高收入”。（财联社）</p>\n  <p><strong>高盛：AI通胀影响或明年见顶，存储价格2028年明显回落</strong></p>\n  <p>高盛最新研究估算，AI相关价格压力目前对美国核心PCE同比涨幅的贡献约为0.5个百分点，而明年，这一贡献将降至0.15个百分点，并在2028年转负，降至负0.05个百分点。这意味着AI对美国通胀的影响将由“推动因素”转为轻微拖累。高盛将AI向消费价格的传导分为四个渠道：计算机软件及配件；计算机及其他消费电子；电力；以及铜、铝等工业金属。其中，存储芯片是本轮价格压力的核心变量。高盛指出，2026年整体存储产品价格上涨约300%，是AI相关通胀的最大来源之一。而高盛分析师预计，到2027年第四季度，整体存储产品价格涨幅将大幅放缓至约10%—15%；到2028年，则将转为下降约15%。分产品看，2027年NAND闪存价格预计下跌5%，DRAM价格预计上涨12%；到2028年，两类产品预计分别下跌13%和17%。（财联社）</p>\n  <p><strong>冲刺量产，小鹏机器人加码人才布局，2027年研发团队预计破千人</strong></p>\n  <p>从多方独立信源处获悉，小鹏副总裁顾捷不再担任动力总成中心负责人，将100%全职投入机器人业务，负责机器人整体硬件体系的建设和量产落地。据悉，小鹏机器人最近招揽了两名核心人才。一位此前获中国科学院大学博士学位，曾在阿里达摩院工作，目前担任小鹏技术产品总监，负责小鹏具身智能技术产品管理与拆解。另一位是机器人算法领域资深研究科学家，此前获新加坡南洋理工大学博士学位，曾在上海人工智能实验室工作，目前负责小鹏机器人System2高阶决策模型与智能体系统的产研工作。（21财经）</p>\n  <p><strong>iPhone 20 Pro盖板曝光，四微曲屏且保留灵动岛</strong></p>\n  <p>博主i冰宇宙晒出了iPhone 20 Pro系列的玻璃盖板，并透露这批盖板来自富士康，提前揭晓了苹果20周年旗舰的正面设计。从曝光的谍照来看，iPhone 20 Pro系列最大的变化是采用四微曲屏幕，同时保留了灵动岛设计，这将是苹果首次在iPhone上采用曲面屏方案。按照现有报道，这批新机预计于2027年下半年亮相。(快科技)</p>\n  <p><strong>SpaceX已完成对特朗普账户的捐赠，总价高达28亿美元</strong></p>\n  <p>当地时间12月21日，美国约920万名儿童免费获得了航天企业SpaceX的股份，较埃隆·马斯克此前预告的时间提前一天。据SpaceX公告，这批股份通过今年7月4日启动的税收优惠储蓄项目“特朗普账户”（Trump Accounts）发放。SpaceX向截至12月17日已完成认领的每个账户注入1股A类普通股，马斯克个人则向这920万个账户各追加捐赠1股。按发放时的估值测算，每名儿童获赠的2股合计价值约308美元，整批赠股总价值约28亿美元。（新浪财经)</p>\n  <p><strong>三星电子Exynos 2700处理器已量产，NPU能效最高提升50%</strong></p>\n  <p>三星电子披露新一代移动AP Exynos 2700详细规格并已量产。该产品采用第二代2nm GAA工艺，通过重新设计AP与DRAM封装布局改善散热、提升AI性能与能效。NPU通过改进内部存储架构和数据传输通道，计算性能最高提升33%，能效最高提升50%，还支持可控制多个应用、执行复杂任务的智能体AI。（新浪财经）</p>\n  <p><strong>NAND闪存现货价格两周内下跌约20%</strong></p>\n  <p>价格持续高涨的半导体“NAND闪存”的现货（即时交易）价格已转为下跌。由于智能手机和个人电脑（PC）需求放缓，零部件制造商开始释放手中的库存。以NAND为组成部件的存储设备的价格涨势也开始放缓。“最近几周，情况突然发生变化”，多家电子商社的相关负责人异口同声地表示。此前上涨至2025年数倍的NAND闪存现货价格（TLC 512GB晶圆价格）在11月中旬跌至14美元区间，两周内下跌约20%。（财联社）</p>\n  <h2>上市进行时</h2>\n  <p><strong>镇洋发展：上交所受理公司股票主动终止上市申请</strong></p>\n  <p>36氪获悉，镇洋发展公告，公司因被浙江沪杭甬换股吸收合并，不再具有独立主体资格并被注销，已向上交所提交A股股票主动终止上市申请。公司于2026年12月25日收到上交所通知，决定受理该申请。上交所将在受理后15个交易日内作出是否同意终止上市的决定，公司股票终止上市后不进入退市整理期，换股股东所持股票将按确定比例转换为浙江沪杭甬A股股票。</p>\n  <h2>酷产品</h2>\n  <p><strong>欧态推出CGM专属芯片曜戟Solaris</strong></p>\n  <p>36氪获悉，12月25日，欧态科技（无锡）有限公司（简称“欧态”）宣布，其自主设计的用于CGM（持续葡萄糖监测系统，即动态血糖仪）产品的BLE+ADC单片全集成SoC芯片“曜戟 Solaris”，已完成流片及测试验证。</p>\n  <p><strong>OPPO A7 Ultra正式发布</strong></p>\n  <p>36氪获悉，OPPO A7 Ultra正式发布，12月26日正式开售，售价3299元起。据介绍，OPPO A7 Ultra配备OPPO史上最大的12000mAh大容量电池。</p>\n  <p><strong>整理丨</strong>宋清瑜</p>",
+      "category": "tech",
+      "published_at": "2026-12-26T00:56:57+00:00",
+      "fetched_at": "2026-12-26T04:21:48.694018+00:00",
+      "fingerprint": "946ea8b1ce394865"
+    },
+    {
+      "source": "少数派",
+      "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+      "url": "https://sspai.com/post/121353",
+      "summary": "2026年夏天，我自工作以后第一次迎来「暑假」。于是，我盘算了一下剩余的航司积分，兑换了前往关西的机票，开始了在关西半个多月的旅居生活。这是第一次，我在没有任何目的和打卡计划的情况下，以闲散人员的身份 ...<a href=\"https://sspai.com/post/121353\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-25T07:00:00+00:00",
+      "fetched_at": "2026-12-26T04:21:47.241496+00:00",
+      "fingerprint": "30a8085e3d72e1e4"
+    },
+    {
+      "source": "少数派",
+      "title": "本周看什么 | 最近值得一看的 10 部作品",
+      "url": "https://sspai.com/post/121577",
+      "summary": "☕️TL;DR近期佳作推荐：[电影]以他人之名、[电影]克里夫·布斯的惊险再冒险、[电影]古宅老友记：巴顿庄园鬼上身、[电影]雷·古恩：黑暗星城、[美剧]哈利·波特与魔法石、[澳大利亚]哈米什谜案、[ ...<a href=\"https://sspai.com/post/121577\" target=\"_blank\">查看全文</a>",
+      "category": "tech",
+      "published_at": "2026-12-25T10:03:41+00:00",
+      "fetched_at": "2026-12-26T04:21:47.241485+00:00",
+      "fingerprint": "a72a1489f3da440a"
+    },
     {
       "source": "BBC World News",
       "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
@@ -1601,266 +1821,6 @@
       "published_at": "2026-12-19T13:00:00+00:00",
       "fetched_at": "2026-12-20T03:25:54.752051+00:00",
       "fingerprint": "29e6960ed3394f5c"
-    },
-    {
-      "source": "The Guardian - World",
-      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-      "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-      "summary": "<p>Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal</p><p>An Eritrean man who sought safety in the United States but was deported to <a href=\"https://www.theguardian.com/world/equatorial-guinea\">Equatorial Guinea</a> has been told he is being sent back to his home country, United Nations experts said on Friday. The development comes despite a US judge ruling he could not be sent back to Eritrea because he faces persecution.</p><p>A press statement from the office of the UN high commissioner for human rights said authorities in Equatorial Guinea told Filimon Ghirmay – who had previously been issued documents by the UN refugee agency – that a flight had been booked for his deportation back to <a href=\"https://www.theguardian.com/world/eritrea\">Eritrea</a> on Sunday.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation\">Continue reading...</a>",
-      "category": "politics",
-      "published_at": "2026-12-18T20:06:26+00:00",
-      "fetched_at": "2026-12-19T03:40:32.412868+00:00",
-      "fingerprint": "edf81b5f95d8019d"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "category": "politics",
-      "published_at": "2026-12-18T19:55:02+00:00",
-      "fetched_at": "2026-12-19T03:40:32.321419+00:00",
-      "fingerprint": "2c631a0759f50e9a"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "category": "politics",
-      "published_at": "2026-12-18T21:45:15+00:00",
-      "fetched_at": "2026-12-19T03:40:32.321413+00:00",
-      "fingerprint": "3040a44c85de53a0"
-    },
-    {
-      "source": "BBC World News",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "category": "politics",
-      "published_at": "2026-12-19T00:12:39+00:00",
-      "fetched_at": "2026-12-19T03:40:32.321407+00:00",
-      "fingerprint": "da1a2bfb0891841b"
-    },
-    {
-      "source": "BBC World News",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "category": "politics",
-      "published_at": "2026-12-18T23:54:54+00:00",
-      "fetched_at": "2026-12-19T03:40:32.321396+00:00",
-      "fingerprint": "aec9b3356666164c"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "美國人口成長率創有紀錄以來最低 遷出移民首次超過遷入",
-      "url": "https://www.bbc.com/zhongwen/articles/cm1wrrx3138go/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "美國人口普查局最新數據顯示，白宮打壓移民的12個月期間，美人口成長率創有紀錄以來最低，出境人數首度超越入境。",
-      "category": "politics",
-      "published_at": "2026-12-18T13:06:20+00:00",
-      "fetched_at": "2026-12-19T03:40:32.062819+00:00",
-      "fingerprint": "04ad6f0b8940abc0"
-    },
-    {
-      "source": "BBC 中文 - 头条",
-      "title": "美國國會通過法案禁售中國汽車至2042年",
-      "url": "https://www.bbc.com/zhongwen/articles/cm2kllw0702eo/trad?at_medium=RSS&at_campaign=rss",
-      "summary": "美國國會通過法案，禁止中國汽車進口與銷售至2042年，以保護本土車廠。法案送交給特朗普決定是否簽署生效。",
-      "category": "politics",
-      "published_at": "2026-12-18T07:24:24+00:00",
-      "fetched_at": "2026-12-19T03:40:32.062813+00:00",
-      "fingerprint": "ae3d70027adbda15"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Muse Video 2",
-      "url": "https://dev.meta.ai/models/muse-video",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-19T03:40:31.568385+00:00",
-      "fingerprint": "56acda677a15eae6"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-19T03:40:31.568268+00:00",
-      "fingerprint": "69815555705a7e74"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Muse Glimmer 1.5",
-      "url": "https://dev.meta.ai/models/muse-glimmer",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-19T03:40:31.568133+00:00",
-      "fingerprint": "3989a83618124f0d"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Anna's Archive Torrent Swarm Triage",
-      "url": "https://project-elyx.github.io/ATor/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-19T03:40:31.567993+00:00",
-      "fingerprint": "422c14a3f6ccdcf8"
-    },
-    {
-      "source": "Hacker News Front Page",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "summary": "",
-      "category": "tech",
-      "published_at": null,
-      "fetched_at": "2026-12-19T03:40:31.567843+00:00",
-      "fingerprint": "b57b68ee5697aa9b"
-    },
-    {
-      "source": "The Verge",
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be inspired by Nintendo [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-18T19:01:12+00:00",
-      "fetched_at": "2026-12-19T03:40:31.146698+00:00",
-      "fingerprint": "667e456de529f290"
-    },
-    {
-      "source": "The Verge",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-18T22:37:33+00:00",
-      "fetched_at": "2026-12-19T03:40:31.146692+00:00",
-      "fingerprint": "459b9f1e320ff2ad"
-    },
-    {
-      "source": "The Verge",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-18T23:04:08+00:00",
-      "fetched_at": "2026-12-19T03:40:31.146685+00:00",
-      "fingerprint": "a6e5a764e5dc6f4a"
-    },
-    {
-      "source": "The Verge",
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option [&#8230;]",
-      "category": "tech",
-      "published_at": "2026-12-18T23:47:42+00:00",
-      "fetched_at": "2026-12-19T03:40:31.146675+00:00",
-      "fingerprint": "1169268bea83ed9d"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "东南亚内卷、中东起量、非洲待垦，出海企业的2027年重仓方向在哪？｜超级会氪厅嘉宾金句",
-      "url": "https://36kr.com/p/4116120497587971?f=rss",
-      "summary": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261217/v2_888643ee28af40ef828a95078a401f54@6385117_oswg1144997oswg1080oswg640_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p>2026年，越来越多出海企业把增长重心从欧美成熟市场，转向更广阔的新兴市场。&nbsp;</p>\n  <p>东南亚仍是最大的基本盘，但平台抽佣与履约合规成本持续走高，中小卖家的生存空间被严重挤压；中东异军突起，进口与电商规模快速放量，却绕不开更高的合规门槛；非洲仍是一片待垦之地，物流、支付等“最后��公里”难题依然待解。</p>\n  <p><strong>当单一市场的确定性红利消退，押注任何一个市场都不再是标准答案。</strong>多元市场、多线作战正成为出海企业的必修课——企业要同时在几张牌桌上做判断，既要看清机会，也要算清每一张牌桌上的成本与风险。</p>\n  <p>2026年12月10日，36氪「深水规则」·出海系列超级会氪厅第五场落地厦门，也是本系列的收官场。围绕“新兴市场掘金与年终盘点”这一主题，Egatee总裁助理兼副总经理凌哲、广大大数据研究院负责人李磊两位实战派嘉宾，分别从非洲市场的区域切分、AI与泛娱乐的新兴市场增长机遇等视角，系统复盘2026年最有价值的变化，与到场出海企业代表一起，探清2027年哪些方向值得重仓。</p>\n  <p>这场关于新兴市场与2027年风向的深度碰撞，值得更多出海从业者关注。</p>\n  <p>以下为本场嘉宾的金句分享。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261217/v2_fc1ee26218ce46cbbcac0cc83633763d@6385117_oswg8730837oswg2251oswg5250_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>",
-      "category": "tech",
-      "published_at": "2026-12-18T10:06:00+00:00",
-      "fetched_at": "2026-12-19T03:40:31.024561+00:00",
-      "fingerprint": "b25ba5d103dad899"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "2026Unity中国开发挑战赛收官，众多创新作品获奖",
-      "url": "https://36kr.com/p/4117580902551813?f=rss",
-      "summary": "<p>文丨句号</p>\n  <p>编辑丨果脯</p>\n  <p>12月17日，由Unity中国主办的2026Unity中国开发挑战赛（Unity China Developer Challenge 2026，简称 UCDC 2026）颁奖典礼在上海西岸国际会展中心举行。</p>\n  <p>本届大赛以“Beyond Coding，不止于代码”为主题，以团结引擎与 Codely 为技术基础，通过真实的游戏开发场景，呈现了不同背景的开发者们对 AI 游戏创作的思考。大赛鼓励更多创作者融合AI技术与游戏开发，突破自身创意表达的边界，将更多富有想象力的构思转化为可交互、可体验的游戏作品。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261218/v2_23460d5a36374d24aa67c5bc2a0b331c@6449318_oswg593658oswg1265oswg401_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">2026Unity中国开发挑战赛宣传图</p>\n  <p>伴随AI技术发展，游戏开发的工具和协作方式都在发生巨大的变化。Unity中国观察到，AI在游戏领域的应用正延伸至更深的领域，如何将AI从简单的辅助工具转化为深层次交流的协作伙伴，是开发者们亟待解决的新课题。</p>\n  <p>为此，2026Unity中国开发挑战赛设置了Codely+与AI+两大赛道，根据自身的创作习惯与技术经验，开发者们能够选择最契合自己的赛道参赛。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261218/v2_b2dae44430c44554a1462f764aaa720e@6449318_oswg636657oswg2596oswg780_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">2026Unity中国开发挑战赛宣传图</p>\n  <p>其中，Codely+ 赛道鼓励开发者积极运用团结引擎AI创作工具TJ Codely，凭借自然语言交互将AI应用于创意、功能、测试与迭代等多个环节上。</p>\n  <p>而AI+ 赛道强调以开发者为创作主体，AI工具在游戏设计与开发中承担辅助角色，要求参赛者最大程度保留自身创作特色。</p>\n  <p>通过设置不同技术赛道，赛事为独立游戏开发者、AI创作者与热爱游戏的高校学生等参赛主体提供了多元化的实践平台与赛事奖项。Codely 造物者、Codely 驭码者、Codely 完全体、即玩星火奖、指尖高光奖、潜力作品奖、高校新星奖，以及团结引擎奖、Codely小游戏潜力奖，能让每一位创意出众的参赛者在赛事中有所收获。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261218/v2_286c883431c749efb0544fe0095aab8d@6449318_oswg2874678oswg2000oswg1334_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">2026Unity中国开发挑战赛宣传图</p>\n  <p>自 7 月 28 日启动以来，赛事共吸引 1187 名开发者报名参与，累计收到 272 件参赛作品。这些参赛作品经过评审，共有100件成功入围，46件取得赛事奖项。</p>\n  <p>本届赛事的获奖作品涵盖动作冒险、休闲益智、策略经营等类型，优秀作品不仅完成度高，创意与玩法也极富吸引力，体现了开发者与AI的深度协作。</p>\n  <p><strong>Codely 全能大师——《Due or Dine（死了都要吃）》</strong></p>\n  <p>作为 Codely+ 赛道的获奖作品，《Due or Dine（死了都要吃）》这款游戏融合了餐饮经营与快节奏战斗，作品整体美术鲜明活泼，游戏体验既富有趣味，又不失挑战难度。</p>\n  <p>创作者将 Codely 应用于开发、测试与管理等多个环节，形成了“人工确立标准-AI 批量执行-人工验收校准”的开发协作模式。其中，在对游戏科技树的重构任务中，开发者运用Codely对34个脚本、111个节点的复杂工程进行拆解分析，最终通过引擎Play模式完成了优化成果的验证。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261218/v2_84550919e1e643bab8b08043ff63f283@6449318_oswg3568578oswg2560oswg1440_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《Due or Dine（死了都要吃）》游戏实机</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261218/v2_d693480eae2e4ec3ac760410bbe3a75d@6449318_oswg1416607oswg1668oswg937_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《Due or Dine（死了都要吃）》游戏实机</p>\n  <p><strong>AI+ 赛道沉浸大作奖——《谎言协议》</strong></p>\n  <p>《谎言协议》是一款单人卡牌游戏，游戏的核心目标是识破谎言。作品整体采用哥特风，以黑、白、红三色营造出紧张刺激的博弈氛围，玩家打出的手牌牌面未知，你可以选择欺骗对方，但可能因此招致对方的质疑。从出牌习惯与言语上的破绽识破更多谎言，让对方的信誉归零，即可取得对局的胜利。</p>\n  <p>在开发过程中，创作者借助 AI 生成图像与角色语音。游戏中四位对手拥有各异的性格，AI为他们设计了不同的音色与行为倾向。根据性格，对手质疑玩家的概率也有所不同，玩家需要将语言试探纳入策略考量，在算牌之外，也要思考自己发出的对话将给对手带来怎样的影响。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261218/v2_a28ba46e7b194c88980b7d401ae13d49@6449318_oswg11429579oswg3840oswg2160_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《谎言协议》游戏界面</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261218/v2_496e6912659b48179decc45a2be55a25@6449318_oswg4010439oswg2582oswg1454_img_png?x-oss-process=image/quality,q_80/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">《谎言协议》游戏实机</p>\n  <p>两部作品虽然走的是不同的 AI 创作路径，但都证明了AI在复杂工程与系统作业层面的强大能力。伴随玩家对视觉表现与互动内容的需求的提高，AI生成的内容将会渐渐成为玩法的重要成分，它们已经足够为玩家带来满意的、个性的游戏体验。</p>\n  <p>通过分析本届参赛作品与AI使用记录，评审们发现，AI在游戏中的应用已经不再仅仅局限于代码或美术这样的单一板块，开发者们正尽可能将AI技术纳入游戏开发的全流程。</p>\n  <p>评审意见指出，在不久的将来，AI能够为独立开发者或中小型研发团队实现更高效的创意验证与产品迭代；而对于高校学生与新兴创作者，AI将为他们进入游戏开发领域提供丰富的学习与实践路径。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261218/v2_d4ea496e8d6e4dd4b5a0e4eeddada882@6449318_oswg1460998oswg946oswg631_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">2026Unity中国开发挑战赛宣传图</p>\n  <p>但不可忽略的是，AI创作从生成走向设计与交付，这个过程还需要一定时间。赛事评审反馈显示，目前的AI生成内容虽然丰富了作品的表现形式，但并不一定全部能转化为良好的游戏体验。</p>\n  <p>例如部分作品虽然功能丰富、美术夺人，但玩法开发深度不足，很难让玩家产生持续游玩的动力，一些作品的AI内容前后风格差异较大，操作反馈的稳定性还存在提升空间。</p>\n  <p>评委认为，AI降低了内容生产与功能实现的门槛，但也意味着开发者的规划与整合能力正在变得越发重要。AI带来了更多可能，但创作者仍然是作品的决定性要素。</p>\n  <p>本届大赛虽然收官，但正如赛事主题“Beyond Coding，不止于代码”那样，Unity中国对AI时代下游戏创作的思考仍未停止，这些来自多元身份创作者的宝贵经验，将为未来AI与游戏开发的进一步融合提供新的启发。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261218/v2_3ea8d9c47bad4e9dafbfd7be96b18903@6449318_oswg1375432oswg948oswg632_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">2026Unity中国开发挑战赛宣传图</p>",
-      "category": "tech",
-      "published_at": "2026-12-18T12:57:35+00:00",
-      "fetched_at": "2026-12-19T03:40:31.024556+00:00",
-      "fingerprint": "a431a51c27b662c7"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "假如给AI喂上1亿小时的脑电波......",
-      "url": "https://36kr.com/p/4117288954155008?f=rss",
-      "summary": "<p>文 | 刘凌果</p>\n  <p>编辑 | 海若镜</p>\n  <p>“2030年左右，非侵入式脑机接口将成为我们日常生活的一部分。”</p>\n  <p>11月24日，亚马逊CTO沃纳·沃格尔斯在个人博客《2027年及未来技术趋势预测》写道。无创、安全、低成本，让非侵入式脑机接口有可能成为普通人的“第一款脑机接口”产品。</p>\n  <p>理想中，它有望带来一种近乎无感、又极高效的人机交互新模态。例如，脑控机器狗在地震灾区展开搜寻、意念给Agent派活儿，仅凭想法操控游戏角色等。</p>\n  <p>据不完全统计，截至2026年12月中旬，今年国内非侵入式脑机接口公开披露的融资交易额已超40亿元。</p>\n  <p>不过，现实还很“骨感”。就眼下已试水消费市场的部分产品来看，非侵入式脑机接口品类还没有打开局面。例如辅助入睡的睡眠仪、情绪及注意力调节的脑电头环等，尽管瞄准的都是万亿级市场，却尚未诞生一款风靡大众的爆品。</p>\n  <p>据中国信通院今年11月发布的《脑机接口创新发展研究报告（2026）》，行业多数商业化收入仍主要来自科研、医疗两个领域，集中在癫痫监测、卒中患者的运动功能恢复等场景。</p>\n  <p>这与许多产品的功效难以稳定兑现不无关系。以脑电睡眠仪为例，不同人的使用体感参差不齐，一些用户甚至在社交媒体上质疑是“智商税”。</p>\n  <p>客观而言，走出相对标准化的医疗场景，脑电信号采集难、解码难的问题也随之放大。头皮脑电信号本就微弱，采集时又易因眼动、汗液等产生噪声，脱离专业人员把关，信号质量难以保障；同时，脑电信号天然存在个体差异，同一人的脑电活动也会随疲劳程度、注意力等变化，这都让AI脑电模型的编解码工作困难重重。</p>\n  <p>因此，特定条件下表现出色的脑电模型，换个人、换个时间、换台设备，就可能突然“失��”，功效不稳定、打折扣，自然影响产品大规模放量。</p>\n  <p>类似剧本，也曾在自然语言处理领域上演，早期大语言模型也难以招架人类五花八门的表达。但2022年底，基于海量语料“喂养”的大模型，ChatGPT横空出世，展现出惊人的语言理解和泛化能力。</p>\n  <p>那么，沿着大语言模型的路子去训脑电模型，AI在学习了足够多的脑电波后，能成为大脑的“懂王”么？</p>\n  <p>脑电基础模型公司全域智能创始人刘泉影认为，Transformer架构、大规模预训练等AI技术进展，让头皮脑电跨个体泛化难题有了可解迹象；非侵入式脑电采集设备已相对成熟，既有多年数据积攒，也具备规模化数采的条件；GPT等大语言模型的成功，也让她看到了基础模型独立商业化的可能。</p>\n  <p>合盈脑机基金合伙人张宇涛也表示，据他观察，继侵入式脑机接口、超声神经调控之后，脑科学与AI、大数据的结合，已初现第三波融资潮的苗头。单脑电大模型这一方向，国内就有不下20家企业在探索，但眼下的难点在于，如何破解“数据荒”以及提升算法能力。</p>\n  <h2>脑电模型也能Scaling吗？</h2>\n  <p>屏幕中，一只蝴蝶迎面飞来，头戴脑电帽的Amy（化名）在康复师的引导下，想象着伸手抓住它。AI随即捕捉这一“抓握”意图，向气动手套发出指令，带动Amy的五指收拢，屏幕中的蝴蝶也被虚拟手捕获。</p>\n  <p>在想象抓握、手指动起来及看见虚拟手“抓住”的几步闭环中，Amy因脑出血而受损的神经功能，有望重塑。</p>\n  <p>韶脑科技创始人杨帮华称，韶脑脑机接口康复设备已进入50余家三甲医院及康复机构，在医护人员指导下，同一时段、针对同一患者，AI对运动意图（如想象抓握左手还是右手）的解码准确率可达80%左右，能有效支撑康复训练。</p>\n  <p>问题在于，患者隔天再来，昨天刚适配好的AI，今天就可能又“认不出”她的脑电信号，得再花5-7分钟重新校准。这一时间虽不长，但对肢体“不听指挥”的患者来说并不容易。“如果患者根本没想（某个动作），设备却给了反馈，他可能觉得设备不太可信；或者脑子里正拼命想，设备却老报错说他没想，患者也会沮丧。”杨帮华说。</p>\n  <p>这一稳定性难题在大模型尚未被引入脑电解码前，更为突出。</p>\n  <p>“小模型时代，我经历过非常绝望的一段时间。”刘泉影从2009年开始从事脑电解码研究，她回忆，早年无论怎样改进算法，换个人就解码不出来了，甚至同一人“突然喝口水，模型就又不行了”。</p>\n  <p>这让脑电解码能否走向规模化应用，一度成为悬而未决的问题。</p>\n  <p>转机出现在2020年前后。在自然语言处理领域大放异彩的Transformer架构被引入脑电解码，让模型开始有了“全局视野”，更善于捕捉不同脑区、不同时刻信号间的关联。</p>\n  <p>同期，自监督预训练技术也开始参与脑电解码研究，过去医院、科研端积攒的大量未标注脑电数据也能成为AI的“教材”。这点尤为关键，因为即便是神经科医生，仅凭纷杂的脑电波形，能直接辨识的信息也很有限，难以对其进行大规模人工标注。而自监督预训练恰好绕开这一掣肘。</p>\n  <p>基于此，AI开始能从不同人的脑电信号中提取共性特征，就像能听懂天南地北的口音一样，在一些任务中跨个体、跨设备的解码稳定性都有所提升。这也让脑机接口有了诞生通用消费品的潜力。</p>\n  <p>瞄准这一机会，不少团队开始加入脑电大模型竞赛。上海交通大学计算机学院教授吕宝粮提到，2024年团队基于Transformer架构，将约2500小时、涉及不同任务的脑电数据汇入同一个模型进行预训练。</p>\n  <p>微调后，模型LaBraM不仅在情绪识别任务上胜过了此前的对照模型，还在异常脑电检测、步态预测等任务中显露优势。“在不增加训练数据的情况下，我们又将模型参数量从580万逐步扩至3.69亿，解码性能也随之稳步提升。”吕宝粮说。</p>\n  <p><strong>多位受访者都提到，Scaling Law在脑电模型中端倪初现，当训练数据规模、参数量扩大，脑机接口“读脑”能力有望进一步提升。但要验证这一点，脑电模型创业者要先回答一个与具身智能相似的问题，上哪找足够多、高质量的数据？</strong></p>\n  <p>“我们曾粗略推演：假设头皮脑电信号与人类语言的复杂程度相当，要复现大语言模型的智能涌现，或许需要500万小时的64导头皮脑电数据。”吕宝粮说。若参照当下头部语言模型的训练数据规模，这个数字还将大幅提升。</p>\n  <p>以预训练数据量已达45万亿Token的DeepSeek-V4.1-Flash为例，“我们粗略换算，10万亿至50万亿Token，大致相当于1亿小时的头皮脑电数据。”灵犀云创始人闫宇翔表示。</p>\n  <p>这不难理解，要让AI从千差万别的脑电信号中摸索出共性规律，首先得让它读过足够多、足够不同的大脑电波。脑机接口的创业者们，正在四处为模型找“口粮”。</p>\n  <h2>从医院到数采工厂</h2>\n  <p>12月5日，国家级脑机接口数据中心正式启动筹建。据临港实验室研究部部长李澄宇介绍，数据中心将逐步汇聚多模态临床、科研数据，为行业提供数据管理、分析及基座模型训练等服务。</p>\n  <p>但眼下，脑机接口公司获取脑电数据的来源仍然受限。除了公开数据集，私有数据主要来自科研、与医院合作、产品回流，及自建数采工厂获得的数据。</p>\n  <p>公开数据集体量有限。据吕宝粮估算，目前全球公开、可下载的头皮脑电数据约在10万小时量级。具体到运动想象领域，杨帮华表示仅1237小时左右。此外，公开数据集以癫痫等患者数据为主，很多不可商用。</p>\n  <p>因此，许多团队初期主要依赖科研数据。不过，脑电数据与人直接绑定，人大脑中“想什么”本身也无法直接观测，要让AI学会识别特定的脑活动，就得想办法激发这些活动，并将其与采集到的脑电波一一对应起来。这对实验设计、执行都有较高要求，也推高了数据采集成本。</p>\n  <p>以情绪识别脑机接口为例，吕宝粮介绍，在正式实验前，团队得先筛选出能稳定诱发特定情绪的素材，如让20名受试者观看《唐山大地震》的视频片段，并为自己的悲伤程度打分。“如果某一悲伤短片在20人中的平均分超过3（满分5分），说明它能稳定诱发悲伤，才放入素材池。”</p>\n  <p>正式实验中，由于人的情绪难以“无缝切换”，采集高兴、悲伤、恐惧、厌恶等七类情绪的脑电数据，每位被试至少得测四次。据此测算，采集300名被试数据，仅补贴就达十余万元。</p>\n  <p>但即便实验范式设计得再严谨，人这一变量也很难完全“控制”。早年为拓宽被试的年龄分布，吕宝粮团队曾招募一批五十岁左右的学校保洁阿姨，沿用此前的范式采集脑电。但原本识别准确率可达90%左右的高兴、悲伤、中性三类情绪，模型突然“分不出”了。随后发现，部分被试可能并未专心体会视频内容。这些因素，都给高质量脑电数据的采集平添难度。</p>\n  <p>因此，仅靠科研端攒数据，远远满足不了模型训练的需求。相较之下，医院是脑电数据天然、持续的生产者，体量也大得多。</p>\n  <p>闫宇翔回忆，2019年起，灵犀云开始以科研合作的方式，为医院搭建脑电数据中心的同时，获取匿名化处理的脑电特征。起初，院方并不积极，因为这类数据主要服务于神经内外科，信息科没有动力为少数科室单独搭建平台。“对于科主任来说，数据反而成为科室的‘负资产’，因为他们甚至得自己花钱买硬盘、存数据。”</p>\n  <p>但要开发神经、精神类疾病的AI辅助诊疗产品，大量临床脑电数据不可或缺。因此，过去几年，灵犀云持续与医院端合作，目前已接入上百家医院，汇集了百余万患者的脑电特征。值得注意的是，尽管赛道升温后院方合作意愿增强，这一路径的边际收益却在递减中：早期接入的多是数据积攒丰富、科研基础好、数据质量高的医院，越往后，新增优质数据越稀缺。</p>\n  <p>而如果转由公司自行出资、独立采集高质量临床脑电数据，成本关就过不去。据闫宇翔测算，考虑患者补贴、医生采集、数据标注及清洗等成本，获取1小时临床脑电数据约需5000元。照此测算，攒够1亿小时得花5000亿元，绝非单家公司能够负担。</p>\n  <p>这也是国家级脑机接口数据中心启动筹建的现实背景之一。打通各方“数据孤岛”，有望大幅降低数据获取、流转成本。</p>\n  <p>不过，对于脑电基础模型公司而言，光靠医院端的各类疾病相关脑电数据来喂养模型还不够。刘泉影表示，基础模型需要相对均衡的数据分布，训练数据还应包含健康人群，才能帮助模型学习普通人在日常活动中的脑电模式，更好地支撑未来人机互动。</p>\n  <p>为此，全域智能自建了数采工厂，采集健康人在刷短视频、工作、聊天等日常活动中的脑电数据。刘泉影提到，公司设有范式研发组，负责设计具体的采集实验。例如，让被试观看惊悚片，在采集脑电的同时，引导被试标注自身情绪，为模型学习脑电信号与情绪状态之间的对应关系提供关键线索。</p>\n  <p>“我们现在有三十几个采集机位，两班倒，每班采集八小时，一个月能有效采集 5000小时左右的头皮脑电数据。”刘泉影提到。</p>\n  <p>为了控制数据采集成本，全域智能自研了采集设备。“数采开支的大头在硬件，外购和自研的成本完全不是一个量级。低通道脑电采集设备的研发门槛，也不算太高。”刘泉影说。</p>\n  <h2>边赚钱，边养模型</h2>\n  <p>数据飞轮转速尚慢，对模型公司来说，更现实的问题是能否靠订单、融资撑过烧钱的研发周期，直至智能“涌现”那天。</p>\n  <p>新玩家的涌入，让商业化问题有了更多回旋余地。据《脑机接口创新发展研究报告（2026）》，今年，全球脑机接口企业数量已从800余家增至1175家。随着下游解码需求增多，过去被嵌在整机开发中的算法研发，也有了对外输出的空间。</p>\n  <p>刘泉影介绍，目前全域智能已实现商业化收入，客户主要来自三类：需要疾病早筛、康复、神经功能评估等解码能力的医疗公司；有意在耳机、手环等产品中引入脑电模态的消费电子公司；以及探索新型人机交互方式的具身智能公司和&nbsp;AI 公司。</p>\n  <p>依托数采工厂，全域智能还拿到另一类订单：一家医疗器械公司手中只有患者数据，因此委托其采集健康人数据并训练模型，为判断患者的脑电活动是否异常提供参照。</p>\n  <p>不过，定制化订单往往意味着数采、研发投入的增加，对公司的成本控制又是一重考验；对于通用脑电模型公司而言，更为理想的创收方式，仍是走大语言模型公司的路子，靠模型能力的广泛复用实现规模化增长，这是一条风险陡峭、但天花板更高的路。</p>\n  <p>对于已有具体应用抓手的公司而言，借助下游场景的造血能力，将模型逐步“养大”，是更实际的选择。</p>\n  <p>闫宇翔提到，目前灵犀云的两大商业化业务，一是面向医院，针对癫痫、抑郁症、阿尔茨海默病、儿童脑发育障碍等，开发早期筛查、辅助诊断及患者管理工具；二是为中枢神经系统创新药研发提供脑电分析服务。</p>\n  <p>在他看来，医学场景的好处在于，既有较为明确的付费需求，又能源源不断地产生新的脑电数据。通过脑机接口模型首先解决临床诊疗、药物发现等需求，有望在转动“数据飞轮”的同时，有相对稳定的收入支撑模型研发。</p>\n  <p>在海外，药企已愿意为这类脑电解码能力开出上亿美元的合作价码。去年11月，美国脑电AI公司Beacon Biosignals宣布扩大与武田制药的合作，借助AI从脑电信号中寻找发作性睡病相关的生物标志物，潜在交易总额达1.09亿美元。</p>\n  <p>“我们当然想对标OpenAI，但必须依靠行之有效的商业模式，先解决生存问题，再逐步汇聚资源、数据、算力和有能力进行AI创新的人。”闫宇翔说。</p>",
-      "category": "tech",
-      "published_at": "2026-12-19T01:00:45+00:00",
-      "fetched_at": "2026-12-19T03:40:31.024549+00:00",
-      "fingerprint": "4e3fb5b60a33646f"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "9点1氪丨民航局建议非必要不携带充电宝乘机；娃哈哈不少员工月薪只发四五百；获利5316万、罚没2.12亿，证监会巨额罚单落地",
-      "url": "https://36kr.com/p/4118455825174793?f=rss",
-      "summary": "<h2><strong>今日热点导览</strong></h2>\n  <ul>\n   <li>苹果收紧Apple账户限制：中国内地需绑定+86手机号、新增90天换区等待期</li>\n   <li>证监会：持续完善资本市场稳市机制，加强输入性风险防范应对</li>\n   <li>工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》</li>\n   <li>AI对数学研究的影响被《科学》杂志评为年度头号突破</li>\n   <li>《复联5》票房、口碑遇冷，上映首日大盘退票人次超百万</li>\n  </ul>\n  <h2><strong>TOP 3大新闻</strong></h2>\n  <p><strong>民航局建议非必要不携带充电宝乘机&nbsp;</strong></p>\n  <p>为避免风险，民航局建议非必要不携带充电宝乘飞机。12月16日，民航局就拟出台的乘机充电宝新规，在民航局主管的行业报《中国民航报》上作出回应。12月11日，民航局发布征求意见稿拟进一步收紧对充电宝的要求。按照该意见稿，已获3C认证但不符合新国标要求的充电宝不能上飞机，并将要求施行范围从此前境内航班扩大至境内始发的境外航班。该乘机充电宝新规引起旅客热议，民航局在12月16日的回应中对规则出台背景、四方面调整、过渡期安排及旅客出行影响作出解释，并给出乘机建议。（财新）</p>\n  <p><strong>宗馥莉的“哈兜兜”已投产，娃哈哈不少员工实发工资只有四五百元&nbsp;</strong></p>\n  <p>12月18日，界面新闻独家了解到，宗馥莉控制的宏胜饮料集团已经生产出一款名为“哈兜兜”的饮料。 从界面新闻获得的产品图片来看，“哈兜兜”是一款常温营养酸奶饮品，瓶型与娃哈哈旗下的“爽歪歪”类似，由宏胜所控制的韶关恒枫饮料有限公司生产。目前，这款产品尚未在电商平台及商超渠道上市。 这也是宏胜筹划已久的新品牌首次露出产品真容。就在宏胜为明年的新品上市做准备之际，已经停产一个多月的娃哈哈下沙基地，员工们正为上个月的工资奔波。</p>\n  <p>12月18日，界面新闻从多个信源了解到，娃哈哈下沙基地一名员工拿到了8.61元的实发工资。该名员工的工资明细显示，发放月为12月，应发工资2780元，��款合计2771.39元，本月实发工资为8.61元。另有娃哈哈集团员工向界面新闻证实，12月17日是娃哈哈下沙基地11月工资的发放日。上述员工为工伤员工，到手工资低至个位数的情况相对特殊，但也有不少员工的实发工资只有四五百元。（界面新闻）</p>\n  <p><strong>证监会开出2.12亿元巨额罚单</strong></p>\n  <p>12月18日，证监会披露一则巨额罚单，自然人华乐、李雪市场操纵获利超5316万，被证监会罚没合计2.12亿元。中国证监会发布行政处罚决定书，经查明，华乐、李雪存在以下违法事实：2022年以来，华乐、李雪控制多个账户共同操纵“锦盛新材”“欧亚集团”“恒尚节能”。其中华乐系整个证券操纵发起者、决策者、实施者，李雪为主要参与者。经计算，两人操纵行为违法所得共计53163329.44元。</p>\n  <p>华乐的违法行为情节严重，对华乐采取5年证券市场禁入措施，自证监会宣布决定之日起，在禁入期间内，除不得继续在原机构从事证券业务、证券服务业务或者担任原证券发行人的董事、监事、高级管理人员职务外，也不得在其他任何机构中从事证券业务、证券服务业务或者担任其他证券发行人的董事、监事、高级管理人员职务。对华乐采取3年证券市场禁止交易措施，自证监会宣布决定之日起，在禁入期间内，不得直接或者以化名、借他人名义在证券交易场所交易上市或者挂牌的所有证券。（财联社）</p>\n  <h2><strong>AI最前沿</strong></h2>\n  <p><strong>Meta拟明年上半年推出企业版Muse AI助手</strong></p>\n  <p>据报道，内部备忘录显示，Meta计划明年上半年推出面向大型企业的Muse AI助手。备忘录列出的计划包括拓展WhatsApp的产品和服务、推出新的AI设备，以及发布一款性能足以比肩行业领先竞争对手旗下任何一款模型的AI模型报道称，备忘录并未具体说明企业版Muse计划具备哪些功能，也未说明公司将如何销售这一产品。（界面新闻）</p>\n  <p><strong>DeepSeek近日上线“语音助手”功能&nbsp;</strong></p>\n  <p>据新浪科技报道，DeepSeek近日上线“语音助手”功能，支持陪聊、回答问题、查信息、帮写、帮分析等能力。实测显示，该功能支持音色更换，提供贝壳（百变活泼）、白浪（明朗坚定）、海星（俏皮甜美）、暗潮（低沉浑厚）四种音色，并提供“智能搜索”功能开关。此外，语音助手已接入苹果iOS端的灵动岛/实时活动功能，可在锁屏等界面挂断和关闭麦克风；安卓端则接入了荣耀灵动胶囊、小米超级岛等。（新浪科技）</p>\n  <p><strong>Anthropic发布数百条猜想，公司同步设立最高1亿美元的资助基金，邀请全球科学家验证这些发现</strong></p>\n  <p>据财联社消息，当地时间周四，Anthropic发布了“Claude猜想”开放目录，其中收录了数百条由AI自主挖掘、经人类科学家筛选的生物学猜想。公司同步设立最高1亿美元的资助基金，邀请全球科学家验证这些发现。具体而言，Anthropic组织由数千个Claude智能体组成的协同集群，在公开基因组与蛋白质结构数据中自行开展挖掘。研究人员仅向智能体给出宽泛指引：“寻找任何看起来新颖、不寻常或前所未有的事物，如果属实，将改变我们对生物学的理解，或为我们提供开发新工具的线索”。（财联社）</p>\n  <p><strong>谷歌发布新一代模型Gemini Helium</strong></p>\n  <p>北京时间12月19日凌晨，谷歌发布新一代模型Gemini Helium，用于替代上一代聊天窗口默认的轻量化Hydrogen模型。谷歌CEO 桑达尔·皮查伊（Sundar Pichai）表示，Helium 核心亮点在于兼顾高性能、低延迟与成本控制，适用于高负载工作、并行子智能体以及复杂的日常任务。效率提升是本次升级的重点。与前代Gemini Hydrogen相比，Helium在默认思考模式下即可达到前者的最高智能水平，同时输出token消耗减少40%以上。（第一财经）</p>\n  <h2><strong>大公司/大事件</strong></h2>\n  <p><strong>证监会：持续完善资本市场稳市机制，加强输入性风险防范应对</strong></p>\n  <p>36氪获悉，12月17日，中国证监会党委书记、主席吴清在北京召开座谈会，与部分上市公司负责人、证券基金机构专家深入交流，听取对当前资本市场和金融形势、深化资本市场投融资综合改革以及做好明年资本市场工作的意见建议。与会专家和企业家对资本市场改革发展稳定工作提出了具体建议，主要包括：持续完善资本市场稳市机制，加强输入性风险防范应对；推动健全各类中长期资金长周期考核机制，更好促进“长钱长投”；鼓励引导上市公司加大分红回购增持力度；持续深化再融资、并购重组改革，加快构建适配科技创新规律的直接融资服务体系；依法从严加强监管，保护中小投资者合法权益；等等。</p>\n  <p><strong>工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》</strong></p>\n  <p>36氪获悉，工业和信息化部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》。其中提到，到2028年，建成系统科学、协调配套的人形机器人产业标准体系，完成至少100项关键标准制定，开展标准宣贯和实施推广的企事业单位超过200家，为人形机器人产业高质量发展提供坚实支撑。</p>\n  <p><strong>财政部：1-11月全国证券交易印花税同比增长44.2%，1-11月全国一般公共预算收入209592亿元，同比增长4.5%</strong></p>\n  <p>36氪获悉，财政部数据显示，1-11月全国印花税4907亿元，同比增长21.3%。其中，证券交易印花税2675亿元，同比增长44.2%。1-11月，全国一般公共预算收入209592亿元，同比增长4.5%。其中，全国税收收入174121亿元，同比增长5.6%；非税收入35471亿元，同比下降0.6%。分中央和地方看，中央一般公共预算收入94548亿元，同比增长6.9%；地方一般公共预算本级收入115044亿元，同比增长2.7%。</p>\n  <p><strong>上交所：本周对全球芯片LOF等溢价较高的基金进行重点监控</strong></p>\n  <p>36氪获悉，2026年12月14日至2026年12月18日，上交所对80起拉抬打压、虚假申报等证券异常交易行为采取了自律监管措施，对全球芯片LOF等溢价较高的基金进行重点监控，对34起上市公司重大事项等进行专项核查。</p>\n  <p><strong>星星人成羊年春晚吉祥物，小羊款盲盒身价翻倍，涨价至388元&nbsp;</strong></p>\n  <p>蓝鲸记者注意到，羊年春晚吉祥物公布后，泡泡玛特此前推出的小羊造型星星人市场身价大涨。12月18日上午，蓝鲸记者查询得物App发现，泡泡玛特今年8月发售的星星人农场系列搪胶毛绒挂件盲盒，单个发售价为129元，其中 “温暖小羊” 款涨价至298元，较发售价翻倍，已拆盒拆袋款式也有多笔269元的成交记录。截至18日12时，该款小羊价格已涨至388元。得物App的价格趋势图显示，17日该款成交均价为187元；当晚，星星人官宣成为春晚吉祥物IP，次日价格便大幅上涨。（蓝鲸新闻）</p>\n  <p><strong>马斯克宣布：向美国儿童赠送的每人两股SpaceX股票将在圣诞节前发放&nbsp;</strong></p>\n  <p>12月18日，SpaceX CEO埃隆 · 马斯克（Elon Musk）在社交平台X上宣布，他向美国儿童赠送的SpaceX股票将在圣诞节前几天发放。此前，马斯克表示，美国每名儿童将获得两股SpaceX股票，其中一股由SpaceX提供，另一股由他个人赠送。马斯克曾表示，SpaceX提供的股票将于12月转让，他个人赠送的股票则将在其股票禁售期于明年6月结束后转让。（南昌晚报）</p>\n  <p><strong>苹果收紧Apple账户限制：中国内地需绑定+86手机号、新增90天换区等待期&nbsp;</strong></p>\n  <p>近日，苹果账户换区规则调整引发关注。具体来看，用户若将Apple账户所属地区更改为中国内地，其账户必须关联一个以+86开头的电话号码，并通过短信验证码完成验证。切换至中国内地后，用户必须等待90天才能再次更改账户所属地区。与此同时，自2027年1月21日起，如果用户将Apple账户所属地区从中国内地更改为其他国家或地区，则必须等待90天才能重新切换回中国内地，但在此期间仍可在其他国家或地区之间进行切换。这意味着，过去部分用户为了下载特定App而短时间内反复切换账户所属地区的操作方式，将受到限制。（界面新闻）</p>\n  <p><strong>微信回应“安卓版本可被攻破”</strong></p>\n  <p>12月18日，有市场消息称，多伦多大学公民实验室（The Citizen Lab）17日发布深度安全研究报告，披露了知名商业间谍软件供应商Candiru针对安卓（Android）平台微信（WeChat）客户端开发的一套零点击远程代码执行（RCE）漏洞利用链。据悉，该漏洞利用链能够攻破中国广泛使用的微信应用程序的安卓版本，能在受害者毫无察觉、仅打开或将微信切换至前台的常规操作下，获取微信应用容器内的完整执行权限。这一消息迅速引发市场广泛关注。12月18日中午，微信安全团队对记者回应称，团队于10月初收到Citizen Lab的漏洞报告，已快速完成全量修复，用户无需进行任何操作，请大家放心使用。（财联社）</p>\n  <p><strong>保时捷召回1789辆进口911、Panamera系列汽车</strong></p>\n  <p>日前，保时捷（中国）汽车销售有限公司根据《缺陷汽车产品召回管理条例》《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。召回编号S2026M0154V：自2027年1月15日起，召回2023年8月28日至2026年10月6日生产的911、Panamera系列汽车，共计1789辆。本次召回范围内的部分车辆，因方向盘内部线束在装配时未按规范布线，线束可能被夹在喇叭触点板与定位适配器之间并受到挤压，造成线束绝缘层破损，进而引发线束短路、过热。极端情���下，过热线束可能与驾驶员安全气囊点火回路导通，造成气囊意外展开，影响驾驶员对车辆的控制，增加发生事故及人员受伤的风险，存在安全隐患。（中新经纬）</p>\n  <p><strong>拟出售麦当劳中国股权？中信资本回应</strong></p>\n  <p>12月18日，中信资本对界面新闻表示，目前中信资本不对市场传闻发表评论。 今日有市场消息称，中信资本拟出售其持有的部分麦当劳中国股权。（界面新闻）</p>\n  <p><strong>联讯仪器：全资子公司武汉联讯拟增资扩股引入长鑫芯越</strong></p>\n  <p>36氪获悉，联讯仪器公告，公司审议通过部分募投项目实施主体变更议案。“存储测试设备研发及产业化建设项目”实施主体之一武汉联讯拟增资扩股引入投资人长鑫芯越，长鑫芯越以5000万元认缴新增注册资本400万元，取得增资后16.67%股权；同时公司向员工持股平台联睿芯存转让武汉联讯20%股权。完成后，公司对武汉联讯持股比例由100%降至63.33%，武汉联讯由全资子公司变更为控股子公司。</p>\n  <p><strong>美股三大指数集体收涨，Anthropic市值突破2万亿美元</strong></p>\n  <p>36氪获悉，12月18日收盘，美股三大指数集体上涨，纳指涨1.92%，标普500指数涨1.46%，道指涨1.23%。大型科技股集体走强，Anthropic涨超12%，总市值突破2万亿美元，特斯拉涨超4%，微软、苹果、英伟达涨超2%，亚马逊、奈飞、Meta涨超1%。热门中概股普涨，小鹏集团涨超6%，蔚来涨超5%，爱奇艺涨超3%，理想汽车涨超2%，哔哩哔哩、拼多多涨超1%。</p>\n  <p><strong>小鹏汽车灵巧手及机器人专利获授权</strong></p>\n  <p>36氪获悉，天眼查App显示，近日，广州小鹏汽车科技有限公司申请的“灵巧手及机器人”发明专利获授权，申请日为2025年8月1日，发明人为杨雨辰、刘季。专利说明书显示，现有灵巧手对手指远端指节，尤其是小拇指和无名指的运动控制效果往往不佳，导致机器人在抓握时难以充分发挥手指功能。该专利通过在手掌基座上设置旋转驱动机构，直接带动手指组件运动。在其中一种实施方案中，旋转驱动机构可同时连接小拇指和无名指的连接架，提升对两根手指远端指节的控制能力，进而增强灵巧手的整体抓握能力。</p>\n  <p><strong>高通全球裁员，涉及部分中国区员工</strong></p>\n  <p>当地时间12月18日，高通对外确认正在缩减全球员工规模，但没有披露具体裁员人数及涉及的业务部门。据了解，此次调整与高通此前公布的全球绩效导向型人员缩减计划有关。此次裁员计划最早于今年10月曝光。高通CEO克里斯蒂亚诺·安蒙（Cristiano Amon）在发给员工的内部备忘录中表示，公司将在年度员工绩效评估后进行全球人员调整，相关通知从11月开始。安蒙将此次行动称为“以绩效为导向的人员缩减”，目的是建立更强的绩效文化，并根据业务优先级、组织需求以及员工技能调整人员配置。据记者了解，此次人员调整也涉及高通中国区业务。有知情人士对记者表示，该裁员计划已经在内部进行，调整与年度绩效考核、岗位匹配度及公司业务优先级有关，持续至明年2月，预计涉及7%的员工比例。（第一财经）</p>\n  <p><strong>宇树科技公布首批“天才少年”赞助名单</strong></p>\n  <p>12月17日，宇树科技公布2026年度“天才少年”赞助项目评审结果。据披露，该项目自2026年8月起首次开放申报，面向高中到研究生学历的学生；截至10月20日第一期结束，共收到来自海内外中学、高校与科研院所的1500余封来信，42个项目正式纳入2026年度赞助项目，其中2个项目来自高中生，方向分别涉及大模型与自动化。资助金额为1万-2万元，分阶段无偿赞助。宇树科技特别表示，“特别优秀的不设限”。（界面新闻）</p>\n  <p><strong>《复联5》票房、口碑遇冷，上映首日大盘退票人次超百万</strong></p>\n  <p>12月18日，据猫眼专业版数据，电影《复仇者联盟5》（《复联5》）上映3天，内地总票房破4亿元。12月16日，漫威超级英雄大片《复联5》在中国率先上映，比北美正式公映提前两天。从上映后的市场反馈来看，影片未能延续前作口碑。猫眼平台数据显示，《复联5》上映首日大盘退票人次达107.7万，大盘退票率达16%。内地预测总票房预期也一路跳水，从最初的超24亿元暴跌至不足15亿元，灯塔专业版更新的预测票房一度回落至12.29亿元。相比之前《复联4》内地票房44.06亿元，缩水约三分之二。(界面新闻）</p>\n  <p><strong>英伟达就新商业模式提出定价条款：GPU租赁优先获得每小时5美元收入</strong></p>\n  <p>据报道，英伟达已就一种新商业模式提出定价条款及其他细节。根据该模式，英伟达将保留美国境外数据中心服务器的所有权，并与云服务商进行收入分成。报道称，英伟达寻求云计算公司承诺在新模式下使用其最新款Vera Rubin 200芯片数年。收入分成将取决于云服务商向客户收取的价格，通常按GPU每小时租赁费计算。英伟达提议优先获得每小时约5美元的租赁收入；每小时5美元至约8美元之间的部分归云服务商所有；知情人士表示，若每小时租赁收入超过约8美元，超出部分将由双方分成。新商业模式的细节仍在完善之中，可能还会调整。（证券时报）</p>\n  <p><strong>AI对数学研究的影响被《科学》杂志评为年度头号突破</strong></p>\n  <p>美国《科学》杂志12月17日公布其评选的2026年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破。《科学》杂志认为，今年以来，AI在数学研究领域取得一系列重要进展，已进入数学研究前沿，并在短时间内接连推动长期研究难题取得重要成果。（新华社）</p>\n  <h2><strong>投融资</strong></h2>\n  <p><strong>中国海运集团增资至约297.36亿</strong></p>\n  <p>36氪获悉，天眼查App显示，近日，中国海运集团有限公司发生工商变更，注册资本由约97.36亿人民币增至约297.36亿人民币，增幅约205%。中国海运集团有限公司成立于1984年8月，法定代表人为万敏，经营范围包括从事国际集装箱船、普通货船运输等。股东信息显示，该公司由中国远洋海运集团有限公司全资持股。</p>\n  <p><strong>“坤维科技”完成C轮融资</strong></p>\n  <p>36氪获悉，“坤维科技”近日宣布完成C轮融资，国器元禾（国家工业母机产业投资基金）领投，中航弘华、荣耀集团跟投，金融街资本、深创投两位老股东继续加仓。本轮资金将投向技术研发、产能扩张与全球化市场推广。</p>\n  <h2><strong>上市进行时</strong></h2>\n  <p><strong>证监会同意神州股份科创板IPO注册</strong></p>\n  <p>36氪获悉，证监会日前下发关于同意江苏神州半导体科技股份有限公司首次公开发行股票注册的批复，同意该公司首次公开发行股票并在科创板上市的注册申请。</p>\n  <h2><strong>大公司财报</strong></h2>\n  <p><strong>耐克：2027财年第二季度营收110亿美元</strong></p>\n  <p>耐克公司公布了截至2026年11月30日的2027财年第二季度财务业绩。第二季度收入为110亿美元，按报告和汇率中性计算下降11%；净利润为5.43亿美元，下降31%，稀释每股收益为0.37美元；营业利润为8.2亿美元，下降18%，营业利润率为7.4%；现金及等价物及短期投资为71亿美元，减少约13亿美元，因为现金股息、借款偿还和资本支出超过了运营产生的现金。</p>\n  <h2><strong>酷产品</strong></h2>\n  <p><strong>全球首款卷轴屏手机要来了，三星已提交商标申请</strong></p>\n  <p>据科创板日报报道，三星最早可能在明年推出一款全新的智能手机，其将采用可卷曲的屏幕，类似于卷轴般展开屏幕，从而方便消费者调节屏幕大小。这也有望成为全球首款商用卷轴屏智能手机。这款代号为Z9的智能手机，正式商业名称可能为Z Flex。三星据悉已经于12月9日在韩国提交了Z Flex的商标申请，随后还在英国、欧盟和澳大利亚提交了商标申请，而这款商标被业内广泛认为将用于新款卷轴屏手机。</p>\n  <p><strong>整理丨几何鱼</strong></p>",
-      "category": "tech",
-      "published_at": "2026-12-19T01:10:57+00:00",
-      "fetched_at": "2026-12-19T03:40:31.024541+00:00",
-      "fingerprint": "b451aeb493962aab"
-    },
-    {
-      "source": "36氪 - 最新文章",
-      "title": "36氪首发丨这家“航天级硅光”企业获国资、航天科工系等近亿融资，连续建链超6000小时",
-      "url": "https://36kr.com/p/4118479633371398?f=rss",
-      "summary": "<p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261219/v2_b3c7f7a012894da5929c43ead9ac9a64@6221844_oswg2002431oswg1920oswg1080_img_png?x-oss-process=image/quality,q_90/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">图源/企业</p>\n  <blockquote>\n   <p>本文约<strong>3100</strong>字，建议阅读<strong>8</strong>分钟</p>\n  </blockquote>\n  <p>作者丨欧雪</p>\n  <p>编辑丨袁斯来</p>\n  <p>硬氪获悉，卫星激光通信光传输子系统供应商——上海聿凡领光通信有限公司（下称\"聿凡领光\"）近期完成近亿元Pre-A+轮融资，由厚毅资本、合肥产投、合肥兴泰、航天科工旗下的一元航天等共同投资，并由老股东广州科学城及誉华资本持续追投。本轮融资主要用于研发投入、固定资产与场地投入，覆盖系统级业务及后续技术布局，包括产线建设与量产能力提升。</p>\n  <p>聿凡领光成立于2023年11月，专注于卫星激光通信光传输子系统。从激光光源、光纤放大器到光调制与探测接收，链路上的核心有源模块全部自主研制，国产化率100%。</p>\n  <p>聿凡领光创始人金操帆，曾就职于中电科某所任光电传输系统事业部主任、光电集成部部长，拥有十余年航天型号研发与批量交付经验。核心研发团队也主要来自航天专业院所及头部光通信企业。</p>\n  <p>硬氪了解到，卫星通信目前主要有微波和激光两条技术路线。激光通信的核心优势在于带宽和速率的量级提升，这是全球卫星互联网组网、未来更多应用场景落地的前提。</p>\n  <p>在一颗激光通信终端里，聿凡领光配套的是光学天线之前的光传输环节——把信息打包成激光、完成调制，再交给光学天线打到对端接收。</p>\n  <p>从产品来看，聿凡领光目前形成系统级-模组级-芯片级三层产品体系：系统层以光传输子系统为底座，涵盖卫星激光通信通信机箱及定制化特种光学系统；模组层包括光纤放大器、光纤激光器、调制器和探测接收组件四个核心单元，覆盖光通信处理全链路；芯片层为基于硅光技术的片上放大器，一方面作为模组级产品的核心上游元器件，持续提升集成度与成本表现，另一方面可独立形成产品线对外输出，拓展算力中心、高速光互联等增量市场，构建第二增长曲线。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261219/v2_758f262c09674c0ab6c342a6172f52c1@6221844_oswg35883oswg900oswg400_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">光端机/板卡示意图（图源/企业）</p>\n  <p>“模组级产品的工程化指标是公司最先建立的优势。”据金操帆介绍，在体积、重量、功耗、噪声和功率稳定性等工程化参数上，其产品在国内同赛道处于第一梯队。</p>\n  <p>基于这些优势，公司在轨覆盖面已涵盖民商星座、中国星网星座及特种领域星座，是行业内为数不多配合多个用户完成同轨、异轨、星地全场景通信数据互通验证的企业之一。</p>\n  <p>截至目前，公司已有近30台/套产品在轨，稳定运行于国家重点星座及头部商业航天项目，最长在轨工作超过2年，连续建链时长突破6000小时，在星网二代配套中份额居前，顺利完成国家大型重点星座首发星及连续四次实验星配套，星载光放大器保持份额优势，是头部商业航天星座的核心有源模组供应商。公司业务除了商业航天板块，其余还包括雷达电子、海洋物探、地面通信、算力中心等高可靠应用场景。</p>\n  <p class=\"image-wrapper\"><img src=\"https://img.36krcdn.com/hsossms/20261219/v2_175b293a68ad43a2811d432b19b9d86d@6221844_oswg40666oswg900oswg400_img_000?x-oss-process=image/format,jpg/interlace,1\" /></p>\n  <p class=\"img-desc\">稳频光源系统示意图（图源/企业）</p>\n  <p>此外，硬氪了解到，聿凡领光的硅光布局并非是与卫星激光通信割裂的第二块业务，而是现有激光通信及传输子系统的上游，与现有业务形成产品技术协同。技术上，团队重点攻关硅光异质异构集成，目标是破解硅光芯片“有光无放”的行业瓶颈——硅本身发光效率极低，放大器难以片上集成。目前，异质键合工艺的界面损耗已严格控制在较低水平，这是打通硅光平台“有源增益缺失”瓶颈、实现工程化量产的关键门槛。</p>\n  <p>基于该底层技术，公司研发的硅光异质集成片上光放大器已取得阶段性成果：C波段净增益取得突破，已实现小批量试样，具备全场景覆盖能力。</p>\n  <p>应用场景上，公司现阶段落的是单元产品和单元技术，典型如片上放大器：将原有光纤放大器从光纤体制迭代到芯片化体制，体积、重量和集成度大幅缩减。</p>\n  <p>金操帆向硬氪强调，公司聚焦信息互通与传输环节，为算力提供底层传输支持，场景从星间信息互通延伸到算力板卡内部计算单元之间的短距高密度传输网络。</p>\n  <p>“商业航天区别于传统体制内航天的核心，在于更接近未来的通信体系和商业化落地。商业航天已进入以低轨卫星互联网为核心的新周期。”金操帆认为，未来太空算力、天地一体化数据通信、车联网、机器人、无人驾驶等场景将进一步拓展应用空间。激光通信相较微波在带宽和速率上具备核心优势，是全球卫星互联网组网的关键技术路径。</p>\n  <p><strong>以下为硬氪与聿凡领光创始人金操帆的访谈节选（经编辑）：</strong></p>\n  <p><strong>硬氪：在激光通信这条赛道上，哪些技术维度是真正能拉开与友商差距的？</strong></p>\n  <p><strong>金操帆：</strong>我觉得可以以在轨应用验证的时长来说。具体细节指标颗粒度比较细，我可以提两个：一是传输噪声，我们相较用户侧其他友商可以有一个数量级的提升；另一个是功耗，我们较同类产品显著降低。</p>\n  <p>更关键的是工程应用的丰富度——民商星座、中国星网、特种领域我们都有配套，在轨时长和验证充分程度排在行业前列。</p>\n  <p><strong>硬氪：硅光芯片目前进度如何？未来业务重心会从放大器向芯片过渡吗？</strong></p>\n  <p><strong>金操帆：</strong>我们已在国内工艺线完成8寸晶圆流片，前期验证片在用户侧完成了试用和测试，目前正在推进12寸量产片流片，估计很快会形成后续产品交付。</p>\n  <p>芯片和放大器、子系统之间是完整的上下游产业链配套逻辑，硅光与现有业务形成强协同，把公司原本在产业链中偏腰部的模组定位向上和向下延伸。芯片作为模组的上游元器件，本身的技术迭代会让产品具备更强壁垒；模组级产品又可向下赋能系统级单元，让光学系统级产品在体积、重量甚至成本上有更好表现。</p>\n  <p><strong>硬氪：太空算力和地面算力中心的光互联，底层技术是一样的吗？国产化最难的是哪个环节？</strong></p>\n  <p><strong>金操帆：</strong>都是做算力，底层要解决的问题是一致的，差异主要在环境适应性：低轨卫星涉及辐照、真空以及高能粒子单粒子防护等能力，后续GPU架构是否调整也会带来一定适配。</p>\n  <p>国产化方面，商业航天对器件选型和国产化程度的态度更开放包容，但从我们自己的角度，工艺端和器部件端的卡脖子问题依然严重。</p>\n  <p>最早航天板块里用到的耐辐照特种光纤几乎被海外垄断，我们和长飞光纤、长进光子等国内企业共同面向航天场景研发耐辐照特种光纤，目前在轨产品已完整替换为国产光纤。半导体激光光源也在推动配套方国产化。公司内部从流片线、元器件到设计工具，都优先选择国产化，目前国内芯片资源和流片资源完全能够满足公司长周期发展。</p>\n  <p><strong>投资方观点：</strong></p>\n  <p><strong>上海厚毅资本管理合伙人、总经理吴鹏表示：</strong>聿凡领光已构建从激光光源到后端接收的全链路光传输能力，完成宇航级验证到多客户批量交付的跨越。我们看重公司没有锁死在单一客户或型号上，而是以高可靠光放大和光传输为共同底座，向雷达电子、海洋物探、水下通信等场景复用。期待公司以研发里程碑、客户验证和现金流纪律控制扩张节奏，让多条产品线协同，沉淀为跨场景高可靠光传输平台。</p>\n  <p><strong>广州科学城创投副总经理南晓龙表示：</strong>聿凡领光团队在光传输领域技术积淀与工程化经验深厚，从卫星激光通信到多场景应用持续突破，商业化能力反复得到验证。作为连续两轮加注的投资方，我们秉持长期主义与深度陪伴，期待公司现有产品加速放量，并推动硅光及片上集成向上游芯片端延伸，夯实长期竞争力。</p>\n  <p><strong>上海一元航天私募基金管理有限公司，投资部部长崔颖表示：</strong>聿凡领光专注卫星激光通信光传输子系统，已向多家行业头部客户交付近千套产品，在轨验证经验丰富。项目契合一元航天投资方向，并与已投项目“度亙核芯”在供应链上形成协同，看好后续深度合作。</p>\n  <p><strong>合肥产投科创种子基金投资团队表示：</strong>聿凡领光宇航级光传输产品已批量交付，先发优势与客户壁垒显著。我们看好公司深耕合肥商业航天生态，依托深空探测科创策源、星云星座产业牵引，以耐心资本赋能成果转化，携手点亮中国星间通途。</p>\n  <p><strong>原子创投投资总监尚方剑表示：</strong>我们坚定看好聿凡领光持续发展。成立三载，公司深耕激光通信光传输全链路，产品多次在轨验证，业务覆盖航天及多个特种、地面场景。面向下一代高集成化需求，公司提前布局硅光新业务线、发力片上集成。当前国内外巨型星座持续推进，计算星座对激光终端数传性能要求不断提升，国内星座建设提速、轨位竞争加剧，公司正迎来技术落地与规模化放量的关键窗口期。</p>",
-      "category": "tech",
-      "published_at": "2026-12-19T01:34:25+00:00",
-      "fetched_at": "2026-12-19T03:40:31.024526+00:00",
-      "fingerprint": "897e3a1bc4746276"
-    },
-    {
-      "source": "少数派",
-      "title": "11月音乐精选：听这6张专辑，开启新的缘分",
-      "url": "https://sspai.com/post/120946",
-      "summary": "编者注：2026年我们将重启少数派音乐推荐栏目FM3.14，特邀资深音乐从业者及爱好者为大家推荐优质的华语独立、流行音乐，今年我们也很荣幸邀请到老朋友飞傲，为本栏目冠名。飞傲目前拥有品牌以音乐发烧友为 ...<a href=\"https://sspai.com/post/120946\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-18T02:48:49+00:00",
-      "fetched_at": "2026-12-19T03:40:29.464038+00:00",
-      "fingerprint": "3ca2933d1c9961cf"
-    },
-    {
-      "source": "少数派",
-      "title": "受够了在隐私和手感之间做选择，我自己做了款 iOS 输入法：Lokey",
-      "url": "https://sspai.com/post/119798",
-      "summary": "Lokey 是一款主打离线输入的 iOS 中文输入法，在尽可能还原原生键盘手感的同时，支持自定义词库、本地纠错和多种拼音输入方案。<a href=\"https://sspai.com/post/119798\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-18T06:53:18+00:00",
-      "fetched_at": "2026-12-19T03:40:29.464031+00:00",
-      "fingerprint": "5e5a5579885a31f4"
-    },
-    {
-      "source": "少数派",
-      "title": "具透 Plus：近期你可能感兴趣的小众硬件和外设",
-      "url": "https://sspai.com/prime/story/inside-release-notes-261218",
-      "summary": "iPhone13mini，现（拟）以Android提供考验小屏手机党诚意的时刻（又）到了。2022年，因为找不到合适的屏幕供应商，Pebble创始人EricMigicovsky提出的SmallAndr ...<a href=\"https://sspai.com/prime/story/inside-release-notes-261218\" target=\"_blank\">查看全文</a><p>本文为会员文章，出自<a href=\"https://sspai.com/prime/precog/single\" target=\"_blank\">《单篇文章》</a>，订阅后可阅读全文。</p>",
-      "category": "tech",
-      "published_at": "2026-12-18T08:08:34+00:00",
-      "fetched_at": "2026-12-19T03:40:29.464024+00:00",
-      "fingerprint": "0b3139de8e73fcb6"
-    },
-    {
-      "source": "少数派",
-      "title": "本周看什么 | 最近值得一看的 9 部作品",
-      "url": "https://sspai.com/post/120995",
-      "summary": "☕️TL;DR近期佳作推荐：[韩剧]梦响年代、[电影]沧海琴声、[电影]戴高乐之战：淬炼时代、[韩剧]好搭档2、[美剧]好女儿、[台剧]我们的蓝调时光、[英剧]我是海伦、[真人秀]钢铁女人团3、[综艺 ...<a href=\"https://sspai.com/post/120995\" target=\"_blank\">查看全文</a>",
-      "category": "tech",
-      "published_at": "2026-12-18T09:41:08+00:00",
-      "fetched_at": "2026-12-19T03:40:29.464012+00:00",
-      "fingerprint": "dc357fa6c00cf802"
-    },
-    {
-      "source": "澳元兑人民币 (AUD/CNY)",
-      "title": "1 AUD = 4.3363 CNY ↑+0.42%",
-      "url": "https://www.frankfurter.app/2026-12-18?from=AUD&to=CNY",
-      "summary": "<div>参考日期: <b>2026-12-18</b></div><div style=\"font-size:24px;margin:6px 0;\"><b>1 AUD = 4.3363 CNY</b> <span style=\"color:#d9534f;font-size:14px;\">↑ +0.0180 (+0.42%) 升值</span></div><div style=\"color:#888;font-size:12px;\">数据源: 欧洲央行 (frankfurter.app)</div>",
-      "category": "rate",
-      "published_at": null,
-      "fetched_at": "2026-12-19T03:40:27.968040+00:00",
-      "fingerprint": "0462c0272917f744"
     }
   ]
 }
